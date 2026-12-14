@@ -1,16 +1,16 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 00:18_
+_Aggiornata: 15/12/2026 00:41_
 
 ## Stato
 
 | | |
 |---|---|
 | Interruttore | 🟢 ACCESO |
-| Modalità | 🧪 solo test (non carica) |
+| Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 6 — orari: 03:30, 07:30, 11:30, 15:30, 19:30, 23:30 |
 | Voce | Edge, a rotazione: Isabella, en-US-AndrewMultilingual, Diego, en-US-EmmaMultilingual |
-| Argomenti in coda | 3 |
+| Argomenti in coda | 2 |
 
 ## Connessioni
 
@@ -42,7 +42,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 |---|---|
 | Video caricati | 0 |
 | Esecuzioni totali | 5 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 13.5 min |
+| Tempo medio per video | 14.1 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
@@ -55,7 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
-| 15/12 00:07 | Lo sport nazionale di ogni paese 🌍🏆 | atlante mondo | 32.0 s | generato (non caricato) | — | — |
+| 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
 | 14/12 23:06 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.2 s | generato (non caricato) | — | — |
 | 14/12 22:39 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.5 s | generato (non caricato) | — | — |
@@ -63,25 +63,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Lo sport nazionale di ogni paese 🌍🏆**
+**Chi porta i regali in Europa? 🎁🌍**
 
-- Argomento: Lo sport nazionale di ogni paese
+- Argomento: Chi porta i regali a Natale in Europa
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 28.7s, sottotitoli 11.6s, remotion 623.0s, controllo qualità 5.0s
+- Tempi: copione 0.0s, voce 26.5s, sottotitoli 13.7s, remotion 972.5s, controllo qualità 7.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 32.0s · 2.25 parole/s · Volume -15.1 LUFS
+- Voto copione: 8/10 · Durata 36.2s · 2.32 parole/s · Volume -15.2 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261214-2307-lo-sport-nazionale-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261214-2323-chi-porta-i-regali-a-natale-in-europa.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Lo sport nazionale di ogni paese. In Italia, il calcio. In Argentina non è il calcio: è il pato, a cavallo. In Sri Lanka, la pallavolo. In Giappone, il sumo. In Nuova Zelanda, il rugby. In Bhutan, il tiro con l'arco. In Corea del Sud, il taekwondo. In Turchia, la lotta nell'olio. Negli Stati Uniti, il baseball. In Canada, due: l'hockey d'inverno e il lacrosse d'estate. E in Italia? Il calcio, ovvio.
+Chi porta i regali in Europa? In Italia, Babbo Natale. In Finlandia, Babbo Natale ha il suo villaggio, a Rovaniemi. In Germania, il Gesù Bambino. In Russia, Nonno Gelo, a Capodanno. In Svezia, il Tomte, un nanetto con la barba. In Spagna, i Re Magi, il sei gennaio. In Austria, col santo arriva il Krampus, per i bambini cattivi. In Islanda, tredici folletti, uno a notte. Nei Paesi Bassi, Sinterklaas, che arriva in nave. E in Italia, il sei gennaio, arriva anche la Befana.
 
 </details>
 
@@ -97,13 +97,12 @@ Lo sport nazionale di ogni paese. In Italia, il calcio. In Argentina non è il c
 8. 
 9. 
 10. 
-11. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- variante di prova: voce multilingue e ritmo più energico
+- variante di prova: scala continente, presentazione a domanda, voce Isabella
 
 </details>
 

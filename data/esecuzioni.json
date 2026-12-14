@@ -320,36 +320,35 @@
   }
  },
  {
-  "inizio": "2026-12-14T23:07:30.347510+00:00",
-  "argomento": "Lo sport nazionale di ogni paese",
-  "formato": "atlante mondo",
+  "inizio": "2026-12-14T23:23:55.849093+00:00",
+  "argomento": "Chi porta i regali a Natale in Europa",
+  "formato": "atlante continente",
   "voce": "edge",
   "fonte_clip": "pixabay",
   "tempi_s": {
    "copione": 0.0,
-   "voce": 28.7,
-   "sottotitoli": 11.6,
-   "remotion": 623.0,
-   "controllo qualità": 5.0
+   "voce": 26.5,
+   "sottotitoli": 13.7,
+   "remotion": 972.5,
+   "controllo qualità": 7.2
   },
-  "esito": "generato (non caricato)",
+  "esito": "in uscita 15/12 03:30",
   "fonte_copione": "claude_qui",
-  "titolo": "Lo sport nazionale di ogni paese 🌍🏆",
-  "descrizione": "Lo sport nazionale di ogni paese: in Argentina non è il calcio! Quale ti ha sorpreso di più? #shorts #sport #mappa",
+  "titolo": "Chi porta i regali in Europa? 🎁🌍",
+  "descrizione": "Chi porta i regali a Natale in ogni paese d'Europa? In Islanda sono tredici folletti! Da te chi arriva? #shorts #natale #europa #mappa",
   "tag": [
-   "sport",
+   "natale",
+   "regali",
+   "europa",
    "mappa",
-   "mondo",
-   "geografia",
-   "paesi",
-   "calcio",
-   "sumo",
-   "curiosità",
+   "befana",
+   "krampus",
+   "babbo natale",
+   "tradizioni",
    "shorts"
   ],
-  "testo": "Lo sport nazionale di ogni paese. In Italia, il calcio. In Argentina non è il calcio: è il pato, a cavallo. In Sri Lanka, la pallavolo. In Giappone, il sumo. In Nuova Zelanda, il rugby. In Bhutan, il tiro con l'arco. In Corea del Sud, il taekwondo. In Turchia, la lotta nell'olio. Negli Stati Uniti, il baseball. In Canada, due: l'hockey d'inverno e il lacrosse d'estate. E in Italia? Il calcio, ovvio.",
+  "testo": "Chi porta i regali in Europa? In Italia, Babbo Natale. In Finlandia, Babbo Natale ha il suo villaggio, a Rovaniemi. In Germania, il Gesù Bambino. In Russia, Nonno Gelo, a Capodanno. In Svezia, il Tomte, un nanetto con la barba. In Spagna, i Re Magi, il sei gennaio. In Austria, col santo arriva il Krampus, per i bambini cattivi. In Islanda, tredici folletti, uno a notte. Nei Paesi Bassi, Sinterklaas, che arriva in nave. E in Italia, il sei gennaio, arriva anche la Befana.",
   "ricerche_clip": [
-   "",
    "",
    "",
    "",
@@ -362,17 +361,17 @@
    ""
   ],
   "correzioni_fatti": [
-   "variante di prova: voce multilingue e ritmo più energico"
+   "variante di prova: scala continente, presentazione a domanda, voce Isabella"
   ],
   "voce_edge": "en-US-EmmaMultilingualNeural",
-  "durata_video_s": 32.0,
-  "tema": "notte_blu",
+  "durata_video_s": 36.2,
+  "tema": "pergamena",
   "motore": "remotion",
   "numero_clip": 1,
   "tipi_visual": [
    "atlante"
   ],
-  "anteprima": "data/anteprime/20261214-2307-lo-sport-nazionale-di-ogni-paese.jpg",
+  "anteprima": "data/anteprime/20261214-2323-chi-porta-i-regali-a-natale-in-europa.jpg",
   "qualita": {
    "problemi": [
     "Poca varietà: solo 1 tipi di animazione"
@@ -380,15 +379,14 @@
    "coerenza_scene": [],
    "coerenza_media": 100,
    "tipi_diversi": 1,
-   "volume_lufs": -15.1,
-   "durata_s": 32.0,
-   "parole_al_secondo": 2.25,
+   "volume_lufs": -15.2,
+   "durata_s": 36.2,
+   "parole_al_secondo": 2.32,
    "voto_copione": 8,
    "voto_qualita": 93
   },
-  "video_id": null,
-  "pubblicazione": null,
-  "durata_totale_s": 668.8,
+  "pubblicazione": "2026-12-15T03:30:00+01:00",
+  "durata_totale_s": 1025.8,
   "claude": {
    "input": 0,
    "output": 0,
