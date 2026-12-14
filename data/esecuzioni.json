@@ -318,5 +318,83 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T23:07:30.347510+00:00",
+  "argomento": "Lo sport nazionale di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 28.7,
+   "sottotitoli": 11.6,
+   "remotion": 623.0,
+   "controllo qualità": 5.0
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Lo sport nazionale di ogni paese 🌍🏆",
+  "descrizione": "Lo sport nazionale di ogni paese: in Argentina non è il calcio! Quale ti ha sorpreso di più? #shorts #sport #mappa",
+  "tag": [
+   "sport",
+   "mappa",
+   "mondo",
+   "geografia",
+   "paesi",
+   "calcio",
+   "sumo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Lo sport nazionale di ogni paese. In Italia, il calcio. In Argentina non è il calcio: è il pato, a cavallo. In Sri Lanka, la pallavolo. In Giappone, il sumo. In Nuova Zelanda, il rugby. In Bhutan, il tiro con l'arco. In Corea del Sud, il taekwondo. In Turchia, la lotta nell'olio. Negli Stati Uniti, il baseball. In Canada, due: l'hockey d'inverno e il lacrosse d'estate. E in Italia? Il calcio, ovvio.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "variante di prova: voce multilingue e ritmo più energico"
+  ],
+  "voce_edge": "en-US-EmmaMultilingualNeural",
+  "durata_video_s": 32.0,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261214-2307-lo-sport-nazionale-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.1,
+   "durata_s": 32.0,
+   "parole_al_secondo": 2.25,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 668.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
