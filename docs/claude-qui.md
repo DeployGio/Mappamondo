@@ -14,6 +14,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   diviso in regioni (es. la pasta di ogni regione d'Italia). Mai copiare titoli o grafica di altri canali (Il Cartografo).
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
   tappa per il loop; niente CTA a voce.
+- **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in
+  `data/pronuncia.json` (generale) o nel campo `"pronuncia": {"parola": "come si dice"}` del copione. Accento grave
+  sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.
 - **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
 - Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
 - Orari: 11:30, 17:30, 20:00 Zurigo; la sessione notturna gira alle 03:41, un'ora prima di Clipping.
