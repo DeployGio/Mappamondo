@@ -1,0 +1,164 @@
+"""Controlla un copione pronto (data/copioni_pronti/*.json) prima del commit. Gratis, nessuna API.
+
+Uso: python scripts/valida_copione.py data/copioni_pronti/FILE.json [altri...]
+Esce con codice 1 se c'è un errore bloccante. Gli "avvisi" non bloccano ma vanno guardati.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
+VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
+ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
+             "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
+             "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
+             "birds", "insect", "moth", "butterfly", "flower", "flowers"}
+# animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
+# animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
+TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
+SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
+TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
+
+
+def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
+    err, warn = [], []
+    d = json.loads(path.read_text(encoding="utf-8"))
+    for k in ("argomento", "formato", "copione"):
+        if k not in d:
+            err.append(f"manca '{k}' al primo livello")
+    sc = d.get("copione", {})
+    for k in TOP_KEYS:
+        if k not in sc:
+            err.append(f"copione: manca '{k}'")
+    if err:
+        return err, warn
+    fatti = sc.get("ricerca", {}).get("fatti", [])
+    if len(fatti) < 5:
+        err.append("copione.ricerca.fatti: servono almeno 5 fatti verificati (con le fonti in ricerca.fonti)")
+    if not sc.get("ricerca", {}).get("fonti"):
+        warn.append("copione.ricerca.fonti vuoto: aggiungi gli URL usati")
+    mus = sc.get("musica", "")
+    if not mus:
+        warn.append('manca "musica" (parte del nome di un file in music/ adatto alla storia)')
+    elif not any(mus.lower() in p.name.lower() for p in (ROOT / "music").glob("*")):
+        warn.append(f'musica "{mus}" non trovata in music/')
+    cop = [r for r in sc.get("copertina", []) if r]
+    if len(cop) != 2:
+        warn.append("copertina: servono 2 righe brevi (es. [\"LE CAROTE\", \"ERANO VIOLA\"])")
+    elif any(len(r) > 12 for r in cop):
+        warn.append("copertina: righe oltre 12 caratteri")
+    if len(sc["titolo"]) > 60:
+        err.append(f"titolo troppo lungo ({len(sc['titolo'])} > 60)")
+    if "#shorts" not in sc["descrizione"].lower():
+        warn.append("descrizione senza #shorts")
+    if not 8 <= len(sc["tag"]) <= 12:
+        warn.append(f"tag: {len(sc['tag'])} (meglio 8-12)")
+    lo, hi = cfg["video"]["durata_secondi"]
+    # un copione può chiedere fino a 75 s se serve per spiegare bene (claude-qui.md); Gio 14/12: chiarezza prima della brevità
+    hi = min(75, int(sc.get("durata_max") or hi))
+    wps = 2.1
+    n = sum(len(s.get("testo", "").split()) for s in sc["scene"])
+    if n > hi * wps:
+        err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)}")
+    elif n < lo * wps:
+        warn.append(f"corto: {n} parole (minimo consigliato {int(lo * wps)})")
+    cta = (cfg["canale"].get("cta_finale") or "").split()
+    if cta and cta[0].lower() not in sc["scene"][-1]["testo"].lower():
+        warn.append("l'ultima scena non contiene la frase finale del canale")
+    tipi = []
+    for i, s in enumerate(sc["scene"], 1):
+        for k in SCENE_KEYS:
+            if k not in s:
+                err.append(f"scena {i}: manca '{k}'")
+        vs = s.get("visuals", [])
+        if len(vs) != 2:
+            err.append(f"scena {i}: servono esattamente 2 visuals (ce ne sono {len(vs)})")
+        for j, v in enumerate(vs, 1):
+            where = f"scena {i} visual {j}"
+            for k in VISUAL_KEYS:
+                if k not in v:
+                    err.append(f"{where}: manca '{k}'")
+            t = v.get("tipo")
+            if t not in TYPES:
+                err.append(f"{where}: tipo '{t}' non valido")
+                continue
+            tipi.append(t)
+            l1, l2 = v.get("luogo1") or {}, v.get("luogo2") or {}
+            if t in ("mappa", "mappa_immagine", "rotta") and not (l1.get("lon") or l1.get("lat")):
+                err.append(f"{where}: {t} senza coordinate in luogo1")
+            if t == "rotta" and not (l2.get("lon") or l2.get("lat")):
+                err.append(f"{where}: rotta senza coordinate in luogo2")
+            if t in ("dipinto", "mappa_immagine", "video", "dettaglio", "vetrina") and len(v.get("cerca", "").split()) < 2:
+                err.append(f"{where}: '{t}' ha bisogno di una ricerca 'cerca' in inglese di almeno 2 parole")
+            if len(v.get("didascalia", "")) > 30:
+                warn.append(f"{where}: didascalia lunga ({len(v['didascalia'])} > 30)")
+            if t == "titolo" and any(len(r) > 14 for r in v.get("righe", [])):
+                warn.append(f"{where}: riga del titolo oltre 14 caratteri")
+            if t in ("linea_tempo", "confronto") and len([r for r in v.get("righe", []) if r]) < 2:
+                err.append(f"{where}: {t} vuole 2 righe (inizio/fine oppure sinistra/destra)")
+            if t == "giro":
+                import json as _j
+                noti = {f["properties"]["n"].lower() for f in _j.loads(
+                    (Path(__file__).resolve().parent.parent / "video/public/countries.json").read_text())["features"]}
+                noti |= {"stati uniti", "rd congo", "emirati"}
+                paesi = [r.split(":")[0].strip() for r in v.get("righe", []) if r]
+                if not 2 <= len(paesi) <= 5:
+                    err.append(f"{where}: giro vuole da 2 a 5 righe 'Paese: nota'")
+                for pz in paesi:
+                    if pz.lower() not in noti:
+                        err.append(f"{where}: giro, paese sconosciuto '{pz}' (nome italiano di uno stato di oggi, es. Francia, Regno Unito, Stati Uniti)")
+            if t == "pergamena" and not [r for r in v.get("righe", []) if r]:
+                err.append(f"{where}: pergamena senza righe di testo")
+            if t == "contatore" and not v.get("valore"):
+                err.append(f"{where}: contatore senza valore")
+            if t == "orologio" and not (v.get("ora_da") and v.get("ora_a")):
+                err.append(f"{where}: orologio senza ora_da/ora_a")
+    if tipi and tipi[0] == "video":
+        err.append("il primo visual (aggancio) non può essere una clip stock 'video'")
+    c = {t: tipi.count(t) for t in set(tipi)}
+    # Gio 14/12: immagini d'epoca solo come pop-up, al massimo 3 per copione (regola più nuova delle vecchie "almeno 3")
+    if c.get("dipinto", 0) + c.get("mappa_immagine", 0) > 3:
+        warn.append(f"{c.get('dipinto', 0) + c.get('mappa_immagine', 0)} dipinto/mappa_immagine: al massimo 3 (solo pop-up)")
+    if c.get("video", 0) > 2:
+        err.append(f"{c['video']} clip stock 'video' (massimo 2, solo atmosfere): usa immagini d'epoca o animazioni")
+    vis_all = [v for s in sc["scene"] for v in s.get("visuals", [])]
+    for i, v in enumerate(vis_all):
+        if v.get("tipo") == "video" and not (set(re.findall(r"[a-z]+", v.get("cerca", "").lower())) & ATMOSFERE):
+            err.append(f"visual {i+1}: clip stock '{v.get('cerca')}' non è un'atmosfera senza tempo "
+                       "(pioggia, fuoco, mare, cielo, candele...): mostra il soggetto con un dipinto o un'animazione su misura")
+    if not set(tipi) & NUOVE:
+        warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
+    if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
+        warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
+    if len(c) < 5:
+        warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
+    for a, b in zip(tipi, tipi[1:]):
+        if a == b and a not in {"dipinto", "video"} | TAPPE:
+            warn.append(f"due '{a}' di fila")
+    return err, warn
+
+
+def main() -> int:
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+    bad = 0
+    for f in sys.argv[1:]:
+        err, warn = check(Path(f), cfg)
+        print(f"\n{f}: {'OK' if not err else 'ERRORI'}")
+        for e in err:
+            print(f"  ERRORE: {e}")
+        for w in warn:
+            print(f"  avviso: {w}")
+        bad += bool(err)
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

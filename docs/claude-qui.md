@@ -1,0 +1,288 @@
+# Lavoro quotidiano di "Claude qui" (0 crediti API)
+
+Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
+"intelligente" della pipeline, così GitHub Actions deve solo montare e caricare.
+L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa non viene fatto.
+
+## Regole fisse
+- Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.
+- Toccare solo il repo DeployGio/mappamondo. Lavorare su `main`, commit piccoli e chiari.
+- Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
+
+## Passi (in quest'ordine)
+
+### 1. Aggiornarsi
+`git pull`, poi leggere per prima cosa `data/prossima_notte.md` (lavoro preparato dalla notte prima) e l'ultimo rapporto in `data/rapporti/`; poi: `data/regole.md`, `data/ispirazione.md`, `data/query_deboli.json`,
+le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/statistiche.json` se esiste,
+e **guardare con Read le anteprime più recenti** in `data/anteprime/*.jpg` (fotogramma + frase per scena).
+
+### 2. Imparare dalle anteprime (coerenza testo-immagine)
+Per ogni anteprima nuova chiediti, scena per scena: l'immagine mostra **esattamente** ciò che dice
+la frase? Annota gli errori concreti (es. "frase su Eiffel -> parabola moderna: clip di riserva fuori
+tema", "Madrid mostrata ma la frase parla di messaggi tedeschi senza dire dove").
+Aggiungi in fondo a `data/regole.md`, sezione `## Lezioni dalle anteprime`, al massimo 3 lezioni
+nuove e generali (non ripetere quelle già scritte; tieni il file sotto 70 righe, unisci le simili).
+
+**Autocontrollo sul video vero (Gio 14/12: "dimmi se riesci a migliorarti da solo"):** ogni notte scarica l'ultimo
+mp4 montato dalla release "anteprime" (`gh api repos/DeployGio/mappamondo/releases/tags/anteprime`, poi l'asset con
+`Accept: application/octet-stream`), estrai 1 fotogramma al secondo (`ffmpeg -i v.mp4 -vf fps=1,scale=270:-1 f%02d.jpg`,
+poi un foglio unico con PIL) e guardalo con Read. Dai un voto 1-5 a ogni secondo (si muove? si capisce il soggetto?
+è piatto?). Ogni secondo con voto ≤2 è un difetto da correggere nel codice quella notte stessa, senza aspettare Gio.
+Scrivi i voti nel rapporto.
+
+### 3. Copioni pronti
+Obiettivo: in `data/copioni_pronti/` ci devono essere almeno `video_al_giorno × 2` copioni
+(scorta di 2 giorni). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
+`data/argomenti.json` (salta quelli che hanno già un copione pronto o sono in `data/storico.json`).
+
+Per ogni argomento:
+1. **Ricerca** con la ricerca web: 6-10 fatti precisi e verificati (date, luoghi, persone, numeri)
+   con gli URL delle fonti. Se la premessa è un mito, racconta la storia vera. Se non c'è una storia
+   vera interessante, salta l'argomento e toglilo dalla coda.
+2. **Scrittura**: segui alla lettera `WRITER` e il prompt di `write()` in `clipping/script.py`
+   (struttura aggancio -> contesto -> sviluppo -> svolta -> chiusura, limite parole, regole dei visuals),
+   più `data/regole.md`. Lo schema esatto è `SCRIPT_SCHEMA`/`VISUAL` nello stesso file: ogni visual ha
+   **tutti** i campi (quelli non usati: "" / 0 / [] / luogo con nome "" e coordinate 0).
+3. **Coerenza visiva** (il punto più importante):
+   - ogni visual deve illustrare la frase della sua scena, non l'argomento in generale;
+   - `dipinto` / `mappa_immagine`: `cerca` in inglese con nome proprio + anno + tipo
+     ("Gustave Eiffel 1888 photograph", "Exposition Universelle 1889 engraving"): scegli soggetti
+     che esistono davvero su Wikimedia Commons con immagini prima del 1950;
+   - `video` (stock Pixabay): soggetto concreto e fotografabile, niente nomi propri, niente cose
+     moderne se la scena è antica;
+   - `mappa`/`rotta`: il luogo nominato nella frase, coordinate vere;
+   - nei campi `righe` metti 1-2 parole di riserva che hanno senso con la frase (se l'immagine non
+     si trova, il video mostra quelle parole invece di una clip a caso).
+4. **Revisione**: rileggi come uno spettatore di 25 anni che ascolta una volta sola. Voto 1-10;
+   riscrivi finché è almeno 8. Metti voto e problemi corretti nel file.
+5. **Salva** come `data/copioni_pronti/AAAAMMGG-HHMM-slug.json`:
+   ```json
+   {"argomento": "...stesso testo della coda...", "angolo": "...", "formato": "...",
+    "scritto_da": "claude_qui", "data": "AAAA-MM-GG",
+    "copione": {"filo_narrativo": "...", "titolo": "...", "descrizione": "...", "tag": ["..."],
+                "scene": [{"testo": "...", "cosa_si_vede": "...", "ricerca_video": "...",
+                           "ricerche_alternative": ["...", "..."], "visuals": [{...}, {...}]}],
+                "voto_revisione": 8, "problemi_corretti": ["..."],
+                "ricerca": {"storia_vera": "...", "fatti": ["..."], "fonti": ["https://..."]}}}
+   ```
+6. **Controllo**: `python3 scripts/valida_copione.py data/copioni_pronti/*.json`
+   (se manca: `pip install pyyaml`). Correggi tutti gli ERRORI e quasi tutti gli avvisi.
+
+**Modello da seguire (Gio, 14/12: "un capolavoro"):** `docs/copione_modello.json` (il primo bug, versione rifatta).
+Ogni copione nuovo deve avere la stessa cura: zero clip a caso, il documento o l'oggetto vero mostrato con "dettaglio"
+(cerchio e freccia), una macchina o un luogo ricostruiti con un'animazione su misura, la data come "titolo",
+la citazione su "pergamena", l'oggetto al museo in "vetrina", e un finale animato che riprende l'aggancio.
+Leggilo prima di scrivere e confronta ogni copione con lui prima di salvarlo.
+
+**Secondo modello, per la coerenza visiva (Gio, 14/12):** lo Short "Pourquoi ton nombre d'ancêtres est impossible"
+(youtube.com/shorts/zAMKLg2iOKw, 1,2 milioni di visualizzazioni, 79 s; fotogrammi in `data/riferimenti/gio-zAMKLg2iOKw.jpg`).
+Cosa fa e cosa dobbiamo fare anche noi:
+- **Un solo mondo visivo per tutto il video:** stesso sfondo, stessi colori, stessi elementi (lì: puntini e linee di un
+  albero genealogico) dall'inizio alla fine. Da noi: scegli per ogni copione 1 filo visivo (l'oggetto o lo schema
+  centrale della storia) e fallo tornare in almeno metà delle scene, invece di saltare tra 8 tipi diversi.
+- **L'animazione È la spiegazione:** lo schema si costruisce passo dopo passo insieme alla voce (2 genitori, poi 4,
+  poi l'albero che si richiude su se stesso). Ogni frase aggiunge un pezzo allo stesso disegno. Da noi: quando la
+  storia ha un meccanismo (come funziona, perché è successo), crea un'animazione a tappe che lo mostra, e riusala
+  in più scene con stati diversi (campo "valore" o "righe" per la tappa).
+- **Spiega bene, non solo racconta:** una domanda chiara all'inizio, la risposta costruita in 3-4 passaggi logici,
+  e alla fine un nome o un'idea da portarsi a casa ("si chiama implesso"). Ogni copione deve rispondere a un "perché".
+- **Poche parole a schermo, grandi, che dicono il concetto della frase** (non la ripetono parola per parola).
+- Visto per intero il 14/12 (80 fotogrammi, uno al secondo, senza audio: `data/riferimenti/gio-zAMKLg2iOKw-fotogrammi-1.jpg`
+  e `-2.jpg`, guardali con Read). Dettagli da copiare come metodo, non come contenuto:
+  1. **Una sola animazione continua** per tutto il video: l'omino "tu" resta in basso e l'albero cresce sopra di lui
+     (2, 4, 8... poi archi, poi una cupola piena). Nessun taglio su immagini diverse: la scena si trasforma.
+  2. **Intestazione fissa**: titolo della serie in alto con barra di avanzamento, e un pannello che si aggiorna
+     ("generazione 30 · 750 anni fa · 1 073 741 824 antenati").
+  3. **Il colore racconta**: quando il numero diventa impossibile, cifre e bordo della cupola diventano rossi.
+  4. **Etichette di contesto** sotto lo schema ("Rinascimento", "Tempo dei castelli") che ancorano i numeri alla storia.
+  5. **Aggancio di tenuta a un terzo** ("Resta fino alla fine: la soluzione ti darà un po' fastidio") e
+     **domanda di svolta** a metà su schermo quasi vuoto ("Allora... dov'è l'errore?").
+  6. **La soluzione riusa lo stesso schema**: i rami dell'albero si ricongiungono in alto, poi diventa un rombo
+     ("la stessa persona appare ×999"), nome del concetto in grande ("l'implesso").
+  7. **Conseguenza sorprendente** ("discendi da Carlo Magno") e **finale che torna al primo fotogramma**
+     ("Perché tu esista..."), così il video riparte in loop senza stacco.
+  Per noi: ogni copione ha una **animazione principale a tappe costruita apposta** (un componente React con un campo
+  `tappa`/`valore` che avanza scena dopo scena) che occupa almeno metà del video; immagini d'epoca e mappe entrano solo
+  dove servono davvero. Se costruirla bene richiede tempo, meglio 2-3 video così che 5 normali (vedi 3c).
+- Durata: se serve per spiegare bene si può arrivare a 60-75 s (config `durata_secondi` resta la norma).
+
+### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
+Per ogni copione pronto, prima che venga usato, guarda un video simile che funziona:
+- `data/riferimenti/indice.json` (chiave = argomento): gli Shorts più visti sullo stesso tema, con titolo,
+  visualizzazioni, durata, e `foglio` = immagine in `data/riferimenti/` con copertina + 3 fotogrammi (aprila con Read).
+  Li riempie da solo il workflow giornaliero (passo "Riferimenti da YouTube"), per i copioni ancora in scorta.
+- Se per un copione non c'è ancora niente, cerca con la ricerca web "<argomento> shorts" e guarda titolo e miniatura.
+
+Trova **una cosa** che quel reel fa meglio del nostro (aggancio, titolo, ritmo, durata, copertina, tipo di immagini,
+testo a schermo, finale) e **applicala**: nel copione se riguarda solo lui, nel codice o in `data/regole.md` se vale per
+tutti (es. "quando si dice una data non usare il contatore con gli omini"). Annota in `data/miglioramenti.md` una riga:
+data, copione, video di riferimento (link), cosa fa meglio, cosa hai cambiato. Non copiare testi o immagini altrui.
+
+### 3b. Animazioni su misura e coerenza (OGNI copione, Gio 13/12)
+Rileggi ogni copione visual per visual e chiediti: "questa immagine mostra proprio ciò che la voce dice in quel momento?"
+Se il soggetto è un oggetto, una macchina, un luogo o un evento preciso (il calcolatore Mark II, il museo Smithsonian,
+la carrozza di Napoleone) e non c'è un dipinto/foto d'epoca sicuro, **non usare stock**: crea un'animazione fatta
+apposta (es. armadio di relè che si accende e una falena dentro il relè 70; vetrina di museo con l'oggetto).
+Ogni copione deve avere **almeno 1 animazione nata per la sua storia** (nuova o un'esistente adattata), e ogni notte
+nasce almeno 1 animazione nuova nel repertorio. Le clip stock "video" sono ammesse solo per atmosfere senza tempo
+(massimo 2 per copione): il validatore ora lo blocca come errore. Aggiungi il nuovo tipo a `NUOVE` in
+`scripts/valida_copione.py`.
+Guarda il repertorio in `docs/animazioni.md`; crea le animazioni che servono davvero a quelle storie
+(es. assedio, albero genealogico, mappa che si colora, statua che si costruisce, moneta che gira, bilancia).
+Per ognuna:
+1. componente React in `video/src/Scenes.tsx` (stile come gli altri: `Backdrop`, `spring`, colori `theme`,
+   1080×1920, niente immagini esterne) e `case` in `video/src/Short.tsx`;
+2. nuovo tipo in `VISUAL_TYPES` e descrizione nel prompt di `write()` in `clipping/script.py`, mappa in
+   `_visual()` di `clipping/remotion_render.py`, riserva in `animate.from_script` (un "titolo" va bene),
+   tipo in `TYPES` di `scripts/valida_copione.py`, riga in `docs/animazioni.md`;
+3. prova: `cd video && npm ci` (se serve) e
+   `npx remotion still src/index.ts Short /tmp/prova.jpg --frame=60 --props=/tmp/props.json --browser-executable=$(ls /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell | head -1)`
+   con un props.json di prova; guarda l'immagine con Read e correggi finché è bella;
+4. usala in almeno uno dei copioni pronti, dove la frase la giustifica.
+Puoi anche migliorare un'animazione esistente invece di crearne una (se le anteprime mostrano un difetto).
+
+**Come è scritto il testo del modello** (trascrizione in `data/riferimenti/gio-zAMKLg2iOKw.txt`; Gio: "scritto meglio e
+più intrattenente"). Regole di scrittura per ogni copione, da applicare alle nostre storie di fatti storici:
+1. **Parla di chi guarda, col "tu":** "Perché TU esista ci sono voluti due genitori...". Il fatto storico va agganciato
+   a chi guarda (tu, la tua città, quello che fai ogni giorno, quello che avresti fatto tu al posto loro).
+2. **Si parte da una cosa ovvia e la si spinge finché si rompe:** 2, 4, 8... "ma se continui, arrivi a un problema
+   impossibile". L'aggancio non è un titolo: è una tensione che nasce nei primi 7 secondi.
+3. **Promessa esplicita subito dopo l'aggancio:** "Resta fino alla fine. La soluzione rischia di metterti un po' a disagio."
+4. **Scalata a gradini regolari, ogni gradino con un numero concreto e un'immagine:** "250 anni fa... 500 anni fa,
+   nel Rinascimento... 750 anni fa, al tempo dei castelli...". Stessa costruzione ripetuta, numeri sempre più grandi.
+5. **Il confronto che fa scattare l'assurdo:** "Solo che a quell'epoca non c'erano nemmeno 400 milioni di umani."
+6. **Domanda di svolta, cortissima:** "Allora, dov'è l'errore?" Poi la risposta in una frase semplice.
+7. **Un nome da portarsi a casa:** "Si chiama implesso."
+8. **Una conseguenza che tocca chi guarda:** "Se hai origini europee, discendi quasi certamente da Carlo Magno."
+9. **Chiusura che allarga e include:** "Tu, io e tutti quelli che guardano questo video siamo della stessa famiglia",
+   e l'ultima frase ricomincia la prima (loop).
+Stile: frasi di 6-12 parole, verbi al presente, zero aggettivi inutili, connettivi parlati ("solo che", "e se",
+"allora"), una sola idea per frase. Circa 190 parole in 79 secondi. Niente "Seguimi per..." appiccicato in fondo se
+rompe il loop: la chiamata può stare nel pannello o nella descrizione.
+**ATTENZIONE (Gio, 14/12): NON è uno stampo da applicare a ogni storia** ("fare ogni idea così sarebbe rovinarla").
+Questi 9 punti sono una cassetta degli attrezzi: per ogni storia scegli solo quelli che le stanno bene (di solito 3-5)
+e lascia che sia la storia a decidere la forma. Una storia con un colpo di scena si racconta come un racconto
+(Napoleone e i conigli, il bug); una con un meccanismo o un numero che cresce può usare la scalata. Quello che vale
+SEMPRE è solo: testo chiaro e intrattenente, frasi corte, una tensione nei primi secondi, e niente formule ripetute
+uguali da un video all'altro (mai due video di fila con la stessa struttura o la stessa frase tipo "resta fino alla fine").
+
+**Indicazione di Gio (14/12, notte), vale per tutti i video:** restiamo sulle **storie e i fatti storici** (non
+spiegazioni di matematica), ma il lavoro di ogni video si concentra sulla **complessità delle animazioni**: una
+animazione principale ricca e a tappe fatta per quella storia. Le **immagini d'epoca entrano solo come pop-up**
+(cartolina che salta fuori per 1-2 secondi sopra l'animazione o tra due tappe), mai come sfondo o come scena lunga:
+al massimo 3 "dipinto"/"mappa_immagine" per copione. **Effetti sonori:** `clipping/sfx.py` dà un suono a ogni tipo
+(colpo per i titoli, battitura per telegramma/pergamena, ticchettio per contatori, campanellino per dettaglio/vetrina,
+scatti di relè per pannello); quando crei un'animazione nuova aggiungi lì il suo suono.
+
+**Ogni video curato in ogni aspetto (Gio, 14/12):** 3 video al giorno, fatti come si deve. Per ciascun copione:
+- **Animazioni** costruite attorno a QUELLA storia, esatte e coerenti, e poi **salvate nel repertorio**
+  (`docs/animazioni.md`, tipo nuovo in tutti i punti del passo 3b) per riusarle quando servono davvero.
+- **Musica adatta alla storia:** ascoltare non si può, ma si sceglie per carattere. Campo `"musica"` nel copione
+  (accanto a "titolo") = parte del nome di un file in `music/`: es. "Danse-macabre" o "Bald-Mountain" per storie cupe
+  o di paura, "Mountain-King" per inseguimenti e suspense, "Gymnopedie"/"Gnossienne"/"Nocturne" per storie intime o
+  malinconiche, "Morning-Mood" per scoperte e inizi, "Sarabande"/"Albinoni" per storie solenni o tragiche, "Air-on-the-G"
+  per storie eleganti. Se manca il pezzo giusto, aggiungine uno libero (PD/CC0) con `scripts/musiche_commons.py`
+  (workflow "Aggiungi musiche") e annotalo in `music/CREDITI.md`.
+- **Suoni adatti:** ogni animazione nuova ha il suo effetto in `clipping/sfx.py`, pensato per ciò che si vede
+  (zoccoli, onde, campana, folla, vento...), sintetizzato col codice.
+- **Voce:** la rotazione resta, ma se una voce sta chiaramente meglio a una storia si può scambiare l'ordine.
+
+**Iniziativa propria (Gio: "non devo sempre darti input io, ma tutti e due"):** ogni notte, oltre ad applicare le
+regole più aggiornate, proponi e realizza TU almeno un miglioramento che Gio non ha chiesto (un difetto visto nelle
+anteprime, un'idea presa da un reel, un suono, una transizione, un modo di scrivere), provalo a fotogrammi, e scrivilo
+in `data/miglioramenti.md` con data e motivo. Le regole valide sono sempre quelle più recenti di questo file e di
+`data/regole.md`: se due si contraddicono vince la più nuova, e la vecchia va tolta.
+
+### 3c. Qualità prima della quantità (Gio 13/12: "passa più tempo a perfezionare")
+Meglio 1 video curatissimo che 3 approssimativi. Per ogni copione e ogni animazione:
+- **Animazioni dettagliate:** almeno 3 livelli che si muovono (sfondo con texture o luce, soggetto principale,
+  dettagli: particelle, ombre, etichette, freccia o cerchio che indica il punto di cui parla la voce). Movimenti con
+  `spring`, entrate scaglionate, niente forme piatte e vuote. Il soggetto si riconosce al primo sguardo, senza leggere.
+- **Prova sempre a fotogrammi:** per ogni animazione nuova o usata in un copione, render di 3 still (inizio, metà,
+  fine: `--frame=5`, `--frame=45`, `--frame=85`) con i props di quel copione; guardali con Read e correggi finché sono
+  belli e coerenti con la frase. Al massimo 3 giri di correzioni per animazione.
+- **Revisione finale del copione:** rileggi tutte le coppie frase-visual come se fossi lo spettatore; ogni visual
+  deve mostrare il soggetto esatto della frase (persona, oggetto, luogo, numero detto dalla voce).
+- **Se il tempo non basta:** finisci bene i copioni dei prossimi orari e lascia gli altri alla notte dopo (la
+  pipeline usa l'API solo se la scorta è vuota). Non consegnare mai un copione con avvisi di coerenza non risolti.
+
+### 3d. Montaggio "banger": flusso continuo (Gio 14/12, secondo modello @LeCartographe_Fr)
+Gio: "fai sempre meglio degli esempi, non copiarli". Il nostro vantaggio è animazione + contenuto vero.
+Cosa rende quel montaggio incredibile, da applicare (e superare) dove la storia lo permette:
+- **Una sola camera che non si stacca:** passare da un luogo all'altro con un volo continuo, non con un taglio.
+  Per storie con più paesi usare `giro` (righe "Paese: nota", 2-5 tappe, ≥2 s ciascuna): mappa in rilievo vera,
+  paese acceso in colore vivo, nome scritto grande sul paese, nota che salta fuori, scia del volo.
+- **Le cose compaiono sul posto:** nome, data, numero, oggetto escono SOPRA il luogo di cui parla la voce, nel
+  momento esatto in cui la voce lo dice, uno alla volta (non tutto insieme).
+- **Ritmo:** un cambio visivo ogni 1,5-2,5 s; ogni cambio ha il suo suono (volo = whoosh, comparsa = pop).
+- **Una parola chiave ferma in basso** per tutta la sequenza (i sottotitoli fanno già questo: non coprirli).
+- **Dove facciamo meglio di loro:** loro mostrano solo loghi su una mappa; noi raccontiamo una storia vera con
+  immagini d'epoca a pop-up, un perché, una chiusura che sorprende. Ogni notte nel rapporto: cosa abbiamo fatto
+  meglio del modello e cosa ancora no.
+Fotogrammi del modello: `data/riferimenti/gio-cartografo-fotogrammi-1/2.jpg`.
+
+### 3e. Zero errori in ciò che diciamo e mostriamo (Gio 14/12: "cerca di non fare errori")
+Prima di consegnare ogni copione e dopo l'autocontrollo a 1 fps del video:
+- **Fatti:** ogni data, numero, nome e citazione detti dalla voce va controllato su almeno 2 fonti serie (enciclopedie,
+  musei, università). Se le fonti non concordano, dire la versione prudente ("circa", "secondo la tradizione") o togliere.
+- **Immagini:** ogni pop-up deve mostrare davvero chi/cosa dice la didascalia, e dell'epoca giusta. Prima del 1839 mai
+  fotografie (solo dipinti, stampe, rotoli). Niente ritratti "di fantasia" spacciati per veri. Nel foglio 1 fps
+  controllare che ogni volto, mappa e oggetto corrisponda alla frase. Gio 14/12, persone, in quest'ordine:
+  1) foto vera della persona, se esiste (vissuta dopo il 1839); 2) se non c'è foto, o serve, ritratto dipinto
+  d'epoca ("<nome> portrait painting"); 3) se non c'è nemmeno quello, animazione. Avere sempre più opzioni:
+  cercare 2-3 candidati su Commons, scegliere il più fedele e lasciare gli altri come riserva.
+- **Mappe:** confini e nomi di oggi vanno bene solo se la frase parla di un luogo, non di uno stato storico diverso.
+- Annotare ogni errore trovato (anche corretto) nel rapporto della notte, sezione "Errori evitati".
+
+### 4. Idee nuove
+Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
+fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati
+(fatto singolo, mito da sfatare, storia di una scoperta, confronto di scale, "cosa succederebbe se"),
+al livello di `data/ispirazione.md`. Niente doppioni con coda e storico.
+Formato: `{"argomento": "...", "angolo": "...", "formato": "...", "aggiunto": "ISO data"}`.
+
+### 5. Statistiche (ogni notte)
+`data/statistiche.json` ora si aggiorna a ogni partenza del workflow giornaliero (visualizzazioni, retention
+`averageViewPercentage`, like per video, ultimi 28 giorni). Leggilo ogni notte insieme a `data/storico.json`
+e ai voti `qualita` di `data/esecuzioni.json`. **Finché i video hanno pochi giorni e poche visualizzazioni
+(meno di ~200 per video) i numeri non dicono niente: annotali nel rapporto ma non cambiare le regole per loro**
+(Gio: "per il momento dobbiamo pazientare"). Quando ci sono dati veri: confronta i 3 migliori e i 3 peggiori
+(aggancio, struttura, durata, voce, musica, tipi di animazione, orario), aggiorna `data/regole.md` (max 3 regole
+nuove, togli quelle smentite) e scegli le prossime idee in base a ciò che funziona.
+
+### 5b. Ricerca per migliorarsi (ogni notte, 10 minuti)
+Una ricerca web mirata su UN tema alla volta, a rotazione (aggancio nei primi 2 secondi, retention degli Shorts,
+titoli e copertine, uso del suono, ritmo del montaggio, cosa pubblicano i canali di storia che crescono). Cerca fonti
+recenti, tieni 1-2 consigli concreti e applicabili, provali su un copione della notte e annotali nel rapporto con la fonte.
+
+### 5c. Rapporto della notte e lavoro per la notte dopo
+Alla fine scrivi `data/rapporti/AAAA-MM-GG.md` (breve, in italiano semplice: lo legge Gio):
+- **Fatto stanotte:** copioni scritti (titoli), animazioni e suoni nuovi, musica scelta per ognuno.
+- **Aggiunto di mia iniziativa:** il miglioramento non richiesto e perché.
+- **Punti deboli che vedo:** 3-5 cose ancora da migliorare secondo te, in ordine di importanza, con l'anteprima
+  o il dato che lo mostra.
+- **Statistiche:** i numeri del giorno e cosa (non) si può ancora concludere.
+- **Dalla ricerca:** il consiglio trovato e la fonte.
+Poi aggiorna `data/prossima_notte.md`: la lista di lavoro per la sessione successiva (punti deboli da attaccare per
+primi, animazioni da costruire, idee da sviluppare, prove lasciate a metà). La sessione successiva la legge al passo 1
+e parte da lì; togli dalla lista ciò che è stato fatto.
+
+### 6. Salvare
+Commit ("Claude qui: N copioni pronti, M idee, lezioni") e `git push origin main`
+(se rifiutato: `git pull --rebase` e riprova, fino a 4 volte).
+Poi fai partire il workflow dei video (riempie solo gli orari ancora liberi, quindi è sicuro):
+`gh api -X POST repos/DeployGio/mappamondo/actions/workflows/giornaliero.yml/dispatches -f ref=main`
+Controlla dopo un minuto che sia partito (`gh api "repos/DeployGio/mappamondo/actions/runs?per_page=1"`).
+Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezioni imparate.
+
+## Promemoria qualità (dalle prove del 13/12)
+- Le clip stock "video" sbagliano spesso (cimitero per "antique wooden camera", lampada del genio, cucina moderna):
+  usale solo per atmosfere senza tempo e preferisci sempre "dipinto"/"mappa_immagine" quando la frase parla di
+  una persona, un oggetto o un luogo preciso. Per le query Commons usa opere famose e specifiche
+  ("Boulevard du Temple Daguerre 1838", "Pieter Bruegel The Harvesters 1565").
+- Animazioni nuove (13/12): "linea_tempo" (righe = inizio, fine), "confronto" (righe = sinistra, destra, con VS),
+  "pergamena" (sotto = intestazione, righe = testo scritto a mano, didascalia = firma). Usale quando la frase parla
+  di un salto nel tempo, di un prima/dopo o di una lettera/decreto: sono più belle di un "titolo".
+- Copertina (13/12): ogni copione ha "copertina" = 2 righe brevissime (max 12 caratteri) che fanno venire voglia
+  di guardare (paradosso/promessa, mai uguali al titolo). Il montaggio crea la copertina con la prima immagine
+  d'epoca del video; YouTube la usa solo se il canale è verificato col telefono.

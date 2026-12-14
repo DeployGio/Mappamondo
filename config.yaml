@@ -1,0 +1,79 @@
+# ============================================================
+#  MAPPAMONDO - configurazione del canale
+#  Modifica solo questo file per cambiare il comportamento.
+# ============================================================
+
+# INTERRUTTORE GENERALE: metti false per fermare tutto
+# (nessun video generato, nessun upload). Le Actions girano ma escono subito.
+attivo: false
+
+# Se true genera il video ma NON lo carica su YouTube (utile per i test).
+solo_test: false
+
+canale:
+  nicchia: "giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...)"
+  lingua: "it"                 # lingua dei copioni e della voce (it / en)
+  pubblico: "curiosi 13-40 anni"
+  tono: "veloce e giocoso, una frase cortissima per paese, sempre un fatto vero e sorprendente"
+  cta_finale: ""   # niente CTA a voce: il finale fa ripartire il video in loop
+
+video:
+  durata_secondi: [20, 35]     # durata target del parlato (min, max)
+  video_al_giorno: 3
+  # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
+  orari_pubblicazione: ["12:30", "18:30", "21:00"]
+  # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
+  # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
+  pubblicazione: "diretta"
+  orari_extra: []   # orari una tantum in più (data ora, fuso sotto)
+  fuso_orario: "Europe/Zurich"
+  privacy: "public"            # public / unlisted / private
+  categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia
+  tag_base: ["mappa", "shorts", "mondo", "geografia"]
+  contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
+
+budget:
+  mensile_usd: 100             # credito API incluso nell'abbonamento Max
+  avviso_percentuale: 80       # oltre questa soglia la dashboard mostra un avviso
+
+# Claude "qui" = le sessioni Claude dell'abbonamento (nessun credito API). L'API resta solo come riserva.
+claude_qui:
+  copioni: true          # usa i copioni già scritti da Claude qui (data/copioni_pronti/)
+  api_se_mancano: true   # se non c'è un copione pronto, lo scrive l'API (~1 $) per non saltare il video
+  argomenti: true        # nuove idee le aggiunge Claude qui; l'API solo se in coda ne restano meno di 3
+  statistiche: true      # l'analisi delle statistiche la fa Claude qui; il workflow salva solo i numeri
+
+copione:
+  modello: "claude-opus-5-5"
+  controllo_fatti: true        # seconda passata con ricerca web
+  max_tentativi: 2
+
+voce:
+  motore: "edge"               # voci neurali Edge, gratis
+  edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
+  edge_velocita: "+5%"
+  edge_tono: "+0Hz"
+  rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
+    - {voce: "it-IT-DiegoNeural", velocita: "+5%", tono: "+0Hz"}
+    - {voce: "it-IT-ElsaNeural", velocita: "+0%", tono: "-2Hz"}
+    - {voce: "it-IT-IsabellaNeural", velocita: "+0%", tono: "-2Hz"}
+
+clip:
+  fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
+
+montaggio:
+  motore: "remotion"           # remotion = animazioni React fluide (gratis, video/) · python = vecchio montaggio ffmpeg
+  larghezza: 1080
+  altezza: 1920
+  fps: 30
+  font: "Montserrat ExtraBold"
+  dimensione_font: 92
+  parole_per_riga: 3
+  colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
+  colore_evidenziato: "&H0000E5FF"  # giallo
+  volume_musica: 0.18          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
+  zoom_lento: true
+
+coda_argomenti:
+  minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
+  nuovi_per_volta: 20

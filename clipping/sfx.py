@@ -1,0 +1,244 @@
+"""Effetti sonori generati col codice (gratis, nessun file con diritti): whoosh ai cambi
+di scena e "pop" quando compaiono puntine, foto o numeri."""
+from __future__ import annotations
+
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+
+SR = 48000
+
+
+def _whoosh(rng: np.random.Generator, dur: float = 0.42) -> np.ndarray:
+    n = int(SR * dur)
+    noise = rng.standard_normal(n)
+    # filtro passa-basso che si apre e si chiude: suono d'aria che passa
+    out = np.zeros(n)
+    acc = 0.0
+    for i in range(n):
+        a = 0.02 + 0.25 * np.sin(np.pi * i / n) ** 2
+        acc += a * (noise[i] - acc)
+        out[i] = acc
+    env = np.sin(np.pi * np.linspace(0, 1, n)) ** 1.5
+    return out * env / (np.abs(out).max() + 1e-9)
+
+
+def _pop(dur: float = 0.09) -> np.ndarray:
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    freq = 900 * np.exp(-t * 30) + 220
+    wave = np.sin(2 * np.pi * np.cumsum(freq) / SR)
+    return wave * np.exp(-t * 45)
+
+
+def _tick(freq: float = 2400, dur: float = 0.025) -> np.ndarray:
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    return np.sin(2 * np.pi * freq * t) * np.exp(-t * 180)
+
+
+def _key(rng: np.random.Generator) -> np.ndarray:
+    """Tasto di macchina da scrivere / pennino: clic secco con un po' di rumore."""
+    n = int(SR * 0.035)
+    t = np.arange(n) / SR
+    return (0.6 * rng.standard_normal(n) * np.exp(-t * 260) + 0.5 * np.sin(2 * np.pi * 1500 * t) * np.exp(-t * 200))
+
+
+def _boom(dur: float = 0.7) -> np.ndarray:
+    """Colpo profondo da trailer: per titoli e colpi di scena."""
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    freq = 95 * np.exp(-t * 5) + 38
+    return np.sin(2 * np.pi * np.cumsum(freq) / SR) * np.exp(-t * 5.5)
+
+
+def _riser(rng: np.random.Generator, dur: float = 0.6) -> np.ndarray:
+    """Salita d'aria che prepara il colpo."""
+    n = int(SR * dur)
+    x = np.linspace(0, 1, n)
+    tone = np.sin(2 * np.pi * np.cumsum(200 + 900 * x ** 2) / SR)
+    return (0.5 * tone + 0.3 * rng.standard_normal(n)) * x ** 2.5
+
+
+def _chime(base: float = 880) -> np.ndarray:
+    """Campanellino a due note: scoperta, dettaglio indicato, oggetto in vetrina."""
+    dur = 0.9
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    out = np.zeros_like(t)
+    for k, (f, d) in enumerate(((base, 0.0), (base * 1.5, 0.09))):
+        tt = np.clip(t - d, 0, None)
+        out += (t >= d) * (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2.01 * f * tt)) * np.exp(-tt * 6)
+    return out / np.abs(out).max()
+
+
+def _relay(rng: np.random.Generator) -> np.ndarray:
+    """Scatto elettrico metallico (relè, interruttori)."""
+    n = int(SR * 0.05)
+    t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * 3200 * t) * np.exp(-t * 150) + 0.4 * rng.standard_normal(n) * np.exp(-t * 300))
+
+
+def _flutter(rng: np.random.Generator, dur: float = 1.2) -> np.ndarray:
+    """Battito d'ali leggero."""
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    noise = np.convolve(rng.standard_normal(n), np.ones(40) / 40, mode="same")
+    return noise * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * t)) ** 4 * np.sin(np.pi * t / dur) * 6
+
+
+def _rain(rng: np.random.Generator, dur: float) -> np.ndarray:
+    """Pioggia fitta: rumore filtrato con gocce sparse."""
+    n = int(SR * dur)
+    base = np.convolve(rng.standard_normal(n), np.ones(6) / 6, mode="same") * 0.25
+    drops = (rng.random(n) > 0.9993) * rng.standard_normal(n) * 2.5
+    env = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (SR * 0.3))
+    return (base + drops) * env
+
+
+def _clang(base: float = 420) -> np.ndarray:
+    """Colpo metallico che risuona (elmo, ferro)."""
+    dur = 1.0
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    out = sum(np.sin(2 * np.pi * base * k * t) * np.exp(-t * (4 + 3 * k)) / k for k in (1, 2.76, 5.4, 8.9))
+    return out / np.abs(out).max()
+
+
+def _shot(rng: np.random.Generator) -> np.ndarray:
+    """Colpo di archibugio: schiocco di rumore con un tonfo basso."""
+    n = int(SR * 0.35)
+    t = np.arange(n) / SR
+    return 0.8 * rng.standard_normal(n) * np.exp(-t * 28) + 0.6 * np.sin(2 * np.pi * 70 * t) * np.exp(-t * 14)
+
+
+def _hoof(rng: np.random.Generator) -> np.ndarray:
+    """Zoccolo sul terreno."""
+    n = int(SR * 0.07)
+    t = np.arange(n) / SR
+    return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
+
+
+POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
+BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
+TYPE_TYPES = {"telegramma", "pergamena"}
+TICK_TYPES = {"contatore", "orologio", "linea_tempo"}
+CHIME_TYPES = {"dettaglio", "vetrina"}
+
+
+def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
+    """Un suono pensato per ogni tipo di visual, così l'audio segue ciò che si vede."""
+    rng = np.random.default_rng(seed)
+    track = np.zeros(int(SR * (total + 1)))
+    whoosh = [_whoosh(rng) for _ in range(3)]
+    pop, boom, chime, tick = _pop(), _boom(), _chime(), _tick()
+
+    def add(sound: np.ndarray, at: float, vol: float) -> None:
+        i = int(at * SR)
+        j = min(len(track), i + len(sound))
+        if 0 <= i < len(track):
+            track[i:j] += vol * sound[: j - i]
+
+    for k, s in enumerate(segs):
+        tipo = s.get("testo", "").split("]")[0].lstrip("[")
+        t0, dur = s["start"], s["end"] - s["start"]
+        if k > 0:
+            add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
+        if tipo in BOOM_TYPES:
+            if k > 0:
+                add(_riser(rng), max(0, t0 - 0.55), 0.22)
+            add(boom, t0 + 0.05, 0.7 if k == 0 else 0.5)
+        elif tipo in TYPE_TYPES:  # battitura per tutta la scrittura
+            t = t0 + 0.35
+            while t < t0 + dur * 0.7:
+                add(_key(rng), t, 0.22)
+                t += float(rng.uniform(0.05, 0.11))
+        elif tipo in TICK_TYPES:  # ticchettio che accelera mentre il numero sale
+            for x in np.linspace(0, 1, 14) ** 0.6:
+                add(tick, t0 + 0.1 + x * dur * 0.65, 0.3)
+            add(pop, t0 + dur * 0.72, 0.5)
+        elif tipo in CHIME_TYPES:
+            add(chime, t0 + 0.3, 0.3)
+        elif tipo == "pannello":
+            for _ in range(int(dur * 9)):
+                add(_relay(rng), t0 + float(rng.uniform(0, dur * 0.55)), 0.16)
+            add(_boom(0.5), t0 + dur * 0.58, 0.45)  # la macchina si ferma sul pezzo evidenziato
+        elif tipo == "giro":  # un colpo d'aria per ogni volo e uno scatto quando il paese si accende
+            n = max(1, len(s.get("stops") or []) or 3)
+            for q in range(n):
+                if q:
+                    add(whoosh[q % 3], t0 + q * dur / n, 0.28)
+                add(pop, t0 + (q + 0.4) * dur / n, 0.5)
+        elif tipo == "statua":  # pioggia e salsedine che fanno diventare verde il rame
+            add(_rain(rng, dur), t0, 0.22)
+            if (s.get("stage") or 0) >= 90:
+                add(chime, t0 + dur * 0.8, 0.25)
+        elif tipo == "elmo":
+            st = s.get("stage") or 0
+            if st == 0:
+                add(_clang(), t0 + 0.15, 0.4)
+            elif st == 1:
+                add(_riser(rng, 0.7), t0 + dur * 0.1, 0.25)
+                add(boom, t0 + dur * 0.28, 0.5)
+            else:
+                add(_boom(0.4), t0 + dur * 0.36, 0.7)  # il timbro "falso"
+        elif tipo == "schieramento":
+            st = s.get("stage") or 1
+            if st >= 2:
+                t = t0 + 0.2
+                while t < t0 + dur - 0.1:
+                    add(_shot(rng), t, 0.35)
+                    t += 0.2
+            else:
+                for _ in range(int(dur * 6)):
+                    add(_key(rng), t0 + float(rng.uniform(0, dur)), 0.08)  # micce che sfrigolano
+            if st >= 3:
+                t = t0
+                while t < t0 + dur * 0.6:
+                    add(_hoof(rng), t, 0.35)
+                    t += float(rng.uniform(0.07, 0.14))
+        elif tipo in ("ingranaggi", "macchina_analitica"):  # ruote che scattano, come un orologio
+            st = s.get("stage") or 0
+            if tipo == "ingranaggi" and st == 1:
+                add(_riser(rng, min(1.2, dur)), t0 + 0.1, 0.2)  # la scansione ai raggi X
+            else:
+                t = t0 + 0.1
+                while t < t0 + dur - 0.05:
+                    add(_relay(rng) * 0.6, t, 0.18)
+                    add(tick, t + 0.09, 0.2)
+                    t += 0.24
+            if st == 3:
+                add(chime, t0 + dur * 0.3, 0.3)
+        elif tipo == "calendario":
+            st = s.get("stage") or 1
+            if st == 2:  # dieci giorni barrati: un tratto di penna ciascuno, poi cadono
+                for k in range(10):
+                    add(_key(rng), t0 + dur * (0.1 + k * 0.05) / 1.0, 0.35)
+                add(whoosh[0], t0 + dur * 0.62, 0.35)
+            elif st == 3:
+                add(whoosh[1], t0 + dur * 0.15, 0.3)
+                add(pop, t0 + dur * 0.6, 0.5)
+            else:
+                add(_key(rng), t0 + 0.2, 0.3)
+        elif tipo == "archibugio":
+            st = s.get("stage") or 0
+            if st == 0:  # la lama che esce dal fodero
+                add(whoosh[2], t0 + 0.1, 0.4)
+                add(_chime(1760), t0 + 0.35, 0.25)
+            elif st == 1:  # lo sparo a un terzo della scena
+                add(_shot(rng), t0 + dur * 0.35, 0.8)
+                add(_boom(0.5), t0 + dur * 0.35, 0.4)
+            elif st == 2:  # la copia disegnata a tratti
+                for k in range(12):
+                    add(_key(rng), t0 + 0.2 + k * dur * 0.055, 0.25)
+            elif st == 3:  # la vite che gira
+                for k in range(8):
+                    add(tick, t0 + dur * 0.5 + k * 0.09, 0.3)
+                add(chime, t0 + dur * 0.5, 0.25)
+            else:  # gli archibugi che si moltiplicano
+                for k in range(10):
+                    add(pop, t0 + 0.15 + k * dur * 0.075, 0.3)
+        elif tipo == "falena":
+            add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
+        elif tipo in POP_TYPES:
+            delay = 0.45 * dur if tipo.startswith("mappa") else 0.25
+            add(pop, t0 + delay, 0.5)
+    path = out / "sfx.wav"
+    sf.write(str(path), np.clip(track, -1, 1).astype(np.float32), SR)
+    return path
