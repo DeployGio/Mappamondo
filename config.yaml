@@ -19,9 +19,9 @@ canale:
 
 video:
   durata_secondi: [25, 45]     # durata target del parlato (min, max)
-  video_al_giorno: 3
+  video_al_giorno: 6   # Gio 14/12: un video ogni 4 ore
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["11:30", "17:30", "20:00"]   # un'ora prima di Clipping (Gio 14/12)
+  orari_pubblicazione: ["03:30", "07:30", "11:30", "15:30", "19:30", "23:30"]   # ogni 4 ore (Gio 14/12)
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"

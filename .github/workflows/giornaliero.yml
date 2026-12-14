@@ -94,7 +94,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }} ${{ inputs.privato && '--privato' || '' }} ${{ inputs.quanti && format('--n {0}', inputs.quanti) || '' }} ${{ inputs.copione && format('--copione {0}', inputs.copione) || '' }}
       - name: Riferimenti da YouTube (per la sessione notturna)
-        if: steps.switch.outputs.on == 'true'
+        # Mappamondo: spento, la ricerca YouTube costa ~300 unità di quota a partenza e servono 6 upload al giorno
+        if: false
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

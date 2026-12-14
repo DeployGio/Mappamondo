@@ -19,7 +19,11 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.
 - **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
 - Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
-- Orari: 11:30, 17:30, 20:00 Zurigo; la sessione notturna gira alle 03:41, un'ora prima di Clipping.
+- Orari: un video ogni 4 ore (03:30, 07:30, 11:30, 15:30, 19:30, 23:30 Zurigo). Scorta copioni = 12 (2 giorni).
+- **Dopo OGNI pubblicazione (Gio 14/12):** 40 minuti dopo ogni orario parte una sessione corta (vedi sotto
+  "Giro dopo la pubblicazione"): guarda quel video a 1 fps, corregge UNA cosa nell'animazione o nella coerenza
+  (immagine giusta per il nome, adesivo al posto giusto, pronuncia, ritmo), aggiorna i criteri in `data/regole.md`
+  (togliendo quelli superati) e scrive una riga in `data/miglioramenti.md`. Piano piano, un passo per volta, da solo.
 - Toccare solo il repo DeployGio/Mappamondo, mai Clipping.
 
 
@@ -31,6 +35,16 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.
 - Toccare solo il repo DeployGio/Mappamondo. Lavorare su `main`, commit piccoli e chiari.
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
+
+## Giro dopo la pubblicazione (6 volte al giorno, 20-30 minuti)
+1. `git pull`; trova l'ultimo video pubblicato (`data/storico.json`) e il suo mp4 nella release "anteprime".
+2. Fotogrammi a 1 fps (passo 2 sotto), voto 1-5 per secondo; Whisper sull'audio (`faster_whisper`, modello small)
+   e confronto con il testo: ogni nome capito male va in `data/pronuncia.json`.
+3. Scegli il difetto peggiore e correggilo nel codice (`video/src/Globe.tsx`, `clipping/remotion_render.py`, `clipping/sfx.py`)
+   o nel copione modello; prova con 3 still. Se va bene, commit.
+4. Aggiorna i criteri: `data/regole.md` (max 1 regola nuova, togli quelle superate) e `data/miglioramenti.md`.
+5. Se la scorta in `data/copioni_pronti/` è sotto 12, scrivi 1-2 copioni nuovi (categorie e scala sempre diverse).
+6. Commit e push. Niente API, niente spesa.
 
 ## Passi (in quest'ordine)
 
