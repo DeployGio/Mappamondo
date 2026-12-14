@@ -24,6 +24,14 @@ def _whoosh(rng: np.random.Generator, dur: float = 0.42) -> np.ndarray:
     return out * env / (np.abs(out).max() + 1e-9)
 
 
+def _fall(dur: float = 0.38) -> np.ndarray:
+    """Fischio che scende (oggetto che cade dal cielo)."""
+    t = np.arange(int(SR * dur)) / SR
+    f = 1500 * (1 - 0.7 * t / dur)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return np.sin(ph) * np.minimum(1, t / 0.05) * (0.5 + 0.5 * t / dur)
+
+
 def _pop(dur: float = 0.09) -> np.ndarray:
     t = np.linspace(0, dur, int(SR * dur), endpoint=False)
     freq = 900 * np.exp(-t * 30) + 220
@@ -166,7 +174,20 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                     add(whoosh[q % 3], t0 + st["t0"] - 0.1, 0.3)
                 add(_boom(0.3), t0 + st["t0"] + 0.45, 0.25)
                 for it in st.get("items", []):
-                    add(pop, t0 + it["t"], 0.55)
+                    an, at = it.get("anim", "pop"), t0 + it["t"]
+                    if an == "drop":  # fischio che scende + tonfo all'atterraggio
+                        add(_fall(), at - 0.38, 0.28)
+                        add(_boom(0.3), at, 0.6)
+                        add(pop, at, 0.3)
+                    elif an == "spin":
+                        add(_whoosh(rng, 0.3), at - 0.1, 0.35)
+                        add(pop, at + 0.05, 0.45)
+                    elif an == "zoom":
+                        add(_riser(rng, 0.25), at - 0.2, 0.25)
+                        add(pop, at, 0.5)
+                    else:  # dal nulla: pop + scintilla
+                        add(pop, at, 0.6)
+                        add(_chime(1760), at + 0.02, 0.18)
         elif tipo == "giro":  # un colpo d'aria per ogni volo e uno scatto quando il paese si accende
             n = max(1, len(s.get("stops") or []) or 3)
             for q in range(n):

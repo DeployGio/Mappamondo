@@ -1,8 +1,8 @@
 import React, {useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {geoOrthographic, geoPath, geoInterpolate, geoDistance, geoCentroid, geoGraticule10, geoContains} from 'd3-geo';
-import {AbsoluteFill, Easing, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Img, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {Segment, Theme} from './Short';
-import {useCountries, shortName, mainPart, frameOf, Sticker, OFFS, BRIGHT, Feature} from './MapScene';
+import {useCountries, shortName, mainPart, frameOf, OFFS, BRIGHT} from './MapScene';
 
 // Mappamondo (Gio 14/12): l'atlante si svolge su un GLOBO 3D. Il rilievo (globe.jpg, equirettangolare,
 // scripts/texture_globo.py) è proiettato pixel per pixel in proiezione ortografica su un canvas a metà
@@ -98,7 +98,91 @@ const STARS = Array.from({length: 160}, (_, i) => {
   return {x: (a - Math.floor(a)) * W, y: (b - Math.floor(b)) * H, r: 1 + ((i * 7) % 3), o: 0.3 + ((i * 13) % 7) / 10};
 });
 
-type GStop = {name: string; t0: number; t1: number; items: {label: string; src?: string; t: number}[]; lon?: number; lat?: number; span?: number};
+type GItem = {label: string; src?: string; t: number; anim?: string};
+type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number};
+
+// Quanto prima della parola parte l'entrata (la caduta deve TOCCARE terra quando la voce dice il nome)
+export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15};
+
+// Gio 14/12: pop-up vari che "compaiono dal nulla" o "cadono dal cielo", ognuno col suo suono (clipping/sfx.py).
+const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: number; color: string; tilt: number; fps: number}> = ({x, y, it, age, size, color, tilt, fps}) => {
+  const anim = it.anim || 'pop';
+  const pre = PRE[anim] ?? 0;
+  const a = age + pre; // secondi dall'inizio dell'entrata
+  if (a < 0) return null;
+  let dx = 0, dy = 0, sc = 1, rot = tilt, sx = 1, op = 1, blur = 0;
+  const sp = (f: number, d = 9, k = 170) => spring({frame: f * fps, fps, config: {damping: d, stiffness: k}});
+  const extras: React.ReactNode[] = [];
+  if (anim === 'pop') {
+    sc = sp(a, 8, 220);
+    // lampo ad anello + scintille
+    const r = interpolate(a, [0, 0.35], [0.3, 1.25], {extrapolateRight: 'clamp'});
+    const o = interpolate(a, [0, 0.35], [0.9, 0], {extrapolateRight: 'clamp'});
+    extras.push(<div key="ring" style={{position: 'absolute', left: -size * r / 2 * 1.3, top: -size * r / 2 * 1.3, width: size * r * 1.3, height: size * r * 1.3,
+      borderRadius: '50%', border: `${Math.max(4, size * 0.05)}px solid white`, opacity: o, boxShadow: `0 0 30px ${color}`}} />);
+    for (let q = 0; q < 8; q++) {
+      const ang = (q / 8) * Math.PI * 2 + 0.3;
+      const dist = size * interpolate(a, [0, 0.4], [0.35, 0.95], {extrapolateRight: 'clamp'});
+      extras.push(<div key={`s${q}`} style={{position: 'absolute', left: Math.cos(ang) * dist - 7, top: Math.sin(ang) * dist - 7, width: 14, height: 14,
+        borderRadius: '50%', background: q % 2 ? 'white' : color, opacity: o}} />);
+    }
+  } else if (anim === 'drop') {
+    const fall = Math.min(1, a / pre);
+    dy = -(1 - fall * fall) * 1100; // gravità
+    const land = a - pre;
+    if (land >= 0) {
+      const b = sp(land, 6, 260);
+      sx = 1 + 0.18 * Math.sin(Math.min(1, land / 0.25) * Math.PI) * (1 - b * 0.5);
+      sc = 1;
+      dy = -Math.abs(Math.sin(land * 14)) * 40 * Math.exp(-land * 9);
+      const po = interpolate(land, [0, 0.4], [0.8, 0], {extrapolateRight: 'clamp'});
+      for (let q = 0; q < 6; q++) {
+        const ang = Math.PI * (0.05 + 0.9 * q / 5);
+        const dd = size * (0.45 + land * 1.6);
+        extras.push(<div key={`d${q}`} style={{position: 'absolute', left: -Math.cos(ang) * dd - 16, top: size * 0.42 - Math.sin(ang) * dd * 0.25 - 10,
+          width: 32, height: 20, borderRadius: '50%', background: 'rgba(255,255,255,0.85)', opacity: po}} />);
+      }
+    }
+    rot = tilt + (1 - fall) * 12;
+    const sh = interpolate(fall, [0, 1], [0.2, 1]);
+    extras.push(<div key="sh" style={{position: 'absolute', left: -size * 0.42 * sh, top: size * 0.5 - 10, width: size * 0.84 * sh, height: 26,
+      borderRadius: '50%', background: 'rgba(0,0,0,0.45)', filter: 'blur(6px)'}} />);
+    blur = (1 - fall) * 4;
+  } else if (anim === 'spin') {
+    const p = sp(a, 10, 150);
+    sc = p;
+    sx = Math.cos((1 - Math.min(1, a / 0.45)) * Math.PI * 4);
+    rot = tilt;
+  } else { // zoom: arriva dalla camera
+    const p = sp(a, 12, 140);
+    sc = 3.2 - 2.2 * p;
+    op = Math.min(1, a / 0.15);
+    blur = (1 - p) * 10;
+  }
+  const lab = sp(a - 0.12 - pre, 12, 200);
+  const fs = Math.max(30, Math.min(58, (size * 1.5) / Math.max(6, it.label.length) * 1.1));
+  return (
+    <div style={{position: 'absolute', left: x + dx, top: y, width: 0, height: 0}}>
+      {anim === 'drop' ? extras.filter((e: any) => e.key === 'sh') : null}
+      <div style={{position: 'absolute', left: 0, top: dy, width: 0, height: 0}}>
+        {extras.filter((e: any) => e.key !== 'sh')}
+        <div style={{position: 'absolute', left: -size / 2, top: -size / 2, width: size, height: size, opacity: op,
+          transform: `scale(${sc}) scaleX(${sx}) rotate(${rot}deg)`, filter: blur > 0.3 ? `blur(${blur}px)` : undefined}}>
+          <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', background: color,
+            border: `${Math.round(size * 0.045)}px solid white`, boxShadow: '0 18px 34px rgba(0,0,0,0.55)', boxSizing: 'border-box',
+            display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+            {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
+              <span style={{fontFamily: 'Anton, Montserrat', fontSize: size * 0.42, color: 'white'}}>{it.label.slice(0, 1)}</span>}
+          </div>
+        </div>
+        {lab > 0.01 ? <div style={{position: 'absolute', left: 0, top: size * 0.36, transform: `translate(-50%, 0) scale(${lab})`, whiteSpace: 'nowrap',
+          background: '#111', color: 'white', fontFamily: 'Anton, Montserrat', fontSize: fs, letterSpacing: 1.5,
+          padding: `${fs * 0.08}px ${fs * 0.45}px`, borderRadius: fs * 0.3, border: `4px solid ${color}`,
+          boxShadow: '0 8px 18px rgba(0,0,0,0.5)'}}>{it.label.toUpperCase()}</div> : null}
+      </div>
+    </div>
+  );
+};
 
 export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, theme, countries}) => {
   const features = useCountries(countries);
@@ -128,9 +212,10 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   // si parte dal globo intero, che gira piano verso la prima tappa
   const prev = i > 0 ? {lon: stops[i - 1].cam.lon, lat: stops[i - 1].cam.lat, span: spanOf(stops[i - 1].cam.span)}
     : {lon: cur.lon + 70, lat: 15, span: 135};
-  const fly = i === 0 ? Math.min(1.4, (st.t1 - st.t0) * 0.45) : Math.min(0.9, (st.t1 - st.t0) * 0.45);
+  const fly = i === 0 ? Math.min(1.0, (st.t1 - st.t0) * 0.4) : Math.min(0.55, (st.t1 - st.t0) * 0.35); // Gio 14/12: transizioni rapide
   const u = Math.max(0, Math.min(1, (t - st.t0) / fly));
   const e = Easing.inOut(Easing.cubic)(u);
+  const speed = i > 0 ? Math.sin(Math.PI * u) * (u < 1 ? 1 : 0) : 0; // mosso nel momento più veloce del volo
   const ip = geoInterpolate([prev.lon, prev.lat], [cur.lon, cur.lat]);
   const [lon, lat] = ip(e);
   const dist = geoDistance([prev.lon, prev.lat], [cur.lon, cur.lat]) / DEG; // gradi di arco
@@ -169,7 +254,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
       {/* alone dell'atmosfera */}
       <div style={{position: 'absolute', left: W / 2 - R * 1.08, top: cy - R * 1.08, width: R * 2.16, height: R * 2.16, borderRadius: '50%',
         background: 'radial-gradient(circle, rgba(120,190,255,0) 88%, rgba(120,190,255,0.45) 92.5%, rgba(120,190,255,0) 100%)'}} />
-      {tex ? <GlobeRaster tex={tex} lon={lon} lat={lat} R={R} cy={cy} /> : null}
+      <div style={{position: 'absolute', inset: 0, filter: speed > 0.35 ? `blur(${(speed - 0.35) * 5}px)` : undefined}}>{tex ? <GlobeRaster tex={tex} lon={lon} lat={lat} R={R} cy={cy} /> : null}</div>
       <svg width={W} height={H} style={{position: 'absolute'}}>
         <defs>
           <filter id="gShadow" x="-20%" y="-20%" width="140%" height="140%">
@@ -214,12 +299,13 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
         const offs = OFFS[Math.min(OFFS.length - 1, s.items.length - 1)] || [];
         const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
         return s.items.slice(0, 4).map((it, q) => {
-          const p = spring({frame: (t - it.t) * fps, fps, config: {damping: 9, stiffness: 170}});
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
-          const size = (s === st ? 340 : 150) * k * (0.6 + 0.4 * depth);
-          const yy = ay + offs[q][1] * k;
-          return <Sticker key={`${j}-${q}`} x={ax + offs[q][0] * k} y={(s === st ? Math.max(220, Math.min(1180, yy)) : yy) + bob}
-            src={it.src} label={it.label} p={t >= it.t ? p : 0} size={size} tilt={q % 2 ? 4 : -4} color={color} />;
+          // l'adesivo della tappa attuale è grande; quando la camera riparte si rimpicciolisce con una molla
+          const shrink = s === st ? 0 : spring({frame: (t - s.t1) * fps, fps, config: {damping: 14, stiffness: 120}});
+          const size = (340 - 190 * shrink) * k * (0.6 + 0.4 * depth);
+          const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
+          return <PopSticker key={`${j}-${q}`} x={ax + offs[q][0] * k * (1 - 0.4 * shrink)} y={(s === st ? Math.max(220, Math.min(1180, yy)) : yy) + bob}
+            it={it} age={t - it.t} size={size} tilt={q % 2 ? 4 : -4} color={color} fps={fps} />;
         });
       })}
     </AbsoluteFill>

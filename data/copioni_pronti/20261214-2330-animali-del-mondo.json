@@ -1,0 +1,548 @@
+{
+ "argomento": "L'animale simbolo di ogni paese",
+ "angolo": "giro del mondo per categoria: animali, con 3 fatti sorpresa",
+ "formato": "atlante mondo",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-14",
+ "copione": {
+  "filo_narrativo": "volo sul globo, un paese ogni 2 secondi, pop-up che compaiono dal nulla o cadono dal cielo, si torna in Italia per il loop",
+  "titolo": "L'animale simbolo di ogni paese 🌍🐺",
+  "descrizione": "L'animale simbolo di ogni paese, in un giro del mondo sul globo. Quale ti ha sorpreso di più? #shorts #animali #mappa",
+  "tag": [
+   "animali",
+   "mappa",
+   "mondo",
+   "geografia",
+   "paesi",
+   "simboli",
+   "curiosità",
+   "globo",
+   "shorts"
+  ],
+  "musica": "Feels",
+  "copertina": [
+   "GLI ANIMALI",
+   "DEL MONDO"
+  ],
+  "pronuncia": {
+   "springbok": "sprìngbok"
+  },
+  "scene": [
+   {
+    "testo": "L'animale simbolo di ogni paese. In Italia, il lupo.",
+    "cosa_si_vede": "Italia: Lupo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Lupo",
+        "cerca": "Italian wolf",
+        "alternative": [
+         "Canis lupus italicus",
+         "Grey wolf"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Francia, il gallo.",
+    "cosa_si_vede": "Francia: Gallo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Francia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Gallo",
+        "cerca": "Rooster",
+        "alternative": [
+         "Gallus gallus domesticus rooster",
+         "Coq gaulois"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Spagna, il toro.",
+    "cosa_si_vede": "Spagna: Toro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Toro",
+        "cerca": "Spanish fighting bull",
+        "alternative": [
+         "Toro bravo",
+         "Bull Bos taurus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nel Regno Unito, il leone. Ma la Scozia ha scelto l'unicorno.",
+    "cosa_si_vede": "Regno Unito: Leone, Unicorno",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Leone",
+        "cerca": "Lion Panthera leo",
+        "alternative": [
+         "Male lion"
+        ]
+       },
+       {
+        "nome": "Unicorno",
+        "cerca": "Unicorn statue Scotland",
+        "alternative": [
+         "Unicorn Edinburgh",
+         "Unicorn sculpture"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Cina, il panda gigante.",
+    "cosa_si_vede": "Cina: Panda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Panda",
+        "cerca": "Giant panda",
+        "alternative": [
+         "Ailuropoda melanoleuca"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In India, la tigre del Bengala.",
+    "cosa_si_vede": "India: Tigre",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "India",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Tigre",
+        "cerca": "Bengal tiger",
+        "alternative": [
+         "Panthera tigris tigris"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Australia, il canguro: sono più degli abitanti.",
+    "cosa_si_vede": "Australia: Canguro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Canguro",
+        "cerca": "Red kangaroo",
+        "alternative": [
+         "Kangaroo Macropus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Nuova Zelanda, il kiwi, un uccello che non vola.",
+    "cosa_si_vede": "Nuova Zelanda: Kiwi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Nuova Zelanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Kiwi",
+        "cerca": "Kiwi bird Apteryx",
+        "alternative": [
+         "Apteryx mantelli",
+         "Brown kiwi"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Sudafrica, lo springbok.",
+    "cosa_si_vede": "Sudafrica: Springbok",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Sudafrica",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Springbok",
+        "cerca": "Springbok antelope",
+        "alternative": [
+         "Antidorcas marsupialis"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Canada, il castoro.",
+    "cosa_si_vede": "Canada: Castoro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Canada",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Castoro",
+        "cerca": "North American beaver",
+        "alternative": [
+         "Castor canadensis",
+         "Beaver"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Negli Stati Uniti, l'aquila calva.",
+    "cosa_si_vede": "Stati Uniti d'America: Aquila calva",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti d'America",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Aquila calva",
+        "cerca": "Bald eagle",
+        "alternative": [
+         "Haliaeetus leucocephalus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Messico, l'aquila reale, quella della bandiera.",
+    "cosa_si_vede": "Messico: Aquila reale",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Aquila reale",
+        "cerca": "Golden eagle",
+        "alternative": [
+         "Aquila chrysaetos"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Italia, la lupa della leggenda di Roma.",
+    "cosa_si_vede": "Italia: Lupa di Roma",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Lupa di Roma",
+        "cerca": "Capitoline Wolf",
+        "alternative": [
+         "Lupa capitolina"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "prova pop-up animati e transizioni rapide"
+  ],
+  "ricerca": {
+   "storia_vera": "animali nazionali",
+   "fatti": [
+    "L'animale nazionale della Scozia è l'unicorno, presente nello stemma reale del Regno Unito accanto al leone inglese.",
+    "In Australia i canguri sono stimati in oltre 40 milioni, più degli abitanti (circa 27 milioni).",
+    "Il kiwi è un uccello inetto al volo, simbolo nazionale della Nuova Zelanda.",
+    "Lo stemma del Messico, al centro della bandiera, mostra un'aquila reale su un cactus.",
+    "La Lupa capitolina è il simbolo della leggenda di Romolo e Remo."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/List_of_national_animals",
+    "https://en.wikipedia.org/wiki/Unicorn#Scotland",
+    "https://en.wikipedia.org/wiki/Kangaroo",
+    "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+    "https://en.wikipedia.org/wiki/Coat_of_arms_of_Mexico"
+   ]
+  }
+ }
+}

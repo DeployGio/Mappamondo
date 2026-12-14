@@ -191,7 +191,7 @@ def _sticker(el: dict, run: Path, name: str) -> tuple[str, str] | None:
 
 def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | None:
     """Quando la voce dice il nome dell'elemento (prima parola significativa), tra t0 e t1."""
-    norm = lambda x: re.sub(r"[^a-zà-ÿ0-9]", "", x.lower())
+    norm = lambda x: re.sub(r"[^a-zà-ÿ0-9]", "", re.split(r"['’]", x.lower())[-1])  # l'unicorno -> unicorno
     keys = [norm(w) for w in label.split() if len(norm(w)) > 2] or [norm(label)]
     for w in words or []:
         if t0 - 0.05 <= w["start"] < t1 and norm(w["word"]) and any(norm(w["word"]).startswith(k[:5]) for k in keys):
@@ -214,7 +214,9 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
         if st:
             credits.append(st[1])
         t = _word_time(words, el.get("nome", ""), s["start"], end) or first + k * (end - first) / (n + 0.5)
-        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3)})
+        # entrate a rotazione (Gio 14/12: "varia"): dal nulla, dal cielo, girando, dalla camera; il copione può sceglierla
+        anim = el.get("anim") or ["pop", "drop", "spin", "zoom"][(idx * 3 + k) % 4]
+        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3), "anim": anim})
     stop = {"name": l1.get("nome", ""), "t0": 0.0, "t1": round(end - s["start"], 3), "items": items}
     if l1.get("lon") or l1.get("lat"):
         stop.update(lon=l1.get("lon"), lat=l1.get("lat"))
