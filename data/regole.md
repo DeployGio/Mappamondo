@@ -9,3 +9,6 @@
 - Si chiude tornando alla prima tappa, così il video riparte in loop. Niente "seguimi" a voce.
 - Categorie originali e varie: mai due video di fila con la stessa categoria o la stessa scala.
 - Solo immagini con licenza libera (Wikimedia Commons). Niente loghi e personaggi protetti da copyright.
+- Scala a rotazione (Gio 15/12): mondo, continente, un solo paese per regioni/città. Campo "scala" nel copione.
+- Ordine delle tappe casuale a ogni video (lo mescola il programma, tranne prima e ultima): frasi indipendenti.
+- Argomenti curiosi e commentabili, presentati ogni volta in modo diverso (elenco, quiz, vero o falso, classifica, sorpresa, confronto, record). Campo "presentazione".

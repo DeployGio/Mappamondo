@@ -157,6 +157,16 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
     if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
         warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
+    if "atlante" in c:
+        # Gio 15/12: scala diversa a seconda del video e presentazione varia
+        if d.get("scala") not in {"mondo", "continente", "paese"}:
+            err.append('manca "scala" al primo livello: "mondo", "continente" o "paese" (alternale tra i video)')
+        if not d.get("presentazione"):
+            warn.append('manca "presentazione" al primo livello (es. "elenco", "quiz", "vero o falso", "classifica", "sorpresa")')
+        rif = re.compile(r"^(anche|pure|invece|poi|e anche|stesso|idem)\b", re.I)
+        for i, s in enumerate(sc["scene"][1:-1], 2):
+            if rif.match(s["testo"].strip()):
+                warn.append(f"scena {i}: comincia con '{s['testo'].split()[0]}', ma l'ordine dei paesi viene mescolato: ogni tappa deve stare in piedi da sola")
     if len(c) < 5 and "atlante" not in c:
         warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
     for a, b in zip(tipi, tipi[1:]):

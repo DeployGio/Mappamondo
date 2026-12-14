@@ -37,6 +37,8 @@ def pick_voice(cfg: dict) -> str:
         pass
     names = [r["voce"] for r in rot]
     i = (names.index(last) + 1) % len(rot) if last in names else 0
+    if cfg.get("_voce_copione") in names:
+        i = names.index(cfg["_voce_copione"])
     v["edge_voce"] = rot[i]["voce"]
     v["edge_velocita"] = rot[i].get("velocita", "+5%")
     v["edge_tono"] = rot[i].get("tono", "+0Hz")
@@ -54,6 +56,8 @@ def pronuncia(cfg: dict, text: str) -> str:
     except Exception:
         d = {}
     d.update(cfg.get("_pronuncia") or {})
+    if "Multilingual" in cfg.get("voce", {}).get("edge_voce", ""):
+        return text  # le voci multilingue dicono già bene i nomi stranieri: la grafia "all'italiana" le peggiorerebbe
     for k in sorted(d, key=len, reverse=True):  # prima le espressioni lunghe ("pastel de nata")
         text = re.sub(r"(?<![\wÀ-ÿ])" + re.escape(k) + r"(?![\wÀ-ÿ])", d[k], text, flags=re.IGNORECASE)
     return text

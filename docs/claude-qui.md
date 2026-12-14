@@ -12,6 +12,19 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   stesso (globo, camera, adesivi, suoni, regioni, pronuncia in data/pronuncia.json) per tutti i video, non crea scene su misura.
 - **Categorie originali e scala che varia:** a volte tutto il mondo, a volte un continente, a volte un solo paese
   diviso in regioni (es. la pasta di ogni regione d'Italia). Mai copiare titoli o grafica di altri canali (Il Cartografo).
+- **Scala a rotazione (Gio 15/12), campo `"scala"` obbligatorio:** `"mondo"` (paesi di tutti i continenti),
+  `"continente"` (solo Europa, solo Asia, solo Africa, solo America Latina...) o `"paese"` (un solo paese: tappe =
+  regioni/città con `luogo1.lon/lat` e zoom `valore` in gradi, es. 6-8 per l'Italia). Mai due video di fila con la
+  stessa scala; su 6 video della notte: circa 3 mondo, 2 continente, 1 paese.
+- **Ordine dei paesi casuale (Gio 15/12):** il programma mescola da solo le tappe in mezzo a ogni video (restano fisse
+  la prima e l'ultima, il ritorno del loop). Quindi ogni frase deve stare in piedi da sola: niente "anche qui", "invece",
+  "poi". Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
+- **Argomenti belli e presentati in modi diversi (Gio 15/12), campo `"presentazione"`:** scegli argomenti che fanno
+  dire "non lo sapevo" o che la gente commenta (cibo di strada, insulti tipici, superstizioni, cosa si mangia a
+  Natale, il frutto più strano, come si dice "salute", il gesto vietato, la colazione tipica, il nome del nonno...),
+  mai banali. E alterna il modo: `elenco` ("in X, Y"), `quiz` ("indovina prima che compaia"), `vero o falso`,
+  `classifica` (dal meno al più, ordine fisso), `sorpresa` (tutti pensano X, invece è Y), `confronto` (stessa cosa,
+  nomi diversi), `record` (il più alto, il più caro...). Mai due video di fila con la stessa presentazione.
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
   tappa per il loop; niente CTA a voce.
 - **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in

@@ -55,9 +55,13 @@ voce:
   edge_velocita: "+5%"
   edge_tono: "+0Hz"
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
-    # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco)
-    - {voce: "it-IT-IsabellaNeural", velocita: "+12%", tono: "+0Hz"}  # la più chiara nel test Whisper (41/45 parole)
-    - {voce: "it-IT-DiegoNeural", velocita: "+15%", tono: "+0Hz"}
+    # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco).
+    # Gio 14/12 "cambiare voce ogni tanto, più energico": si aggiungono le voci multilingue (più espressive, dicono bene
+    # i nomi stranieri); la pronuncia "all'italiana" di data/pronuncia.json vale solo per le voci it-IT.
+    - {voce: "it-IT-IsabellaNeural", velocita: "+15%", tono: "+2Hz"}
+    - {voce: "en-US-AndrewMultilingualNeural", velocita: "+12%", tono: "+0Hz"}
+    - {voce: "it-IT-DiegoNeural", velocita: "+18%", tono: "+2Hz"}
+    - {voce: "en-US-EmmaMultilingualNeural", velocita: "+12%", tono: "+0Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
@@ -72,7 +76,7 @@ montaggio:
   parole_per_riga: 3
   colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
   colore_evidenziato: "&H0000E5FF"  # giallo
-  volume_musica: 0.18          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
+  volume_musica: 0.24          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
   zoom_lento: true
 
 coda_argomenti:

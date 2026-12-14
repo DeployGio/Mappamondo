@@ -12,6 +12,30 @@ from .config import DATA, OUTPUT, load_config
 from . import captions, llm, render, runlog, script, topics, tts, uscita
 
 
+
+def _mescola_tappe(sc: dict) -> None:
+    """Gio 15/12: l'ordine dei paesi è casuale a ogni video. Restano fisse la prima tappa (gancio) e
+    l'ultima (ritorno per il loop); le tappe in mezzo si mescolano, salvo "ordine": "fisso" nel copione
+    (es. una classifica o un viaggio lungo una strada)."""
+    if sc.get("ordine") == "fisso":
+        return
+    sce = sc.get("scene", [])
+    idx = [i for i, s in enumerate(sce) if (s.get("visuals") or [{}])[0].get("tipo") == "atlante"]
+    mid = idx[1:-1]
+    if len(mid) < 3:
+        return
+    import random
+    rng = random.Random()
+    for _ in range(5):  # evita di lasciare per caso lo stesso ordine scritto nel copione
+        perm = mid[:]
+        rng.shuffle(perm)
+        if perm != mid:
+            break
+    moved = [sce[i] for i in perm]
+    for i, s in zip(mid, moved):
+        sce[i] = s
+    print("Ordine tappe (casuale): " + " > ".join(((s.get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "?") for s in sce))
+
 def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
 
@@ -90,6 +114,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         run.set(errore=str(e)[:500])
         run.save("errore")
         raise
+    _mescola_tappe(sc)
     run.set(titolo=sc["titolo"], descrizione=sc["descrizione"], tag=sc["tag"],
             testo=" ".join(s["testo"] for s in sc["scene"]),
             ricerche_clip=[s["ricerca_video"] for s in sc["scene"]],
@@ -99,6 +124,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         print(f"Titolo: {sc['titolo']}")
 
         render.WANTED[0] = sc.get("musica", "") or ""  # musica adatta alla storia, scelta da chi scrive il copione
+        cfg["_voce_copione"] = sc.get("voce") or ""  # il copione può chiedere una voce (varianti di prova)
         voce = tts.pick_voice(cfg)
         run.set(voce_edge=voce)
         print(f"Voce: {voce}")

@@ -193,11 +193,13 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
     if (!features) return [];
     const norm = (x: string) => x.trim().toLowerCase();
     return (seg.stops as GStop[]).map((st) => {
-      const f = features.find((x) => norm(x.properties.n) === norm(st.name) || norm(shortName(x.properties.n)) === norm(st.name))
-        || (st.lon != null ? features.find((x) => geoContains(x as any, [st.lon!, st.lat!])) : undefined);
-      const cam = f ? frameOf(f) : {lon: st.lon || 0, lat: st.lat || 0, span: 20};
+      const byName = features.find((x) => norm(x.properties.n) === norm(st.name) || norm(shortName(x.properties.n)) === norm(st.name));
+      const f = byName || (st.lon != null ? features.find((x) => geoContains(x as any, [st.lon!, st.lat!])) : undefined);
+      // scala "paese" (Gio 15/12): una città/regione dentro un paese -> la camera punta le sue coordinate, non il centro del paese
+      const local = !byName && st.lon != null;
+      const cam = f && !local ? frameOf(f) : {lon: st.lon || 0, lat: st.lat || 0, span: f ? Math.min(12, frameOf(f).span) : 20};
       if (st.span) cam.span = st.span;
-      const anchor = (f ? geoCentroid(mainPart(f) as any) : [cam.lon, cam.lat]) as [number, number];
+      const anchor = (f && !local ? geoCentroid(mainPart(f) as any) : [cam.lon, cam.lat]) as [number, number];
       cam.lon = anchor[0]; cam.lat = anchor[1];
       return {...st, f, cam, anchor};
     });
@@ -205,26 +207,40 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   if (!features || !stops.length) return null;
   const t = frame / fps;
   let i = 0;
-  while (i + 1 < stops.length && t >= stops[i + 1].t0) i++;
+  const LEAD = 0.18; // Gio 14/12 "più fluido": la camera parte un attimo PRIMA che la voce dica il paese
+  while (i + 1 < stops.length && t >= stops[i + 1].t0 - LEAD) i++;
   const st = stops[i];
   const spanOf = (s: number) => Math.max(14, s * 1.35);
+  // tempi di ogni tappa: partenza del volo (un attimo prima della voce), durata del volo, pausa
+  const t0cOf = (j: number) => (j > 0 ? stops[j].t0 - LEAD : stops[j].t0);
+  const flyOf = (j: number) => (j === 0 ? Math.min(1.0, (stops[j].t1 - stops[j].t0) * 0.4) : Math.min(0.55, (stops[j].t1 - stops[j].t0) * 0.35)); // transizioni rapide
+  const holdOf = (j: number, tt: number) => Math.max(0, tt - t0cOf(j) - flyOf(j));
+  // mai ferma: nella pausa sul paese la camera scivola piano (il globo gira) e si avvicina un po'
+  const restOf = (j: number, tt: number) => {
+    const h = holdOf(j, tt);
+    const sp = spanOf(stops[j].cam.span);
+    const d = Math.min(1, h / 0.6) * h * sp * 0.035;
+    return {lon: stops[j].cam.lon + d, lat: stops[j].cam.lat + d * 0.25, span: sp * (1 - Math.min(0.12, h * 0.05))};
+  };
   const cur = {lon: st.cam.lon, lat: st.cam.lat, span: spanOf(st.cam.span)};
-  // si parte dal globo intero, che gira piano verso la prima tappa
-  const prev = i > 0 ? {lon: stops[i - 1].cam.lon, lat: stops[i - 1].cam.lat, span: spanOf(stops[i - 1].cam.span)}
-    : {lon: cur.lon + 70, lat: 15, span: 135};
-  const fly = i === 0 ? Math.min(1.0, (st.t1 - st.t0) * 0.4) : Math.min(0.55, (st.t1 - st.t0) * 0.35); // Gio 14/12: transizioni rapide
-  const u = Math.max(0, Math.min(1, (t - st.t0) / fly));
+  // si parte dal globo intero, che gira piano verso la prima tappa; il volo parte da dove la camera era davvero
+  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 70, lat: 15, span: 135};
+  const fly = flyOf(i);
+  const t0c = t0cOf(i);
+  const u = Math.max(0, Math.min(1, (t - t0c) / fly));
   const e = Easing.inOut(Easing.cubic)(u);
   const speed = i > 0 ? Math.sin(Math.PI * u) * (u < 1 ? 1 : 0) : 0; // mosso nel momento più veloce del volo
   const ip = geoInterpolate([prev.lon, prev.lat], [cur.lon, cur.lat]);
-  const [lon, lat] = ip(e);
+  const hold = holdOf(i, t);
+  const rest = restOf(i, t);
+  const [lon0, lat0] = ip(e);
+  const lon = lon0 + (rest.lon - cur.lon), lat = lat0 + (rest.lat - cur.lat);
   const dist = geoDistance([prev.lon, prev.lat], [cur.lon, cur.lat]) / DEG; // gradi di arco
   // durante il volo la camera si allontana tanto più quanto è lungo il viaggio: si vede il globo girare
   const out = Math.min(130, Math.max(prev.span, cur.span, dist * 1.5));
   const base = prev.span * Math.pow(cur.span / prev.span, e);
   const bump = Math.sin(Math.PI * e);
-  const hold = Math.max(0, t - st.t0 - fly);
-  const span = (base + (out - Math.max(base, 0)) * bump * (i === 0 ? 0 : 1)) * (1 - Math.min(0.07, hold * 0.025));
+  const span = (base + (out - Math.max(base, 0)) * bump * (i === 0 ? 0 : 1)) * (rest.span / cur.span);
   const R = Math.min(2600000, W / (Math.max(span, 1) * DEG) * 0.95);
   const cy = 760;
   const proj = geoOrthographic().rotate([-lon, -lat]).scale(R).translate([W / 2, cy]).clipAngle(90).precision(0.3);
@@ -292,13 +308,27 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
       </svg>
       {stops.flatMap((s, j) => {
         if (t < s.t0 || !visible(s.anchor)) return [];
-        const [ax, ay] = proj(s.anchor) as [number, number];
+        let [ax, ay] = proj(s.anchor) as [number, number];
+        // paese piccolo (Corea, Bhutan...): l'adesivo non lo copre, sta sopra con una linea che lo indica
+        let pin: [number, number] | null = null;
+        if (s.f) {
+          const bb = path.bounds(mainPart(s.f) as any);
+          const bw = bb[1][0] - bb[0][0], bh = bb[1][1] - bb[0][1];
+          if (s === st && bw < 300 && bh < 420) {
+            pin = [ax, ay];
+            ay = ay - bh / 2 - 260;
+          }
+        }
         // gli adesivi seguono lo zoom (più piccoli quando la camera si allontana) e si inclinano verso il bordo del globo
         const k = Math.max(0.35, Math.min(1.2, spanOf(s.cam.span) / span));
         const depth = Math.cos(geoDistance(s.anchor, center));
         const offs = OFFS[Math.min(OFFS.length - 1, s.items.length - 1)] || [];
         const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
-        return s.items.slice(0, 4).map((it, q) => {
+        const lines = pin && t >= (s.items[0]?.t ?? 0) - 0.4 ? [<svg key={`pin${j}`} width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
+          <line x1={pin[0]} y1={pin[1]} x2={ax} y2={ay + 120} stroke="white" strokeWidth={6} strokeDasharray="14 10" strokeLinecap="round" />
+          <circle cx={pin[0]} cy={pin[1]} r={14} fill={color} stroke="white" strokeWidth={5} />
+        </svg>] : [];
+        return [...lines, ...s.items.slice(0, 4).map((it, q) => {
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
           // l'adesivo della tappa attuale è grande; quando la camera riparte si rimpicciolisce con una molla
           const shrink = s === st ? 0 : spring({frame: (t - s.t1) * fps, fps, config: {damping: 14, stiffness: 120}});
@@ -306,7 +336,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
           return <PopSticker key={`${j}-${q}`} x={ax + offs[q][0] * k * (1 - 0.4 * shrink)} y={(s === st ? Math.max(220, Math.min(1180, yy)) : yy) + bob}
             it={it} age={t - it.t} size={size} tilt={q % 2 ? 4 : -4} color={color} fps={fps} />;
-        });
+        })];
       })}
     </AbsoluteFill>
   );
