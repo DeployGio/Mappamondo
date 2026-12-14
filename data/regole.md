@@ -12,3 +12,4 @@
 - Scala a rotazione (Gio 15/12): mondo, continente, un solo paese per regioni/città. Campo "scala" nel copione.
 - Ordine delle tappe casuale a ogni video (lo mescola il programma, tranne prima e ultima): frasi indipendenti.
 - Argomenti curiosi e commentabili, presentati ogni volta in modo diverso (elenco, quiz, vero o falso, classifica, sorpresa, confronto, record). Campo "presentazione".
+- Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
