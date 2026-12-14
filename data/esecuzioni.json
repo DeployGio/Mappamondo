@@ -78,5 +78,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T21:39:15.568897+00:00",
+  "argomento": "Il dolce simbolo di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 21.0,
+   "sottotitoli": 11.0,
+   "remotion": 574.3,
+   "controllo qualità": 7.2
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il dolce simbolo di ogni paese 🍰🌍",
+  "descrizione": "Il dolce più famoso di ogni paese, in un giro del mondo. Tu quale assaggi per primo? #shorts #mappa #dolci",
+  "tag": [
+   "dolci",
+   "mappa",
+   "mondo",
+   "geografia",
+   "cibo",
+   "tiramisù",
+   "paesi",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il dolce simbolo di ogni paese. In Italia, il tiramisù. In Francia, macaron e crêpe. In Spagna, i churros. In Portogallo, il pastel de nata, nato in un monastero. In Belgio, i waffle. In Austria, la Sachertorte, inventata da un ragazzo di sedici anni. In Turchia, il lokum. In India, il gulab jamun. In Giappone, i mochi. In Australia, la pavlova. Ma la Nuova Zelanda giura che è sua. In Brasile, il brigadeiro. Negli Stati Uniti, il brownie. E in Italia, oltre al tiramisù, il cannolo.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "prova del formato atlante"
+  ],
+  "voce_edge": "it-IT-ElsaNeural",
+  "durata_video_s": 42.5,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261214-2139-il-dolce-simbolo-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 42.5,
+   "parole_al_secondo": 2.03,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 613.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

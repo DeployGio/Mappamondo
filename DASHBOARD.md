@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 22:28_
+_Aggiornata: 14/12/2026 22:49_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 14/12/2026 22:28_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🧪 solo test (non carica) |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
+| Video al giorno | 3 — orari: 11:30, 17:30, 20:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
 | Argomenti in coda | 1 |
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 1 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 14.2 min |
+| Esecuzioni totali | 2 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 12.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 32 | 16 | 0 | 0 | 0 |
+| 0 | 26 | 14 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 22:39 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.5 s | generato (non caricato) | — | — |
 | 14/12 22:14 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 48.2 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
@@ -63,17 +64,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Il dolce simbolo di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 31.7s, sottotitoli 16.5s, remotion 795.5s, controllo qualità 9.0s
+- Tempi: copione 0.0s, voce 21.0s, sottotitoli 11.0s, remotion 574.3s, controllo qualità 7.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 48.2s · 1.79 parole/s · Volume -16.1 LUFS
+- Voto copione: 8/10 · Durata 42.5s · 2.03 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261214-2114-il-dolce-simbolo-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261214-2139-il-dolce-simbolo-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
