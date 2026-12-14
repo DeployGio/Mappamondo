@@ -2,11 +2,11 @@
 
 Canale YouTube Shorts automatico: il mondo per categoria. Una sola camera vola sul mappamondo di paese in paese
 (o di regione in regione) e su ogni posto salta fuori la cosa che lo caratterizza (animazione "atlante").
-Nato come copia di Clipping (stessa pipeline). 3 video al giorno (12:30, 18:30, 21:00, ora di Zurigo).
+Nato come copia di Clipping (stessa pipeline). 3 video al giorno (11:30, 17:30, 20:00, ora di Zurigo).
 
 ## Come funziona
 
-1. **Di notte (04:41), Claude in abbonamento** (0 crediti API) segue `docs/claude-qui.md`: guarda le anteprime
+1. **Di notte (03:41, un'ora prima di Clipping), Claude in abbonamento** (0 crediti API) segue `docs/claude-qui.md`: guarda le anteprime
    dei video del giorno, impara (`data/regole.md`), confronta con reel simili (`data/riferimenti/`,
    `data/miglioramenti.md`), scrive i copioni in `data/copioni_pronti/` sul modello `docs/copione_modello.json`,
    crea le animazioni che servono (`video/src/Scenes.tsx`, catalogo in `docs/animazioni.md`), aggiunge idee
