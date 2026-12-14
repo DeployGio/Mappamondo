@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 23:22_
+_Aggiornata: 14/12/2026 23:51_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 14/12/2026 23:22_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 3 — orari: 11:30, 17:30, 20:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
-| Argomenti in coda | 1 |
+| Argomenti in coda | 2 |
 
 ## Connessioni
 
@@ -41,8 +41,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 3 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 13.5 min |
+| Esecuzioni totali | 4 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 14.1 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
@@ -55,31 +55,32 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
 | 14/12 23:06 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.2 s | generato (non caricato) | — | — |
 | 14/12 22:39 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.5 s | generato (non caricato) | — | — |
 | 14/12 22:14 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 48.2 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il dolce simbolo di ogni paese 🍰🌍**
+**L'animale simbolo di ogni paese 🌍🐺**
 
-- Argomento: Il dolce simbolo di ogni paese
+- Argomento: L'animale simbolo di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 14.6s, sottotitoli 8.5s, remotion 939.2s, controllo qualità 5.1s
+- Tempi: copione 0.0s, voce 18.8s, sottotitoli 11.2s, remotion 919.7s, controllo qualità 6.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 42.2s · 2.04 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 44.3s · 1.94 parole/s · Volume -15.8 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261214-2206-il-dolce-simbolo-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261214-2235-l-animale-simbolo-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il dolce simbolo di ogni paese. In Italia, il tiramisù. In Francia, macaron e crêpe. In Spagna, i churros. In Portogallo, il pastel de nata, nato in un monastero. In Belgio, i waffle. In Austria, la Sachertorte, inventata da un ragazzo di sedici anni. In Turchia, il lokum. In India, il gulab jamun. In Giappone, i mochi. In Australia, la pavlova. Ma la Nuova Zelanda giura che è sua. In Brasile, il brigadeiro. Negli Stati Uniti, il brownie. E in Italia, oltre al tiramisù, il cannolo.
+L'animale simbolo di ogni paese. In Italia, il lupo. In Francia, il gallo. In Spagna, il toro. Nel Regno Unito, il leone. Ma la Scozia ha scelto l'unicorno. In Cina, il panda gigante. In India, la tigre del Bengala. In Australia, il canguro: sono più degli abitanti. In Nuova Zelanda, il kiwi, un uccello che non vola. In Sudafrica, lo springbok. In Canada, il castoro. Negli Stati Uniti, l'aquila calva. In Messico, l'aquila reale, quella della bandiera. E in Italia, la lupa della leggenda di Roma.
 
 </details>
 
@@ -103,7 +104,7 @@ Il dolce simbolo di ogni paese. In Italia, il tiramisù. In Francia, macaron e c
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- prova del formato atlante
+- prova pop-up animati e transizioni rapide
 
 </details>
 
@@ -130,7 +131,8 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il dolce simbolo di ogni paese _( atlante mondo )_
+1. L'animale simbolo di ogni paese _( atlante mondo )_
+2. Il dolce simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

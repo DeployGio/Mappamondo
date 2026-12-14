@@ -238,5 +238,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T22:35:13.130773+00:00",
+  "argomento": "L'animale simbolo di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 18.8,
+   "sottotitoli": 11.2,
+   "remotion": 919.7,
+   "controllo qualità": 6.3
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "L'animale simbolo di ogni paese 🌍🐺",
+  "descrizione": "L'animale simbolo di ogni paese, in un giro del mondo sul globo. Quale ti ha sorpreso di più? #shorts #animali #mappa",
+  "tag": [
+   "animali",
+   "mappa",
+   "mondo",
+   "geografia",
+   "paesi",
+   "simboli",
+   "curiosità",
+   "globo",
+   "shorts"
+  ],
+  "testo": "L'animale simbolo di ogni paese. In Italia, il lupo. In Francia, il gallo. In Spagna, il toro. Nel Regno Unito, il leone. Ma la Scozia ha scelto l'unicorno. In Cina, il panda gigante. In India, la tigre del Bengala. In Australia, il canguro: sono più degli abitanti. In Nuova Zelanda, il kiwi, un uccello che non vola. In Sudafrica, lo springbok. In Canada, il castoro. Negli Stati Uniti, l'aquila calva. In Messico, l'aquila reale, quella della bandiera. E in Italia, la lupa della leggenda di Roma.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "prova pop-up animati e transizioni rapide"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 44.3,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261214-2235-l-animale-simbolo-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 44.3,
+   "parole_al_secondo": 1.94,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 957.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
