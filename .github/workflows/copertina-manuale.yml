@@ -1,0 +1,36 @@
+name: Copertina a mano
+
+# Rimette la copertina di un video già pubblicato (serve il canale verificato col telefono).
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "ID del video YouTube (es. IQ05Xu4TDJE)"
+        required: true
+      asset:
+        description: "Nome della copertina nella release anteprime, senza .jpg"
+        required: true
+
+jobs:
+  copertina:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml requests google-api-python-client google-auth cryptography pillow numpy
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+          VID: ${{ inputs.video_id }}
+          ASSET: ${{ inputs.asset }}
+        run: |
+          gh release download anteprime -p "$ASSET.jpg" -D /tmp --clobber
+          python -c "
+          import os, sys; from pathlib import Path
+          sys.path.insert(0, '.')
+          from clipping import youtube
+          ok = youtube.set_cover(os.environ['VID'], Path('/tmp/' + os.environ['ASSET'] + '.jpg'), wait_s=60)
+          print('Copertina messa' if ok else 'Copertina NON accettata'); sys.exit(0 if ok else 1)"
