@@ -20,7 +20,7 @@ IA_QUERIES = [
     'licenseurl:*zero* AND mediatype:audio AND subject:(pop OR dance OR rock) AND subject:instrumental',
 ]
 COMMONS_QUERIES = ["upbeat music cc0", "electronic music instrumental", "funk instrumental", "chiptune", "dance music instrumental"]
-BAD_WORDS = re.compile(r"(vocal|voice|sing|song|lyrics|podcast|speech|interview|radio show|audiobook|ambient|sleep|meditation)", re.I)
+BAD_WORDS = re.compile(r"(vocal|voice|sing|song|lyrics|podcast|speech|interview|radio show|audiobook|ambient|sleep|meditation|oldies|beach music|memory music|hits|greatest|cover|karaoke|daddy_g)", re.I)
 
 
 def _secs(v) -> float:

@@ -16,7 +16,6 @@ Performer: La Pianista — Public domain — https://commons.wikimedia.org/wiki/
 - Energica-02-144bpm-Happy-Background-Music-Alls-Fair-In-Love.mp3: "Happy Background Music - Alls Fair In Love" — earbuddy50 — CC0 — https://archive.org/details/happy-background-music
 - Energica-03-123bpm-Happy-Background-Music-And-Just-Like-Tha.mp3: "Happy Background Music - And Just Like That" — earbuddy50 — CC0 — https://archive.org/details/happy-background-music
 - Energica-04-144bpm-ELF-GIRL-001-009-Albums-320kbps-MP3s-Fal.mp3: "ELF GIRL 001 - 009 Albums | 320kbps MP3s - Falas Îdh" — Steven Casteel — CC0 — https://archive.org/details/Elf-Girl-001-Through-009-MP3s-320kbps
-- Energica-05-136bpm-Daddy-G-s-CAROLINA-BEACH-MUSIC-Part-Two.mp3: "Daddy_G's_CAROLINA_BEACH_MUSIC_Part Two - Te-Ta-Te-Ta-Ta" — Daddy G's Memory Music — CC0 — https://archive.org/details/Daddy_gs_carolina_beach_music_partTwo
 - Energica-06-161bpm-phokes144-Andrew-Haines-Bluenight-Phanta.mp3: "phokes144-_-Andrew_Haines-_-Bluenight - Phantasm" — Andrew Haines — CC0 — https://archive.org/details/phokes144
 - Energica-07-161bpm-phokes144-Andrew-Haines-Bluenight-Equino.mp3: "phokes144-_-Andrew_Haines-_-Bluenight - Equinox" — Andrew Haines — CC0 — https://archive.org/details/phokes144
 - Energica-08-129bpm-phokes144-Andrew-Haines-Bluenight-Equili.mp3: "phokes144-_-Andrew_Haines-_-Bluenight - Equilibrium" — Andrew Haines — CC0 — https://archive.org/details/phokes144
