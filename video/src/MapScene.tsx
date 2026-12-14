@@ -414,7 +414,8 @@ export const AtlasScene: React.FC<{seg: Segment; theme: Theme; countries: string
     const firstItem = s.items.length ? Math.max(s.t0 + fly, s.items[0].t) : s.t1;
     const out = interpolate(t, [firstItem - 0.05, firstItem + 0.25], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
     return {name: s.f!.properties.n, color, amount: interpolate(lt, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (s === st ? 1 : 0.55),
-      nameP: s === st ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * out : 0};
+      // tappa che torna su un paese già visto (finale in loop): niente nome gigante sopra gli adesivi
+      nameP: s === st && !stops.slice(0, j).some((p) => p.name === s.name) ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * out : 0};
   });
   const zoomK = (s: typeof stops[number]) => Math.max(0.45, Math.min(1.25, (s.cam.span * 1.25) / span));
   return (
@@ -429,7 +430,7 @@ export const AtlasScene: React.FC<{seg: Segment; theme: Theme; countries: string
         return s.items.slice(0, 4).map((it, q) => {
           const p = spring({frame: (t - it.t) * fps, fps, config: {damping: 9, stiffness: 170}});
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
-          const size = (s === st ? 330 : 250) * k;
+          const size = (s === st ? 340 : 190) * k;
           return <Sticker key={`${j}-${q}`} x={ax + offs[q][0] * k} y={Math.max(220, Math.min(1180, ay + offs[q][1] * k)) + bob}
             src={it.src} label={it.label} p={t >= it.t ? p : 0} size={size} tilt={q % 2 ? 4 : -4} color={color} />;
         });

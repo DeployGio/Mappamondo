@@ -55,9 +55,9 @@ voce:
   edge_velocita: "+5%"
   edge_tono: "+0Hz"
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
-    - {voce: "it-IT-DiegoNeural", velocita: "+5%", tono: "+0Hz"}
-    - {voce: "it-IT-ElsaNeural", velocita: "+0%", tono: "-2Hz"}
-    - {voce: "it-IT-IsabellaNeural", velocita: "+0%", tono: "-2Hz"}
+    - {voce: "it-IT-DiegoNeural", velocita: "+15%", tono: "+0Hz"}     # Mappamondo: ritmo veloce, 1 paese ogni ~2 s
+    - {voce: "it-IT-ElsaNeural", velocita: "+12%", tono: "-2Hz"}
+    - {voce: "it-IT-IsabellaNeural", velocita: "+12%", tono: "-2Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP

@@ -304,11 +304,19 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
     scarta le foto moderne guardando la data dell'opera e, tra i candidati, sceglie con CLIP
     quello che somiglia di più a ciò che si deve vedere (scarta quelli fuori tema)."""
     try:
-        r = _wm_get("https://commons.wikimedia.org/w/api.php", timeout=30, params={
-            "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-            "gsrsearch": query, "gsrlimit": 12, "prop": "imageinfo",
-            "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
-        r.raise_for_status()
+        import time
+        for attempt in range(5):
+            r = _wm_get("https://commons.wikimedia.org/w/api.php", timeout=30, params={
+                "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                "gsrsearch": query, "gsrlimit": 12, "prop": "imageinfo",
+                "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
+            r.raise_for_status()
+            err = (r.json().get("error") or {}).get("code", "")
+            if not err:
+                break
+            # Mappamondo 14/12: "cirrussearch-too-busy-error" arriva spesso e faceva perdere metà delle foto in silenzio
+            print(f"Commons '{query}': {err}, riprovo ({attempt + 1}/5)")
+            time.sleep(3 + 3 * attempt)
         pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         cands = []
         for pg in pages:
@@ -333,6 +341,7 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
             if len(cands) >= 4:
                 break
         if not cands:
+            print(f"Commons '{query}': nessuna immagine adatta")
             return None
         text = f"{check or query}, historical image" if max_year else f"a photo of {check or query}"
         scored = [(_clip_score(c[0], text), c) for c in cands]
