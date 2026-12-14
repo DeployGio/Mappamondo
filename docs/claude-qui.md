@@ -9,7 +9,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   (ricerca Commons in inglese), il nome detto dalla voce. Le scene atlante di fila diventano UN volo continuo.
   Modello: `docs/copione_modello.json` (dolci del mondo).
 - **Niente animazioni nuove per ogni video:** l'animazione è sempre l'atlante. Il lavoro notturno migliora l'atlante
-  stesso (camera, adesivi, suoni, regioni) per tutti i video, non crea scene su misura.
+  stesso (globo, camera, adesivi, suoni, regioni, pronuncia in data/pronuncia.json) per tutti i video, non crea scene su misura.
 - **Categorie originali e scala che varia:** a volte tutto il mondo, a volte un continente, a volte un solo paese
   diviso in regioni (es. la pasta di ogni regione d'Italia). Mai copiare titoli o grafica di altri canali (Il Cartografo).
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima

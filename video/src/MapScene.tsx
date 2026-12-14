@@ -9,10 +9,10 @@ import type {Segment, Theme} from './Short';
 const W = 1080;
 const H = 1920;
 
-type Feature = {type: 'Feature'; properties: {n: string; lx: number; ly: number}; geometry: any};
+export type Feature = {type: 'Feature'; properties: {n: string; lx: number; ly: number}; geometry: any};
 let cache: Promise<Feature[]> | null = null;
 
-const useCountries = (file: string): Feature[] | null => {
+export const useCountries = (file: string): Feature[] | null => {
   const [data, setData] = useState<Feature[] | null>(null);
   const [handle] = useState(() => delayRender('countries'));
   useEffect(() => {
@@ -124,11 +124,11 @@ const World: React.FC<{
 };
 
 const SHORT: Record<string, string> = {"Stati Uniti d'America": 'Stati Uniti', 'Repubblica Democratica del Congo': 'RD Congo', 'Emirati Arabi Uniti': 'Emirati'};
-const shortName = (n: string) => SHORT[n] || n;
+export const shortName = (n: string) => SHORT[n] || n;
 
 // Il pezzo più grande di un paese (Francia senza Guyana, Stati Uniti senza Alaska): serve per inquadrare e scrivere il nome.
 const partCache = new Map<string, any>();
-const mainPart = (f: Feature) => {
+export const mainPart = (f: Feature) => {
   const hit = partCache.get(f.properties.n);
   if (hit) return hit;
   let out: any = f;
@@ -145,7 +145,7 @@ const mainPart = (f: Feature) => {
 };
 
 // Inquadratura che fa stare il paese nello schermo (centro e gradi visibili in larghezza).
-const frameOf = (f: Feature): {lon: number; lat: number; span: number} => {
+export const frameOf = (f: Feature): {lon: number; lat: number; span: number} => {
   const g = mainPart(f);
   const [[w, s], [e, n]] = geoBounds(g as any);
   const dlon = e >= w ? e - w : 360 - w + e;
@@ -337,14 +337,14 @@ export const TourScene: React.FC<{seg: Segment; theme: Theme; countries: string}
 type AtlasItem = {label: string; src?: string; t: number};
 type AtlasStop = {name: string; t0: number; t1: number; items: AtlasItem[]; lon?: number; lat?: number; span?: number};
 
-const OFFS: [number, number][][] = [
+export const OFFS: [number, number][][] = [
   [[0, 0]],
   [[-175, -70], [175, 70]],
   [[0, -190], [-190, 120], [190, 120]],
   [[-175, -175], [175, -175], [-175, 175], [175, 175]],
 ];
 
-const Sticker: React.FC<{x: number; y: number; src?: string; label: string; p: number; size: number; tilt: number; color: string}> = ({x, y, src, label, p, size, tilt, color}) => {
+export const Sticker: React.FC<{x: number; y: number; src?: string; label: string; p: number; size: number; tilt: number; color: string}> = ({x, y, src, label, p, size, tilt, color}) => {
   if (p <= 0.01) return null;
   const fs = Math.max(30, Math.min(58, (size * 1.5) / Math.max(6, label.length) * 1.1));
   return (

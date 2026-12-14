@@ -103,6 +103,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         run.set(voce_edge=voce)
         print(f"Voce: {voce}")
         with run.step("voce"):
+            cfg["_pronuncia"] = sc.get("pronuncia") or {}
             voice, timed = tts.synthesize(cfg, sc["scene"], out)
         run.set(durata_video_s=round(timed[-1]["end"] + 0.6, 1))
         with run.step("sottotitoli"):

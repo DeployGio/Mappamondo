@@ -5,6 +5,9 @@ from pathlib import Path
 
 import edge_tts
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from clipping.tts import pronuncia  # noqa: E402
+
 TESTO = ("Il dolce simbolo di ogni paese. In Italia, il tiramisù. In Francia, macaron e crêpe. "
          "In Portogallo, il pastel de nata, nato in un monastero. In Austria, la Sachertorte, "
          "inventata da un ragazzo di sedici anni. In Giappone, i mochi. In Brasile, il brigadeiro.")
@@ -22,7 +25,7 @@ async def main():
         for vel in ("+10%",):
             f = OUT / f"{nome}.mp3"
             try:
-                await edge_tts.Communicate(TESTO, nome, rate=vel).save(str(f))
+                await edge_tts.Communicate(pronuncia({}, TESTO), nome, rate=vel).save(str(f))
             except Exception as e:
                 print(nome, "errore", e)
                 continue
@@ -32,7 +35,8 @@ async def main():
     try:
         from faster_whisper import WhisperModel
         m = WhisperModel("small", compute_type="int8")
-        norm = lambda s: re.findall(r"[a-zàèéìòù]+", s.lower())
+        import unicodedata
+        norm = lambda s: re.findall(r"[a-z]+", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())
         ref = norm(TESTO)
         for r in res:
             segs, _ = m.transcribe(str(OUT / r["file"]), language="it")

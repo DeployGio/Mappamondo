@@ -5,6 +5,7 @@ import {
 } from 'remotion';
 import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene, TourScene, AtlasScene} from './MapScene';
+import {GlobeScene} from './Globe';
 import {StatueScene, HelmetScene, BattleScene, MatchlockScene} from './Story';
 import {GearsScene, EngineScene, CalendarScene, CrownScene} from './Story2';
 import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
@@ -66,7 +67,7 @@ const Scene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, 
     case 'map': return <MapScene seg={seg} theme={theme} countries={countries} />;
     case 'route': return <RouteScene seg={seg} theme={theme} countries={countries} />;
     case 'tour': return <TourScene seg={seg} theme={theme} countries={countries} />;
-    case 'atlas': return <AtlasScene seg={seg} theme={theme} countries={countries} />;
+    case 'atlas': return seg.flat ? <AtlasScene seg={seg} theme={theme} countries={countries} /> : <GlobeScene seg={seg} theme={theme} countries={countries} />;
     case 'photo': return <PhotoScene seg={seg} theme={theme} />;
     case 'video': return <VideoScene seg={seg} />;
     case 'counter': return <CounterScene seg={seg} theme={theme} />;

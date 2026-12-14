@@ -22,7 +22,7 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 | corona | sala del trono con tende di velluto e raggi di luce; corona d'oro con gemme che scintillano scende su un cuscino; nome su nastro rosso (rifatta il 14/12). Solo re e regine europei | righe[0], sotto | CrownScene (Story2.tsx) |
 | orologio, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
 | falena | falena disegnata che vola intorno a una lampadina accesa, polvere nella luce | righe | MothScene |
-| atlante | UNA camera per tutto il video: un paese per scena, il paese si colora, nome grande, poi gli adesivi (foto rotonde da Commons con etichetta) escono quando la voce li nomina; scene atlante di fila = volo continuo | luogo1.nome = paese (o coordinate), "elementi" = [{nome, cerca}] 1-4, valore = zoom manuale | AtlasScene |
+| atlante | GLOBO 3D (Globe.tsx, Gio 14/12: "si svolge su un mappamondo"; `flat: true` = vecchia mappa piatta) e UNA camera per tutto il video: un paese per scena, il paese si colora, nome grande, poi gli adesivi (foto rotonde da Commons con etichetta) escono quando la voce li nomina; scene atlante di fila = volo continuo | luogo1.nome = paese (o coordinate), "elementi" = [{nome, cerca}] 1-4, valore = zoom manuale | AtlasScene |
 | giro | volo continuo sulla mappa in rilievo da un paese all'altro: paese acceso in colore vivo, nome grande sopra, nota pop-up, scia del volo | righe = "Paese: nota" (2-5) | TourScene |
 
 Dal 14/12 tutte le mappe (mappa, mappa_immagine, rotta, giro) usano il rilievo ombreggiato Natural Earth II

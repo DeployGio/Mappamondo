@@ -55,9 +55,9 @@ voce:
   edge_velocita: "+5%"
   edge_tono: "+0Hz"
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
-    - {voce: "it-IT-DiegoNeural", velocita: "+15%", tono: "+0Hz"}     # Mappamondo: ritmo veloce, 1 paese ogni ~2 s
-    - {voce: "it-IT-ElsaNeural", velocita: "+12%", tono: "-2Hz"}
-    - {voce: "it-IT-IsabellaNeural", velocita: "+12%", tono: "-2Hz"}
+    # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco)
+    - {voce: "it-IT-IsabellaNeural", velocita: "+12%", tono: "+0Hz"}  # la più chiara nel test Whisper (41/45 parole)
+    - {voce: "it-IT-DiegoNeural", velocita: "+15%", tono: "+0Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP

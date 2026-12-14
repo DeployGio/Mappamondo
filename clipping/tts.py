@@ -43,9 +43,26 @@ def pick_voice(cfg: dict) -> str:
     return v["edge_voce"]
 
 
+def pronuncia(cfg: dict, text: str) -> str:
+    """Mappamondo (Gio 14/12: "devi perfezionare la pronuncia"): riscrive i nomi stranieri come li deve dire
+    la voce italiana (data/pronuncia.json + campo "pronuncia" del copione). I sottotitoli restano quelli giusti."""
+    import json
+    import re
+    from .config import DATA
+    try:
+        d = {k: v for k, v in json.loads((DATA / "pronuncia.json").read_text()).items() if not k.startswith("_")}
+    except Exception:
+        d = {}
+    d.update(cfg.get("_pronuncia") or {})
+    for k in sorted(d, key=len, reverse=True):  # prima le espressioni lunghe ("pastel de nata")
+        text = re.sub(r"(?<![\wÀ-ÿ])" + re.escape(k) + r"(?![\wÀ-ÿ])", d[k], text, flags=re.IGNORECASE)
+    return text
+
+
 def _edge_scene(cfg: dict, text: str) -> np.ndarray:
     """Voci neurali Microsoft (gratis): naturali in italiano."""
     import edge_tts
+    text = pronuncia(cfg, text)
     v = cfg["voce"]
     com = edge_tts.Communicate(text, v.get("edge_voce", "it-IT-DiegoNeural"),
                                rate=v.get("edge_velocita", "+5%"), pitch=v.get("edge_tono", "+0Hz"))
