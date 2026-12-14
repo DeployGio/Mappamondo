@@ -27,6 +27,8 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   mai banali. E alterna il modo: `elenco` ("in X, Y"), `quiz` ("indovina prima che compaia"), `vero o falso`,
   `classifica` (dal meno al più, ordine fisso), `sorpresa` (tutti pensano X, invece è Y), `confronto` (stessa cosa,
   nomi diversi), `record` (il più alto, il più caro...). Mai due video di fila con la stessa presentazione.
+- **Intro di massimo 2 secondi (Gio 15/12):** la frase prima del primo paese ha al massimo 6-7 parole
+  ("Lo sport di ogni paese.", "Chi porta i regali in Europa?"), poi subito la prima tappa. La camera parte già vicina.
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
   tappa per il loop; niente CTA a voce.
 - **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in

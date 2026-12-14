@@ -14,3 +14,4 @@
 - Argomenti curiosi e commentabili, presentati ogni volta in modo diverso (elenco, quiz, vero o falso, classifica, sorpresa, confronto, record). Campo "presentazione".
 - Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
 - Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente e si torna lì per il loop.
+- Intro massimo 2 secondi (Gio 15/12): 6-7 parole al massimo prima del primo paese, poi subito nel vivo.

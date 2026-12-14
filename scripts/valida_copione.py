@@ -163,6 +163,13 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             err.append('manca "scala" al primo livello: "mondo", "continente" o "paese" (alternale tra i video)')
         if not d.get("presentazione"):
             warn.append('manca "presentazione" al primo livello (es. "elenco", "quiz", "vero o falso", "classifica", "sorpresa")')
+        # Gio 15/12: intro di massimo 2 secondi, si entra subito nel vivo
+        t0 = sc["scene"][0]["testo"]
+        nome0 = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")
+        k = t0.lower().find(nome0.lower().split()[0]) if nome0 else -1
+        prima = t0[:k] if k > 0 else ""
+        if len(prima.split()) > 7:
+            err.append(f"intro troppo lunga ({len(prima.split())} parole prima del primo paese): massimo 6-7 parole, cioè 2 secondi")
         primo = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")
         if primo.lower() == "italia":
             warn.append("si parte dall'Italia: va bene ogni tanto, ma Gio vuole partenze diverse (il paese più sorprendente)")
