@@ -163,6 +163,9 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             err.append('manca "scala" al primo livello: "mondo", "continente" o "paese" (alternale tra i video)')
         if not d.get("presentazione"):
             warn.append('manca "presentazione" al primo livello (es. "elenco", "quiz", "vero o falso", "classifica", "sorpresa")')
+        primo = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")
+        if primo.lower() == "italia":
+            warn.append("si parte dall'Italia: va bene ogni tanto, ma Gio vuole partenze diverse (il paese più sorprendente)")
         rif = re.compile(r"^(anche|pure|invece|poi|e anche|stesso|idem)\b", re.I)
         for i, s in enumerate(sc["scene"][1:-1], 2):
             if rif.match(s["testo"].strip()):

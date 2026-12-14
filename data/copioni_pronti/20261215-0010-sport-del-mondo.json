@@ -6,10 +6,10 @@
   "presentazione": "elenco con sorpresa (Argentina non è il calcio)",
   "scritto_da": "claude_qui",
   "data": "2026-12-14",
-  "test": "voce multilingue Andrew (più energica, dice bene i nomi stranieri) + musica più veloce + camera che non si ferma mai",
+  "test": "partenza dal paese più sorprendente + voce Andrew + ritmo più energico",
   "voce": "en-US-AndrewMultilingualNeural",
   "copione": {
-    "filo_narrativo": "volo sul globo, un paese ogni 2 secondi, si torna in Italia per il loop",
+    "filo_narrativo": "si parte dalla sorpresa (Argentina, il pato), volo in ordine casuale, si torna in Argentina per il loop",
     "titolo": "Lo sport nazionale di ogni paese 🌍🏆",
     "descrizione": "Lo sport nazionale di ogni paese: in Argentina non è il calcio! Quale ti ha sorpreso di più? #shorts #sport #mappa",
     "tag": [
@@ -41,7 +41,45 @@
     },
     "scene": [
       {
-        "testo": "Lo sport nazionale di ogni paese. In Italia, il calcio.",
+        "testo": "Lo sport nazionale di ogni paese. In Argentina non è il calcio: è il pato, a cavallo.",
+        "cosa_si_vede": "Argentina: Pato",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Argentina",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Pato",
+                "cerca": "Juego del pato",
+                "alternative": [
+                  "Pato sport Argentina",
+                  "Pato horse polo Argentina"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Italia, il calcio.",
         "cosa_si_vede": "Italia: Calcio",
         "ricerca_video": "",
         "ricerche_alternative": [],
@@ -153,44 +191,6 @@
                 "cerca": "Lacrosse game",
                 "alternative": [
                   "Lacrosse player"
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "testo": "In Argentina non è il calcio: è il pato, a cavallo.",
-        "cosa_si_vede": "Argentina: Pato",
-        "ricerca_video": "",
-        "ricerche_alternative": [],
-        "visuals": [
-          {
-            "tipo": "atlante",
-            "righe": [],
-            "sotto": "",
-            "cerca": "",
-            "didascalia": "",
-            "valore": 0,
-            "luogo2": {
-              "nome": "",
-              "lon": 0,
-              "lat": 0
-            },
-            "ora_da": "",
-            "ora_a": "",
-            "luogo1": {
-              "nome": "Argentina",
-              "lon": 0,
-              "lat": 0
-            },
-            "elementi": [
-              {
-                "nome": "Pato",
-                "cerca": "Juego del pato",
-                "alternative": [
-                  "Pato sport Argentina",
-                  "Pato horse polo Argentina"
                 ]
               }
             ]
@@ -423,8 +423,8 @@
         ]
       },
       {
-        "testo": "E in Italia? Il calcio, ovvio.",
-        "cosa_si_vede": "Italia: Calcio",
+        "testo": "E in Argentina? Il pato, a cavallo.",
+        "cosa_si_vede": "Argentina: Pato",
         "ricerca_video": "",
         "ricerche_alternative": [],
         "visuals": [
@@ -443,17 +443,17 @@
             "ora_da": "",
             "ora_a": "",
             "luogo1": {
-              "nome": "Italia",
+              "nome": "Argentina",
               "lon": 0,
               "lat": 0
             },
             "elementi": [
               {
-                "nome": "Calcio",
-                "cerca": "Football stadium Italy",
+                "nome": "Pato",
+                "cerca": "Juego del pato",
                 "alternative": [
-                  "Stadio Olimpico Roma",
-                  "Soccer ball"
+                  "Pato sport Argentina",
+                  "Pato horse polo Argentina"
                 ]
               }
             ]

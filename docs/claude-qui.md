@@ -18,7 +18,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   stessa scala; su 6 video della notte: circa 3 mondo, 2 continente, 1 paese.
 - **Ordine dei paesi casuale (Gio 15/12):** il programma mescola da solo le tappe in mezzo a ogni video (restano fisse
   la prima e l'ultima, il ritorno del loop). Quindi ogni frase deve stare in piedi da sola: niente "anche qui", "invece",
-  "poi". Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
+  "poi". **La prima tappa NON è per forza l'Italia (Gio 15/12):** scegli ogni volta un paese di partenza diverso, quello
+  con la risposta più sorprendente (è il gancio), e l'ultima tappa torna lì per il loop. Mai la stessa partenza di uno
+  degli ultimi 3 video. Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
 - **Argomenti belli e presentati in modi diversi (Gio 15/12), campo `"presentazione"`:** scegli argomenti che fanno
   dire "non lo sapevo" o che la gente commenta (cibo di strada, insulti tipici, superstizioni, cosa si mangia a
   Natale, il frutto più strano, come si dice "salute", il gesto vietato, la colazione tipica, il nome del nonno...),
