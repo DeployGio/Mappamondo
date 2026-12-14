@@ -1,0 +1,21 @@
+name: Prova Commons
+
+on:
+  workflow_dispatch:
+    inputs:
+      ricerche:
+        description: "Ricerche tra virgolette, separate da spazio"
+        default: '"Macarons" "Belgian waffle"'
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pillow numpy
+      - env:
+          Q: ${{ inputs.ricerche }}
+        run: python scripts/prova_commons.py

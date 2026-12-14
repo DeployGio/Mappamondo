@@ -1,4 +1,24 @@
-# Lavoro quotidiano di "Claude qui" (0 crediti API)
+# Lavoro quotidiano di "Claude qui" (0 crediti API) — Il Mappamondo
+
+## PRIMA DI TUTTO: cosa cambia rispetto a Clipping (Gio 14/12)
+Questo repo è nato copiando Clipping. **Le regole di costruzione e di miglioramento qui sotto valgono tutte**
+(autocontrollo a 1 fps, iniziativa propria, qualità, zero errori, rapporto della notte, prossima_notte, ricerca),
+ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince questa sezione:
+- **Formato fisso:** "il mondo per categoria". Ogni scena è una tappa (`tipo: "atlante"`, 1 solo visual per scena):
+  `luogo1.nome` = paese in italiano (come in `video/public/countries.json`), `elementi` = 1-4 `{nome, cerca}`
+  (ricerca Commons in inglese), il nome detto dalla voce. Le scene atlante di fila diventano UN volo continuo.
+  Modello: `docs/copione_modello.json` (dolci del mondo).
+- **Niente animazioni nuove per ogni video:** l'animazione è sempre l'atlante. Il lavoro notturno migliora l'atlante
+  stesso (camera, adesivi, suoni, regioni) per tutti i video, non crea scene su misura.
+- **Categorie originali e scala che varia:** a volte tutto il mondo, a volte un continente, a volte un solo paese
+  diviso in regioni (es. la pasta di ogni regione d'Italia). Mai copiare titoli o grafica di altri canali (Il Cartografo).
+- **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
+  tappa per il loop; niente CTA a voce.
+- **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
+- Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
+- Orari: 11:30, 17:30, 20:00 Zurigo; la sessione notturna gira alle 03:41, un'ora prima di Clipping.
+- Toccare solo il repo DeployGio/Mappamondo, mai Clipping.
+
 
 Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
 "intelligente" della pipeline, così GitHub Actions deve solo montare e caricare.
@@ -6,7 +26,7 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 
 ## Regole fisse
 - Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.
-- Toccare solo il repo DeployGio/mappamondo. Lavorare su `main`, commit piccoli e chiari.
+- Toccare solo il repo DeployGio/Mappamondo. Lavorare su `main`, commit piccoli e chiari.
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
 
 ## Passi (in quest'ordine)
