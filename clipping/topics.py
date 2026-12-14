@@ -69,6 +69,9 @@ def refill(cfg: dict) -> int:
     queue = _load(QUEUE)
     if len(queue) >= cfg["coda_argomenti"]["minimo_in_coda"]:
         return 0
+    if not cfg.get("claude_qui", {}).get("api_argomenti", False):
+        print(f"Coda corta ({len(queue)}): la riempie Claude qui (API per gli argomenti disattivata)")
+        return 0
     if cfg.get("claude_qui", {}).get("argomenti") and len(queue) >= 3:
         print(f"Coda corta ({len(queue)}): la riempie Claude qui (gratis), API solo se quasi vuota")
         return 0

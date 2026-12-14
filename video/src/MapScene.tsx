@@ -329,3 +329,111 @@ export const TourScene: React.FC<{seg: Segment; theme: Theme; countries: string}
     </AbsoluteFill>
   );
 };
+
+// Atlante (Mappamondo, 14/12): UNA sola camera per tutto il video. Ogni tappa (paese) ha i suoi tempi
+// (t0-t1, secondi dall'inizio del segmento): la camera vola sul paese, il paese si colora, il nome compare
+// grande e poi lascia il posto agli "adesivi" (foto rotonde con etichetta) che saltano fuori sul posto
+// nel momento in cui la voce li nomina. Gli adesivi delle tappe passate restano attaccati alla mappa.
+type AtlasItem = {label: string; src?: string; t: number};
+type AtlasStop = {name: string; t0: number; t1: number; items: AtlasItem[]; lon?: number; lat?: number; span?: number};
+
+const OFFS: [number, number][][] = [
+  [[0, 0]],
+  [[-175, -70], [175, 70]],
+  [[0, -190], [-190, 120], [190, 120]],
+  [[-175, -175], [175, -175], [-175, 175], [175, 175]],
+];
+
+const Sticker: React.FC<{x: number; y: number; src?: string; label: string; p: number; size: number; tilt: number; color: string}> = ({x, y, src, label, p, size, tilt, color}) => {
+  if (p <= 0.01) return null;
+  const fs = Math.max(30, Math.min(58, (size * 1.5) / Math.max(6, label.length) * 1.1));
+  return (
+    <div style={{position: 'absolute', left: x, top: y, width: 0, height: 0}}>
+      <div style={{
+        position: 'absolute', left: -size / 2, top: -size / 2, width: size, height: size,
+        transform: `scale(${p}) rotate(${tilt * (2 - p)}deg)`, opacity: Math.min(1, p * 2),
+      }}>
+        <div style={{
+          width: size, height: size, borderRadius: '50%', overflow: 'hidden', background: color,
+          border: `${Math.round(size * 0.045)}px solid white`, boxShadow: '0 18px 34px rgba(0,0,0,0.55)', boxSizing: 'border-box',
+          display: 'flex', alignItems: 'center', justifyContent: 'center',
+        }}>
+          {src ? <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
+            <span style={{fontFamily: 'Anton, Montserrat', fontSize: size * 0.42, color: 'white'}}>{label.slice(0, 1)}</span>}
+        </div>
+        <div style={{
+          position: 'absolute', left: '50%', top: size * 0.86, transform: 'translate(-50%, 0)', whiteSpace: 'nowrap',
+          background: '#111', color: 'white', fontFamily: 'Anton, Montserrat', fontSize: fs, letterSpacing: 1.5,
+          padding: `${fs * 0.08}px ${fs * 0.45}px`, borderRadius: fs * 0.3, border: `4px solid ${color}`,
+          boxShadow: '0 8px 18px rgba(0,0,0,0.5)',
+        }}>{label.toUpperCase()}</div>
+      </div>
+    </div>
+  );
+};
+
+export const AtlasScene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, theme, countries}) => {
+  const features = useCountries(countries);
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const stops = useMemo(() => {
+    if (!features) return [];
+    const norm = (x: string) => x.trim().toLowerCase();
+    return (seg.stops as AtlasStop[]).map((st) => {
+      const f = features.find((x) => norm(x.properties.n) === norm(st.name) || norm(shortName(x.properties.n)) === norm(st.name))
+        || (st.lon != null ? features.find((x) => geoContains(x as any, [st.lon!, st.lat!])) : undefined);
+      const cam = f ? frameOf(f) : {lon: st.lon || 0, lat: st.lat || 0, span: 20};
+      if (st.span) cam.span = st.span;
+      const anchor: [number, number] = f ? (geoPath().centroid(mainPart(f) as any) as [number, number]) : [cam.lon, cam.lat];
+      return {...st, f, cam, anchor};
+    });
+  }, [features, seg.stops]);
+  if (!features || !stops.length) return null;
+  const t = frame / fps;
+  let i = 0;
+  while (i + 1 < stops.length && t >= stops[i + 1].t0) i++;
+  const st = stops[i];
+  // la camera tiene il paese nella metà alta (sotto ci sono i sottotitoli) e lascia spazio agli adesivi
+  const camOf = (c: {lon: number; lat: number; span: number}) => ({...c, span: c.span * 1.25});
+  const cur = camOf(st.cam);
+  const prev = i > 0 ? camOf(stops[i - 1].cam) : {lon: cur.lon + 25, lat: cur.lat + 5, span: 150};
+  const fly = Math.min(0.75, (st.t1 - st.t0) * 0.4);
+  const u = Math.max(0, Math.min(1, (t - st.t0) / fly));
+  const e = Easing.inOut(Easing.cubic)(u);
+  const dist = Math.hypot(cur.lon - prev.lon, cur.lat - prev.lat);
+  const bump = 1 + 0.8 * Math.sin(Math.PI * e) * Math.min(1, dist / 40);
+  const hold = Math.max(0, t - st.t0 - fly);
+  const span = Math.min(170, prev.span * Math.pow(cur.span / prev.span, e) * bump * (1 - Math.min(0.08, hold * 0.02)));
+  const lon = prev.lon + (cur.lon - prev.lon) * e;
+  const lat = prev.lat + (cur.lat - prev.lat) * e;
+  const cy = 760;
+  const proj = projection(lon, lat, span, cy);
+  const hls: Hl[] = stops.map((s, j) => ({s, j})).filter(({s}) => s.f && t >= s.t0).map(({s, j}) => {
+    const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
+    const lt = (t - s.t0 - fly * 0.6) * fps;
+    const firstItem = s.items.length ? Math.max(s.t0 + fly, s.items[0].t) : s.t1;
+    const out = interpolate(t, [firstItem - 0.05, firstItem + 0.25], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    return {name: s.f!.properties.n, color, amount: interpolate(lt, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (s === st ? 1 : 0.55),
+      nameP: s === st ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * out : 0};
+  });
+  const zoomK = (s: typeof stops[number]) => Math.max(0.45, Math.min(1.25, (s.cam.span * 1.25) / span));
+  return (
+    <AbsoluteFill>
+      <World features={features} lon={lon} lat={lat} span={span} cy={cy} theme={theme} hls={hls} />
+      {stops.flatMap((s, j) => {
+        if (t < s.t0) return [];
+        const [ax, ay] = proj(s.anchor) as [number, number];
+        const k = zoomK(s);
+        const offs = OFFS[Math.min(OFFS.length - 1, s.items.length - 1)] || [];
+        const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
+        return s.items.slice(0, 4).map((it, q) => {
+          const p = spring({frame: (t - it.t) * fps, fps, config: {damping: 9, stiffness: 170}});
+          const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
+          const size = (s === st ? 330 : 250) * k;
+          return <Sticker key={`${j}-${q}`} x={ax + offs[q][0] * k} y={Math.max(220, Math.min(1180, ay + offs[q][1] * k)) + bob}
+            src={it.src} label={it.label} p={t >= it.t ? p : 0} size={size} tilt={q % 2 ? 4 : -4} color={color} />;
+        });
+      })}
+    </AbsoluteFill>
+  );
+};

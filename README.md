@@ -1,7 +1,8 @@
-# Clipping
+# Il Mappamondo
 
-Canale YouTube Shorts "faceless" automatico: curiosità di storia raccontate in stile "story time",
-con animazioni fatte apposta e immagini d'epoca. 5 video al giorno (09:00, 12:30, 15:30, 18:30, 21:00).
+Canale YouTube Shorts automatico: il mondo per categoria. Una sola camera vola sul mappamondo di paese in paese
+(o di regione in regione) e su ogni posto salta fuori la cosa che lo caratterizza (animazione "atlante").
+Nato come copia di Clipping (stessa pipeline). 3 video al giorno (12:30, 18:30, 21:00, ora di Zurigo).
 
 ## Come funziona
 

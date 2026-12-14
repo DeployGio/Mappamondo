@@ -318,9 +318,11 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
             lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
             y = _year(ii.get("extmetadata", {}))
             # serve un'opera d'epoca: data <= 1950, oppure nessuna data ma pubblico dominio
-            if (y is not None and y > max_year) or (y is None and "public domain" not in lic.lower()
-                                                     and "pd" not in lic.lower()):
+            if max_year and ((y is not None and y > max_year) or (y is None and "public domain" not in lic.lower()
+                                                                  and "pd" not in lic.lower())):
                 continue
+            if not max_year and not any(k in lic.lower() for k in ("cc", "public domain", "pd")):
+                continue  # Mappamondo: foto moderne ammesse, ma solo con licenza libera
             img = _wm_get(ii.get("thumburl") or ii["url"], timeout=60)
             img.raise_for_status()
             pic = Image.open(io.BytesIO(img.content)).convert("RGB")
@@ -332,7 +334,7 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
                 break
         if not cands:
             return None
-        text = f"{check or query}, historical image"
+        text = f"{check or query}, historical image" if max_year else f"a photo of {check or query}"
         scored = [(_clip_score(c[0], text), c) for c in cands]
         if any(sc is not None for sc, _ in scored):
             scored = [(sc or 0, c) for sc, c in scored]

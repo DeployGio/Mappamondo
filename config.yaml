@@ -5,10 +5,10 @@
 
 # INTERRUTTORE GENERALE: metti false per fermare tutto
 # (nessun video generato, nessun upload). Le Actions girano ma escono subito.
-attivo: false
+attivo: true
 
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
-solo_test: false
+solo_test: true   # Mappamondo: prove senza caricare finché Gio non dà il via
 
 canale:
   nicchia: "giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...)"
@@ -18,7 +18,7 @@ canale:
   cta_finale: ""   # niente CTA a voce: il finale fa ripartire il video in loop
 
 video:
-  durata_secondi: [20, 35]     # durata target del parlato (min, max)
+  durata_secondi: [25, 45]     # durata target del parlato (min, max)
   video_al_giorno: 3
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["12:30", "18:30", "21:00"]
@@ -39,7 +39,8 @@ budget:
 # Claude "qui" = le sessioni Claude dell'abbonamento (nessun credito API). L'API resta solo come riserva.
 claude_qui:
   copioni: true          # usa i copioni già scritti da Claude qui (data/copioni_pronti/)
-  api_se_mancano: true   # se non c'è un copione pronto, lo scrive l'API (~1 $) per non saltare il video
+  api_se_mancano: false  # se non c'è un copione pronto, lo scrive l'API (~1 $) per non saltare il video
+  api_argomenti: false   # Mappamondo: mai l'API per le idee (zero spesa)
   argomenti: true        # nuove idee le aggiunge Claude qui; l'API solo se in coda ne restano meno di 3
   statistiche: true      # l'analisi delle statistiche la fa Claude qui; il workflow salva solo i numeri
 

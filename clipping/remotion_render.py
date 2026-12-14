@@ -172,13 +172,84 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     return _title_from(raw, scene), ""
 
 
-def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str], list[dict], list[dict]]:
+def _sticker(el: dict, run: Path, name: str) -> tuple[str, str] | None:
+    """Mappamondo: foto libera (anche moderna) di un elemento, ritagliata quadrata per l'adesivo rotondo."""
+    for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + [el.get("nome", "")]:
+        if not q:
+            continue
+        found = animate.commons_image(q, max_year=0, check=el.get("nome") or q)
+        if found:
+            im = found[0].convert("RGB")
+            side = min(im.size)
+            left, top = (im.width - side) // 2, max(0, (im.height - side) // 2)
+            im = im.crop((left, top, left + side, top + side)).resize((640, 640))
+            p = run / f"{name}.jpg"
+            im.save(p, quality=90)
+            return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}"
+    return None
+
+
+def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | None:
+    """Quando la voce dice il nome dell'elemento (prima parola significativa), tra t0 e t1."""
+    norm = lambda x: re.sub(r"[^a-zà-ÿ0-9]", "", x.lower())
+    keys = [norm(w) for w in label.split() if len(norm(w)) > 2] or [norm(label)]
+    for w in words or []:
+        if t0 - 0.05 <= w["start"] < t1 and norm(w["word"]) and any(norm(w["word"]).startswith(k[:5]) for k in keys):
+            return w["start"]
+    return None
+
+
+def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
+    l1 = raw.get("luogo1") or {}
+    els = raw.get("elementi") or [{"nome": r, "cerca": r} for r in raw.get("righe", []) if r]
+    n = max(1, len(els[:4]))
+    first = s["start"] + min(0.9, (end - s["start"]) * 0.4)
+    items = []
+    for k, el in enumerate(els[:4]):
+        st = None
+        try:
+            st = _sticker(el, run, f"a{idx:02d}_{k}")
+        except Exception as e:
+            print(f"Adesivo '{el.get('nome')}' non riuscito: {e}")
+        if st:
+            credits.append(st[1])
+        t = _word_time(words, el.get("nome", ""), s["start"], end) or first + k * (end - first) / (n + 0.5)
+        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3)})
+    stop = {"name": l1.get("nome", ""), "t0": 0.0, "t1": round(end - s["start"], 3), "items": items}
+    if l1.get("lon") or l1.get("lat"):
+        stop.update(lon=l1.get("lon"), lat=l1.get("lat"))
+    if raw.get("valore"):
+        stop["span"] = float(raw["valore"])  # zoom manuale (gradi visibili), per regioni o paesi piccoli
+    return stop
+
+
+def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None) -> tuple[list[dict], list[str], list[dict], list[dict]]:
     """Prepara i visual di tutte le scene. Restituisce (segmenti Remotion, crediti, problemi, segmenti per anteprima)."""
     segs, credits, issues, plain = [], [], [], []
     rng = random.Random(len(timed) * 7 + int(timed[-1]["end"] * 10))
     for i, s in enumerate(timed):
         end = timed[i + 1]["start"] if i + 1 < len(timed) else s["end"] + 0.6
         visuals = s.get("visuals") or [{"tipo": "titolo", "righe": s["testo"].split()[:2]}]
+        if visuals[0].get("tipo") == "atlante":
+            # Mappamondo: le scene "atlante" di fila diventano UN solo segmento con camera continua
+            stop = _atlas_stop(s, end, visuals[0], run, i, words or [], credits)
+            if segs and segs[-1]["type"] == "atlas" and abs(segs[-1]["end"] - s["start"]) < 0.01:
+                a = segs[-1]
+            else:
+                a = {"type": "atlas", "stops": [], "seed": i, "start": round(s["start"], 3), "end": round(s["start"], 3)}
+                segs.append(a)
+                plain.append({"start": a["start"], "end": a["end"], "duration": 0, "testo": f"[atlante] {s['testo']}", "atlas": a})
+            off = s["start"] - a["start"]
+            stop["t0"] = round(off, 3)
+            stop["t1"] = round(off + stop["t1"], 3)
+            for it in stop["items"]:
+                it["t"] = round(off + it["t"], 3)
+            a["stops"].append(stop)
+            a["end"] = round(end, 3)
+            plain[-1]["end"] = a["end"]
+            plain[-1]["duration"] = a["end"] - a["start"]
+            print(f"Scena {i + 1}: atlante -> {stop['name']} ({len(stop['items'])} elementi)")
+            continue
         part = (end - s["start"]) / len(visuals)
         for j, raw in enumerate(visuals):
             name, seed = f"v{i:02d}_{j}", i * 10 + j
@@ -268,7 +339,7 @@ def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = N
     if len(lines) > 2:  # parole sciolte (dal titolo): due righe bilanciate
         h = (len(lines) + 1) // 2
         lines = [" ".join(lines[:h]), " ".join(lines[h:])]
-    props = {"image": img, "lines": lines, "tag": "STORIA VERA", "theme": _theme()}
+    props = {"image": img, "lines": lines, "tag": "GIRO DEL MONDO", "theme": _theme()}
     pfile = out / "cover_props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False))
     path = out / "copertina.jpg"
@@ -294,7 +365,7 @@ def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Pa
     shutil.rmtree(run, ignore_errors=True)
     run.mkdir(parents=True)
     try:
-        segs, credits, issues, plain = build_segments(timed, run)
+        segs, credits, issues, plain = build_segments(timed, run, words)
         fx = None
         try:
             from . import sfx

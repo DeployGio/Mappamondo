@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
+TYPES = {"atlante", "video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
          "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
@@ -21,9 +21,9 @@ ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "wav
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
+NUOVE = {"atlante", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
 # animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
-TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
+TAPPE = {"atlante", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -79,7 +79,10 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             if k not in s:
                 err.append(f"scena {i}: manca '{k}'")
         vs = s.get("visuals", [])
-        if len(vs) != 2:
+        if vs and vs[0].get("tipo") == "atlante":
+            if len(vs) != 1:
+                err.append(f"scena {i}: una scena 'atlante' ha 1 solo visual (un paese = una scena)")
+        elif len(vs) != 2:
             err.append(f"scena {i}: servono esattamente 2 visuals (ce ne sono {len(vs)})")
         for j, v in enumerate(vs, 1):
             where = f"scena {i} visual {j}"
@@ -115,6 +118,22 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 for pz in paesi:
                     if pz.lower() not in noti:
                         err.append(f"{where}: giro, paese sconosciuto '{pz}' (nome italiano di uno stato di oggi, es. Francia, Regno Unito, Stati Uniti)")
+            if t == "atlante":
+                import json as _j
+                noti = {f["properties"]["n"].lower() for f in _j.loads(
+                    (Path(__file__).resolve().parent.parent / "video/public/countries.json").read_text())["features"]}
+                noti |= {"stati uniti", "rd congo", "emirati"}
+                nome = (l1.get("nome") or "").strip()
+                if nome.lower() not in noti and not (l1.get("lon") or l1.get("lat")):
+                    err.append(f"{where}: atlante, paese sconosciuto '{nome}' (nome italiano di uno stato di oggi) e senza coordinate")
+                els = v.get("elementi") or []
+                if not 1 <= len(els) <= 4:
+                    err.append(f"{where}: atlante vuole da 1 a 4 'elementi' ({{nome, cerca}})")
+                for el in els:
+                    if not el.get("nome") or len((el.get("cerca") or "").split()) < 1:
+                        err.append(f"{where}: elemento senza nome o senza 'cerca' (ricerca Commons in inglese)")
+                    elif el["nome"].split()[0].lower()[:5] not in s.get("testo", "").lower():
+                        warn.append(f"{where}: '{el['nome']}' non è detto nel testo della scena (l'adesivo esce quando la voce lo dice)")
             if t == "pergamena" and not [r for r in v.get("righe", []) if r]:
                 err.append(f"{where}: pergamena senza righe di testo")
             if t == "contatore" and not v.get("valore"):
@@ -138,7 +157,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
     if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
         warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
-    if len(c) < 5:
+    if len(c) < 5 and "atlante" not in c:
         warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
     for a, b in zip(tipi, tipi[1:]):
         if a == b and a not in {"dipinto", "video"} | TAPPE:
