@@ -27,8 +27,11 @@ for r in range(H):
     elif 78 <= lat < 83:
         out[r] = src[0, xi] * 0.6 + np.array([228, 236, 242]) * 0.4  # mare artico con banchisa
     else:
-        ice = np.array([200, 214, 226], np.float32) - (abs(lat) - 60) * 0.3
-        out[r] = ice + rng.normal(0, 4, (W, 3))
+        # ghiaccio sfumato verso il mare (14/12: il bianco pieno sembrava un disco finto sul globo)
+        sea = src[RH - 1 if lat < 0 else 0, xi]
+        k = min(1.0, (abs(lat) - (69 if lat < 0 else 83)) / 10)
+        ice = np.array([205, 216, 226], np.float32)
+        out[r] = sea * (1 - 0.75 * k) + ice * 0.75 * k + rng.normal(0, 6, (W, 3)) * k
 # raccordo morbido ai bordi del ghiaccio
 img = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
 img.save(V / "globe.jpg", quality=88)
