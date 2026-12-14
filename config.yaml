@@ -8,7 +8,7 @@
 attivo: true
 
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
-solo_test: true   # Mappamondo: prove senza caricare finché Gio non dà il via
+solo_test: false   # Mappamondo: prove senza caricare finché Gio non dà il via
 
 canale:
   nicchia: "giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...)"

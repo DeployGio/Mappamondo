@@ -1,0 +1,420 @@
+{
+  "argomento": "Chi porta i regali a Natale in Europa",
+  "angolo": "in ogni paese arriva qualcuno di diverso, anche 13 folletti",
+  "formato": "atlante continente",
+  "scala": "continente",
+  "presentazione": "domanda (quiz leggero)",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-15",
+  "test": "scala continente + apertura a domanda + voce Isabella: confronto con i video mondo",
+  "voce": "it-IT-IsabellaNeural",
+  "copione": {
+    "filo_narrativo": "domanda iniziale, volo sull'Europa in ordine casuale, ritorno in Italia con la Befana per il loop",
+    "titolo": "Chi porta i regali in Europa? 🎁🌍",
+    "descrizione": "Chi porta i regali a Natale in ogni paese d'Europa? In Islanda sono tredici folletti! Da te chi arriva? #shorts #natale #europa #mappa",
+    "tag": [
+      "natale",
+      "regali",
+      "europa",
+      "mappa",
+      "befana",
+      "krampus",
+      "babbo natale",
+      "tradizioni",
+      "shorts"
+    ],
+    "musica": "Feels",
+    "copertina": [
+      "CHI PORTA",
+      "I REGALI?"
+    ],
+    "pronuncia": {
+      "sinterklaas": "sinterclàs",
+      "krampus": "kràmpus",
+      "tomte": "tòmte",
+      "rovaniemi": "rovaniémi",
+      "befana": "befàna"
+    },
+    "scene": [
+      {
+        "testo": "Chi porta i regali in Europa? In Italia, Babbo Natale.",
+        "cosa_si_vede": "Italia: Babbo Natale",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Italia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Babbo Natale",
+                "cerca": "Santa Claus costume",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Spagna, i Re Magi, il sei gennaio.",
+        "cosa_si_vede": "Spagna: Re Magi",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Spagna",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Re Magi",
+                "cerca": "Cabalgata de Reyes Magos",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Islanda, tredici folletti, uno a notte.",
+        "cosa_si_vede": "Islanda: tredici folletti",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Islanda",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Tredici folletti",
+                "cerca": "Yule Lads Iceland",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Nei Paesi Bassi, Sinterklaas, che arriva in nave.",
+        "cosa_si_vede": "Paesi Bassi: Sinterklaas",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Paesi Bassi",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Sinterklaas",
+                "cerca": "Sinterklaas intocht",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Russia, Nonno Gelo, a Capodanno.",
+        "cosa_si_vede": "Russia: Nonno Gelo",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Russia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Nonno Gelo",
+                "cerca": "Ded Moroz",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Austria, col santo arriva il Krampus, per i bambini cattivi.",
+        "cosa_si_vede": "Austria: Krampus",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Austria",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Krampus",
+                "cerca": "Krampus Austria",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Germania, il Gesù Bambino.",
+        "cosa_si_vede": "Germania: Gesù Bambino",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Germania",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Gesù Bambino",
+                "cerca": "Christkind Nürnberg",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Svezia, il Tomte, un nanetto con la barba.",
+        "cosa_si_vede": "Svezia: Tomte",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Svezia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Tomte",
+                "cerca": "Jultomte",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "In Finlandia, Babbo Natale ha il suo villaggio, a Rovaniemi.",
+        "cosa_si_vede": "Finlandia: villaggio",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Finlandia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Villaggio",
+                "cerca": "Santa Claus Village Rovaniemi",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "E in Italia, il sei gennaio, arriva anche la Befana.",
+        "cosa_si_vede": "Italia: Befana",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Italia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Befana",
+                "cerca": "Befana",
+                "alternative": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "variante di prova: scala continente, presentazione a domanda, voce Isabella"
+    ],
+    "ricerca": {
+      "storia_vera": "Portatori di doni del Natale europeo",
+      "fatti": [
+        "In Spagna i regali li portano i Re Magi il 6 gennaio (Reyes Magos)",
+        "In Islanda gli Yule Lads sono 13 e arrivano uno per notte nei 13 giorni prima di Natale",
+        "Sinterklaas arriva nei Paesi Bassi in battello a vapore dalla Spagna e porta i doni il 5 dicembre",
+        "In Russia Ded Moroz (Nonno Gelo) porta i regali a Capodanno con la nipote Snegurochka",
+        "In Austria il Krampus accompagna San Nicola il 5-6 dicembre e spaventa i bambini cattivi",
+        "In Germania e Austria i doni li porta il Christkind (Gesù Bambino)",
+        "In Svezia i doni li porta il Jultomte",
+        "A Rovaniemi, in Finlandia, c'è il Santa Claus Village sul Circolo Polare Artico",
+        "In Italia la Befana porta i doni nella notte tra il 5 e il 6 gennaio"
+      ],
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Yule_Lads",
+        "https://en.wikipedia.org/wiki/Sinterklaas",
+        "https://en.wikipedia.org/wiki/Ded_Moroz",
+        "https://en.wikipedia.org/wiki/Krampus",
+        "https://en.wikipedia.org/wiki/Christkind",
+        "https://en.wikipedia.org/wiki/Tomte",
+        "https://en.wikipedia.org/wiki/Santa_Claus_Village",
+        "https://en.wikipedia.org/wiki/Befana",
+        "https://en.wikipedia.org/wiki/Biblical_Magi"
+      ]
+    }
+  }
+}
