@@ -4,7 +4,7 @@ solo brani CC0 / pubblico dominio da Internet Archive e Wikimedia Commons (nient
 Tiene solo i brani con ritmo veloce (>= 108 BPM, misurato con librosa) e abbastanza "pieni" (energia costante),
 li taglia a 90 secondi dal punto più energico, li normalizza e li salva come music/Energica-*.mp3.
 I crediti vanno in music/CREDITI.md."""
-import pathlib, re, subprocess, sys, tempfile
+import itertools, pathlib, re, subprocess, sys, tempfile
 import numpy as np
 import requests
 
@@ -23,6 +23,18 @@ COMMONS_QUERIES = ["upbeat music cc0", "electronic music instrumental", "funk in
 BAD_WORDS = re.compile(r"(vocal|voice|sing|song|lyrics|podcast|speech|interview|radio show|audiobook|ambient|sleep|meditation)", re.I)
 
 
+def _secs(v) -> float:
+    """archive.org scrive la durata come "329.5" oppure "05:29"."""
+    try:
+        parts = [float(x) for x in str(v or 0).split(":")]
+    except ValueError:
+        return 0.0
+    t = 0.0
+    for x in parts:
+        t = t * 60 + x
+    return t
+
+
 def ia_candidates():
     for q in IA_QUERIES:
         try:
@@ -37,7 +49,7 @@ def ia_candidates():
                 files = requests.get(f"https://archive.org/metadata/{ident}/files", headers=UA, timeout=30).json().get("result", [])
             except Exception:
                 continue
-            mp3 = [f for f in files if f.get("name", "").lower().endswith(".mp3") and 60 < float(f.get("length") or 0) < 420]
+            mp3 = [f for f in files if f.get("name", "").lower().endswith(".mp3") and 60 < _secs(f.get("length")) < 420]
             for f in mp3[:3]:
                 title = f.get("title") or f["name"]
                 yield {"url": f"https://archive.org/download/{ident}/{requests.utils.quote(f['name'])}",
@@ -88,7 +100,7 @@ def main(maxn: int = 8):
     lines = CRED.read_text(encoding="utf-8").splitlines() if CRED.exists() else ["# Crediti musiche", ""]
     seen, old = set(), "\n".join(lines)
     added, n = 0, len(list(MUSIC.glob("Energica-*.mp3")))
-    for c in list(ia_candidates()) + list(commons_candidates()):
+    for c in itertools.chain(ia_candidates(), commons_candidates()):
         if added >= maxn:
             break
         if not c["url"] or c["url"] in seen or c["page"] in old or BAD_WORDS.search(c["title"]):
