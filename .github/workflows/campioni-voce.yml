@@ -1,0 +1,25 @@
+name: Campioni voce
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  campioni:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install "edge-tts>=7.0" faster-whisper
+      - run: python scripts/campioni_voce.py
+      - name: Release "campioni-voce"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view campioni-voce >/dev/null 2>&1 || gh release create campioni-voce --title "Campioni voce" --notes "Stesso testo, voci Edge diverse" --prerelease
+          gh release upload campioni-voce campioni/* --clobber
