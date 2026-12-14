@@ -1,0 +1,40 @@
+name: Carica anteprima approvata
+
+# Gio 14/12: un video della release "anteprime" che Gio ha approvato si pubblica subito (pubblico).
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "File in data/da_pubblicare/ (es. dolci-globo-v3.json)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipping
+  cancel-in-progress: false
+
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml requests google-api-python-client google-auth cryptography pillow numpy
+      - name: Carica
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ inputs.file }}
+        run: python scripts/carica_anteprima.py "data/da_pubblicare/$FILE"
+      - name: Salva
+        run: |
+          git config user.name "mappamondo-bot"
+          git config user.email "mappamondo-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Pubblicato a mano dopo l'ok di Gio"
+          git pull --rebase -q && git push
