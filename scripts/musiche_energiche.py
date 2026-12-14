@@ -8,16 +8,16 @@ import pathlib, re, subprocess, sys, tempfile
 import numpy as np
 import requests
 
-UA = {"User-Agent": "mappamondo-shorts-bot/1.0 (educational geography shorts) python-requests"}
+UA = {"User-Agent": "mappamondo-shorts-bot/1.0 (https://deploygio.github.io/Mappamondo-info/; educational geography shorts) python-requests"}
 MUSIC = pathlib.Path("music")
 CRED = MUSIC / "CREDITI.md"
 
 IA_QUERIES = [
-    'licenseurl:(*publicdomain/zero*) AND mediatype:audio AND subject:(upbeat OR energetic OR happy)',
-    'licenseurl:(*publicdomain/zero*) AND mediatype:audio AND subject:(electronic OR electro OR edm OR synthwave)',
-    'licenseurl:(*publicdomain/zero*) AND mediatype:audio AND subject:(funk OR "hip hop" OR beat OR instrumental)',
-    'licenseurl:(*publicdomain/zero*) AND mediatype:audio AND subject:(chiptune OR "game music" OR "8-bit")',
-    'licenseurl:(*publicdomain/zero*) AND mediatype:audio AND subject:(pop OR dance OR rock) AND subject:instrumental',
+    'licenseurl:*zero* AND mediatype:audio AND subject:(upbeat OR energetic OR happy)',
+    'licenseurl:*zero* AND mediatype:audio AND subject:(electronic OR electro OR edm OR synthwave)',
+    'licenseurl:*zero* AND mediatype:audio AND subject:(funk OR "hip hop" OR beat OR instrumental)',
+    'licenseurl:*zero* AND mediatype:audio AND subject:(chiptune OR "game music" OR "8-bit")',
+    'licenseurl:*zero* AND mediatype:audio AND subject:(pop OR dance OR rock) AND subject:instrumental',
 ]
 COMMONS_QUERIES = ["upbeat music cc0", "electronic music instrumental", "funk instrumental", "chiptune", "dance music instrumental"]
 BAD_WORDS = re.compile(r"(vocal|voice|sing|song|lyrics|podcast|speech|interview|radio show|audiobook|ambient|sleep|meditation)", re.I)
@@ -30,6 +30,7 @@ def ia_candidates():
                 "q": q, "fl[]": ["identifier", "title", "creator", "licenseurl"], "rows": 40, "output": "json", "sort[]": "downloads desc"}).json()
         except Exception as e:
             print("archive.org:", e); continue
+        print("archive.org", r.get("response", {}).get("numFound"), "risultati per", q[:60])
         for d in r.get("response", {}).get("docs", []):
             ident = d["identifier"]
             try:
@@ -96,8 +97,13 @@ def main(maxn: int = 8):
         with tempfile.TemporaryDirectory() as d:
             src = pathlib.Path(d) / ("in" + (pathlib.Path(c["url"].split("?")[0]).suffix or ".mp3"))
             try:
-                src.write_bytes(requests.get(c["url"], headers=UA, timeout=120).content)
-                a = analyse(src)
+                resp = requests.get(c["url"], headers=UA, timeout=120)
+                if resp.status_code != 200 or len(resp.content) < 100_000:
+                    print("salto", c["title"], "HTTP", resp.status_code, len(resp.content)); continue
+                src.write_bytes(resp.content)
+                wav = pathlib.Path(d) / "a.wav"  # librosa non legge opus/ogg ovunque: prima si converte
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-t", "300", "-ac", "1", "-ar", "22050", str(wav)], check=True)
+                a = analyse(wav)
             except Exception as e:
                 print("salto", c["title"], e); continue
             if not a:
