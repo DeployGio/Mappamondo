@@ -29,6 +29,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   nomi diversi), `record` (il più alto, il più caro...). Mai due video di fila con la stessa presentazione.
 - **Intro di massimo 2 secondi (Gio 15/12):** la frase prima del primo paese ha al massimo 6-7 parole
   ("Lo sport di ogni paese.", "Chi porta i regali in Europa?"), poi subito la prima tappa. La camera parte già vicina.
+- **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`
+  metti parte del nome (es. "Energica-03"). Cambia traccia da un video all'altro. Le classiche solo se il tema lo chiede.
+  Altre tracce: workflow "Aggiungi musiche" (tipo energiche).
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
   tappa per il loop; niente CTA a voce.
 - **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in
