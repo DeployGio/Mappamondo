@@ -431,7 +431,7 @@ export const AtlasScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const p = spring({frame: (t - it.t) * fps, fps, config: {damping: 9, stiffness: 170}});
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
           const size = (s === st ? 340 : 190) * k;
-          return <Sticker key={`${j}-${q}`} x={ax + offs[q][0] * k} y={Math.max(220, Math.min(1180, ay + offs[q][1] * k)) + bob}
+          return <Sticker key={`${j}-${q}`} x={ax + offs[q][0] * k} y={(s === st ? Math.max(220, Math.min(1180, ay + offs[q][1] * k)) : ay + offs[q][1] * k) + bob}
             src={it.src} label={it.label} p={t >= it.t ? p : 0} size={size} tilt={q % 2 ? 4 : -4} color={color} />;
         });
       })}
