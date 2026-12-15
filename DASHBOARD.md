@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 02:54_
+_Aggiornata: 15/12/2026 08:19_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 15/12/2026 02:54_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 6 — orari: 03:30, 07:30, 11:30, 15:30, 19:30, 23:30 |
 | Voce | Edge, a rotazione: Isabella, en-US-AndrewMultilingual, Diego, en-US-EmmaMultilingual |
-| Argomenti in coda | 3 |
+| Argomenti in coda | 4 |
 
 ## Connessioni
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 11 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 14.1 min |
+| Esecuzioni totali | 12 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 13.7 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 22 | 12 | 0 | 0 | 0 |
+| 0 | 20 | 11 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
 | 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
 | 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
 | 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
@@ -69,25 +70,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Il record di ogni paese del Sud America 🏔️🌎**
+**Il portafortuna di ogni paese 🍀🌍**
 
-- Argomento: Il record naturale di ogni paese del Sud America
+- Argomento: Il portafortuna di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 49.4s, sottotitoli 7.8s, remotion 442.9s, controllo qualità 4.7s
+- Tempi: copione 0.0s, voce 12.7s, sottotitoli 8.6s, remotion 689.6s, controllo qualità 5.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 35.4s · 2.57 parole/s · Volume -15.4 LUFS
+- Voto copione: 8/10 · Durata 42.0s · 2.1 parole/s · Volume -15.6 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-0145-il-record-naturale-di-ogni-paese-del-sud-america.jpg)
+![Anteprima scene](data/anteprime/20261215-0707-il-portafortuna-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il record di ogni paese. In Ecuador, la vetta più vicina alle stelle: il Chimborazo. In Colombia, più specie di uccelli di ogni altro paese. In Venezuela, la cascata più alta del mondo: il Salto Angel. In Bolivia, la distesa di sale più grande: Uyuni. In Cile, il deserto più arido fuori dai poli: l'Atacama. In Argentina, la vetta più alta fuori dall'Asia: l'Aconcagua. In Brasile, il fiume con più acqua del mondo: il Rio delle Amazzoni. E in Ecuador? Il Chimborazo è il punto più lontano dal centro della Terra.
+Indovina il portafortuna. In Guatemala, bamboline mangia-pensieri. Dodici, a mezzanotte, in Spagna: gli acini d'uva. Un occhio blu, in Turchia: il nazar. Una foglia in più, in Irlanda: il quadrifoglio. Al polso, in Brasile: il nastrino dei desideri. Rosso e a punta, in Italia: il cornetto. Sopra la porta, nel Regno Unito: il ferro di cavallo. Un gatto che saluta, in Giappone: il maneki-neko. Un animale da mangiare, in Germania: il maialino di marzapane. E in Guatemala? Racconti i problemi alle bamboline, e le metti sotto il cuscino.
 
 </details>
 
@@ -101,13 +102,15 @@ Il record di ogni paese. In Ecuador, la vetta più vicina alle stelle: il Chimbo
 6. 
 7. 
 8. 
+9. 
+10. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Atacama: 'fuori dai poli' (i deserti polari sono più aridi)
-- tolte Colca e Kaieteur: video troppo lungo
+- Egitto: scarabeo detto come amuleto antico
+- Cina: nodo rosso al posto del numero 8 (più facile da mostrare)
 
 </details>
 
@@ -138,6 +141,7 @@ Il record di ogni paese. In Ecuador, la vetta più vicina alle stelle: il Chimbo
 - Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
 - Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta.
 - Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
+- Mai monotoni (Gio 15/12): ogni video cambia almeno 3 cose (stile adesivi, entrate, n. di cose per paese, note gialle, ritmo).
 
 ### Ultima analisi settimanale
 
@@ -145,9 +149,10 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Lo sport nazionale di ogni paese _( atlante mondo )_
-2. L'animale simbolo di ogni paese _( atlante mondo )_
-3. Il dolce simbolo di ogni paese _( atlante mondo )_
+1. Il portafortuna di ogni paese _( atlante mondo )_
+2. Lo sport nazionale di ogni paese _( atlante mondo )_
+3. L'animale simbolo di ogni paese _( atlante mondo )_
+4. Il dolce simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

@@ -856,5 +856,83 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T07:07:10.736869+00:00",
+  "argomento": "Il portafortuna di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.7,
+   "sottotitoli": 8.6,
+   "remotion": 689.6,
+   "controllo qualità": 5.1
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il portafortuna di ogni paese 🍀🌍",
+  "descrizione": "Un maialino in Germania, un occhio blu in Turchia, un gatto che saluta in Giappone, un nastrino in Brasile... Il tuo portafortuna qual è? #shorts #portafortuna #mondo #mappa #tradizioni",
+  "tag": [
+   "portafortuna",
+   "fortuna",
+   "tradizioni",
+   "mondo",
+   "mappa",
+   "superstizioni",
+   "curiosità",
+   "geografia",
+   "shorts"
+  ],
+  "testo": "Indovina il portafortuna. In Guatemala, bamboline mangia-pensieri. Dodici, a mezzanotte, in Spagna: gli acini d'uva. Un occhio blu, in Turchia: il nazar. Una foglia in più, in Irlanda: il quadrifoglio. Al polso, in Brasile: il nastrino dei desideri. Rosso e a punta, in Italia: il cornetto. Sopra la porta, nel Regno Unito: il ferro di cavallo. Un gatto che saluta, in Giappone: il maneki-neko. Un animale da mangiare, in Germania: il maialino di marzapane. E in Guatemala? Racconti i problemi alle bamboline, e le metti sotto il cuscino.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Egitto: scarabeo detto come amuleto antico",
+   "Cina: nodo rosso al posto del numero 8 (più facile da mostrare)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 42.0,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0707-il-portafortuna-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 42.0,
+   "parole_al_secondo": 2.1,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 716.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
