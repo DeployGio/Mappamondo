@@ -125,6 +125,22 @@ const Verdict: React.FC<{b: number; t: number; fps: number; ver: string}> = ({b,
   );
 };
 
+// Pannello finale degli indovina (Gio 16/12: "qualcosa di veloce"): "quante ne hai indovinate?" e il numero che sale
+const SCORE_DUR = 1.8;
+const ScoreCard: React.FC<{n: number; age: number; fps: number}> = ({n, age, fps}) => {
+  const inS = spring({frame: age * fps, fps, config: {damping: 10, stiffness: 220}});
+  const k = Math.min(n, Math.floor(Math.max(0, age - 0.2) / 0.08));  // il contatore sale 0..n in un attimo
+  const pop = k === n ? 1 + 0.12 * Math.max(0, 1 - (age - 0.2 - n * 0.08) / 0.25) : 1;
+  return (
+    <div style={{position: 'absolute', left: 110, right: 110, top: 380, transform: `scale(${inS}) rotate(-3deg)`, transformOrigin: '50% 40%',
+      background: '#FFE54C', borderRadius: 44, border: '8px solid #111', boxShadow: '0 24px 60px rgba(0,0,0,0.6)', padding: '30px 20px 10px',
+      textAlign: 'center', fontFamily: 'Anton, Impact, sans-serif', color: '#111'}}>
+      <div style={{fontSize: 74, lineHeight: 1.05}}>QUANTE NE HAI<br />INDOVINATE?</div>
+      <div style={{fontSize: 220, lineHeight: 1.1, transform: `scale(${pop})`}}>{k}<span style={{fontSize: 130}}>/{n}</span></div>
+    </div>
+  );
+};
+
 const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: string; ver?: string}> = ({a, b, t, fps, color, ver}) => {
   const p = Math.min(1, Math.max(0, (t - a) / (b - a)));
   const inS = spring({frame: (t - a) * fps, fps, config: {damping: 10, stiffness: 180}});
@@ -480,6 +496,11 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
         <QuizClock key={`clk${j}-${q}`} a={a} b={b} t={t} fps={fps} color="#22C55E" ver={ver} />))}
       {stops.flatMap((s, j) => (s.timer || []).filter((x) => x[2] && t >= x[1] && t <= x[1] + 1.1).map(([, b, ver], q) =>
         <Verdict key={`ver${j}-${q}`} b={b} t={t} fps={fps} ver={ver} />))}
+      {(() => {  // Gio 16/12: negli indovina, alla fine "quante ne hai indovinate?"
+        const nq = stops.reduce((a, s2) => a + (s2.timer || []).filter((x) => !x[2]).length, 0);
+        const dur = seg.end - seg.start;
+        return nq >= 2 && t >= dur - SCORE_DUR ? <ScoreCard n={nq} age={t - (dur - SCORE_DUR)} fps={fps} /> : null;
+      })()}
     </AbsoluteFill>
   );
 };
