@@ -1,3 +1,14 @@
+# PRIMA DI TUTTO (Gio 16/12 00:12): i 3 video di mercoledì 16/12
+- **11:30 = formula B** (i dolci di Natale di ogni paese): lo monta e mette in uscita stanotte la sessione del thread "diagnosi"
+  (copione `20261216-0011-formula-B-dolci-natale-v4.json`). Se alle 2 NON è già in `data/in_uscita.json` per le 11:30,
+  lascialo in `data/copioni_pronti/` com'è (è il primo in ordine alfabetico del giorno e prende le 11:30).
+- **15:30 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, almeno una tappa falsa).
+- **19:30 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
+- I copioni prendono gli orari in ordine alfabetico del nome file: chiama il vero o falso `20261216-0200-...` e l'indovina
+  `20261216-0210-...`, le 2 riserve dopo (`20261216-0300-...`). Scegli gli argomenti con `data/ispirazione.md`.
+- Da domani solo 3 video al giorno (Gio: "3 fatti bene"). L'animazione iniziale del globo resta SEMPRE (Gio 16/12).
+- Il video "record del Sud America" è stato tolto dalle 11:30 (resta nella release in-uscita): non rimetterlo senza chiedere.
+
 # Lavoro per la prossima notte
 
 ## Per primi
