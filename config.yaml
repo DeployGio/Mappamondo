@@ -21,7 +21,7 @@ video:
   durata_secondi: [25, 45]     # durata target del parlato (min, max)
   video_al_giorno: 3   # Gio 15/12 sera: "non più 6 video ma 3 fatti bene"
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["11:30", "15:30", "19:30"]   # Gio 15/12 sera: 3 al giorno (orari già presenti in pubblica.yml)
+  orari_pubblicazione: ["09:00", "13:00", "18:00"]   # Gio 16/12: mattina formula B, pomeriggio vero o falso, sera indovina (li lancia anche il task "Mappamondo orari 9-13-18")
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"

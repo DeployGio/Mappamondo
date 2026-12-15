@@ -1,10 +1,10 @@
-# PRIMA DI TUTTO (Gio 16/12 00:12): i 3 video di mercoledì 16/12
-- **11:30 = formula B: gli animali più pericolosi di ogni paese** (copione `20261216-0012-formula-B-animali-pericolosi.json`,
-  lo monta il thread "diagnosi"). Se alle 2 NON è già in `data/in_uscita.json` per le 11:30, lascialo in `data/copioni_pronti/`.
+# PRIMA DI TUTTO (Gio 16/12 00:40: orari nuovi 9:00 / 13:00 / 18:00): i 3 video di mercoledì 16/12
+- **9:00 = formula B: gli animali più pericolosi di ogni paese** (copione `20261216-0012-formula-B-animali-pericolosi.json`,
+  lo monta il thread "diagnosi"). Se alle 2 NON è già in `data/in_uscita.json` per le 9:00, lascialo in `data/copioni_pronti/`.
   Il copione dei dolci di Natale (v4) è `solo_privato`: non prende orari, non toccarlo.
 - **Varietà nel codice (Gio 16/12):** temi a caso con `python3 -m clipping.varieta`, mai un'idea già fatta (il validatore la blocca).
-- **15:30 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, almeno una tappa falsa).
-- **19:30 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
+- **13:00 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, metà vero e metà falso).
+- **18:00 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
 - I copioni prendono gli orari in ordine alfabetico del nome file: chiama il vero o falso `20261216-0200-...` e l'indovina
   `20261216-0210-...`, le 2 riserve dopo (`20261216-0300-...`). Le vecchie riserve di cibo (ravioli, pasta) sono state rinominate 20261219/20261220 così non prendono gli orari di domani. Scegli gli argomenti con `data/ispirazione.md`.
 - Da domani solo 3 video al giorno (Gio: "3 fatti bene"). L'animazione iniziale del globo resta SEMPRE (Gio 16/12).

@@ -87,7 +87,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.
 - **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
 - Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
-- Orari (Gio 15/12 sera): 3 video al giorno, 11:30, 15:30, 19:30 Zurigo.
+- Orari (Gio 16/12): 3 video al giorno, 9:00 (formula B/classico), 13:00 (vero o falso), 18:00 (indovina) Zurigo. Il task programmato "Mappamondo orari 9-13-18" lancia "Pubblica all'orario" alle 8:57/12:57/17:57.
 - **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive 3 copioni nuovi FATTI BENE (Gio 15/12 sera: "non più 6 video ma 3 fatti bene") + tiene 2 copioni di
   riserva (scorta minima in `data/copioni_pronti/` = 5). Il tempo risparmiato va nella qualità di ogni copione. Durante la scrittura NON si migliora niente dopo ogni copione:
   prima si fanno tutti i copioni, poi, SOLO ALLA FINE, il giro di miglioramenti (autocontrollo a 1 fps dei video del giorno,
