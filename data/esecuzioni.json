@@ -394,5 +394,81 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T23:48:17.988038+00:00",
+  "argomento": "Chi porta i regali a Natale in Europa",
+  "formato": "atlante continente",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 21.3,
+   "sottotitoli": 16.2,
+   "remotion": 993.2,
+   "controllo qualità": 7.0
+  },
+  "esito": "in uscita 15/12 03:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Chi porta i regali in Europa? 🎁🌍",
+  "descrizione": "Chi porta i regali a Natale in ogni paese d'Europa? In Islanda sono tredici folletti! Da te chi arriva? #shorts #natale #europa #mappa",
+  "tag": [
+   "natale",
+   "regali",
+   "europa",
+   "mappa",
+   "befana",
+   "krampus",
+   "babbo natale",
+   "tradizioni",
+   "shorts"
+  ],
+  "testo": "Chi porta i regali in Europa? In Islanda, tredici folletti. In Russia, Nonno Gelo, a Capodanno. In Austria, col santo arriva il Krampus, per i bambini cattivi. Nei Paesi Bassi, Sinterklaas, che arriva in nave. In Spagna, i Re Magi, il sei gennaio. In Finlandia, Babbo Natale ha il suo villaggio, a Rovaniemi. In Italia, Babbo Natale e poi la Befana. In Svezia, il Tomte, un nanetto con la barba. In Germania, il Gesù Bambino. E in Islanda? Tredici folletti, uno a notte.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "variante di prova: scala continente, presentazione a domanda, voce Isabella"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 37.7,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261214-2348-chi-porta-i-regali-a-natale-in-europa.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 37.7,
+   "parole_al_secondo": 2.2,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T03:30:00+01:00",
+  "durata_totale_s": 1042.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
