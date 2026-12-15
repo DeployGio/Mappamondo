@@ -470,5 +470,391 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T01:03:01.915484+00:00",
+  "argomento": "La colazione tipica di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 86.7,
+   "sottotitoli": 8.7,
+   "remotion": 553.3,
+   "controllo qualità": 5.4
+  },
+  "esito": "in uscita 15/12 07:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Cosa si mangia a colazione nel mondo? ☕🌍",
+  "descrizione": "La colazione tipica di ogni paese: in Colombia latte con uovo, in Giappone il pesce, in Egitto le fave. Tu cosa mangi al mattino? #shorts #colazione #mappa #cibo #mondo",
+  "tag": [
+   "colazione",
+   "cibo",
+   "mondo",
+   "mappa",
+   "geografia",
+   "curiosità",
+   "paesi",
+   "cucina",
+   "shorts"
+  ],
+  "testo": "La colazione nel mondo. In Colombia, la changua: latte, uovo e cipolla. In Vietnam, una zuppa di noodles: il phở. In Brasile, il pão de queijo, pane al formaggio. In Messico, i chilaquiles: tortillas fritte con la salsa. In Israele, la shakshuka, uova cotte nel pomodoro. In Turchia, formaggi, olive e pomodori. In Egitto, fave stufate: il ful medames. In Giappone, zuppa di miso e pesce alla griglia. In Italia, cappuccino e cornetto, in piedi al bar. E in Colombia? Latte, uovo e cipolla: la changua.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "tolta l'etimologia di kahvaltı (fonti non concordi)",
+   "ogni tappa sta in piedi da sola (ordine mescolato)"
+  ],
+  "voce_edge": "en-US-AndrewMultilingualNeural",
+  "durata_video_s": 38.2,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0103-la-colazione-tipica-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 38.2,
+   "parole_al_secondo": 2.25,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T07:30:00+01:00",
+  "durata_totale_s": 657.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-15T01:13:59.819698+00:00",
+  "argomento": "Il dolce di Natale di ogni regione d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 16.1,
+   "sottotitoli": 8.1,
+   "remotion": 602.1,
+   "controllo qualità": 5.2
+  },
+  "esito": "in uscita 15/12 11:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il dolce di Natale di ogni regione 🎄🇮🇹",
+  "descrizione": "Il dolce di Natale di ogni regione d'Italia: dalle cartellate pugliesi al parrozzo amato da D'Annunzio. Il tuo qual è? #shorts #natale #dolci #italia #regioni",
+  "tag": [
+   "natale",
+   "dolci",
+   "italia",
+   "regioni",
+   "panettone",
+   "pandoro",
+   "struffoli",
+   "tradizioni",
+   "mappa",
+   "shorts"
+  ],
+  "testo": "I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, il panforte di Siena, con miele e mandorle. In Veneto, il pandoro, una stella a otto punte. In Abruzzo, il parrozzo, amato da D'Annunzio. In Campania, gli struffoli, palline fritte nel miele. In Liguria, il pandolce genovese, con l'uvetta. In Sicilia, il buccellato, ripieno di fichi secchi. In Lombardia, il panettone, nato a Milano. In Trentino, lo zelten, pieno di frutta secca. E in Puglia, le cartellate, arrotolate a forma di rosa.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "regioni con coordinate e zoom 5 gradi",
+   "panforte detto 'medievale' senza data precisa"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 41.0,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0113-il-dolce-di-natale-di-ogni-regione-d-italia.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 41.0,
+   "parole_al_secondo": 2.07,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T11:30:00+01:00",
+  "durata_totale_s": 635.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-15T01:24:35.075871+00:00",
+  "argomento": "Il frutto più strano di ogni paese dell'Asia",
+  "formato": "atlante continente",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 49.7,
+   "sottotitoli": 16.7,
+   "remotion": 538.7,
+   "controllo qualità": 5.0
+  },
+  "esito": "in uscita 15/12 15:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Indovina il frutto più strano dell'Asia 🍈🌏",
+  "descrizione": "Indovina il frutto prima che compaia! Uno è vietato in metro, uno pesa quaranta chili. Quanti ne conoscevi? #shorts #frutta #asia #quiz #mappa",
+  "tag": [
+   "frutta",
+   "asia",
+   "quiz",
+   "durian",
+   "jackfruit",
+   "mappa",
+   "geografia",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Indovina il frutto. A Singapore è vietato in metro: il durian. Pesa anche quaranta chili, in Bangladesh: il jackfruit. La regina dei frutti, in Thailandia: il mangostano. Rosso e peloso, in Malaysia: il rambutan. Cresce dentro una scatola, in Giappone: l'anguria cubica. Il frutto nazionale dell'India? Il mango. Rosa fuori e bianco dentro, in Vietnam: il frutto del drago. Sembra una mano, in Cina: la mano di Buddha. Ha la buccia di serpente, in Indonesia: il salak. E a Singapore, vietato su bus e metro: il durian.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "jackfruit: 'anche quaranta chili' (record Guinness 42,7 kg) invece di un numero medio",
+   "indizio prima del nome: l'adesivo arriva col nome"
+  ],
+  "voce_edge": "en-US-EmmaMultilingualNeural",
+  "durata_video_s": 39.0,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0124-il-frutto-pi-strano-di-ogni-paese-dell-asia.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.2,
+   "durata_s": 39.0,
+   "parole_al_secondo": 2.23,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T15:30:00+01:00",
+  "durata_totale_s": 614.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-15T01:34:49.081483+00:00",
+  "argomento": "Cosa si mangia a Natale nel mondo, vero o falso",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.6,
+   "sottotitoli": 8.4,
+   "remotion": 629.7,
+   "controllo qualità": 5.8
+  },
+  "esito": "in uscita 15/12 19:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: la cena di Natale nel mondo 🎄🌍",
+  "descrizione": "Cosa si mangia a Natale nel mondo? Vero o falso: la carpa nella vasca da bagno, il pudding in fiamme, il pollo fritto in Giappone... Quante ne indovini? #shorts #natale #cibo #mondo #mappa",
+  "tag": [
+   "natale",
+   "cena di natale",
+   "vigilia",
+   "mondo",
+   "tradizioni",
+   "vero o falso",
+   "cibo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Vero o falso? In Giappone, a Natale, si mangia pollo fritto del fast food. In Italia, la vigilia, l'arrosto. Falso: in molte case, pesce. In Francia, in Provenza, tredici dolci dopo cena. Vero. In Venezuela, le hallacas, cotte nelle foglie di banano. Vero. In Germania, la vigilia, würstel e insalata di patate. Vero. In Polonia, la carpa della vigilia nuota nella vasca da bagno. Vero. Nel Regno Unito, al pudding si dà fuoco. Vero. In Australia, gamberi in spiaggia. Vero. E in Giappone? Vero: il pollo fritto si prenota settimane prima.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "niente nomi di marchi (catena di pollo fritto non nominata)",
+   "una tappa falsa per rendere vero il gioco",
+   "Italia: 'in molte case' perché il pesce alla vigilia non è ovunque"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 46.1,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0134-cosa-si-mangia-a-natale-nel-mondo-vero-o-falso.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 46.1,
+   "parole_al_secondo": 1.97,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T19:30:00+01:00",
+  "durata_totale_s": 658.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-15T01:45:47.830329+00:00",
+  "argomento": "Il record naturale di ogni paese del Sud America",
+  "formato": "atlante continente",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 49.4,
+   "sottotitoli": 7.8,
+   "remotion": 442.9,
+   "controllo qualità": 4.7
+  },
+  "esito": "in uscita 15/12 23:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il record di ogni paese del Sud America 🏔️🌎",
+  "descrizione": "Ogni paese del Sud America ha un record del mondo: la cascata più alta, il deserto di sale più grande, la vetta più lontana dal centro della Terra. Lo sapevi? #shorts #sudamerica #record #mappa #geografia",
+  "tag": [
+   "sudamerica",
+   "record",
+   "geografia",
+   "natura",
+   "mappa",
+   "salto angel",
+   "uyuni",
+   "chimborazo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il record di ogni paese. In Ecuador, la vetta più vicina alle stelle: il Chimborazo. In Colombia, più specie di uccelli di ogni altro paese. In Venezuela, la cascata più alta del mondo: il Salto Angel. In Bolivia, la distesa di sale più grande: Uyuni. In Cile, il deserto più arido fuori dai poli: l'Atacama. In Argentina, la vetta più alta fuori dall'Asia: l'Aconcagua. In Brasile, il fiume con più acqua del mondo: il Rio delle Amazzoni. E in Ecuador? Il Chimborazo è il punto più lontano dal centro della Terra.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Atacama: 'fuori dai poli' (i deserti polari sono più aridi)",
+   "tolte Colca e Kaieteur: video troppo lungo"
+  ],
+  "voce_edge": "en-US-AndrewMultilingualNeural",
+  "durata_video_s": 35.4,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "anteprima": "data/anteprime/20261215-0145-il-record-naturale-di-ogni-paese-del-sud-america.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.4,
+   "durata_s": 35.4,
+   "parole_al_secondo": 2.57,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-15T23:30:00+01:00",
+  "durata_totale_s": 508.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 01:58_
+_Aggiornata: 15/12/2026 02:54_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 6 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 11 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 14.1 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,11 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
+| 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
+| 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
+| 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
+| 15/12 02:03 | Cosa si mangia a colazione nel mondo? ☕🌍 | atlante mondo | 38.2 s | in uscita 15/12 07:30 | 15/12 07:30 | — |
 | 15/12 00:48 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 37.7 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
@@ -64,25 +69,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Chi porta i regali in Europa? 🎁🌍**
+**Il record di ogni paese del Sud America 🏔️🌎**
 
-- Argomento: Chi porta i regali a Natale in Europa
+- Argomento: Il record naturale di ogni paese del Sud America
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 21.3s, sottotitoli 16.2s, remotion 993.2s, controllo qualità 7.0s
+- Tempi: copione 0.0s, voce 49.4s, sottotitoli 7.8s, remotion 442.9s, controllo qualità 4.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 37.7s · 2.2 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 35.4s · 2.57 parole/s · Volume -15.4 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261214-2348-chi-porta-i-regali-a-natale-in-europa.jpg)
+![Anteprima scene](data/anteprime/20261215-0145-il-record-naturale-di-ogni-paese-del-sud-america.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Chi porta i regali in Europa? In Islanda, tredici folletti. In Russia, Nonno Gelo, a Capodanno. In Austria, col santo arriva il Krampus, per i bambini cattivi. Nei Paesi Bassi, Sinterklaas, che arriva in nave. In Spagna, i Re Magi, il sei gennaio. In Finlandia, Babbo Natale ha il suo villaggio, a Rovaniemi. In Italia, Babbo Natale e poi la Befana. In Svezia, il Tomte, un nanetto con la barba. In Germania, il Gesù Bambino. E in Islanda? Tredici folletti, uno a notte.
+Il record di ogni paese. In Ecuador, la vetta più vicina alle stelle: il Chimborazo. In Colombia, più specie di uccelli di ogni altro paese. In Venezuela, la cascata più alta del mondo: il Salto Angel. In Bolivia, la distesa di sale più grande: Uyuni. In Cile, il deserto più arido fuori dai poli: l'Atacama. In Argentina, la vetta più alta fuori dall'Asia: l'Aconcagua. In Brasile, il fiume con più acqua del mondo: il Rio delle Amazzoni. E in Ecuador? Il Chimborazo è il punto più lontano dal centro della Terra.
 
 </details>
 
@@ -96,14 +101,13 @@ Chi porta i regali in Europa? In Islanda, tredici folletti. In Russia, Nonno Gel
 6. 
 7. 
 8. 
-9. 
-10. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- variante di prova: scala continente, presentazione a domanda, voce Isabella
+- Atacama: 'fuori dai poli' (i deserti polari sono più aridi)
+- tolte Colca e Kaieteur: video troppo lungo
 
 </details>
 
@@ -129,6 +133,11 @@ Chi porta i regali in Europa? In Islanda, tredici folletti. In Russia, Nonno Gel
 - Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
 - Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente e si torna lì per il loop.
 - Intro massimo 2 secondi (Gio 15/12): 6-7 parole al massimo prima del primo paese, poi subito nel vivo.
+
+## Lezioni dalle anteprime
+- Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
+- Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta.
+- Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
 
 ### Ultima analisi settimanale
 
