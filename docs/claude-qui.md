@@ -33,7 +33,10 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   (santi, eroi, leggende) · feste e tradizioni · mostri e misteri · sport e giochi · oggetti e invenzioni · luoghi
   (castelli, stadi) · lingua (modi di dire, nomi) · musica · scuola · case · soldi... Gio: "veramente tutto".
   Per cartoni e personaggi protetti da copyright: solo immagini libere su Commons (statue, foto di cosplay o parchi a tema
-  con licenza libera), altrimenti scegli un altro argomento. Prima di scrivere, controlla in
+  con licenza libera), altrimenti scegli un altro argomento.
+  **Randomizza (Gio 16/12):** per ogni copione estrai la famiglia a caso, scartando quelle già usate negli ultimi 3 video:
+  `python3 -c "import random; print(random.choice(['animali','cartoni animati','musei e arte','colori','personaggi e leggende','feste e tradizioni','mostri e misteri','sport e giochi','oggetti e invenzioni','luoghi','lingua e modi di dire','musica','cibo']))"`
+  e dentro la famiglia inventa un argomento nuovo (la coda `data/argomenti.json` è solo un aiuto, non un obbligo). Prima di scrivere, controlla in
   `data/storico.json` e `data/esecuzioni.json` gli ultimi 9 titoli: niente argomento, angolo o elenco di cose già visto.
 - **Scelta degli argomenti (15/12, dai dati veri di "il-Cartografo"): leggi PRIMA `data/ispirazione.md`.** Prima
   di scrivere un copione, l'argomento deve passare 3 domande: 1) chi guarda pensa subito "e il MIO paese/regione?"
