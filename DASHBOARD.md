@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 23:33_
+_Aggiornata: 16/12/2026 00:03_
 
 ## Stato
 
@@ -9,8 +9,8 @@ _Aggiornata: 15/12/2026 23:33_
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 3 — orari: 11:30, 15:30, 19:30 |
-| Voce | Edge, a rotazione: Isabella, en-US-AndrewMultilingual, Diego, en-US-EmmaMultilingual |
-| Argomenti in coda | 11 |
+| Voce | Edge, a rotazione: Isabella, Diego |
+| Argomenti in coda | 12 |
 
 ## Connessioni
 
@@ -31,7 +31,7 @@ _Aggiornata: 15/12/2026 23:33_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 1.14 $ ✅ dentro il budget |
+| Previsione a fine mese | 1.07 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 15 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 15.5 min |
+| Esecuzioni totali | 16 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 26 | 13 | 0 | 0 | 0 |
+| 0 | 26 | 14 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
 | 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 | 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
@@ -77,21 +78,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: I dolci di Natale di ogni paese (test formula B)
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 85.0s, sottotitoli 17.4s, remotion 1595.2s, controllo qualità 7.1s, upload 0.3s
+- Tempi: copione 0.0s, voce 24.1s, sottotitoli 15.5s, remotion 1314.5s, controllo qualità 7.0s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 35.9s · 2.9 parole/s · Volume -15.7 LUFS
+- Voto copione: 8/10 · Durata 36.1s · 2.88 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-2205-i-dolci-di-natale-di-ogni-paese-test-formula-b.jpg)
+![Anteprima scene](data/anteprime/20261215-2241-i-dolci-di-natale-di-ogni-paese-test-formula-b.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Giappone ha la torta panna e fragole. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Polonia ha il makowiec, ai semi di papavero. Il Regno Unito ha il pudding in fiamme e le mince pie. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. L'Australia ha la pavlova: lì è estate. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
+Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Regno Unito ha il pudding in fiamme e le mince pie. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. La Polonia ha il makowiec, ai semi di papavero. Il Giappone ha la torta panna e fragole. L'Australia ha la pavlova: lì è estate. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
 
 </details>
 
@@ -115,8 +116,6 @@ Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i
 - roscón: dei Re Magi (6 gennaio), non di Natale in senso stretto, detto come tale
 
 </details>
-
-> ⚠️ Errore: `limite YouTube: video messo da parte`
 
 ## 🧠 Cosa pensa Claude
 
@@ -158,16 +157,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
-2. La razza di cane di ogni paese _( atlante mondo )_
-3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
-4. La festa più pazza di ogni paese _( atlante mondo )_
-5. Il costume tradizionale di ogni paese _( atlante mondo )_
-6. L'animale più pericoloso di ogni paese _( atlante mondo )_
-7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-8. Il portafortuna di ogni paese _( atlante mondo )_
-9. Lo sport nazionale di ogni paese _( atlante mondo )_
-10. L'animale simbolo di ogni paese _( atlante mondo )_
+1. I dolci di Natale di ogni paese (test formula B) _( atlante mondo )_
+2. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+3. La razza di cane di ogni paese _( atlante mondo )_
+4. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+5. La festa più pazza di ogni paese _( atlante mondo )_
+6. Il costume tradizionale di ogni paese _( atlante mondo )_
+7. L'animale più pericoloso di ogni paese _( atlante mondo )_
+8. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+9. Il portafortuna di ogni paese _( atlante mondo )_
+10. Lo sport nazionale di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
