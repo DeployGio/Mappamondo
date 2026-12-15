@@ -2,6 +2,7 @@
 - **11:30 = formula B** (i dolci di Natale di ogni paese): lo monta e mette in uscita stanotte la sessione del thread "diagnosi"
   (copione `20261216-0011-formula-B-dolci-natale-v4.json`). Se alle 2 NON è già in `data/in_uscita.json` per le 11:30,
   lascialo in `data/copioni_pronti/` com'è (è il primo in ordine alfabetico del giorno e prende le 11:30).
+- Le 11:30 sono già cibo (dolci di Natale): **il vero o falso e l'indovina NON devono essere di cibo** (Gio 16/12: varia, non ripeterti).
 - **15:30 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, almeno una tappa falsa).
 - **19:30 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
 - I copioni prendono gli orari in ordine alfabetico del nome file: chiama il vero o falso `20261216-0200-...` e l'indovina
