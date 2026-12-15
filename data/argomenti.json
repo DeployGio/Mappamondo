@@ -1,5 +1,35 @@
 [
   {
+    "argomento": "Il mostro delle leggende di ogni regione d'Italia",
+    "angolo": "ogni regione ha la sua creatura (Mazapégul, Monaciello, Linchetto, Basadone...): si aspetta la propria",
+    "formato": "atlante paese"
+  },
+  {
+    "argomento": "La razza di cane di ogni paese",
+    "angolo": "cani che tutti riconoscono (bulldog, chihuahua, husky, shiba, cane corso, bassotto...): chi ha un cane commenta",
+    "formato": "atlante mondo"
+  },
+  {
+    "argomento": "Il panino di strada di ogni regione d'Italia",
+    "angolo": "lampredotto, pani ca' meusa, piadina, panzerotto, arancino: identità e discussioni",
+    "formato": "atlante paese"
+  },
+  {
+    "argomento": "La festa più pazza di ogni paese",
+    "angolo": "Tomatina, Holi, battaglia delle arance di Ivrea, Songkran, lancio del formaggio: immagini fortissime",
+    "formato": "atlante mondo"
+  },
+  {
+    "argomento": "Il costume tradizionale di ogni paese",
+    "angolo": "kimono, kilt, sari, dirndl, sombrero, hanbok: si riconosce in un colpo d'occhio",
+    "formato": "atlante mondo"
+  },
+  {
+    "argomento": "L'animale più pericoloso di ogni paese",
+    "angolo": "coccodrillo, ippopotamo, vedova nera, orso, squalo: e in Italia? (la vipera)",
+    "formato": "atlante mondo"
+  },
+  {
     "argomento": "Il dolce di Natale di ogni regione d'Italia",
     "angolo": "non solo panettone e pandoro: ogni regione ha il suo dolce di Natale",
     "formato": "atlante paese"

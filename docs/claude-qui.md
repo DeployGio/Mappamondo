@@ -21,6 +21,11 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   "poi". **La prima tappa NON è per forza l'Italia (Gio 15/12):** scegli ogni volta un paese di partenza diverso, quello
   con la risposta più sorprendente (è il gancio), e l'ultima tappa torna lì per il loop. Mai la stessa partenza di uno
   degli ultimi 3 video. Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
+- **Scelta degli argomenti (15/12, dai dati veri di "il-Cartografo"): leggi PRIMA `data/ispirazione.md`.** Prima
+  di scrivere un copione, l'argomento deve passare 3 domande: 1) chi guarda pensa subito "e il MIO paese/regione?"
+  2) le risposte si riconoscono in un colpo d'occhio (un animale, un cibo, un costume, un mostro), non sono concetti?
+  3) la gente ne discuterebbe nei commenti? Se una risposta è no, cambia argomento. Niente argomenti "da libro di
+  scuola" (record geografici, colazione, vulcani). Le regioni d'Italia vanno usate spesso (almeno 1 video su 3).
 - **Argomenti belli e presentati in modi diversi (Gio 15/12), campo `"presentazione"`:** scegli argomenti che fanno
   dire "non lo sapevo" o che la gente commenta (cibo di strada, insulti tipici, superstizioni, cosa si mangia a
   Natale, il frutto più strano, come si dice "salute", il gesto vietato, la colazione tipica, il nome del nonno...),
