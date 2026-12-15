@@ -345,11 +345,29 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
             return None
         text = f"{check or query}, historical image" if max_year else f"a photo of {check or query}"
         scored = [(_clip_score(c[0], text), c) for c in cands]
+        if not max_year:
+            # Gio 15/12: nel video dei dolci è uscito un cantante al posto dello zelten. Per le foto moderne scarto
+            # quelle che CLIP vede più come "persone a un concerto / edificio / scritta" che come la cosa cercata.
+            NEG = ["a photo of a singer on stage", "a photo of a crowd of people", "a portrait photo of a person",
+                   "a photo of a building", "a photo of a sign with text"]
+            kept = []
+            for sc, c in scored:
+                if sc is None:
+                    kept.append((sc, c)); continue
+                neg = max((_clip_score(c[0], n) or 0) for n in NEG)
+                if neg > sc + 0.015:
+                    print(f"Commons '{query}': scartata {c[1]} (sembra altro: {neg:.3f} > {sc:.3f})")
+                    continue
+                kept.append((sc, c))
+            scored = kept
+            if not scored:
+                print(f"Commons '{query}': nessuna immagine adatta")
+                return None
         if any(sc is not None for sc, _ in scored):
             scored = [(sc or 0, c) for sc, c in scored]
             best_sc, best = max(scored, key=lambda x: x[0])
             print(f"Commons '{query}': migliore {best[1]} (CLIP {best_sc:.3f})")
-            return best if best_sc >= 0.21 else None
+            return best if best_sc >= (0.21 if max_year else 0.235) else None
         return cands[0]
     except Exception as e:
         print(f"Wikimedia Commons: ricerca '{query}' fallita: {e}")
