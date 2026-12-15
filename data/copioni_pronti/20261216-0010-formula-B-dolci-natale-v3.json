@@ -35,7 +35,6 @@
    "turrón": "turròn",
    "polvorones": "polvorònes",
    "roscón": "roscòn",
-   "makowiec": "makòviets",
    "mince pie": "mins pài",
    "Christmas cake": "crìsmas chèik",
    "pudding": "pùdding",
@@ -44,7 +43,7 @@
   },
   "scene": [
    {
-    "testo": "Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti.",
+    "testo": "Gli Stati Uniti hanno i bastoncini di zucchero, l'omino di pan di zenzero e i biscotti.",
     "cosa_si_vede": "Stati Uniti: bastoncini, casetta, biscotti",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -77,11 +76,11 @@
         ]
        },
        {
-        "nome": "casetta",
-        "cerca": "Gingerbread house 2017",
+        "nome": "omino",
+        "cerca": "Gingerbread man cookie",
         "alternative": [
-         "Gingerbread house",
-         "Lebkuchenhaus"
+         "Gingerbread man",
+         "Gingerbread men cookies"
         ]
        },
        {
@@ -279,43 +278,6 @@
     ]
    },
    {
-    "testo": "La Polonia ha il makowiec, ai semi di papavero.",
-    "cosa_si_vede": "Polonia: makowiec",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Polonia",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "makowiec",
-        "cerca": "Makowiec",
-        "alternative": [
-         "Poppy seed roll"
-        ]
-       }
-      ]
-     }
-    ]
-   },
-   {
     "testo": "Il Giappone ha la torta panna e fragole.",
     "cosa_si_vede": "Giappone: torta",
     "ricerca_video": "",
@@ -490,5 +452,5 @@
  },
  "solo_privato": true,
  "voce": "it-IT-IsabellaNeural",
- "rifacimento": "v2 del test formula B: bastoncini sbagliati, casetta mancante, voce americana, ordine mescolato"
+ "rifacimento": "v3 del test formula B: omino al posto della casetta, tolta la Polonia, biscotti dentro lo schermo"
 }

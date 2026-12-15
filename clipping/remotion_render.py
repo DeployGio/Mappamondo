@@ -204,7 +204,8 @@ def _sticker(el: dict, run: Path, name: str, ritaglio: bool = False) -> tuple[st
     """Mappamondo: foto libera (anche moderna) di un elemento, ritagliata quadrata per l'adesivo
     (o scontornata, senza sfondo, se lo stile del video è "ritaglio")."""
     first = None  # 15/12 sera: se nessuna foto si scontorna bene, meglio la prima foto giusta in riquadro che una lettera
-    for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + [el.get("nome", "")]:
+    # formula B: niente ricerca col nome italiano ("casetta" trovava un paesino), solo le ricerche scritte nel copione
+    for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + ([] if FORMULA[0] == "B" else [el.get("nome", "")]):
         if not q:
             continue
         found = animate.commons_image(q, max_year=0, check=el.get("nome") or q, persone=PERSONE[0] or bool(el.get("persona")))
