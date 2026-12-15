@@ -27,6 +27,10 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   mai banali. E alterna il modo: `elenco` ("in X, Y"), `quiz` ("indovina prima che compaia"), `vero o falso`,
   `classifica` (dal meno al più, ordine fisso), `sorpresa` (tutti pensano X, invece è Y), `confronto` (stessa cosa,
   nomi diversi), `record` (il più alto, il più caro...). Mai due video di fila con la stessa presentazione.
+- **Quiz / indovina con l'orologio (Gio 15/12):** almeno 1 video quiz al giorno (es. "indovina il frutto"). In ogni tappa
+  quiz metti `⏱` nel testo tra la domanda e la risposta: "In Giappone si chiama... ⏱ gyoza!". La voce si ferma 1,6 s,
+  compare un orologio "INDOVINA!" con tic-tac, poi la risposta con l'adesivo. Il `nome` dell'elemento è la risposta
+  (detta dopo ⏱). Non tutte le tappe: 3-5 per video, così il ritmo resta veloce. Mai `⏱` a inizio frase.
 - **Intro di massimo 2 secondi (Gio 15/12):** la frase prima del primo paese ha al massimo 6-7 parole
   ("Lo sport di ogni paese.", "Chi porta i regali in Europa?"), poi subito la prima tappa. La camera parte già vicina.
 - **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`

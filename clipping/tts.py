@@ -11,6 +11,31 @@ import soundfile as sf
 
 SR = 24000
 PAUSE = 0.18  # secondi di silenzio tra le scene
+QUIZ = "⏱"  # nel copione: pausa col timer prima della risposta (Gio 15/12: "lascia il tempo di rispondere")
+QUIZ_PAUSA = 1.6  # secondi di silenzio + orologio
+
+
+def _senza_timer(text: str) -> str:
+    return re.sub(r"\s*" + QUIZ + r"\s*", " ", text).strip()
+
+
+def _inserisci_pause(audio: np.ndarray, words: list[dict], cuts: list[int]) -> tuple[np.ndarray, list[list[float]]]:
+    """Silenzio di QUIZ_PAUSA s prima delle parole di indice in cuts; sposta i tempi delle parole dopo."""
+    pauses, parts, last, shift = [], [], 0, 0.0
+    ks = sorted(set(c for c in cuts if 0 < c < len(words)))
+    at = [(words[k - 1]["end"] + words[k]["start"]) / 2 if words[k]["start"] > words[k - 1]["end"] else words[k]["start"] for k in ks]
+    for k, cut in zip(ks, at):  # tempi calcolati prima di spostare le parole
+        i = min(len(audio), max(last, int(cut * SR)))
+        parts += [audio[last:i], np.zeros(int(QUIZ_PAUSA * SR), dtype=np.float32)]
+        last = i
+        a = i / SR + shift
+        pauses.append([round(a, 3), round(a + QUIZ_PAUSA, 3)])
+        shift += QUIZ_PAUSA
+        for w in words[k:]:
+            w["start"] += QUIZ_PAUSA
+            w["end"] += QUIZ_PAUSA
+    parts.append(audio[last:])
+    return np.concatenate(parts), pauses
 
 def _decode_mp3(data: bytes) -> np.ndarray:
     import subprocess
@@ -84,15 +109,18 @@ def _heard_words(cfg: dict, audio: Path) -> list[dict]:
 def _synthesize_continuous(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dict]]:
     """Voce letta tutta di fila (intonazione naturale, niente pause artificiali tra le frasi).
     I confini delle scene si ricavano poi dai tempi delle parole sentite da Whisper."""
-    full = " ".join(s["testo"].strip() for s in scenes)
+    full = " ".join(_senza_timer(s["testo"]) for s in scenes)
     audio = _edge_scene(cfg, full)
     path = out / "voce.wav"
     sf.write(path, audio, SR)
     total = len(audio) / SR
     heard = _heard_words(cfg, path)
-    script, owner = [], []
+    script, owner, cuts = [], [], []
     for i, s in enumerate(scenes):
-        for w in s["testo"].split():
+        for w in s["testo"].replace(QUIZ, f" {QUIZ} ").split():
+            if w == QUIZ:
+                cuts.append(len(script))
+                continue
             script.append(w)
             owner.append(i)
     times: list = [None] * len(script)
@@ -101,10 +129,19 @@ def _synthesize_continuous(cfg: dict, scenes: list[dict], out: Path) -> tuple[Pa
         for k in range(size):
             times[a + k] = (heard[b + k]["start"], heard[b + k]["end"])
     words = _fill_gaps(script, times, 0.0, total)
+    pauses = []
+    if cuts:
+        audio, pauses = _inserisci_pause(audio, words, cuts)
+        sf.write(path, audio, SR)
+        total = len(audio) / SR
+        print(f"Pause quiz col timer: {pauses}")
     timed = []
     for i, s in enumerate(scenes):
         ws = [w for w, o in zip(words, owner) if o == i]
-        timed.append({**s, "start": ws[0]["start"] if ws else 0.0, "end": ws[-1]["end"] if ws else 0.0})
+        timed.append({**s, "testo": _senza_timer(s["testo"]), "start": ws[0]["start"] if ws else 0.0, "end": ws[-1]["end"] if ws else 0.0})
+        tm = [p for p in pauses if ws and ws[0]["start"] - 0.01 <= p[0] <= ws[-1]["end"]]
+        if tm:
+            timed[-1]["timer"] = tm
     # le scene si toccano: ogni scena inizia dove finisce la precedente (niente buchi)
     timed[0]["start"] = 0.0
     for a, b in zip(timed, timed[1:]):
@@ -124,9 +161,9 @@ def synthesize(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dic
     chunks, timed, t = [], [], 0.0
     silence = np.zeros(int(PAUSE * SR), dtype=np.float32)
     for i, scene in enumerate(scenes):
-        audio = _edge_scene(cfg, scene["testo"])
+        audio = _edge_scene(cfg, _senza_timer(scene["testo"]))
         dur = len(audio) / SR
-        timed.append({**scene, "start": t, "end": t + dur})
+        timed.append({**scene, "testo": _senza_timer(scene["testo"]), "start": t, "end": t + dur})
         chunks += [audio, silence]
         t += dur + PAUSE
     path = out / "voce.wav"

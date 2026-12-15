@@ -163,6 +163,14 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             err.append('manca "scala" al primo livello: "mondo", "continente" o "paese" (alternale tra i video)')
         if not d.get("presentazione"):
             warn.append('manca "presentazione" al primo livello (es. "elenco", "quiz", "vero o falso", "classifica", "sorpresa")')
+        # Gio 15/12: nei quiz/indovina un orologio (⏱ nel testo, prima della risposta) lascia il tempo di rispondere
+        if d.get("presentazione") in {"quiz", "indovina"}:
+            n_t = sum("⏱" in s.get("testo", "") for s in sc["scene"])
+            if n_t < 2:
+                err.append('video quiz: metti "⏱" prima della risposta in almeno 2-3 tappe (es. "In Giappone si chiama... ⏱ gyoza!")')
+        for s in sc["scene"]:
+            if "⏱" in s.get("testo", "") and s["testo"].strip().startswith("⏱"):
+                err.append("⏱ va DENTRO la frase (dopo la domanda, prima della risposta), non all'inizio")
         # Gio 15/12: intro di massimo 2 secondi, si entra subito nel vivo
         t0 = sc["scene"][0]["testo"]
         nome0 = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")

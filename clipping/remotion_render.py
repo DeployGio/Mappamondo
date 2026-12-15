@@ -292,6 +292,8 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
             stop["t1"] = round(off + stop["t1"], 3)
             for it in stop["items"]:
                 it["t"] = round(off + it["t"], 3)
+            if s.get("timer"):  # quiz: orologio durante la pausa prima della risposta
+                stop["timer"] = [[round(a0 - a["start"], 3), round(a1 - a["start"], 3)] for a0, a1 in s["timer"]]
             a["stops"].append(stop)
             a["end"] = round(end, 3)
             plain[-1]["end"] = a["end"]

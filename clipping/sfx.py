@@ -173,6 +173,10 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                 if q:
                     add(whoosh[q % 3], t0 + st["t0"] - 0.1, 0.3)
                 add(_boom(0.3), t0 + st["t0"] + 0.45, 0.25)
+                for a0, a1 in st.get("timer", []):  # quiz: tic-tac dell'orologio, poi campanello alla risposta
+                    for x in np.arange(a0 + 0.1, a1 - 0.1, 0.4):
+                        add(_tick(2600 if round((x - a0) / 0.4) % 2 else 1900, 0.03), t0 + x, 0.45)
+                    add(_chime(1320), t0 + a1, 0.3)
                 for it in st.get("items", []):
                     an, at = it.get("anim", "pop"), t0 + it["t"]
                     if an == "drop":  # fischio che scende + tonfo all'atterraggio

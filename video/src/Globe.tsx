@@ -99,7 +99,30 @@ const STARS = Array.from({length: 160}, (_, i) => {
 });
 
 type GItem = {label: string; src?: string; t: number; anim?: string; nota?: string; cut?: boolean};
-type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number};
+type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number; timer?: number[][]};
+
+// Gio 15/12: nei quiz un orologio lascia il tempo di rispondere prima che compaia la risposta
+const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: string}> = ({a, b, t, fps, color}) => {
+  const p = Math.min(1, Math.max(0, (t - a) / (b - a)));
+  const inS = spring({frame: (t - a) * fps, fps, config: {damping: 10, stiffness: 180}});
+  const out = t > b ? Math.max(0, 1 - (t - b) / 0.25) : 1;
+  const sc = inS * out * (1 + 0.06 * Math.sin(t * 2 * Math.PI * 2.5));
+  const r = 92, c = 2 * Math.PI * r;
+  const left = Math.max(1, Math.ceil((b - t) / ((b - a) / 3)));
+  return (
+    <div style={{position: 'absolute', left: W / 2 - 130, top: 130, width: 260, height: 340, transform: `scale(${sc * 1.15})`, transformOrigin: '50% 40%'}}>
+      <svg width={260} height={260}>
+        <circle cx={130} cy={130} r={112} fill="white" stroke="#111" strokeWidth={6} />
+        <circle cx={130} cy={130} r={r} fill="none" stroke="#E5E7EB" strokeWidth={26} />
+        <circle cx={130} cy={130} r={r} fill="none" stroke={p > 0.66 ? '#EF4444' : color} strokeWidth={26} strokeLinecap="round"
+          strokeDasharray={`${c * (1 - p)} ${c}`} transform="rotate(-90 130 130)" />
+        <text x={130} y={162} textAnchor="middle" fontSize={96} fontWeight={900} fontFamily="Anton, Impact, sans-serif" fill="#111">{t < b ? left : '!'}</text>
+      </svg>
+      <div style={{textAlign: 'center', marginTop: -6, fontFamily: 'Anton, Impact, sans-serif', fontSize: 64, letterSpacing: 2, color: 'white',
+        WebkitTextStroke: '3px #111', textShadow: '0 4px 10px rgba(0,0,0,0.6)'}}>INDOVINA!</div>
+    </div>
+  );
+};
 
 // Quanto prima della parola parte l'entrata (la caduta deve TOCCARE terra quando la voce dice il nome)
 export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15, grande: 0.05};
@@ -406,6 +429,8 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
             forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
         })];
       })}
+      {stops.flatMap((s, j) => (s.timer || []).filter(([a, b]) => t >= a && t <= b + 0.3).map(([a, b], q) =>
+        <QuizClock key={`clk${j}-${q}`} a={a} b={b} t={t} fps={fps} color="#22C55E" />))}
     </AbsoluteFill>
   );
 };
