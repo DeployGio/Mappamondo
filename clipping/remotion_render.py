@@ -199,6 +199,10 @@ def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | N
     return None
 
 
+FORME = ["cerchio", "cartolina", "quadrato", "bolla"]
+STILE = [""]  # impostato da main dal campo "stile" del copione
+
+
 def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
     l1 = raw.get("luogo1") or {}
     els = raw.get("elementi") or [{"nome": r, "cerca": r} for r in raw.get("righe", []) if r]
@@ -215,8 +219,9 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
             credits.append(st[1])
         t = _word_time(words, el.get("nome", ""), s["start"], end) or first + k * (end - first) / (n + 0.5)
         # entrate a rotazione (Gio 14/12: "varia"): dal nulla, dal cielo, girando, dalla camera; il copione può sceglierla
-        anim = el.get("anim") or ["pop", "drop", "spin", "zoom"][(idx * 3 + k) % 4]
-        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3), "anim": anim})
+        anim = el.get("anim") or ["pop", "drop", "grande", "spin", "zoom"][(idx * 3 + k) % 5]
+        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3), "anim": anim,
+                      "nota": (el.get("nota") or "")[:18]})
     stop = {"name": l1.get("nome", ""), "t0": 0.0, "t1": round(end - s["start"], 3), "items": items}
     if l1.get("lon") or l1.get("lat"):
         stop.update(lon=l1.get("lon"), lat=l1.get("lat"))
@@ -238,7 +243,11 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
             if segs and segs[-1]["type"] == "atlas" and abs(segs[-1]["end"] - s["start"]) < 0.01:
                 a = segs[-1]
             else:
-                a = {"type": "atlas", "stops": [], "seed": i, "start": round(s["start"], 3), "end": round(s["start"], 3)}
+                # Gio 15/12 "troppo monotoni": ogni video ha una forma di adesivo diversa (il copione può sceglierla con "stile")
+                stile = STILE[0] if STILE[0] in FORME else random.choice(FORME)
+                a = {"type": "atlas", "stops": [], "seed": i + random.randint(0, 50), "start": round(s["start"], 3), "end": round(s["start"], 3),
+                     "stile": stile}
+                print(f"Stile adesivi: {stile}")
                 segs.append(a)
                 plain.append({"start": a["start"], "end": a["end"], "duration": 0, "testo": f"[atlante] {s['testo']}", "atlas": a})
             off = s["start"] - a["start"]

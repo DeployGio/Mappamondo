@@ -9,7 +9,7 @@ import {useCountries, shortName, mainPart, frameOf, OFFS, BRIGHT} from './MapSce
 // risoluzione; sopra, in SVG con la stessa proiezione d3: reticolo, confini, paesi accesi, nomi e adesivi.
 const W = 1080;
 const H = 1920;
-const CW = 540, CH = 960; // canvas a metà risoluzione (il rilievo è comunque morbido)
+const CW = 810, CH = 1440; // canvas a 3/4 di risoluzione (15/12: a metà il globo sembrava sfocato)
 const DEG = Math.PI / 180;
 
 type Tex = {w: number; h: number; d: Uint8ClampedArray};
@@ -50,7 +50,7 @@ const GlobeRaster: React.FC<{tex: Tex; lon: number; lat: number; R: number; cy: 
     const g = c.getContext('2d')!;
     const img = g.createImageData(CW, CH);
     const o = img.data;
-    const r = R / 2, cx = CW / 2, cyy = cy / 2;
+    const SC = CW / W, r = R * SC, cx = CW / 2, cyy = cy * SC;
     const s0 = Math.sin(lat * DEG), c0 = Math.cos(lat * DEG);
     const {w, h, d} = tex;
     const y0 = Math.max(0, Math.floor(cyy - r)), y1 = Math.min(CH, Math.ceil(cyy + r));
@@ -98,14 +98,15 @@ const STARS = Array.from({length: 160}, (_, i) => {
   return {x: (a - Math.floor(a)) * W, y: (b - Math.floor(b)) * H, r: 1 + ((i * 7) % 3), o: 0.3 + ((i * 13) % 7) / 10};
 });
 
-type GItem = {label: string; src?: string; t: number; anim?: string};
+type GItem = {label: string; src?: string; t: number; anim?: string; nota?: string};
 type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number};
 
 // Quanto prima della parola parte l'entrata (la caduta deve TOCCARE terra quando la voce dice il nome)
-export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15};
+export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15, grande: 0.05};
 
 // Gio 14/12: pop-up vari che "compaiono dal nulla" o "cadono dal cielo", ognuno col suo suono (clipping/sfx.py).
-const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: number; color: string; tilt: number; fps: number}> = ({x, y, it, age, size, color, tilt, fps}) => {
+const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: number; color: string; tilt: number; fps: number;
+  forma?: string; sx0?: number; sy0?: number}> = ({x, y, it, age, size, color, tilt, fps, forma = 'cerchio', sx0 = 540, sy0 = 820}) => {
   const anim = it.anim || 'pop';
   const pre = PRE[anim] ?? 0;
   const a = age + pre; // secondi dall'inizio dell'entrata
@@ -153,6 +154,15 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
     sc = p;
     sx = Math.cos((1 - Math.min(1, a / 0.45)) * Math.PI * 4);
     rot = tilt;
+  } else if (anim === 'grande') {
+    // Gio 15/12: entra ENORME al centro dello schermo, si ferma un attimo e poi vola a posarsi sul paese
+    const p1 = sp(a, 11, 210);
+    const fl = Easing.inOut(Easing.cubic)(Math.max(0, Math.min(1, (a - 0.5) / 0.35)));
+    dx = (sx0 - x) * (1 - fl);
+    dy = (sy0 - y) * (1 - fl);
+    sc = p1 * (1 + 1.25 * (1 - fl));
+    rot = tilt * fl;
+    blur = fl > 0.15 && fl < 0.85 ? 3 : 0;
   } else { // zoom: arriva dalla camera
     const p = sp(a, 12, 140);
     sc = 3.2 - 2.2 * p;
@@ -168,14 +178,33 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
         {extras.filter((e: any) => e.key !== 'sh')}
         <div style={{position: 'absolute', left: -size / 2, top: -size / 2, width: size, height: size, opacity: op,
           transform: `scale(${sc}) scaleX(${sx}) rotate(${rot}deg)`, filter: blur > 0.3 ? `blur(${blur}px)` : undefined}}>
-          <div style={{width: size, height: size, borderRadius: '50%', overflow: 'hidden', background: color,
-            border: `${Math.round(size * 0.045)}px solid white`, boxShadow: '0 18px 34px rgba(0,0,0,0.55)', boxSizing: 'border-box',
+          {forma === 'bolla' ? <div style={{position: 'absolute', left: size / 2 - size * 0.11, top: size * 0.86, width: 0, height: 0,
+            borderLeft: `${size * 0.11}px solid transparent`, borderRight: `${size * 0.11}px solid transparent`, borderTop: `${size * 0.2}px solid white`,
+            filter: 'drop-shadow(0 8px 8px rgba(0,0,0,0.4))'}} /> : null}
+          {forma === 'cartolina' ? (
+            // cartolina/polaroid: foto con bordo bianco largo sotto e il nome scritto sulla carta
+            <div style={{position: 'absolute', left: size * 0.02, top: -size * 0.06, width: size * 0.96, height: size * 1.14, background: '#fbf8f1',
+              borderRadius: 8, boxShadow: '0 20px 36px rgba(0,0,0,0.55)', padding: size * 0.05, boxSizing: 'border-box'}}>
+              <div style={{width: '100%', height: size * 0.8, overflow: 'hidden', background: color, borderRadius: 3}}>
+                {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
+              </div>
+              <div style={{textAlign: 'center', fontFamily: 'Anton, Montserrat', color: '#222', fontSize: Math.min(size * 0.13, size * 1.4 / Math.max(6, it.label.length)),
+                marginTop: size * 0.025, opacity: Math.min(1, lab)}}>{it.label.toUpperCase()}</div>
+            </div>
+          ) : (
+          <div style={{width: size, height: size, borderRadius: forma === 'quadrato' ? size * 0.2 : '50%', overflow: 'hidden', background: color,
+            border: forma === 'quadrato' ? `${Math.round(size * 0.06)}px solid ${color}` : `${Math.round(size * 0.045)}px solid white`,
+            outline: forma === 'quadrato' ? `${Math.round(size * 0.025)}px solid white` : undefined,
+            boxShadow: '0 18px 34px rgba(0,0,0,0.55)', boxSizing: 'border-box',
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
             {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
               <span style={{fontFamily: 'Anton, Montserrat', fontSize: size * 0.42, color: 'white'}}>{it.label.slice(0, 1)}</span>}
-          </div>
+          </div>)}
         </div>
-        {lab > 0.01 ? <div style={{position: 'absolute', left: 0, top: size * 0.36, transform: `translate(-50%, 0) scale(${lab})`, whiteSpace: 'nowrap',
+        {it.nota && lab > 0.01 ? <div style={{position: 'absolute', left: size * 0.18, top: -size * 0.62, transform: `scale(${lab}) rotate(8deg)`,
+          background: '#FFD23F', color: '#111', fontFamily: 'Anton, Montserrat', fontSize: Math.max(28, size * 0.12), padding: '4px 14px',
+          borderRadius: 40, border: '4px solid white', boxShadow: '0 8px 16px rgba(0,0,0,0.45)', whiteSpace: 'nowrap'}}>{it.nota.toUpperCase()}</div> : null}
+        {lab > 0.01 && forma !== 'cartolina' ? <div style={{position: 'absolute', left: 0, top: size * 0.36, transform: `translate(-50%, 0) scale(${lab})`, whiteSpace: 'nowrap',
           background: '#111', color: 'white', fontFamily: 'Anton, Montserrat', fontSize: fs, letterSpacing: 1.5,
           padding: `${fs * 0.08}px ${fs * 0.45}px`, borderRadius: fs * 0.3, border: `4px solid ${color}`,
           boxShadow: '0 8px 18px rgba(0,0,0,0.5)'}}>{it.label.toUpperCase()}</div> : null}
@@ -276,6 +305,11 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
       <div style={{position: 'absolute', inset: 0, filter: speed > 0.35 ? `blur(${(speed - 0.35) * 5}px)` : undefined}}>{tex ? <GlobeRaster tex={tex} lon={lon} lat={lat} R={R} cy={cy} /> : null}</div>
       <svg width={W} height={H} style={{position: 'absolute'}}>
         <defs>
+          <linearGradient id="gShine" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stopColor="white" stopOpacity="0.38" />
+            <stop offset="0.45" stopColor="white" stopOpacity="0.05" />
+            <stop offset="1" stopColor="black" stopOpacity="0.18" />
+          </linearGradient>
           <filter id="gShadow" x="-20%" y="-20%" width="140%" height="140%">
             <feDropShadow dx="0" dy="10" stdDeviation="10" floodColor="#000" floodOpacity="0.55" />
           </filter>
@@ -286,8 +320,17 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
         {features.filter((f) => hl.has(f.properties.n)).map((f, k) => {
           const h = hl.get(f.properties.n)!;
           if (h.amount <= 0) return null;
-          return <path key={`h${k}`} d={path(f) || ''} fill={h.color} fillOpacity={0.88 * h.amount} stroke="white" strokeOpacity={h.amount}
-            strokeWidth={4.5} strokeLinejoin="round" filter="url(#gShadow)" />;
+          // Gio 15/12 "mappe troppo basiche": il paese si SOLLEVA dal globo (spessore + ombra) e il colore lascia vedere il rilievo
+          const d = path(f) || '';
+          const lift = 14 * h.amount;
+          return <g key={`h${k}`}>
+            <path d={d} transform={`translate(0, ${lift * 0.6})`} fill="#000" fillOpacity={0.35 * h.amount} style={{filter: 'blur(8px)'}} />
+            <path d={d} transform={`translate(0, ${lift * 0.25})`} fill={h.color} fillOpacity={h.amount} stroke={h.color} strokeWidth={6} strokeLinejoin="round"
+              style={{filter: 'brightness(0.55)'}} />
+            <path d={d} transform={`translate(0, ${-lift * 0.25})`} fill={h.color} fillOpacity={0.72 * h.amount} stroke="white" strokeOpacity={h.amount}
+              strokeWidth={4.5} strokeLinejoin="round" />
+            <path d={d} transform={`translate(0, ${-lift * 0.25})`} fill="url(#gShine)" fillOpacity={h.amount} stroke="none" />
+          </g>;
         })}
         {features.filter((f) => hl.has(f.properties.n)).map((f, k) => {
           const h = hl.get(f.properties.n)!;
@@ -353,7 +396,8 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const size = (340 - 190 * shrink) * k * (0.6 + 0.4 * depth);
           const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
           return <PopSticker key={`${j}-${q}`} x={ax + offs[q][0] * k * (1 - 0.4 * shrink)} y={(s === st ? Math.max(220, Math.min(1180, yy)) : yy) + bob}
-            it={it} age={t - it.t} size={size} tilt={q % 2 ? 4 : -4} color={color} fps={fps} />;
+            it={it} age={t - it.t} size={size} tilt={(q % 2 ? 4 : -4) * (seg.stile === 'cartolina' ? 2 : 1)} color={color} fps={fps}
+            forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
         })];
       })}
     </AbsoluteFill>

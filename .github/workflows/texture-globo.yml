@@ -1,0 +1,31 @@
+name: Texture globo
+
+# Scarica la texture NASA Blue Marble (pubblico dominio) e la mette come video/public/globe.jpg.
+on:
+  workflow_dispatch:
+    inputs:
+      larghezza:
+        description: "Larghezza in pixel (8192 consigliato)"
+        default: "8192"
+
+permissions:
+  contents: write
+
+jobs:
+  texture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - run: python scripts/texture_nasa.py ${{ inputs.larghezza }}
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video/public/globe.jpg
+          git commit -m "Globo: texture NASA Blue Marble" || exit 0
+          git pull --rebase && git push

@@ -182,6 +182,10 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                     elif an == "spin":
                         add(_whoosh(rng, 0.3), at - 0.1, 0.35)
                         add(pop, at + 0.05, 0.45)
+                    elif an == "grande":  # entra enorme al centro e vola sul paese
+                        add(_whoosh(rng, 0.35), at - 0.05, 0.4)
+                        add(_boom(0.3), at + 0.45, 0.45)
+                        add(pop, at + 0.5, 0.35)
                     elif an == "zoom":
                         add(_riser(rng, 0.25), at - 0.2, 0.25)
                         add(pop, at, 0.5)
