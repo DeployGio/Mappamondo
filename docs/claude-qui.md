@@ -21,6 +21,12 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   "poi". **La prima tappa NON è per forza l'Italia (Gio 15/12):** scegli ogni volta un paese di partenza diverso, quello
   con la risposta più sorprendente (è il gancio), e l'ultima tappa torna lì per il loop. Mai la stessa partenza di uno
   degli ultimi 3 video. Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
+- **Formula B (Gio 15/12 sera, IN PROVA, non ancora format di casa):** copione con `"formula": "B"` (e `"stile": "ritaglio"`).
+  Niente intro né titolo a voce: la prima frase è già la prima tappa ("Gli Stati Uniti hanno i bastoncini di zucchero, la
+  casetta di pan di zenzero e i biscotti."). Si parte da un paese FAMOSO con cose che tutti riconoscono, 1-5 `elementi` per
+  tappa (tutti detti a voce, in fila), e l'ultima tappa è SEMPRE "E qui in Italia abbiamo..." con 4-5 cose (non si torna
+  alla prima tappa). `"ordine": "fisso"`. Per le regioni d'Italia: tutte le regioni, da nord a sud. Il primo video B è
+  privato per la revisione di Gio (`"solo_privato": true` = mai sugli orari pubblici). Diventa la regola solo dopo l'ok di Gio.
 - **Scelta degli argomenti (15/12, dai dati veri di "il-Cartografo"): leggi PRIMA `data/ispirazione.md`.** Prima
   di scrivere un copione, l'argomento deve passare 3 domande: 1) chi guarda pensa subito "e il MIO paese/regione?"
   2) le risposte si riconoscono in un colpo d'occhio (un animale, un cibo, un costume, un mostro), non sono concetti?
