@@ -369,7 +369,7 @@ def commons_image(query: str, max_year: int = 1950, check: str = "", persone: bo
             scored = [(sc or 0, c) for sc, c in scored]
             best_sc, best = max(scored, key=lambda x: x[0])
             print(f"Commons '{query}': migliore {best[1]} (CLIP {best_sc:.3f})")
-            return best if best_sc >= (0.21 if max_year else 0.235) else None
+            return best if best_sc >= (0.21 if max_year else 0.215) else None  # il filtro 'sembra altro' fa già il lavoro duro
         return cands[0]
     except Exception as e:
         print(f"Wikimedia Commons: ricerca '{query}' fallita: {e}")

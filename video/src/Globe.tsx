@@ -190,7 +190,9 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
             <div style={{position: 'absolute', left: size * 0.02, top: -size * 0.06, width: size * 0.96, height: size * 1.14, background: '#fbf8f1',
               borderRadius: 8, boxShadow: '0 20px 36px rgba(0,0,0,0.55)', padding: size * 0.05, boxSizing: 'border-box'}}>
               <div style={{width: '100%', height: size * 0.8, overflow: 'hidden', background: color, borderRadius: 3}}>
-                {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
+                {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
+                  <div style={{width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                    fontFamily: 'Anton, Montserrat', fontSize: size * 0.4, color: 'white'}}>{it.label.slice(0, 1)}</div>}
               </div>
               <div style={{textAlign: 'center', fontFamily: 'Anton, Montserrat', color: '#222', fontSize: Math.min(size * 0.13, size * 1.4 / Math.max(6, it.label.length)),
                 marginTop: size * 0.025, opacity: Math.min(1, lab)}}>{it.label.toUpperCase()}</div>
