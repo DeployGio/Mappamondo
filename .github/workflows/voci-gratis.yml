@@ -1,0 +1,38 @@
+name: Voci gratis
+
+# Campioni di voci gratuite più naturali (Chatterbox, Kokoro, Gemini se c'è la chiave) contro Edge. Release "voci-gratis".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: pip install -q edge-tts requests && python scripts/voci_gratis.py edge
+      - name: Chatterbox (MIT, gira sul computer di GitHub)
+        continue-on-error: true
+        run: pip install -q chatterbox-tts && python scripts/voci_gratis.py chatterbox
+      - name: Kokoro (Apache)
+        continue-on-error: true
+        run: pip install -q "kokoro>=0.9" soundfile && python scripts/voci_gratis.py kokoro
+      - name: Gemini (gratis con chiave, 10 al giorno)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/voci_gratis.py gemini
+      - name: Release "voci-gratis"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la voci
+          gh release view voci-gratis >/dev/null 2>&1 || gh release create voci-gratis --title "Voci gratis" --notes "Stesso testo, voci gratuite diverse" --prerelease
+          gh release upload voci-gratis voci/*.mp3 --clobber
