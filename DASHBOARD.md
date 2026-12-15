@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 00:03_
+_Aggiornata: 16/12/2026 00:12_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 16/12/2026 00:03_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 3 — orari: 11:30, 15:30, 19:30 |
 | Voce | Edge, a rotazione: Isabella, Diego |
-| Argomenti in coda | 12 |
+| Argomenti in coda | 11 |
 
 ## Connessioni
 
@@ -157,16 +157,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. I dolci di Natale di ogni paese (test formula B) _( atlante mondo )_
-2. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
-3. La razza di cane di ogni paese _( atlante mondo )_
-4. Il panino di strada di ogni regione d'Italia _( atlante paese )_
-5. La festa più pazza di ogni paese _( atlante mondo )_
-6. Il costume tradizionale di ogni paese _( atlante mondo )_
-7. L'animale più pericoloso di ogni paese _( atlante mondo )_
-8. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-9. Il portafortuna di ogni paese _( atlante mondo )_
-10. Lo sport nazionale di ogni paese _( atlante mondo )_
+1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+2. La razza di cane di ogni paese _( atlante mondo )_
+3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+4. La festa più pazza di ogni paese _( atlante mondo )_
+5. Il costume tradizionale di ogni paese _( atlante mondo )_
+6. L'animale più pericoloso di ogni paese _( atlante mondo )_
+7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+8. Il portafortuna di ogni paese _( atlante mondo )_
+9. Lo sport nazionale di ogni paese _( atlante mondo )_
+10. L'animale simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
