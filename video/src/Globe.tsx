@@ -354,7 +354,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
       color, amount: interpolate(lt, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
         // 15/12 notte: i paesi già visitati si spengono (quelli enormi di più), così il colore resta sul paese di cui si parla
         (s.local ? 0.3 : 1) * (s === st ? 1 : s.cam.span > 25 ? 0.22 : 0.45),
-      nameP: s === st && !seen ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * fade : 0,
+      nameP: s === st && !seen && !B ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * fade : 0,
     });
   });
   const grat = path(geoGraticule10()) || '';

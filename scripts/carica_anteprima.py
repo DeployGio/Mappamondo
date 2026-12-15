@@ -15,9 +15,11 @@ for ext in ("mp4", "jpg"):
 video = tmp / f"{meta['asset']}.mp4"
 cover = tmp / f"{meta['asset']}.jpg"
 cfg = load_config()
+if meta.get("privato"):  # Gio 15/12 sera: i video test si caricano PRIVATI
+    cfg["video"]["privacy"] = "private"
 vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, None,
                      cover if cover.exists() else None)
-print(f"Pubblicato: https://youtube.com/shorts/{vid}")
+print(f"Caricato ({cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
 log = DATA / "pubblicati_a_mano.json"
 items = json.loads(log.read_text()) if log.exists() else []
 items.append({"video_id": vid, "titolo": meta["titolo"], "asset": meta["asset"], "quando": datetime.now(timezone.utc).isoformat()})

@@ -203,24 +203,30 @@ def _cutout(im):
 def _sticker(el: dict, run: Path, name: str, ritaglio: bool = False) -> tuple[str, str, bool] | None:
     """Mappamondo: foto libera (anche moderna) di un elemento, ritagliata quadrata per l'adesivo
     (o scontornata, senza sfondo, se lo stile del video è "ritaglio")."""
+    first = None  # 15/12 sera: se nessuna foto si scontorna bene, meglio la prima foto giusta in riquadro che una lettera
     for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + [el.get("nome", "")]:
         if not q:
             continue
         found = animate.commons_image(q, max_year=0, check=el.get("nome") or q, persone=PERSONE[0] or bool(el.get("persona")))
         if found:
+            first = first or found
             if ritaglio:
                 cut = _cutout(found[0])
                 if cut is not None:
                     p = run / f"{name}.png"
                     cut.save(p)
                     return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}", True
-            im = found[0].convert("RGB")
-            side = min(im.size)
-            left, top = (im.width - side) // 2, max(0, (im.height - side) // 2)
-            im = im.crop((left, top, left + side, top + side)).resize((640, 640))
-            p = run / f"{name}.jpg"
-            im.save(p, quality=90)
-            return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}", False
+            else:
+                break
+    found = first
+    if found:
+        im = found[0].convert("RGB")
+        side = min(im.size)
+        left, top = (im.width - side) // 2, max(0, (im.height - side) // 2)
+        im = im.crop((left, top, left + side, top + side)).resize((640, 640))
+        p = run / f"{name}.jpg"
+        im.save(p, quality=90)
+        return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}", False
     return None
 
 
