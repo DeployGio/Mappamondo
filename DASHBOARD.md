@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 00:17_
+_Aggiornata: 16/12/2026 00:26_
 
 ## Stato
 
@@ -151,6 +151,14 @@ Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
 - Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
 
+## Lezioni dal video test dei dolci di Natale (Gio 16/12: "impara e applica")
+- Ogni elemento deve avere una FOTO CHIARA su Commons, riconoscibile in 1 secondo: se dubiti, cambia elemento
+  (l'omino di pan di zenzero si trova, la casetta no; il makowiec era una macchia grigia: meglio togliere il paese).
+- "cerca" sempre in inglese e preciso + 2 "alternative": mai contare sulla ricerca col nome italiano ("casetta" = un paesino).
+- Prima di salvare un copione chiediti per ogni tappa: "il paese è conosciuto e la cosa si capisce al volo?". Se no, via.
+- "ordine": "fisso" e "voce" vanno nel copione: senza, i paesi vengono mescolati e la voce gira a caso.
+- Il controllo a 1 fotogramma al secondo trova sempre qualcosa: guardare soprattutto i primi 5 secondi e le foto sbagliate.
+
 ### Ultima analisi settimanale
 
 _Arriverà dopo i primi 5 video pubblicati._
@@ -162,11 +170,11 @@ _Arriverà dopo i primi 5 video pubblicati._
 3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
 4. La festa più pazza di ogni paese _( atlante mondo )_
 5. Il costume tradizionale di ogni paese _( atlante mondo )_
-6. L'animale più pericoloso di ogni paese _( atlante mondo )_
-7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+6. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+7. L'animale più pericoloso di ogni paese _( atlante mondo )_
 8. Il portafortuna di ogni paese _( atlante mondo )_
-9. Lo sport nazionale di ogni paese _( atlante mondo )_
-10. L'animale simbolo di ogni paese _( atlante mondo )_
+9. Il dolce simbolo di ogni paese _( atlante mondo )_
+10. Lo sport nazionale di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
