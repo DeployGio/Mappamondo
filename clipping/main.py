@@ -18,7 +18,7 @@ def _mescola_tappe(sc: dict) -> None:
     """Gio 15/12: l'ordine dei paesi è casuale a ogni video. Restano fisse la prima tappa (gancio) e
     l'ultima (ritorno per il loop); le tappe in mezzo si mescolano, salvo "ordine": "fisso" nel copione
     (es. una classifica o un viaggio lungo una strada)."""
-    if sc.get("ordine") == "fisso":
+    if sc.get("ordine") == "fisso" or sc.get("_ordine_doc") == "fisso":  # 16/12: "ordine" vale anche fuori dal copione
         return
     sce = sc.get("scene", [])
     idx = [i for i, s in enumerate(sce) if (s.get("visuals") or [{}])[0].get("tipo") == "atlante"]
@@ -163,6 +163,8 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         run.set(errore=str(e)[:500])
         run.save("errore")
         raise
+    if ready_path and ready_doc.get("ordine"):
+        sc["_ordine_doc"] = ready_doc.get("ordine")
     _mescola_tappe(sc)
     run.set(titolo=sc["titolo"], descrizione=sc["descrizione"], tag=sc["tag"],
             testo=" ".join(s["testo"] for s in sc["scene"]),
