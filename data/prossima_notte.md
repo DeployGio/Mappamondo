@@ -6,7 +6,7 @@
 - **15:30 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, almeno una tappa falsa).
 - **19:30 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
 - I copioni prendono gli orari in ordine alfabetico del nome file: chiama il vero o falso `20261216-0200-...` e l'indovina
-  `20261216-0210-...`, le 2 riserve dopo (`20261216-0300-...`). Scegli gli argomenti con `data/ispirazione.md`.
+  `20261216-0210-...`, le 2 riserve dopo (`20261216-0300-...`). Le vecchie riserve di cibo (ravioli, pasta) sono state rinominate 20261219/20261220 così non prendono gli orari di domani. Scegli gli argomenti con `data/ispirazione.md`.
 - Da domani solo 3 video al giorno (Gio: "3 fatti bene"). L'animazione iniziale del globo resta SEMPRE (Gio 16/12).
 - Il video "record del Sud America" è stato tolto dalle 11:30 (resta nella release in-uscita): non rimetterlo senza chiedere.
 
