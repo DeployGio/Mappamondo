@@ -15,7 +15,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Scala a rotazione (Gio 15/12), campo `"scala"` obbligatorio:** `"mondo"` (paesi di tutti i continenti),
   `"continente"` (solo Europa, solo Asia, solo Africa, solo America Latina...) o `"paese"` (un solo paese: tappe =
   regioni/città con `luogo1.lon/lat` e zoom `valore` in gradi, es. 6-8 per l'Italia). Mai due video di fila con la
-  stessa scala; su 6 video della notte: circa 3 mondo, 2 continente, 1 paese.
+  stessa scala; su 3 video al giorno: 1 mondo, 1 paese (regioni d'Italia), il terzo mondo o continente.
 - **Ordine dei paesi casuale (Gio 15/12):** il programma mescola da solo le tappe in mezzo a ogni video (restano fisse
   la prima e l'ultima, il ritorno del loop). Quindi ogni frase deve stare in piedi da sola: niente "anche qui", "invece",
   "poi". **La prima tappa NON è per forza l'Italia (Gio 15/12):** scegli ogni volta un paese di partenza diverso, quello
@@ -63,12 +63,12 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.
 - **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
 - Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
-- Orari: un video ogni 4 ore (03:30, 07:30, 11:30, 15:30, 19:30, 23:30 Zurigo).
-- **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive ALMENO 6 copioni nuovi + tiene 2 copioni di
-  riserva (scorta minima in `data/copioni_pronti/` = 8). Durante la scrittura NON si migliora niente dopo ogni copione:
+- Orari (Gio 15/12 sera): 3 video al giorno, 11:30, 15:30, 19:30 Zurigo.
+- **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive 3 copioni nuovi FATTI BENE (Gio 15/12 sera: "non più 6 video ma 3 fatti bene") + tiene 2 copioni di
+  riserva (scorta minima in `data/copioni_pronti/` = 5). Il tempo risparmiato va nella qualità di ogni copione. Durante la scrittura NON si migliora niente dopo ogni copione:
   prima si fanno tutti i copioni, poi, SOLO ALLA FINE, il giro di miglioramenti (autocontrollo a 1 fps dei video del giorno,
   Whisper sulla pronuncia, criteri in `data/regole.md`, `data/miglioramenti.md`, rapporto). Altrimenti ci mette troppo.
-- **Prima di cambiare una feature si prova (Gio 14/12):** ogni giorno UNO dei 6 copioni è una variante di prova
+- **Prima di cambiare una feature si prova (Gio 14/12):** ogni giorno UNO dei 3 copioni è una variante di prova
   dell'idea principale (es. un paese diviso in regioni, un'entrata diversa dei pop-up, un finale diverso, un ritmo diverso),
   fatta bene e ragionata, segnata nel copione con `"test": "cosa cambia e perché"`. La feature passa a tutti i video solo
   quando le statistiche di quel video (retention, visualizzazioni) sono migliori della media degli altri. Annota nel
@@ -113,7 +113,7 @@ poi un foglio unico con PIL) e guardalo con Read. Dai un voto 1-5 a ogni secondo
 Scrivi i voti nel rapporto.
 
 ### 3. Copioni pronti
-Obiettivo (Mappamondo): almeno 6 copioni nuovi a notte e in `data/copioni_pronti/` mai meno di 8 (6 del giorno + 2 di riserva). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
+Obiettivo (Mappamondo): 3 copioni nuovi a notte, fatti benissimo, e in `data/copioni_pronti/` mai meno di 5 (3 del giorno + 2 di riserva). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
 `data/argomenti.json` (salta quelli che hanno già un copione pronto o sono in `data/storico.json`).
 
 Per ogni argomento:
