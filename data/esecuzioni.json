@@ -1014,5 +1014,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T12:09:31.031038+00:00",
+  "argomento": "Il dolce di Natale di ogni regione d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 26.6,
+   "sottotitoli": 18.2,
+   "remotion": 1000.7,
+   "controllo qualità": 7.5
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il dolce di Natale di ogni regione 🎄🇮🇹",
+  "descrizione": "Il dolce di Natale di ogni regione d'Italia: dalle cartellate pugliesi al parrozzo amato da D'Annunzio. Il tuo qual è? #shorts #natale #dolci #italia #regioni",
+  "tag": [
+   "natale",
+   "dolci",
+   "italia",
+   "regioni",
+   "panettone",
+   "pandoro",
+   "struffoli",
+   "tradizioni",
+   "mappa",
+   "shorts"
+  ],
+  "testo": "I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, il panforte di Siena, con miele e mandorle. In Abruzzo, il parrozzo, amato da D'Annunzio. In Lombardia, il panettone, nato a Milano. In Liguria, il pandolce genovese, con l'uvetta. In Campania, gli struffoli, palline fritte nel miele. In Trentino, lo zelten, pieno di frutta secca. In Sicilia, il buccellato, ripieno di fichi secchi. In Veneto, il pandoro, una stella a otto punte. E in Puglia, le cartellate, arrotolate a forma di rosa.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "regioni con coordinate e zoom 5 gradi",
+   "panforte detto 'medievale' senza data precisa"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 39.3,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cerchio",
+  "anteprima": "data/anteprime/20261215-1209-il-dolce-di-natale-di-ogni-regione-d-italia.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 39.3,
+   "parole_al_secondo": 2.16,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 1053.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

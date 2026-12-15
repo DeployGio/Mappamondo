@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 13:05_
+_Aggiornata: 15/12/2026 13:27_
 
 ## Stato
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 13 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 15.1 min |
+| Esecuzioni totali | 14 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 15.5 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 26 | 12 | 0 | 0 | 0 |
+| 0 | 26 | 13 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 | 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
 | 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
 | 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
@@ -75,21 +76,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Il dolce di Natale di ogni regione d'Italia
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 55.8s, sottotitoli 18.8s, remotion 1254.0s, controllo qualità 7.5s
+- Tempi: copione 0.0s, voce 26.6s, sottotitoli 18.2s, remotion 1000.7s, controllo qualità 7.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 39.0s · 2.18 parole/s · Volume -15.0 LUFS
+- Voto copione: 8/10 · Durata 39.3s · 2.16 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-1142-il-dolce-di-natale-di-ogni-regione-d-italia.jpg)
+![Anteprima scene](data/anteprime/20261215-1209-il-dolce-di-natale-di-ogni-regione-d-italia.jpg)
 
 <details><summary>📝 Copione</summary>
 
-I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Sicilia, il buccellato, ripieno di fichi secchi. In Veneto, il pandoro, una stella a otto punte. In Liguria, il pandolce genovese, con l'uvetta. In Toscana, il panforte di Siena, con miele e mandorle. In Lombardia, il panettone, nato a Milano. In Trentino, lo zelten, pieno di frutta secca. In Abruzzo, il parrozzo, amato da D'Annunzio. In Campania, gli struffoli, palline fritte nel miele. E in Puglia, le cartellate, arrotolate a forma di rosa.
+I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, il panforte di Siena, con miele e mandorle. In Abruzzo, il parrozzo, amato da D'Annunzio. In Lombardia, il panettone, nato a Milano. In Liguria, il pandolce genovese, con l'uvetta. In Campania, gli struffoli, palline fritte nel miele. In Trentino, lo zelten, pieno di frutta secca. In Sicilia, il buccellato, ripieno di fichi secchi. In Veneto, il pandoro, una stella a otto punte. E in Puglia, le cartellate, arrotolate a forma di rosa.
 
 </details>
 
@@ -147,6 +148,7 @@ I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Sicilia, i
 - Globo satellitare NASA, paese che si alza in 3D, camera che vola.
 - Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
+- Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
 
 ### Ultima analisi settimanale
 
