@@ -84,6 +84,8 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/statistiche.json` se esiste,
 e **guardare con Read le anteprime più recenti** in `data/anteprime/*.jpg` (fotogramma + frase per scena).
 
+**Video bloccati (Gio 15/12):** prima dell'uscita `main.py` blocca da solo i video con immagini mancanti, durata sbagliata o voto qualità < 55, e ne mette il copione in `data/da_rifare/` (campo `rifacimento` = motivo). Ogni notte: correggere quei copioni (nomi/ricerche immagini più precise) e rimetterli nei copioni pronti, così vengono rifatti.
+
 ### 2. Imparare dalle anteprime (coerenza testo-immagine)
 Per ogni anteprima nuova chiediti, scena per scena: l'immagine mostra **esattamente** ciò che dice
 la frase? Annota gli errori concreti (es. "frase su Eiffel -> parabola moderna: clip di riserva fuori

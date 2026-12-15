@@ -7,6 +7,7 @@ import re
 import sys
 import traceback
 from datetime import datetime
+from pathlib import Path
 
 from .config import DATA, OUTPUT, load_config
 from . import captions, llm, render, runlog, script, topics, tts, uscita
@@ -76,6 +77,54 @@ def _month_spend(cfg: dict) -> float:
             except (KeyError, ValueError):
                 pass
     return total
+
+
+def _blocco_qualita(cfg: dict, segs, qc) -> list[str]:
+    """Controllo automatico prima di mettere in uscita: immagini mancanti, durata, voto qualità."""
+    motivi = []
+    items = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("items"), list) and "t0" in o:
+                items.extend(i for i in o["items"] if isinstance(i, dict))
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(segs or [])
+    seen, uniq = set(), []
+    for i in items:  # gli stessi elementi possono comparire due volte (atlante + scena)
+        k = (i.get("label"), i.get("t"))
+        if k not in seen:
+            seen.add(k)
+            uniq.append(i)
+    vuoti = [i.get("label", "?") for i in uniq if not i.get("src")]
+    if vuoti and (len(vuoti) >= 2 or len(vuoti) / max(len(uniq), 1) > 0.15):
+        motivi.append(f"immagini mancanti: {', '.join(vuoti[:5])}")
+    elif vuoti:
+        print(f"Un'immagine mancante ({vuoti[0]}), tollerata")
+    if qc:
+        lo, hi = cfg["video"]["durata_secondi"]
+        d = qc.get("durata_s") or 0
+        if d and not lo - 6 <= d <= hi + 10:
+            motivi.append(f"durata {d:.0f}s")
+        if (qc.get("voto_qualita") or 100) < 55:
+            motivi.append(f"voto qualità {qc.get('voto_qualita')}/100")
+    return motivi
+
+
+def _da_rifare(ready_path, doc, item, motivi) -> None:
+    """Il copione bloccato va in data/da_rifare/: la sessione notturna lo corregge e lo rimette in pronti."""
+    d = Path("data/da_rifare")
+    d.mkdir(parents=True, exist_ok=True)
+    doc = dict(doc or {k: item.get(k, "") for k in ("argomento", "angolo", "formato")})
+    doc["rifacimento"] = "bloccato dal controllo qualità: " + "; ".join(motivi)
+    name = ready_path.name if ready_path else f"{datetime.now():%Y%m%d-%H%M}-{slug(item.get('argomento', 'video'))}.json"
+    (d / name).write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    if ready_path:
+        ready_path.unlink(missing_ok=True)
 
 
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None, hold: bool = False) -> str:
@@ -198,6 +247,15 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             except Exception as e:
                 print(f"Controllo qualità non riuscito: {e}")
 
+        motivi = _blocco_qualita(cfg, segs, locals().get("qc"))
+        if motivi and upload and not publish_now and not cfg.get("_forza", False):
+            # Gio 15/12: "per una settimana non devo controllare": un video difettoso non esce, va rifatto la notte
+            print(f"BLOCCATO dal controllo prima della pubblicazione: {motivi}")
+            _da_rifare(ready_path, ready_doc if ready_path else None, item, motivi)
+            run.set(bloccato=motivi)
+            run.save("bloccato: " + "; ".join(motivi)[:120])
+            return "bloccato"
+
         sc["descrizione"] = _with_hashtags(sc)
         video_id, when = None, None
         if upload and not publish_now and uscita.diretta(cfg):
@@ -294,6 +352,8 @@ def main() -> int:
                 cfg["video"]["privacy"] = "private"
             res = make_one(cfg, slot, upload, args.subito or args.privato,
                            slots[slot] if slot < len(slots) else None, hold=limit)
+            if res == "bloccato" and slot < len(slots):  # il prossimo copione prende il suo orario
+                res = make_one(cfg, slot, upload, args.subito or args.privato, slots[slot], hold=limit)
             if res == "limite":
                 limit = True  # i prossimi si montano comunque e si mettono da parte
         except Exception as e:
