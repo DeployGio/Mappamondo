@@ -36,4 +36,4 @@ try:
                            sort="-views", maxResults=10).execute()
     print("PAESI:", r.get("rows"))
 except Exception as e:
-    print("ANALYTICS non disponibile:", str(e)[:400])
+    print("ANALYTICS non disponibile:", str(e)[-700:])
