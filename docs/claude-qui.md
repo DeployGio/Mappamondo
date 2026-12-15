@@ -32,16 +32,15 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`
   metti parte del nome (es. "Energica-03"). Cambia traccia da un video all'altro. Le classiche solo se il tema lo chiede.
   Altre tracce: workflow "Aggiungi musiche" (tipo energiche).
-- **Video mai monotoni (Gio 15/12: "sono tutti uguali, nessuno li guarda"):** stesso formato, ma ogni video cambia
-  almeno 3 di queste cose rispetto al precedente:
-  - `"stile"` degli adesivi: `cerchio`, `cartolina` (polaroid col nome scritto), `quadrato`, `bolla` (fumetto). Se manca
-    lo sceglie il programma a caso. Mai lo stesso di fila.
-  - entrate (`"anim"` nell'elemento): `pop`, `drop` (cade dal cielo), `grande` (arriva enorme al centro e vola sul
-    paese, perfetta per la tappa più sorprendente), `spin`, `zoom`.
-  - quante cose per paese: alcune tappe con 2-3 elementi ("In Giappone: sushi, ramen e mochi"), altre con 1.
-  - `"nota"` nell'elemento: un numero o un fatto in 1-3 parole in un'etichetta gialla ("42 KG", "DAL 1600", "VIETATO!").
-    Usala in 2-4 tappe per video, non in tutte.
-  - ritmo: un video velocissimo (tappe da 1,5 s), un altro con 2-3 tappe lunghe da raccontare (4-5 s con un fatto).
+- **Regolarità prima di tutto (Gio 15/12, sostituisce "cambia 3 cose a ogni video"):** il pubblico deve riconoscere
+  il canale. C'è UN formato di casa ("format di casa" in `data/regole.md`): globo satellitare, stile degli adesivi fisso
+  (`config.yaml` → `video.stile_adesivi`), stesse entrate, stesse etichette gialle, stesso ritmo. Ogni video uguale nella
+  forma: cambiano gli ARGOMENTI (belli, curiosi), i paesi, la scala e come si presenta la domanda iniziale.
+  Le entrate (`pop`, `drop`, `grande`, `spin`, `zoom`) e le `"nota"` gialle (2-4 per video, numero o fatto in 1-3 parole)
+  fanno parte del formato e si usano sempre allo stesso modo: `grande` sulla tappa più sorprendente.
+- **Come si migliora:** piano piano, UNA cosa alla volta, mai una novità per ogni video. La novità si prova solo sul
+  video "test" del giorno; passa al formato di casa solo se le statistiche sono migliori, e allora si scrive in
+  `data/regole.md` e diventa la regola per tutti. Obiettivo: distinguersi sempre di più da Il Cartografo, ma con calma.
 - **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
   tappa per il loop; niente CTA a voce.
 - **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in

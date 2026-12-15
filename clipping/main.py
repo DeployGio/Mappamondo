@@ -126,6 +126,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         render.WANTED[0] = sc.get("musica", "") or ""  # musica adatta alla storia, scelta da chi scrive il copione
         try:
             from . import remotion_render
+            remotion_render.STILE_CASA[0] = cfg.get("montaggio", {}).get("stile_adesivi") or "cartolina"
             remotion_render.STILE[0] = sc.get("stile") or (ready_doc.get("stile") if ready_path else "") or ""
         except Exception:
             pass

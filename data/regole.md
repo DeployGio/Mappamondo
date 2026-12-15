@@ -20,4 +20,8 @@
 - Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
 - Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta.
 - Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
-- Mai monotoni (Gio 15/12): ogni video cambia almeno 3 cose (stile adesivi, entrate, n. di cose per paese, note gialle, ritmo).
+
+## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
+- Globo satellitare NASA, paese che si alza in 3D, camera che vola.
+- Adesivi: stile fisso da config (video.stile_adesivi), entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
+- Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.

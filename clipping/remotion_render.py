@@ -200,7 +200,8 @@ def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | N
 
 
 FORME = ["cerchio", "cartolina", "quadrato", "bolla"]
-STILE = [""]  # impostato da main dal campo "stile" del copione
+STILE = [""]  # impostato da main dal campo "stile" del copione (solo per il video test)
+STILE_CASA = ["cartolina"]  # format di casa, da config montaggio.stile_adesivi
 
 
 def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
@@ -243,8 +244,8 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
             if segs and segs[-1]["type"] == "atlas" and abs(segs[-1]["end"] - s["start"]) < 0.01:
                 a = segs[-1]
             else:
-                # Gio 15/12 "troppo monotoni": ogni video ha una forma di adesivo diversa (il copione può sceglierla con "stile")
-                stile = STILE[0] if STILE[0] in FORME else random.choice(FORME)
+                # Gio 15/12: forma degli adesivi fissa (format di casa); solo il video test può cambiarla con "stile"
+                stile = STILE[0] if STILE[0] in FORME else STILE_CASA[0]
                 a = {"type": "atlas", "stops": [], "seed": i + random.randint(0, 50), "start": round(s["start"], 3), "end": round(s["start"], 3),
                      "stile": stile}
                 print(f"Stile adesivi: {stile}")
