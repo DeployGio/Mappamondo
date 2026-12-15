@@ -1,0 +1,34 @@
+name: Ricerca concorrenti
+
+# Studio dei canali di mappe/geografia che vanno virali (senza quota YouTube API). Risultati in data/ricerca/.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "tutto, oppure id:ID1,ID2 per scaricare video precisi"
+        required: false
+        default: "tutto"
+
+permissions:
+  contents: write
+
+jobs:
+  ricerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -U yt-dlp
+      - run: python scripts/ricerca_concorrenti.py "${{ inputs.modo }}"
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ricerca
+          git commit -m "Ricerca concorrenti" || exit 0
+          git pull --rebase && git push
