@@ -29,8 +29,11 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   privato per la revisione di Gio (`"solo_privato": true` = mai sugli orari pubblici). Diventa la regola solo dopo l'ok di Gio.
 - **Varietà (Gio 16/12 00:15): "non mettere sempre cibo, storie diverse, non ripeterti nelle idee".** Al massimo 1 video
   di cibo/bevande al giorno su 3, mai due giorni di fila con la stessa famiglia di argomenti. Famiglie da alternare:
-  cibo · animali · persone e personaggi (santi, eroi, leggende) · feste e tradizioni · mostri e misteri · sport e giochi ·
-  oggetti e invenzioni · luoghi (castelli, stadi) · lingua (modi di dire, nomi). Prima di scrivere, controlla in
+  cibo (ogni tanto sì, Gio: "non niente cibo") · animali · cartoni animati · musei e opere d'arte · colori · personaggi
+  (santi, eroi, leggende) · feste e tradizioni · mostri e misteri · sport e giochi · oggetti e invenzioni · luoghi
+  (castelli, stadi) · lingua (modi di dire, nomi) · musica · scuola · case · soldi... Gio: "veramente tutto".
+  Per cartoni e personaggi protetti da copyright: solo immagini libere su Commons (statue, foto di cosplay o parchi a tema
+  con licenza libera), altrimenti scegli un altro argomento. Prima di scrivere, controlla in
   `data/storico.json` e `data/esecuzioni.json` gli ultimi 9 titoli: niente argomento, angolo o elenco di cose già visto.
 - **Scelta degli argomenti (15/12, dai dati veri di "il-Cartografo"): leggi PRIMA `data/ispirazione.md`.** Prima
   di scrivere un copione, l'argomento deve passare 3 domande: 1) chi guarda pensa subito "e il MIO paese/regione?"
