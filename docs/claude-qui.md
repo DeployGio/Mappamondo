@@ -27,17 +27,17 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   tappa (tutti detti a voce, in fila), e l'ultima tappa è SEMPRE "E qui in Italia abbiamo..." con 4-5 cose (non si torna
   alla prima tappa). `"ordine": "fisso"`. Per le regioni d'Italia: tutte le regioni, da nord a sud. Il primo video B è
   privato per la revisione di Gio (`"solo_privato": true` = mai sugli orari pubblici). Diventa la regola solo dopo l'ok di Gio.
-- **Varietà (Gio 16/12 00:15): "non mettere sempre cibo, storie diverse, non ripeterti nelle idee".** Al massimo 1 video
-  di cibo/bevande al giorno su 3, mai due giorni di fila con la stessa famiglia di argomenti. Famiglie da alternare:
-  cibo (ogni tanto sì, Gio: "non niente cibo") · animali · cartoni animati · musei e opere d'arte · colori · personaggi
-  (santi, eroi, leggende) · feste e tradizioni · mostri e misteri · sport e giochi · oggetti e invenzioni · luoghi
-  (castelli, stadi) · lingua (modi di dire, nomi) · musica · scuola · case · soldi... Gio: "veramente tutto".
+- **Varietà (Gio 16/12): chi apre il canale deve vedere argomenti SEMPRE diversi. È nel codice (`clipping/varieta.py`).**
+  Nessun tema è vietato e nessuno è obbligatorio: i temi si scelgono a caso. Quello che è vietato è **rifare
+  un'idea già fatta**: `scripts/valida_copione.py` dà ERRORE se il soggetto è quasi uguale a un video già uscito o già
+  in coda, e l'orario salta da solo un copione così (`topics.next_ready` prende il successivo). Il tema uguale al video
+  appena prima è solo un avviso: decidi tu se l'idea vale.
+  **Come trovare idee (randomizza):** per ogni copione lancia `python3 -m clipping.varieta`: pesca temi a caso (più
+  probabili quelli non usati da tempo), con presentazione e scala a caso. Parti dal primo spunto e inventa un'idea
+  nuova e forte dentro quel tema; se non ne trovi una buona, passa allo spunto dopo. `python3 -m clipping.varieta "argomento"`
+  controlla un'idea prima di scriverla. La coda `data/argomenti.json` è solo un aiuto.
   Per cartoni e personaggi protetti da copyright: solo immagini libere su Commons (statue, foto di cosplay o parchi a tema
-  con licenza libera), altrimenti scegli un altro argomento.
-  **Randomizza (Gio 16/12):** per ogni copione estrai la famiglia a caso, scartando quelle già usate negli ultimi 3 video:
-  `python3 -c "import random; print(random.choice(['animali','cartoni animati','musei e arte','colori','personaggi e leggende','feste e tradizioni','mostri e misteri','sport e giochi','oggetti e invenzioni','luoghi','lingua e modi di dire','musica','cibo']))"`
-  e dentro la famiglia inventa un argomento nuovo (la coda `data/argomenti.json` è solo un aiuto, non un obbligo). Prima di scrivere, controlla in
-  `data/storico.json` e `data/esecuzioni.json` gli ultimi 9 titoli: niente argomento, angolo o elenco di cose già visto.
+  con licenza libera), altrimenti scegli un'altra idea.
 - **Scelta degli argomenti (15/12, dai dati veri di "il-Cartografo"): leggi PRIMA `data/ispirazione.md`.** Prima
   di scrivere un copione, l'argomento deve passare 3 domande: 1) chi guarda pensa subito "e il MIO paese/regione?"
   2) le risposte si riconoscono in un colpo d'occhio (un animale, un cibo, un costume, un mostro), non sono concetti?

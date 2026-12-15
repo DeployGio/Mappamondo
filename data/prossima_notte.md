@@ -1,8 +1,8 @@
 # PRIMA DI TUTTO (Gio 16/12 00:12): i 3 video di mercoledì 16/12
-- **11:30 = formula B** (i dolci di Natale di ogni paese): lo monta e mette in uscita stanotte la sessione del thread "diagnosi"
-  (copione `20261216-0011-formula-B-dolci-natale-v4.json`). Se alle 2 NON è già in `data/in_uscita.json` per le 11:30,
-  lascialo in `data/copioni_pronti/` com'è (è il primo in ordine alfabetico del giorno e prende le 11:30).
-- Le 11:30 sono già cibo (dolci di Natale): **il vero o falso e l'indovina NON devono essere di cibo** (Gio 16/12: varia, non ripeterti).
+- **11:30 = formula B: gli animali più pericolosi di ogni paese** (copione `20261216-0012-formula-B-animali-pericolosi.json`,
+  lo monta il thread "diagnosi"). Se alle 2 NON è già in `data/in_uscita.json` per le 11:30, lascialo in `data/copioni_pronti/`.
+  Il copione dei dolci di Natale (v4) è `solo_privato`: non prende orari, non toccarlo.
+- **Varietà nel codice (Gio 16/12):** temi a caso con `python3 -m clipping.varieta`, mai un'idea già fatta (il validatore la blocca).
 - **15:30 = un VERO O FALSO** (presentazione "vero o falso", ⏱ + Vero!/Falso!, almeno una tappa falsa).
 - **19:30 = un INDOVINA** (presentazione "quiz", ⏱ prima delle risposte).
 - I copioni prendono gli orari in ordine alfabetico del nome file: chiama il vero o falso `20261216-0200-...` e l'indovina

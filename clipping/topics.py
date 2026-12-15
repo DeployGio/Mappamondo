@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from .config import DATA, read_rules
-from . import llm
+from . import llm, varieta
 
 QUEUE = DATA / "argomenti.json"
 HISTORY = DATA / "storico.json"
@@ -132,6 +132,7 @@ READY = DATA / "copioni_pronti"
 def next_ready(only: str = "") -> tuple[Path, dict] | None:
     """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
     seen = [h["argomento"] for h in history()]  # solo quelli già fatti, non la coda
+    scartati: list[tuple[Path, dict]] = []
     for p in sorted(READY.glob("*.json")) if READY.exists() else []:
         if only and only.lower() not in p.name.lower():
             continue
@@ -145,8 +146,16 @@ def next_ready(only: str = "") -> tuple[Path, dict] | None:
         if is_duplicate(d.get("argomento", ""), seen, 0.9) and not d.get("rifacimento"):  # "rifacimento": video da rifare (es. foto sbagliata)
             print(f"Copione pronto già usato, lo salto: {p.name}")
             continue
-        return p, d
-    return None
+        if only or d.get("rifacimento"):
+            return p, d
+        # Gio 16/12: mai rifare un'idea già fatta. Prendo il primo copione con un'idea nuova;
+        # se nessuno va bene prendo comunque il primo (meglio un video che un orario vuoto).
+        prob = varieta.problemi(d.get("argomento", ""), varieta.recenti(), d.get("famiglia", ""))
+        if not prob:
+            return p, d
+        print(f"Varietà: {p.name} è un'idea già fatta, provo il prossimo ({prob[0]})")
+        scartati.append((p, d))
+    return scartati[0] if scartati else None
 
 
 def push_front(item: dict) -> None:

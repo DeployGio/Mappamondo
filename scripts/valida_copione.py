@@ -13,6 +13,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from clipping import varieta  # noqa: E402
 TYPES = {"atlante", "video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
          "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
@@ -40,6 +42,13 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             err.append(f"copione: manca '{k}'")
     if err:
         return err, warn
+    # Gio 16/12: argomenti SEMPRE diversi, controllati dal codice (clipping/varieta.py)
+    if not d.get("rifacimento") and not d.get("solo_privato"):
+        prima = varieta.recenti() + varieta.in_coda_prima(path)
+        for p in varieta.problemi(d["argomento"], prima, d.get("famiglia", "")):
+            err.append(f"varietà: {p}. Trova un'idea nuova (python -m clipping.varieta dà spunti a caso)")
+        for p in varieta.avvisi(d["argomento"], prima, d.get("famiglia", "")):
+            warn.append(f"varietà: {p}")
     fatti = sc.get("ricerca", {}).get("fatti", [])
     if len(fatti) < 5:
         err.append("copione.ricerca.fatti: servono almeno 5 fatti verificati (con le fonti in ricerca.fonti)")
