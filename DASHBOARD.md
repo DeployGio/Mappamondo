@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 13:27_
+_Aggiornata: 15/12/2026 23:33_
 
 ## Stato
 
@@ -8,9 +8,9 @@ _Aggiornata: 15/12/2026 13:27_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 6 — orari: 03:30, 07:30, 11:30, 15:30, 19:30, 23:30 |
+| Video al giorno | 3 — orari: 11:30, 15:30, 19:30 |
 | Voce | Edge, a rotazione: Isabella, en-US-AndrewMultilingual, Diego, en-US-EmmaMultilingual |
-| Argomenti in coda | 5 |
+| Argomenti in coda | 11 |
 
 ## Connessioni
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 14 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 15 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 15.5 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 | 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
 | 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
@@ -72,25 +73,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Il dolce di Natale di ogni regione 🎄🇮🇹**
+**I dolci di Natale di ogni paese 🎄🍰🌍**
 
-- Argomento: Il dolce di Natale di ogni regione d'Italia
+- Argomento: I dolci di Natale di ogni paese (test formula B)
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 26.6s, sottotitoli 18.2s, remotion 1000.7s, controllo qualità 7.5s
+- Tempi: copione 0.0s, voce 85.0s, sottotitoli 17.4s, remotion 1595.2s, controllo qualità 7.1s, upload 0.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 39.3s · 2.16 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 35.9s · 2.9 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-1209-il-dolce-di-natale-di-ogni-regione-d-italia.jpg)
+![Anteprima scene](data/anteprime/20261215-2205-i-dolci-di-natale-di-ogni-paese-test-formula-b.jpg)
 
 <details><summary>📝 Copione</summary>
 
-I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, il panforte di Siena, con miele e mandorle. In Abruzzo, il parrozzo, amato da D'Annunzio. In Lombardia, il panettone, nato a Milano. In Liguria, il pandolce genovese, con l'uvetta. In Campania, gli struffoli, palline fritte nel miele. In Trentino, lo zelten, pieno di frutta secca. In Sicilia, il buccellato, ripieno di fichi secchi. In Veneto, il pandoro, una stella a otto punte. E in Puglia, le cartellate, arrotolate a forma di rosa.
+Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Giappone ha la torta panna e fragole. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Polonia ha il makowiec, ai semi di papavero. Il Regno Unito ha il pudding in fiamme e le mince pie. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. L'Australia ha la pavlova: lì è estate. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
 
 </details>
 
@@ -105,16 +106,17 @@ I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, i
 7. 
 8. 
 9. 
-10. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- regioni con coordinate e zoom 5 gradi
-- panforte detto 'medievale' senza data precisa
+- niente intro: si parte con la prima tappa
+- roscón: dei Re Magi (6 gennaio), non di Natale in senso stretto, detto come tale
 
 </details>
+
+> ⚠️ Errore: `limite YouTube: video messo da parte`
 
 ## 🧠 Cosa pensa Claude
 
@@ -141,7 +143,7 @@ I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Toscana, i
 
 ## Lezioni dalle anteprime
 - Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
-- Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta.
+- Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta. Con l'orologio: "Ha la buccia di serpente, in Indonesia... ⏱ il salak!" (pausa 1,6 s, tic-tac, poi risposta). Nel vero o falso: "... ⏱ Vero!" / "... ⏱ Falso!" -> velo verde + ding o rosso + buzzer.
 - Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
@@ -156,11 +158,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-2. Il portafortuna di ogni paese _( atlante mondo )_
-3. Lo sport nazionale di ogni paese _( atlante mondo )_
-4. L'animale simbolo di ogni paese _( atlante mondo )_
-5. Il dolce simbolo di ogni paese _( atlante mondo )_
+1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+2. La razza di cane di ogni paese _( atlante mondo )_
+3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+4. La festa più pazza di ogni paese _( atlante mondo )_
+5. Il costume tradizionale di ogni paese _( atlante mondo )_
+6. L'animale più pericoloso di ogni paese _( atlante mondo )_
+7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+8. Il portafortuna di ogni paese _( atlante mondo )_
+9. Lo sport nazionale di ogni paese _( atlante mondo )_
+10. L'animale simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

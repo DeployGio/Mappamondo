@@ -1094,5 +1094,84 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T22:05:00.658352+00:00",
+  "argomento": "I dolci di Natale di ogni paese (test formula B)",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 85.0,
+   "sottotitoli": 17.4,
+   "remotion": 1595.2,
+   "controllo qualità": 7.1,
+   "upload": 0.3
+  },
+  "esito": "da caricare",
+  "fonte_copione": "claude_qui",
+  "titolo": "I dolci di Natale di ogni paese 🎄🍰🌍",
+  "descrizione": "I dolci di Natale di ogni paese: bastoncini di zucchero, pudding in fiamme, turrón, pavlova... e in Italia? Quale manca?\n\n#shorts #natale #dolci #mondo #mappa",
+  "tag": [
+   "natale",
+   "dolci di natale",
+   "dolci",
+   "mondo",
+   "mappa",
+   "panettone",
+   "pandoro",
+   "tradizioni",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Giappone ha la torta panna e fragole. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Polonia ha il makowiec, ai semi di papavero. Il Regno Unito ha il pudding in fiamme e le mince pie. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. L'Australia ha la pavlova: lì è estate. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "niente intro: si parte con la prima tappa",
+   "roscón: dei Re Magi (6 gennaio), non di Natale in senso stretto, detto come tale"
+  ],
+  "voce_edge": "en-US-AndrewMultilingualNeural",
+  "durata_video_s": 35.9,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261215-2205-i-dolci-di-natale-di-ogni-paese-test-formula-b.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 35.9,
+   "parole_al_secondo": 2.9,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "errore": "limite YouTube: video messo da parte",
+  "durata_totale_s": 1710.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
