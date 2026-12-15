@@ -29,7 +29,9 @@ def _inserisci_pause(audio: np.ndarray, words: list[dict], cuts: list[int]) -> t
         parts += [audio[last:i], np.zeros(int(QUIZ_PAUSA * SR), dtype=np.float32)]
         last = i
         a = i / SR + shift
-        pauses.append([round(a, 3), round(a + QUIZ_PAUSA, 3)])
+        w0 = re.sub(r"[^\w]", "", str(words[k].get("word", "")).lower())
+        verdetto = "vero" if w0.startswith("ver") else "falso" if w0.startswith("fals") else ""
+        pauses.append([round(a, 3), round(a + QUIZ_PAUSA, 3), verdetto])  # vero/falso: velo verde/rosso + suono (Gio 15/12)
         shift += QUIZ_PAUSA
         for w in words[k:]:
             w["start"] += QUIZ_PAUSA

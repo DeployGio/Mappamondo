@@ -99,10 +99,33 @@ const STARS = Array.from({length: 160}, (_, i) => {
 });
 
 type GItem = {label: string; src?: string; t: number; anim?: string; nota?: string; cut?: boolean};
-type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number; timer?: number[][]};
+type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number; timer?: any[][]};
 
 // Gio 15/12: nei quiz un orologio lascia il tempo di rispondere prima che compaia la risposta
-const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: string}> = ({a, b, t, fps, color}) => {
+// Gio 15/12: nel vero o falso, alla risposta un velo verde (vero) o rosso (falso) che lascia vedere il video
+const Verdict: React.FC<{b: number; t: number; fps: number; ver: string}> = ({b, t, fps, ver}) => {
+  const d = t - b;
+  if (d < 0 || d > 1.1) return null;
+  const vero = ver === 'vero';
+  const col = vero ? '34,197,94' : '239,68,68';
+  const op = d < 0.08 ? d / 0.08 : Math.max(0, 1 - (d - 0.08) / 1.0);
+  const st = spring({frame: d * fps, fps, config: {damping: 9, stiffness: 200}});
+  const shake = vero ? 0 : Math.sin(d * 60) * 14 * Math.max(0, 1 - d * 3);
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, rgba(${col},${0.18 * op}) 0%, rgba(${col},${0.42 * op}) 100%)`,
+        boxShadow: `inset 0 0 0 ${18 * op}px rgba(${col},${0.9 * op})`}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 210, textAlign: 'center', opacity: Math.min(1, op * 1.6),
+        transform: `translateX(${shake}px) scale(${0.4 + 0.6 * st}) rotate(${vero ? -6 : 6}deg)`}}>
+        <span style={{display: 'inline-block', padding: '10px 44px', borderRadius: 28, background: `rgb(${col})`, border: '8px solid white',
+          fontFamily: 'Anton, Impact, sans-serif', fontSize: 120, color: 'white', letterSpacing: 4, boxShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>
+          {vero ? 'VERO ✓' : 'FALSO ✗'}</span>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: string; ver?: string}> = ({a, b, t, fps, color, ver}) => {
   const p = Math.min(1, Math.max(0, (t - a) / (b - a)));
   const inS = spring({frame: (t - a) * fps, fps, config: {damping: 10, stiffness: 180}});
   const out = t > b ? Math.max(0, 1 - (t - b) / 0.25) : 1;
@@ -118,8 +141,8 @@ const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: 
           strokeDasharray={`${c * (1 - p)} ${c}`} transform="rotate(-90 130 130)" />
         <text x={130} y={162} textAnchor="middle" fontSize={96} fontWeight={900} fontFamily="Anton, Impact, sans-serif" fill="#111">{t < b ? left : '!'}</text>
       </svg>
-      <div style={{textAlign: 'center', marginTop: -6, fontFamily: 'Anton, Impact, sans-serif', fontSize: 64, letterSpacing: 2, color: 'white',
-        WebkitTextStroke: '3px #111', textShadow: '0 4px 10px rgba(0,0,0,0.6)'}}>INDOVINA!</div>
+      <div style={{position: 'absolute', left: '50%', top: 254, transform: 'translateX(-50%)', whiteSpace: 'nowrap', fontFamily: 'Anton, Impact, sans-serif', fontSize: 64, letterSpacing: 2, color: 'white',
+        WebkitTextStroke: '3px #111', textShadow: '0 4px 10px rgba(0,0,0,0.6)'}}>{ver ? 'VERO O FALSO?' : 'INDOVINA!'}</div>
     </div>
   );
 };
@@ -429,8 +452,10 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
             forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
         })];
       })}
-      {stops.flatMap((s, j) => (s.timer || []).filter(([a, b]) => t >= a && t <= b + 0.3).map(([a, b], q) =>
-        <QuizClock key={`clk${j}-${q}`} a={a} b={b} t={t} fps={fps} color="#22C55E" />))}
+      {stops.flatMap((s, j) => (s.timer || []).filter(([a, b]) => t >= a && t <= b + 0.3).map(([a, b, ver], q) =>
+        <QuizClock key={`clk${j}-${q}`} a={a} b={b} t={t} fps={fps} color="#22C55E" ver={ver} />))}
+      {stops.flatMap((s, j) => (s.timer || []).filter((x) => x[2] && t >= x[1] && t <= x[1] + 1.1).map(([, b, ver], q) =>
+        <Verdict key={`ver${j}-${q}`} b={b} t={t} fps={fps} ver={ver} />))}
     </AbsoluteFill>
   );
 };

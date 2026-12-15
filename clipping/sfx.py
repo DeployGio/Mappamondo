@@ -44,6 +44,14 @@ def _tick(freq: float = 2400, dur: float = 0.025) -> np.ndarray:
     return np.sin(2 * np.pi * freq * t) * np.exp(-t * 180)
 
 
+def _buzzer(dur: float = 0.45) -> np.ndarray:
+    """Suono di risposta sbagliata: due onde quadre basse e stonate."""
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    w = np.sign(np.sin(2 * np.pi * 140 * t)) + 0.7 * np.sign(np.sin(2 * np.pi * 147 * t))
+    env = np.minimum(1, t * 60) * np.exp(-t * 2.5)
+    return 0.45 * w * env
+
+
 def _key(rng: np.random.Generator) -> np.ndarray:
     """Tasto di macchina da scrivere / pennino: clic secco con un po' di rumore."""
     n = int(SR * 0.035)
@@ -173,10 +181,17 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                 if q:
                     add(whoosh[q % 3], t0 + st["t0"] - 0.1, 0.3)
                 add(_boom(0.3), t0 + st["t0"] + 0.45, 0.25)
-                for a0, a1 in st.get("timer", []):  # quiz: tic-tac dell'orologio, poi campanello alla risposta
+                for tm in st.get("timer", []):  # quiz: tic-tac dell'orologio, poi campanello alla risposta
+                    a0, a1, ver = tm[0], tm[1], (tm[2] if len(tm) > 2 else "")
                     for x in np.arange(a0 + 0.1, a1 - 0.1, 0.4):
                         add(_tick(2600 if round((x - a0) / 0.4) % 2 else 1900, 0.03), t0 + x, 0.45)
-                    add(_chime(1320), t0 + a1, 0.3)
+                    if ver == "falso":  # Gio 15/12: falso = buzzer
+                        add(_buzzer(), t0 + a1, 0.4)
+                    elif ver == "vero":  # vero = ding doppio
+                        add(_chime(1320), t0 + a1, 0.45)
+                        add(_chime(1760), t0 + a1 + 0.12, 0.35)
+                    else:
+                        add(_chime(1320), t0 + a1, 0.3)
                 for it in st.get("items", []):
                     an, at = it.get("anim", "pop"), t0 + it["t"]
                     if an == "drop":  # fischio che scende + tonfo all'atterraggio

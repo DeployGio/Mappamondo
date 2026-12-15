@@ -168,6 +168,14 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             n_t = sum("⏱" in s.get("testo", "") for s in sc["scene"])
             if n_t < 2:
                 err.append('video quiz: metti "⏱" prima della risposta in almeno 2-3 tappe (es. "In Giappone si chiama... ⏱ gyoza!")')
+        if d.get("presentazione") == "vero o falso":
+            import re as _re
+            ver = [_re.split(r"⏱", s.get("testo", ""), 1)[1].strip().split(" ")[0].lower() for s in sc["scene"] if "⏱" in s.get("testo", "")]
+            ver = [_re.sub(r"[^\w]", "", v) for v in ver]
+            if len(ver) < 2 or not all(v in {"vero", "falso"} for v in ver):
+                err.append('vero o falso: in almeno 2 tappe metti "⏱" subito prima di "Vero!" o "Falso!" (velo verde/rosso)')
+            elif "falso" not in ver:
+                err.append("vero o falso: serve almeno una tappa falsa")
         for s in sc["scene"]:
             if "⏱" in s.get("testo", "") and s["testo"].strip().startswith("⏱"):
                 err.append("⏱ va DENTRO la frase (dopo la domanda, prima della risposta), non all'inizio")

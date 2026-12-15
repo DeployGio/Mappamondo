@@ -293,7 +293,7 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
             for it in stop["items"]:
                 it["t"] = round(off + it["t"], 3)
             if s.get("timer"):  # quiz: orologio durante la pausa prima della risposta
-                stop["timer"] = [[round(a0 - a["start"], 3), round(a1 - a["start"], 3)] for a0, a1 in s["timer"]]
+                stop["timer"] = [[round(p[0] - a["start"], 3), round(p[1] - a["start"], 3)] + list(p[2:3]) for p in s["timer"]]
             a["stops"].append(stop)
             a["end"] = round(end, 3)
             plain[-1]["end"] = a["end"]

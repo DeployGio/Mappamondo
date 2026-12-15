@@ -31,6 +31,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   quiz metti `⏱` nel testo tra la domanda e la risposta: "In Giappone si chiama... ⏱ gyoza!". La voce si ferma 1,6 s,
   compare un orologio "INDOVINA!" con tic-tac, poi la risposta con l'adesivo. Il `nome` dell'elemento è la risposta
   (detta dopo ⏱). Non tutte le tappe: 3-5 per video, così il ritmo resta veloce. Mai `⏱` a inizio frase.
+- **Vero o falso con verdetto (Gio 15/12):** in ogni tappa `⏱` prima del verdetto, e la parola dopo `⏱` deve essere
+  "Vero" o "Falso": "In Germania a Natale si mangiano i würstel... ⏱ Vero!". Così parte il velo verde con ding
+  (vero) o rosso con buzzer (falso), il video resta visibile sotto. Almeno una tappa falsa.
 - **Intro di massimo 2 secondi (Gio 15/12):** la frase prima del primo paese ha al massimo 6-7 parole
   ("Lo sport di ogni paese.", "Chi porta i regali in Europa?"), poi subito la prima tappa. La camera parte già vicina.
 - **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`
