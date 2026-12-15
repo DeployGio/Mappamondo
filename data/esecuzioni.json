@@ -1252,5 +1252,81 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T23:30:59.615141+00:00",
+  "argomento": "Gli animali più pericolosi di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.5,
+   "sottotitoli": 9.2,
+   "remotion": 933.2,
+   "controllo qualità": 4.7
+  },
+  "esito": "in uscita 16/12 11:30",
+  "fonte_copione": "claude_qui",
+  "titolo": "Gli animali più pericolosi di ogni paese 🐊🌍",
+  "descrizione": "Gli animali più pericolosi di ogni paese: coccodrilli, cobra, mamba nero, calabroni giganti... e in Italia? Quale manca?\n\n#shorts #animali #mondo #mappa #natura",
+  "tag": [
+   "animali",
+   "animali pericolosi",
+   "natura",
+   "mondo",
+   "mappa",
+   "serpenti",
+   "ragni",
+   "geografia",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la cubomedusa. Gli Stati Uniti hanno l'alligatore, il grizzly e il serpente a sonagli. L'India ha il cobra reale e la tigre. Il Sudafrica ha l'ippopotamo, il leone e il mamba nero. Il Brasile ha l'anaconda, i piranha e il ragno più velenoso. Il Giappone ha il calabrone gigante. E qui in Italia abbiamo la vipera, la vedova nera, la tracina, il lupo e l'orso.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "niente cibo (Gio 16/12)",
+   "Italia alla fine con 5 animali"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 27.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261215-2330-gli-animali-pi-pericolosi-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.3,
+   "durata_s": 27.4,
+   "parole_al_secondo": 2.81,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-16T11:30:00+01:00",
+  "durata_totale_s": 968.5,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
