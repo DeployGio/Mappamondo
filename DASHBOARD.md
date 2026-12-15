@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 12:37_
+_Aggiornata: 15/12/2026 13:05_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 15/12/2026 12:37_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 6 — orari: 03:30, 07:30, 11:30, 15:30, 19:30, 23:30 |
 | Voce | Edge, a rotazione: Isabella, en-US-AndrewMultilingual, Diego, en-US-EmmaMultilingual |
-| Argomenti in coda | 4 |
+| Argomenti in coda | 5 |
 
 ## Connessioni
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 12 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 13.7 min |
+| Esecuzioni totali | 13 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 15.1 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 20 | 11 | 0 | 0 | 0 |
+| 0 | 26 | 12 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
 | 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
 | 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
 | 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
@@ -70,25 +71,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Il portafortuna di ogni paese 🍀🌍**
+**Il dolce di Natale di ogni regione 🎄🇮🇹**
 
-- Argomento: Il portafortuna di ogni paese
+- Argomento: Il dolce di Natale di ogni regione d'Italia
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 12.7s, sottotitoli 8.6s, remotion 689.6s, controllo qualità 5.1s
+- Tempi: copione 0.0s, voce 55.8s, sottotitoli 18.8s, remotion 1254.0s, controllo qualità 7.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 42.0s · 2.1 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 39.0s · 2.18 parole/s · Volume -15.0 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-0707-il-portafortuna-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261215-1142-il-dolce-di-natale-di-ogni-regione-d-italia.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Indovina il portafortuna. In Guatemala, bamboline mangia-pensieri. Dodici, a mezzanotte, in Spagna: gli acini d'uva. Un occhio blu, in Turchia: il nazar. Una foglia in più, in Irlanda: il quadrifoglio. Al polso, in Brasile: il nastrino dei desideri. Rosso e a punta, in Italia: il cornetto. Sopra la porta, nel Regno Unito: il ferro di cavallo. Un gatto che saluta, in Giappone: il maneki-neko. Un animale da mangiare, in Germania: il maialino di marzapane. E in Guatemala? Racconti i problemi alle bamboline, e le metti sotto il cuscino.
+I dolci di Natale d'Italia. In Puglia, le cartellate col vincotto. In Sicilia, il buccellato, ripieno di fichi secchi. In Veneto, il pandoro, una stella a otto punte. In Liguria, il pandolce genovese, con l'uvetta. In Toscana, il panforte di Siena, con miele e mandorle. In Lombardia, il panettone, nato a Milano. In Trentino, lo zelten, pieno di frutta secca. In Abruzzo, il parrozzo, amato da D'Annunzio. In Campania, gli struffoli, palline fritte nel miele. E in Puglia, le cartellate, arrotolate a forma di rosa.
 
 </details>
 
@@ -109,8 +110,8 @@ Indovina il portafortuna. In Guatemala, bamboline mangia-pensieri. Dodici, a mez
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Egitto: scarabeo detto come amuleto antico
-- Cina: nodo rosso al posto del numero 8 (più facile da mostrare)
+- regioni con coordinate e zoom 5 gradi
+- panforte detto 'medievale' senza data precisa
 
 </details>
 
@@ -153,10 +154,11 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il portafortuna di ogni paese _( atlante mondo )_
-2. Lo sport nazionale di ogni paese _( atlante mondo )_
-3. L'animale simbolo di ogni paese _( atlante mondo )_
-4. Il dolce simbolo di ogni paese _( atlante mondo )_
+1. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+2. Il portafortuna di ogni paese _( atlante mondo )_
+3. Lo sport nazionale di ogni paese _( atlante mondo )_
+4. L'animale simbolo di ogni paese _( atlante mondo )_
+5. Il dolce simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
