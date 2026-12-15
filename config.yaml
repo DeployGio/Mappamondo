@@ -58,10 +58,9 @@ voce:
     # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco).
     # Gio 14/12 "cambiare voce ogni tanto, più energico": si aggiungono le voci multilingue (più espressive, dicono bene
     # i nomi stranieri); la pronuncia "all'italiana" di data/pronuncia.json vale solo per le voci it-IT.
+    # Gio 15/12 sera: si resta su Edge, ma solo voci italiane (le americane avevano l'accento)
     - {voce: "it-IT-IsabellaNeural", velocita: "+15%", tono: "+2Hz"}
-    - {voce: "en-US-AndrewMultilingualNeural", velocita: "+12%", tono: "+0Hz"}
     - {voce: "it-IT-DiegoNeural", velocita: "+18%", tono: "+2Hz"}
-    - {voce: "en-US-EmmaMultilingualNeural", velocita: "+12%", tono: "+0Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
