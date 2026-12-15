@@ -125,18 +125,22 @@ const Verdict: React.FC<{b: number; t: number; fps: number; ver: string}> = ({b,
   );
 };
 
-// Pannello finale degli indovina (Gio 16/12: "qualcosa di veloce"): "quante ne hai indovinate?" e il numero che sale
+// Pannello finale degli indovina (Gio 16/12: "qualcosa di veloce"): "quante ne hai indovinate? ?/N".
+// Il numero NON si dice: il "?" lampeggia, così la risposta la scrivono loro nei commenti (senza chiederlo a voce).
 const SCORE_DUR = 1.8;
 const ScoreCard: React.FC<{n: number; age: number; fps: number}> = ({n, age, fps}) => {
   const inS = spring({frame: age * fps, fps, config: {damping: 10, stiffness: 220}});
-  const k = Math.min(n, Math.floor(Math.max(0, age - 0.2) / 0.08));  // il contatore sale 0..n in un attimo
-  const pop = k === n ? 1 + 0.12 * Math.max(0, 1 - (age - 0.2 - n * 0.08) / 0.25) : 1;
+  const blink = 0.55 + 0.45 * Math.cos(age * 2 * Math.PI * 2.2);
+  const wob = Math.sin(age * 2 * Math.PI * 1.6) * 6;
   return (
     <div style={{position: 'absolute', left: 110, right: 110, top: 380, transform: `scale(${inS}) rotate(-3deg)`, transformOrigin: '50% 40%',
       background: '#FFE54C', borderRadius: 44, border: '8px solid #111', boxShadow: '0 24px 60px rgba(0,0,0,0.6)', padding: '30px 20px 10px',
       textAlign: 'center', fontFamily: 'Anton, Impact, sans-serif', color: '#111'}}>
       <div style={{fontSize: 74, lineHeight: 1.05}}>QUANTE NE HAI<br />INDOVINATE?</div>
-      <div style={{fontSize: 220, lineHeight: 1.1, transform: `scale(${pop})`}}>{k}<span style={{fontSize: 130}}>/{n}</span></div>
+      <div style={{fontSize: 220, lineHeight: 1.1}}>
+        <span style={{display: 'inline-block', color: '#DC2626', opacity: blink, transform: `rotate(${wob}deg)`}}>?</span>
+        <span style={{fontSize: 130}}>/{n}</span>
+      </div>
     </div>
   );
 };
