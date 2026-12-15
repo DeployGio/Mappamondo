@@ -169,7 +169,7 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
     op = Math.min(1, a / 0.15);
     blur = (1 - p) * 10;
   }
-  const lab = sp(a - 0.12 - pre, 12, 200);
+  const lab = sp(a - (anim === 'grande' ? 0.85 : 0.12 + pre), 12, 200);
   const fs = Math.max(30, Math.min(58, (size * 1.5) / Math.max(6, it.label.length) * 1.1));
   return (
     <div style={{position: 'absolute', left: x + dx, top: y, width: 0, height: 0}}>
@@ -178,7 +178,7 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
         {extras.filter((e: any) => e.key !== 'sh')}
         <div style={{position: 'absolute', left: -size / 2, top: -size / 2, width: size, height: size, opacity: op,
           transform: `scale(${sc}) scaleX(${sx}) rotate(${rot}deg)`, filter: blur > 0.3 ? `blur(${blur}px)` : undefined}}>
-          {forma === 'bolla' ? <div style={{position: 'absolute', left: size / 2 - size * 0.11, top: size * 0.86, width: 0, height: 0,
+          {forma === 'bolla' ? <div style={{position: 'absolute', left: size / 2 - size * 0.11, top: size * 0.965, width: 0, height: 0,
             borderLeft: `${size * 0.11}px solid transparent`, borderRight: `${size * 0.11}px solid transparent`, borderTop: `${size * 0.2}px solid white`,
             filter: 'drop-shadow(0 8px 8px rgba(0,0,0,0.4))'}} /> : null}
           {forma === 'cartolina' ? (
