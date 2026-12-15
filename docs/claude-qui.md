@@ -50,6 +50,10 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   quando le statistiche di quel video (retention, visualizzazioni) sono migliori della media degli altri. Annota nel
   rapporto: variante provata, risultato, decisione.
 - Toccare solo il repo DeployGio/Mappamondo, mai Clipping.
+- **MAI modificare con un push i file `.github/workflows/*.yml` che hanno `schedule:`** (pubblica, giornaliero,
+  riprova-caricamenti, settimanale, dashboard...). Se l'ultima modifica agli orari arriva dal bot Claude, GitHub NON
+  fa partire gli orari (15/12: niente pubblicato alle 03:30). Se serve cambiarli, scrivilo nel rapporto e chiedi a Gio
+  di farlo dal sito di GitHub.
 
 
 Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
