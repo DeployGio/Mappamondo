@@ -98,7 +98,7 @@ const STARS = Array.from({length: 160}, (_, i) => {
   return {x: (a - Math.floor(a)) * W, y: (b - Math.floor(b)) * H, r: 1 + ((i * 7) % 3), o: 0.3 + ((i * 13) % 7) / 10};
 });
 
-type GItem = {label: string; src?: string; t: number; anim?: string; nota?: string};
+type GItem = {label: string; src?: string; t: number; anim?: string; nota?: string; cut?: boolean};
 type GStop = {name: string; t0: number; t1: number; items: GItem[]; lon?: number; lat?: number; span?: number};
 
 // Quanto prima della parola parte l'entrata (la caduta deve TOCCARE terra quando la voce dice il nome)
@@ -181,7 +181,11 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
           {forma === 'bolla' ? <div style={{position: 'absolute', left: size / 2 - size * 0.11, top: size * 0.965, width: 0, height: 0,
             borderLeft: `${size * 0.11}px solid transparent`, borderRight: `${size * 0.11}px solid transparent`, borderTop: `${size * 0.2}px solid white`,
             filter: 'drop-shadow(0 8px 8px rgba(0,0,0,0.4))'}} /> : null}
-          {forma === 'cartolina' ? (
+          {forma === 'ritaglio' && it.cut && it.src ? (
+            // Gio 15/12: niente adesivo, solo il soggetto scontornato con un bordo bianco da sticker e l'ombra
+            <Img src={staticFile(it.src)} style={{position: 'absolute', left: -size * 0.15, top: -size * 0.25, width: size * 1.3, height: size * 1.3,
+              objectFit: 'contain', filter: 'drop-shadow(0 0 3px white) drop-shadow(0 0 3px white) drop-shadow(0 0 2px white) drop-shadow(0 16px 14px rgba(0,0,0,0.6))'}} />
+          ) : forma === 'cartolina' ? (
             // cartolina/polaroid: foto con bordo bianco largo sotto e il nome scritto sulla carta
             <div style={{position: 'absolute', left: size * 0.02, top: -size * 0.06, width: size * 0.96, height: size * 1.14, background: '#fbf8f1',
               borderRadius: 8, boxShadow: '0 20px 36px rgba(0,0,0,0.55)', padding: size * 0.05, boxSizing: 'border-box'}}>

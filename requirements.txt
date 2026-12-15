@@ -12,3 +12,4 @@ edge-tts>=7.0
 transformers
 torch
 pillow
+rembg[cpu]>=2.0

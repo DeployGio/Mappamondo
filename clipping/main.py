@@ -126,7 +126,6 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         render.WANTED[0] = sc.get("musica", "") or ""  # musica adatta alla storia, scelta da chi scrive il copione
         try:
             from . import remotion_render
-            remotion_render.STILE_CASA[0] = cfg.get("montaggio", {}).get("stile_adesivi") or "cartolina"
             remotion_render.STILE[0] = sc.get("stile") or (ready_doc.get("stile") if ready_path else "") or ""
         except Exception:
             pass
@@ -175,6 +174,11 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
                 video = render.render(cfg, segs, voice, ass, out, fx)
         run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs])
         print(f"Video pronto: {video}")
+        try:
+            from . import remotion_render
+            run.set(stile_adesivi=remotion_render.STILE_VIDEO[0])  # per capire dalle statistiche quale forma funziona meglio
+        except Exception:
+            pass
         try:
             from . import preview
             prev = preview.build(video, segs, out.name)

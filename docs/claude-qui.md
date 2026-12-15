@@ -33,11 +33,14 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   metti parte del nome (es. "Energica-03"). Cambia traccia da un video all'altro. Le classiche solo se il tema lo chiede.
   Altre tracce: workflow "Aggiungi musiche" (tipo energiche).
 - **Regolarità prima di tutto (Gio 15/12, sostituisce "cambia 3 cose a ogni video"):** il pubblico deve riconoscere
-  il canale. C'è UN formato di casa ("format di casa" in `data/regole.md`): globo satellitare, stile degli adesivi fisso
-  (`config.yaml` → `video.stile_adesivi`), stesse entrate, stesse etichette gialle, stesso ritmo. Ogni video uguale nella
-  forma: cambiano gli ARGOMENTI (belli, curiosi), i paesi, la scala e come si presenta la domanda iniziale.
-  Le entrate (`pop`, `drop`, `grande`, `spin`, `zoom`) e le `"nota"` gialle (2-4 per video, numero o fatto in 1-3 parole)
-  fanno parte del formato e si usano sempre allo stesso modo: `grande` sulla tappa più sorprendente.
+  il canale: globo satellitare, paese che si alza in 3D, stesse entrate (`grande` sulla tappa più sorprendente),
+  etichette gialle `"nota"` (2-4 per video, numero o fatto in 1-3 parole), stesso ritmo. Cambiano gli ARGOMENTI
+  (belli, curiosi), i paesi, la scala e la domanda iniziale.
+- **Forma delle immagini: si cerca la migliore (Gio 15/12):** cambia da video a video (`cerchio`, `cartolina`,
+  `quadrato`, `bolla`, `ritaglio` = niente adesivo, solo la persona/l'oggetto senza sfondo). Se il copione non mette
+  `"stile"` la sceglie il programma a caso; la forma usata finisce in `data/esecuzioni.json` (`stile_adesivi`).
+  Ogni settimana confronta le statistiche per forma: quando una è chiaramente migliore, diventa la più frequente.
+  Per argomenti con persone, animali o oggetti ben riconoscibili scegli `"stile": "ritaglio"`.
 - **Come si migliora:** piano piano, UNA cosa alla volta, mai una novità per ogni video. La novità si prova solo sul
   video "test" del giorno; passa al formato di casa solo se le statistiche sono migliori, e allora si scrive in
   `data/regole.md` e diventa la regola per tutti. Obiettivo: distinguersi sempre di più da Il Cartografo, ma con calma.

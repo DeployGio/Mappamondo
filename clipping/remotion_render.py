@@ -172,20 +172,54 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     return _title_from(raw, scene), ""
 
 
-def _sticker(el: dict, run: Path, name: str) -> tuple[str, str] | None:
-    """Mappamondo: foto libera (anche moderna) di un elemento, ritagliata quadrata per l'adesivo rotondo."""
+_REMBG = [None]
+
+
+def _cutout(im):
+    """Gio 15/12: "a volte niente adesivo, solo la persona/l'oggetto": toglie lo sfondo (rembg, modello u2net, gratis).
+    Restituisce un'immagine RGBA rifilata, o None se il ritaglio non è venuto bene."""
+    try:
+        if _REMBG[0] is None:
+            from rembg import new_session
+            _REMBG[0] = new_session("u2net")
+        from rembg import remove
+        cut = remove(im.convert("RGB"), session=_REMBG[0])
+    except Exception as e:
+        print(f"Ritaglio non disponibile: {e}")
+        return None
+    a = cut.getchannel("A")
+    box = a.point(lambda v: 255 if v > 40 else 0).getbbox()
+    if not box:
+        return None
+    filled = sum(1 for v in a.getdata() if v > 128) / (cut.width * cut.height)
+    if filled < 0.06 or filled > 0.9:  # quasi vuoto o sfondo non tolto: meglio la foto normale
+        return None
+    cut = cut.crop(box)
+    cut.thumbnail((640, 640))
+    return cut
+
+
+def _sticker(el: dict, run: Path, name: str, ritaglio: bool = False) -> tuple[str, str, bool] | None:
+    """Mappamondo: foto libera (anche moderna) di un elemento, ritagliata quadrata per l'adesivo
+    (o scontornata, senza sfondo, se lo stile del video è "ritaglio")."""
     for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + [el.get("nome", "")]:
         if not q:
             continue
         found = animate.commons_image(q, max_year=0, check=el.get("nome") or q)
         if found:
+            if ritaglio:
+                cut = _cutout(found[0])
+                if cut is not None:
+                    p = run / f"{name}.png"
+                    cut.save(p)
+                    return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}", True
             im = found[0].convert("RGB")
             side = min(im.size)
             left, top = (im.width - side) // 2, max(0, (im.height - side) // 2)
             im = im.crop((left, top, left + side, top + side)).resize((640, 640))
             p = run / f"{name}.jpg"
             im.save(p, quality=90)
-            return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}"
+            return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}", False
     return None
 
 
@@ -199,9 +233,9 @@ def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | N
     return None
 
 
-FORME = ["cerchio", "cartolina", "quadrato", "bolla"]
+FORME = ["cerchio", "cartolina", "quadrato", "bolla", "ritaglio"]
 STILE = [""]  # impostato da main dal campo "stile" del copione (solo per il video test)
-STILE_CASA = ["cartolina"]  # format di casa, da config montaggio.stile_adesivi
+STILE_VIDEO = [""]  # forma scelta per il video in corso (Gio 15/12: varia da video a video, si misura quale va meglio)
 
 
 def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
@@ -213,7 +247,7 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
     for k, el in enumerate(els[:4]):
         st = None
         try:
-            st = _sticker(el, run, f"a{idx:02d}_{k}")
+            st = _sticker(el, run, f"a{idx:02d}_{k}", ritaglio=STILE_VIDEO[0] == "ritaglio")
         except Exception as e:
             print(f"Adesivo '{el.get('nome')}' non riuscito: {e}")
         if st:
@@ -221,7 +255,7 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
         t = _word_time(words, el.get("nome", ""), s["start"], end) or first + k * (end - first) / (n + 0.5)
         # entrate a rotazione (Gio 14/12: "varia"): dal nulla, dal cielo, girando, dalla camera; il copione può sceglierla
         anim = el.get("anim") or ["pop", "drop", "grande", "spin", "zoom"][(idx * 3 + k) % 5]
-        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "t": round(t - s["start"], 3), "anim": anim,
+        items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "cut": bool(st and st[2]), "t": round(t - s["start"], 3), "anim": anim,
                       "nota": (el.get("nota") or "")[:18]})
     stop = {"name": l1.get("nome", ""), "t0": 0.0, "t1": round(end - s["start"], 3), "items": items}
     if l1.get("lon") or l1.get("lat"):
@@ -234,6 +268,7 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
 def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None) -> tuple[list[dict], list[str], list[dict], list[dict]]:
     """Prepara i visual di tutte le scene. Restituisce (segmenti Remotion, crediti, problemi, segmenti per anteprima)."""
     segs, credits, issues, plain = [], [], [], []
+    STILE_VIDEO[0] = STILE[0] if STILE[0] in FORME else random.choice(FORME)
     rng = random.Random(len(timed) * 7 + int(timed[-1]["end"] * 10))
     for i, s in enumerate(timed):
         end = timed[i + 1]["start"] if i + 1 < len(timed) else s["end"] + 0.6
@@ -244,8 +279,8 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
             if segs and segs[-1]["type"] == "atlas" and abs(segs[-1]["end"] - s["start"]) < 0.01:
                 a = segs[-1]
             else:
-                # Gio 15/12: forma degli adesivi fissa (format di casa); solo il video test può cambiarla con "stile"
-                stile = STILE[0] if STILE[0] in FORME else STILE_CASA[0]
+                # Gio 15/12: la forma degli adesivi cambia da video a video (il copione può sceglierla con "stile")
+                stile = STILE_VIDEO[0]
                 a = {"type": "atlas", "stops": [], "seed": i + random.randint(0, 50), "start": round(s["start"], 3), "end": round(s["start"], 3),
                      "stile": stile}
                 print(f"Stile adesivi: {stile}")

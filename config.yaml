@@ -76,7 +76,6 @@ montaggio:
   parole_per_riga: 3
   colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
   colore_evidenziato: "&H0000E5FF"  # giallo
-  stile_adesivi: cartolina     # format di casa (Gio 15/12): tutti i video uguali nella forma
   volume_musica: 0.24          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
   zoom_lento: true
 
