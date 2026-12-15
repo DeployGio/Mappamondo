@@ -198,6 +198,11 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         cfg["_voce_copione"] = sc.get("voce") or (ready_doc.get("voce") if ready_path else "") or ""  # il copione può chiedere una voce (varianti di prova)
         pres = (ready_doc.get("presentazione") if ready_path else "") or sc.get("presentazione") or ""
         cfg["_ritmo_extra"] = cfg.get("voce", {}).get("ritmo_format", {}).get(pres, 0)
+        try:
+            from . import remotion_render as _rr
+            _rr.PRESENTAZIONE[0] = pres
+        except Exception:
+            pass
         voce = tts.pick_voice(cfg)
         run.set(voce_edge=voce)
         print(f"Voce: {voce}")

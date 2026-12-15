@@ -245,6 +245,7 @@ FORME = ["cerchio", "cartolina", "quadrato", "bolla", "ritaglio"]
 STILE = [""]  # impostato da main dal campo "stile" del copione (solo per il video test)
 STILE_VIDEO = [""]  # forma scelta per il video in corso (Gio 15/12: varia da video a video, si misura quale va meglio)
 FORMULA = [""]  # "B" = formula B (Gio 15/12 sera, video test): fino a 5 elementi per tappa, prima immagine a 0,2 s
+PRESENTAZIONE = [""]  # "elenco", "quiz", "vero o falso"...: sceglie lo stile della copertina
 
 
 def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
@@ -402,7 +403,8 @@ def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = N
     if len(lines) > 2:  # parole sciolte (dal titolo): due righe bilanciate
         h = (len(lines) + 1) // 2
         lines = [" ".join(lines[:h]), " ".join(lines[h:])]
-    props = {"image": img, "lines": lines, "tag": "GIRO DEL MONDO", "theme": _theme()}
+    fmt = {"vero o falso": "vero_falso", "quiz": "indovina", "indovina": "indovina"}.get(PRESENTAZIONE[0], "classico")
+    props = {"image": img, "lines": lines, "tag": "GIRO DEL MONDO", "theme": _theme(), "format": fmt}  # Gio 16/12: copertina per format
     pfile = out / "cover_props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False))
     path = out / "copertina.jpg"
