@@ -127,8 +127,9 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 if nome.lower() not in noti and not (l1.get("lon") or l1.get("lat")):
                     err.append(f"{where}: atlante, paese sconosciuto '{nome}' (nome italiano di uno stato di oggi) e senza coordinate")
                 els = v.get("elementi") or []
-                if not 1 <= len(els) <= 4:
-                    err.append(f"{where}: atlante vuole da 1 a 4 'elementi' ({{nome, cerca}})")
+                maxe = 5 if str(d.get("formula", "")).upper() == "B" else 4  # formula B (Gio 15/12 sera): fino a 5 cose per paese
+                if not 1 <= len(els) <= maxe:
+                    err.append(f"{where}: atlante vuole da 1 a {maxe} 'elementi' ({{nome, cerca}})")
                 for el in els:
                     if not el.get("nome") or len((el.get("cerca") or "").split()) < 1:
                         err.append(f"{where}: elemento senza nome o senza 'cerca' (ricerca Commons in inglese)")

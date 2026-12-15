@@ -237,15 +237,17 @@ def _word_time(words: list[dict], label: str, t0: float, t1: float) -> float | N
 FORME = ["cerchio", "cartolina", "quadrato", "bolla", "ritaglio"]
 STILE = [""]  # impostato da main dal campo "stile" del copione (solo per il video test)
 STILE_VIDEO = [""]  # forma scelta per il video in corso (Gio 15/12: varia da video a video, si misura quale va meglio)
+FORMULA = [""]  # "B" = formula B (Gio 15/12 sera, video test): fino a 5 elementi per tappa, prima immagine a 0,2 s
 
 
 def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list[dict], credits: list[str]) -> dict:
     l1 = raw.get("luogo1") or {}
     els = raw.get("elementi") or [{"nome": r, "cerca": r} for r in raw.get("righe", []) if r]
-    n = max(1, len(els[:4]))
+    maxe = 5 if FORMULA[0] == "B" else 4
+    n = max(1, len(els[:maxe]))
     first = s["start"] + min(0.9, (end - s["start"]) * 0.4)
     items = []
-    for k, el in enumerate(els[:4]):
+    for k, el in enumerate(els[:maxe]):
         st = None
         try:
             st = _sticker(el, run, f"a{idx:02d}_{k}", ritaglio=STILE_VIDEO[0] == "ritaglio")
@@ -254,8 +256,12 @@ def _atlas_stop(s: dict, end: float, raw: dict, run: Path, idx: int, words: list
         if st:
             credits.append(st[1])
         t = _word_time(words, el.get("nome", ""), s["start"], end) or first + k * (end - first) / (n + 0.5)
+        if FORMULA[0] == "B" and idx == 0 and k == 0:
+            t = min(t, s["start"] + 0.2)  # formula B: la prima immagine è già sullo schermo a 0,2 s (gancio visivo)
         # entrate a rotazione (Gio 14/12: "varia"): dal nulla, dal cielo, girando, dalla camera; il copione può sceglierla
         anim = el.get("anim") or ["pop", "drop", "grande", "spin", "zoom"][(idx * 3 + k) % 5]
+        if FORMULA[0] == "B" and not el.get("anim"):
+            anim = "zoom" if (idx == 0 and k == 0) else ["pop", "drop", "spin"][(idx + k) % 3]  # entrate rapide, il ritmo non si ferma
         items.append({"label": el.get("nome", ""), "src": st[0] if st else "", "cut": bool(st and st[2]), "t": round(t - s["start"], 3), "anim": anim,
                       "nota": (el.get("nota") or "")[:18]})
     stop = {"name": l1.get("nome", ""), "t0": 0.0, "t1": round(end - s["start"], 3), "items": items}
@@ -283,7 +289,7 @@ def build_segments(timed: list[dict], run: Path, words: list[dict] | None = None
                 # Gio 15/12: la forma degli adesivi cambia da video a video (il copione può sceglierla con "stile")
                 stile = STILE_VIDEO[0]
                 a = {"type": "atlas", "stops": [], "seed": i + random.randint(0, 50), "start": round(s["start"], 3), "end": round(s["start"], 3),
-                     "stile": stile}
+                     "stile": stile, "formula": FORMULA[0]}
                 print(f"Stile adesivi: {stile}")
                 segs.append(a)
                 plain.append({"start": a["start"], "end": a["end"], "duration": 0, "testo": f"[atlante] {s['testo']}", "atlas": a})

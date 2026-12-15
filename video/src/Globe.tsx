@@ -148,6 +148,15 @@ const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: 
 };
 
 // Quanto prima della parola parte l'entrata (la caduta deve TOCCARE terra quando la voce dice il nome)
+// Gio 15/12 sera, "formula B" (video test): fino a 5 cose per paese, più grandi e più sparse, come un album di figurine
+const OFFS_B: [number, number][][] = [
+  [[0, 0]],
+  [[-210, -90], [210, 90]],
+  [[0, -270], [-250, 160], [250, 160]],
+  [[-230, -230], [230, -230], [-230, 230], [230, 230]],
+  [[0, -400], [-290, -70], [290, -70], [-190, 320], [190, 320]],
+];
+
 export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15, grande: 0.05};
 
 // Gio 14/12: pop-up vari che "compaiono dal nulla" o "cadono dal cielo", ognuno col suo suono (clipping/sfx.py).
@@ -287,12 +296,13 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   }, [features, seg.stops]);
   if (!features || !stops.length) return null;
   const t = frame / fps;
+  const B = seg.formula === 'B';
   let i = 0;
   const LEAD = 0.18; // Gio 14/12 "più fluido": la camera parte un attimo PRIMA che la voce dica il paese
   while (i + 1 < stops.length && t >= stops[i + 1].t0 - LEAD) i++;
   const st = stops[i];
   // 15/12 notte: tetto a 75 gradi, se no i paesi enormi (Russia, Canada) fanno rimpicciolire il globo a una pallina
-  const spanOf = (s: number) => Math.min(75, Math.max(14, s * 1.35));
+  const spanOf = (s: number) => B ? Math.min(42, Math.max(11, s * 0.95)) : Math.min(75, Math.max(14, s * 1.35));  // formula B: camera più vicina
   // tempi di ogni tappa: partenza del volo (un attimo prima della voce), durata del volo, pausa
   const t0cOf = (j: number) => (j > 0 ? stops[j].t0 - LEAD : stops[j].t0);
   const flyOf = (j: number) => (j === 0 ? Math.min(1.0, (stops[j].t1 - stops[j].t0) * 0.4) : Math.min(0.55, (stops[j].t1 - stops[j].t0) * 0.35)); // transizioni rapide
@@ -306,7 +316,9 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   };
   const cur = {lon: st.cam.lon, lat: st.cam.lat, span: spanOf(st.cam.span)};
   // si parte dal globo intero, che gira piano verso la prima tappa; il volo parte da dove la camera era davvero
-  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 35, lat: cur.lat - 12, span: 100}  // Gio 15/12: l'intro parte SEMPRE dal globo intero nello spazio e si tuffa sul primo paese (entro 1 s)
+  const prev = i > 0 ? restOf(i - 1, t0cOf(i))
+    : B ? {lon: cur.lon + 4, lat: cur.lat - 1.5, span: cur.span * 1.3}  // formula B: niente globo nello spazio, si parte già sul primo paese
+    : {lon: cur.lon + 35, lat: cur.lat - 12, span: 100}  // Gio 15/12: l'intro parte SEMPRE dal globo intero nello spazio e si tuffa sul primo paese (entro 1 s)
   const fly = flyOf(i);
   const t0c = t0cOf(i);
   const u = Math.max(0, Math.min(1, (t - t0c) / fly));
@@ -435,19 +447,24 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
         // gli adesivi seguono lo zoom (più piccoli quando la camera si allontana) e si inclinano verso il bordo del globo
         const k = Math.max(0.35, Math.min(1.2, spanOf(s.cam.span) / span));
         const depth = Math.cos(geoDistance(s.anchor, center));
-        const offs = OFFS[Math.min(OFFS.length - 1, s.items.length - 1)] || [];
+        const OF = B ? OFFS_B : OFFS;
+        const nIt = Math.min(B ? 5 : 4, s.items.length);
+        const offs = OF[Math.min(OF.length - 1, nIt - 1)] || [];
         const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
         const lines = pin && t >= (s.items[0]?.t ?? 0) - 0.4 ? [<svg key={`pin${j}`} width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
           <line x1={pin[0]} y1={pin[1]} x2={ax} y2={ay + 120} stroke="white" strokeWidth={6} strokeDasharray="14 10" strokeLinecap="round" />
           <circle cx={pin[0]} cy={pin[1]} r={14} fill={color} stroke="white" strokeWidth={5} />
         </svg>] : [];
-        return [...lines, ...s.items.slice(0, 4).map((it, q) => {
+        return [...lines, ...s.items.slice(0, nIt).map((it, q) => {
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
           // l'adesivo della tappa attuale è grande; quando la camera riparte si rimpicciolisce con una molla
           const shrink = s === st ? 0 : spring({frame: (t - s.t1) * fps, fps, config: {damping: 14, stiffness: 120}});
-          const size = (340 - 190 * shrink) * k * (0.6 + 0.4 * depth);
+          const big = B ? (nIt <= 2 ? 480 : nIt === 3 ? 420 : nIt === 4 ? 360 : 320) : 340;
+          const size = (big - (B ? 230 : 190) * shrink) * k * (0.6 + 0.4 * depth);
           const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
-          return <PopSticker key={`${j}-${q}`} x={ax + offs[q][0] * k * (1 - 0.4 * shrink)} y={(s === st ? Math.max(220, Math.min(1180, yy)) : yy) + bob}
+          const xx = ax + offs[q][0] * k * (1 - 0.4 * shrink);
+          return <PopSticker key={`${j}-${q}`} x={B && s === st ? Math.max(size * 0.55, Math.min(W - size * 0.55, xx)) : xx}
+            y={(s === st ? Math.max(B ? 260 : 220, Math.min(B ? 1250 : 1180, yy)) : yy) + bob}
             it={it} age={t - it.t} size={size} tilt={(q % 2 ? 4 : -4) * (seg.stile === 'cartolina' ? 2 : 1)} color={color} fps={fps}
             forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
         })];

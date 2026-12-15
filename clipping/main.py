@@ -180,6 +180,10 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             remotion_render.PERSONE[0] = (ready_doc.get("soggetto") if ready_path else "") == "persone" or bool(_re.search(
                 r"cantant|attor|attric|calciator|sportiv|campion|president|re |regin|personagg|person|famos|scienziat|inventor|artist|pittor|scrittor|youtuber|influencer|sant", arg))
             remotion_render.STILE[0] = sc.get("stile") or (ready_doc.get("stile") if ready_path else "") or ""
+            # Gio 15/12 sera: video test "formula B" (niente intro, immagini grandi ritagliate subito, 3-5 cose per paese, finale in Italia)
+            remotion_render.FORMULA[0] = str(sc.get("formula") or (ready_doc.get("formula") if ready_path else "") or "").upper()
+            if remotion_render.FORMULA[0] == "B" and not remotion_render.STILE[0]:
+                remotion_render.STILE[0] = "ritaglio"
         except Exception:
             pass
         cfg["_voce_copione"] = sc.get("voce") or (ready_doc.get("voce") if ready_path else "") or ""  # il copione può chiedere una voce (varianti di prova)
