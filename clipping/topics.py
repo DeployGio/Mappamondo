@@ -140,7 +140,7 @@ def next_ready(only: str = "") -> tuple[Path, dict] | None:
         except Exception as e:
             print(f"Copione pronto illeggibile {p.name}: {e}")
             continue
-        if is_duplicate(d.get("argomento", ""), seen, 0.9):
+        if is_duplicate(d.get("argomento", ""), seen, 0.9) and not d.get("rifacimento"):  # "rifacimento": video da rifare (es. foto sbagliata)
             print(f"Copione pronto già usato, lo salto: {p.name}")
             continue
         return p, d
