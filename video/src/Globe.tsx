@@ -258,7 +258,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   };
   const cur = {lon: st.cam.lon, lat: st.cam.lat, span: spanOf(st.cam.span)};
   // si parte dal globo intero, che gira piano verso la prima tappa; il volo parte da dove la camera era davvero
-  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 25, lat: cur.lat - 8, span: Math.max(cur.span * 2.2, 50)}  // Gio 15/12: si parte già vicino, intro <= 2 s;
+  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 35, lat: cur.lat - 12, span: 100}  // Gio 15/12: l'intro parte SEMPRE dal globo intero nello spazio e si tuffa sul primo paese (entro 1 s)
   const fly = flyOf(i);
   const t0c = t0cOf(i);
   const u = Math.max(0, Math.min(1, (t - t0c) / fly));

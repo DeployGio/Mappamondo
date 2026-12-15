@@ -25,3 +25,4 @@
 - Globo satellitare NASA, paese che si alza in 3D, camera che vola.
 - Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
+- Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
