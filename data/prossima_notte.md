@@ -14,3 +14,9 @@
 - Pato: la foto trovata era un calciatore (CLIP debole). Se CLIP < soglia meglio l'adesivo con la sola iniziale che una foto sbagliata.
 - Sotto il globo in Sud America compare un ovale bianco sfocato (Antartide/ghiaccio del polo nella texture): sistemare.
 - Il campo "voce" a livello principale del copione ora viene letto (prima veniva ignorato: è uscita Emma invece di Andrew).
+
+## Dal video "Regali in Europa" v2 (15/12)
+- Ritorno finale sullo stesso paese: compaiono due adesivi uguali (quello vecchio piccolo + quello nuovo). Al ritorno nascondere il vecchio.
+- Russia evidenziata resta gialla enorme nelle tappe dopo (Finlandia, Svezia): i paesi già visitati molto grandi vanno sbiaditi di più.
+- Re Magi: foto poco chiara (strada). Provare "Reyes Magos" / "Adoration of the Magi".
+- Durata montaggio ~45 min per video (Commons lento): valutare cache delle immagini già usate.
