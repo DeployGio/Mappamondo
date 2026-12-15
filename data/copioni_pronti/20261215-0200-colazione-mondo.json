@@ -1,0 +1,446 @@
+{
+ "argomento": "La colazione tipica di ogni paese",
+ "angolo": "pensi a cappuccino e cornetto, ma nel mondo a colazione c'è zuppa, fave e pesce",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "sorpresa",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "si parte dalla colazione più strana (Colombia, latte con uovo e cipolla), giro del mondo, si torna in Colombia per il loop",
+  "titolo": "Cosa si mangia a colazione nel mondo? ☕🌍",
+  "descrizione": "La colazione tipica di ogni paese: in Colombia latte con uovo, in Giappone il pesce, in Egitto le fave. Tu cosa mangi al mattino? #shorts #colazione #mappa #cibo #mondo",
+  "tag": [
+   "colazione",
+   "cibo",
+   "mondo",
+   "mappa",
+   "geografia",
+   "curiosità",
+   "paesi",
+   "cucina",
+   "shorts"
+  ],
+  "musica": "Energica-01",
+  "copertina": [
+   "COLAZIONE",
+   "COL PESCE?"
+  ],
+  "pronuncia": {
+   "changua": "ciàngua",
+   "ful medames": "ful medàmes",
+   "chilaquiles": "cilakìles",
+   "shakshuka": "sciakscìuka",
+   "congee": "cònggi",
+   "pão de queijo": "pàun de chèigio",
+   "phở": "fò",
+   "pho": "fò",
+   "miso": "mìso"
+  },
+  "problemi_corretti": [
+   "tolta l'etimologia di kahvaltı (fonti non concordi)",
+   "ogni tappa sta in piedi da sola (ordine mescolato)"
+  ],
+  "ricerca": {
+   "storia_vera": "colazioni tradizionali dei vari paesi",
+   "fatti": [
+    "La changua è la zuppa di latte, uova in camicia e cipollotto della colazione di Bogotá.",
+    "Il ful medames (fave stufate) è la colazione più comune in Egitto.",
+    "La colazione giapponese tradizionale ha riso, zuppa di miso e pesce alla griglia.",
+    "I chilaquiles (tortillas fritte con salsa) sono una colazione tipica messicana.",
+    "La shakshuka (uova cotte nel sugo di pomodoro) è una colazione molto diffusa in Israele e Nord Africa.",
+    "In Cina il congee (pappa di riso) è una colazione tradizionale; in Vietnam il phở si mangia spesso al mattino."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Changua",
+    "https://www.lonelyplanet.com/articles/eat-like-a-local-in-bogota-five-traditional-colombian-breakfasts",
+    "https://en.wikipedia.org/wiki/Ful_medames",
+    "https://en.wikipedia.org/wiki/Chilaquiles",
+    "https://en.wikipedia.org/wiki/Shakshouka",
+    "https://en.wikipedia.org/wiki/Congee",
+    "https://en.wikipedia.org/wiki/Pho"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "La colazione nel mondo. In Colombia, la changua: latte, uovo e cipolla.",
+    "cosa_si_vede": "Colombia: Changua",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Colombia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Changua",
+        "cerca": "Changua",
+        "alternative": [
+         "Changua Bogota"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Giappone, zuppa di miso e pesce alla griglia.",
+    "cosa_si_vede": "Giappone: Zuppa di miso, Pesce",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Zuppa di miso",
+        "cerca": "Miso soup",
+        "alternative": []
+       },
+       {
+        "nome": "Pesce",
+        "cerca": "Japanese breakfast grilled fish",
+        "alternative": [
+         "Japanese breakfast"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Egitto, fave stufate: il ful medames.",
+    "cosa_si_vede": "Egitto: Ful medames",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Ful medames",
+        "cerca": "Ful medames",
+        "alternative": [
+         "Foul medames"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Turchia, formaggi, olive e pomodori.",
+    "cosa_si_vede": "Turchia: Olive",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Turchia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Olive",
+        "cerca": "Turkish breakfast",
+        "alternative": [
+         "Turkish breakfast table"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Messico, i chilaquiles: tortillas fritte con la salsa.",
+    "cosa_si_vede": "Messico: Chilaquiles",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Chilaquiles",
+        "cerca": "Chilaquiles",
+        "alternative": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Israele, la shakshuka, uova cotte nel pomodoro.",
+    "cosa_si_vede": "Israele: Shakshuka",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Israele",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Shakshuka",
+        "cerca": "Shakshouka",
+        "alternative": [
+         "Shakshuka"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Brasile, il pão de queijo, pane al formaggio.",
+    "cosa_si_vede": "Brasile: Pão de queijo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pão de queijo",
+        "cerca": "Pao de queijo",
+        "alternative": [
+         "Cheese bread Brazil"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Vietnam, una zuppa di noodles: il phở.",
+    "cosa_si_vede": "Vietnam: Phở",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Vietnam",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Phở",
+        "cerca": "Pho bo",
+        "alternative": [
+         "Pho"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, cappuccino e cornetto, in piedi al bar.",
+    "cosa_si_vede": "Italia: Cappuccino, Cornetto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Cappuccino",
+        "cerca": "Cappuccino",
+        "alternative": []
+       },
+       {
+        "nome": "Cornetto",
+        "cerca": "Cornetto pastry",
+        "alternative": [
+         "Cornetto"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Colombia? Latte, uovo e cipolla: la changua.",
+    "cosa_si_vede": "Colombia: Changua",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Colombia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Changua",
+        "cerca": "Changua",
+        "alternative": [
+         "Changua Bogota"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8
+ }
+}

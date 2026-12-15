@@ -1,0 +1,405 @@
+{
+ "argomento": "Cosa si mangia a Natale nel mondo, vero o falso",
+ "angolo": "vero o falso: sembrano inventate, ma quasi tutte sono vere (una è falsa)",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "vero o falso",
+ "test": "gancio aperto: la prima tappa (Giappone) fa la domanda e la risposta 'vero' arriva solo all'ultima, al ritorno del loop. Si misura se la retention di questo video supera la media; se sì, il gancio aperto passa agli altri quiz e vero o falso.",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "domanda in Giappone senza risposta, giro del mondo con vero/falso a ogni tappa (una falsa: l'Italia), risposta in Giappone alla fine che fa ripartire il loop",
+  "titolo": "Vero o falso: la cena di Natale nel mondo 🎄🌍",
+  "descrizione": "Cosa si mangia a Natale nel mondo? Vero o falso: la carpa nella vasca da bagno, il pudding in fiamme, il pollo fritto in Giappone... Quante ne indovini? #shorts #natale #cibo #mondo #mappa",
+  "tag": [
+   "natale",
+   "cena di natale",
+   "vigilia",
+   "mondo",
+   "tradizioni",
+   "vero o falso",
+   "cibo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-08",
+  "copertina": [
+   "VERO",
+   "O FALSO?"
+  ],
+  "pronuncia": {
+   "hallacas": "agiàcas",
+   "queso de bola": "chèso de bòla",
+   "würstel": "vùrstel",
+   "pudding": "pùdding"
+  },
+  "problemi_corretti": [
+   "niente nomi di marchi (catena di pollo fritto non nominata)",
+   "una tappa falsa per rendere vero il gioco",
+   "Italia: 'in molte case' perché il pesce alla vigilia non è ovunque"
+  ],
+  "ricerca": {
+   "storia_vera": "tradizioni culinarie natalizie",
+   "fatti": [
+    "In Giappone milioni di famiglie mangiano pollo fritto da fast food a Natale, tradizione nata da una campagna del 1974; si prenota settimane prima.",
+    "In Polonia la carpa per la cena della vigilia (Wigilia) veniva tenuta viva nella vasca da bagno.",
+    "In Germania la cena più comune della vigilia è würstel con insalata di patate.",
+    "In Provenza dopo la cena della vigilia si servono tredici dessert.",
+    "Nel Regno Unito il Christmas pudding si serve bagnato di brandy e acceso.",
+    "In Portogallo la cena della vigilia (consoada) è baccalà con verdure; in Venezuela le hallacas sono avvolte in foglie di banano.",
+    "Nelle Filippine il queso de bola (formaggio Edam) è tipico della Noche Buena; in Australia a Natale si mangiano gamberi, spesso all'aperto.",
+    "In Italia la vigilia tradizionalmente è 'di magro': in molte case si mangia pesce, non arrosto."
+   ],
+   "fonti": [
+    "https://www.smithsonianmag.com/arts-culture/why-japan-is-obsessed-with-kentucky-fried-chicken-on-christmas-1-161666960",
+    "https://fortune.com/2025/12/22/christmas-traditions-kfc-japan-since-1970s/",
+    "https://notesfrompoland.com/2024/12/18/carp-in-the-bath-hay-on-the-table-and-home-alone-the-most-unusual-polish-christmas-traditions/",
+    "https://culture.pl/en/article/the-12-dishes-of-polish-christmas",
+    "https://www.deutschland.de/en/topic/life/how-germany-celebrates-christmas",
+    "https://germangirlinamerica.com/christmas-eve-dinner-in-germany-wurstchen-mit-kartoffelsalat/",
+    "https://en.wikipedia.org/wiki/Thirteen_desserts",
+    "https://francetoday.com/culture/lifestyle/a_provencal_christmas_the_thirteen_desserts/",
+    "https://en.wikipedia.org/wiki/Christmas_pudding",
+    "https://en.wikipedia.org/wiki/Hallaca",
+    "https://en.wikipedia.org/wiki/Consoada"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Vero o falso? In Giappone, a Natale, si mangia pollo fritto del fast food.",
+    "cosa_si_vede": "Giappone: Pollo fritto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pollo fritto",
+        "cerca": "Fried chicken",
+        "alternative": [
+         "Fried chicken bucket"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Polonia, la carpa della vigilia nuota nella vasca da bagno. Vero.",
+    "cosa_si_vede": "Polonia: Carpa",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Polonia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Carpa",
+        "cerca": "Common carp",
+        "alternative": [
+         "Carp fish"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Germania, la vigilia, würstel e insalata di patate. Vero.",
+    "cosa_si_vede": "Germania: Würstel",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Germania",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Würstel",
+        "cerca": "Wiener sausages potato salad",
+        "alternative": [
+         "Kartoffelsalat"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Francia, in Provenza, tredici dolci dopo cena. Vero.",
+    "cosa_si_vede": "Francia: Tredici dolci",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Francia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Tredici dolci",
+        "cerca": "Thirteen desserts",
+        "alternative": [
+         "Treize desserts"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nel Regno Unito, al pudding si dà fuoco. Vero.",
+    "cosa_si_vede": "Regno Unito: Pudding",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pudding",
+        "cerca": "Christmas pudding flaming",
+        "alternative": [
+         "Christmas pudding"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, la vigilia, l'arrosto. Falso: in molte case, pesce.",
+    "cosa_si_vede": "Italia: Pesce",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pesce",
+        "cerca": "Baccala fritto",
+        "alternative": [
+         "Fried fish Italy"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Venezuela, le hallacas, cotte nelle foglie di banano. Vero.",
+    "cosa_si_vede": "Venezuela: Hallacas",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Venezuela",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Hallacas",
+        "cerca": "Hallaca",
+        "alternative": [
+         "Hallacas venezolanas"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Australia, gamberi in spiaggia. Vero.",
+    "cosa_si_vede": "Australia: Gamberi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Gamberi",
+        "cerca": "Prawns",
+        "alternative": [
+         "Cooked prawns"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Giappone? Vero: il pollo fritto si prenota settimane prima.",
+    "cosa_si_vede": "Giappone: Pollo fritto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pollo fritto",
+        "cerca": "Fried chicken",
+        "alternative": [
+         "Fried chicken bucket"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8
+ }
+}

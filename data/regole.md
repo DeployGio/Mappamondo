@@ -15,3 +15,8 @@
 - Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
 - Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente e si torna lì per il loop.
 - Intro massimo 2 secondi (Gio 15/12): 6-7 parole al massimo prima del primo paese, poi subito nel vivo.
+
+## Lezioni dalle anteprime
+- Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
+- Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta.
+- Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.

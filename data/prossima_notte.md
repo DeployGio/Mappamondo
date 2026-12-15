@@ -1,22 +1,16 @@
 # Lavoro per la prossima notte
 
-- Primo giro: leggere il video di prova "dolci del mondo" e i commenti di Gio.
-- Dal video animali (14/12, visto a 2 fps): "Unicorno" ha preso una foto di un edificio (statua troppo piccola) -> per
-  simboli/statue cercare "<nome> sculpture close-up" e scartare con CLIP le immagini dove il soggetto è piccolo;
-  "Lupo" è un esemplare imbalsamato in museo; "Gallo" è un gallo selvatico. Serve un controllo di coerenza più severo
-  (soglia CLIP più alta per gli animali e 2-3 candidati a confronto).
-- Il ghiaccio dell'Antartide si vede ancora come un ovale chiaro quando il globo è inclinato verso sud: scurirlo o
-  disegnare la costa antartica vera.
-- Copertine: YouTube le rifiuta finché il canale non è verificato col telefono (dirlo a Gio una volta sola).
+## Per primi
+- Leggere i risultati del test "gancio aperto" (cena di Natale, vero o falso) appena ci sono statistiche: retention contro la media.
+- Polo nord: alone bianco a raggi e anello chiaro (texture del globo vicino al polo) in tutti i video del Nord Europa; e ovale chiaro in Antartide. Correggere in `video/src/Globe.tsx` (GlobeRaster) o in `scripts/texture_globo.py`, provare con still su Islanda/Svezia.
+- Whisper: huggingface.co è bloccato nella sessione notturna. Aggiungere al workflow giornaliero un passo che trascrive con faster-whisper l'ultimo video e salva il testo in `data/trascrizioni/`, così la notte dopo si confrontano i nomi stranieri.
+- Guardare a 1 fps il primo video con il nome della regione in alto (dolci di Natale delle regioni): leggibile? copre gli adesivi?
 
-## Dal video di prova sport (15/12, 00:20)
-- Prima tappa Italia: l'adesivo "calcio" non compare quando la voce dice "il calcio" (compare solo alla fine). Controllare _word_time sulla prima scena (titolo + tappa nella stessa frase).
-- Pato: la foto trovata era un calciatore (CLIP debole). Se CLIP < soglia meglio l'adesivo con la sola iniziale che una foto sbagliata.
-- Sotto il globo in Sud America compare un ovale bianco sfocato (Antartide/ghiaccio del polo nella texture): sistemare.
-- Il campo "voce" a livello principale del copione ora viene letto (prima veniva ignorato: è uscita Emma invece di Andrew).
+## Da prima (ancora aperti)
+- Adesivi: per animali/statue cercare "<nome> sculpture close-up", scartare con CLIP le immagini dove il soggetto è piccolo; 2-3 candidati a confronto. Se CLIP < soglia meglio l'adesivo con l'iniziale che una foto sbagliata (pato = calciatore, unicorno = edificio).
+- Prima tappa: l'adesivo deve uscire quando la voce dice il nome anche nella frase con l'intro (controllare _word_time sulla prima scena).
+- Durata montaggio ~45 min (Commons lento): cache delle immagini già usate.
+- Copertine: YouTube le rifiuta finché il canale non è verificato col telefono.
 
-## Dal video "Regali in Europa" v2 (15/12)
-- Ritorno finale sullo stesso paese: compaiono due adesivi uguali (quello vecchio piccolo + quello nuovo). Al ritorno nascondere il vecchio.
-- Russia evidenziata resta gialla enorme nelle tappe dopo (Finlandia, Svezia): i paesi già visitati molto grandi vanno sbiaditi di più.
-- Re Magi: foto poco chiara (strada). Provare "Reyes Magos" / "Adoration of the Magi".
-- Durata montaggio ~45 min per video (Commons lento): valutare cache delle immagini già usate.
+## Fatto il 15/12 (tolto dalla lista)
+- Doppio adesivo al ritorno, paesi visitati troppo accesi, Russia rimpicciolita, nome della regione nella scala paese.

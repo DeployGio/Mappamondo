@@ -201,7 +201,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
       if (st.span) cam.span = st.span;
       const anchor = (f && !local ? geoCentroid(mainPart(f) as any) : [cam.lon, cam.lat]) as [number, number];
       cam.lon = anchor[0]; cam.lat = anchor[1];
-      return {...st, f, cam, anchor};
+      return {...st, f, cam, anchor, local};
     });
   }, [features, seg.stops]);
   if (!features || !stops.length) return null;
@@ -210,7 +210,8 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   const LEAD = 0.18; // Gio 14/12 "più fluido": la camera parte un attimo PRIMA che la voce dica il paese
   while (i + 1 < stops.length && t >= stops[i + 1].t0 - LEAD) i++;
   const st = stops[i];
-  const spanOf = (s: number) => Math.max(14, s * 1.35);
+  // 15/12 notte: tetto a 75 gradi, se no i paesi enormi (Russia, Canada) fanno rimpicciolire il globo a una pallina
+  const spanOf = (s: number) => Math.min(75, Math.max(14, s * 1.35));
   // tempi di ogni tappa: partenza del volo (un attimo prima della voce), durata del volo, pausa
   const t0cOf = (j: number) => (j > 0 ? stops[j].t0 - LEAD : stops[j].t0);
   const flyOf = (j: number) => (j === 0 ? Math.min(1.0, (stops[j].t1 - stops[j].t0) * 0.4) : Math.min(0.55, (stops[j].t1 - stops[j].t0) * 0.35)); // transizioni rapide
@@ -257,7 +258,9 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
     const fade = interpolate(t, [firstItem - 0.05, firstItem + 0.25], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
     const seen = stops.slice(0, j).some((p) => p.name === s.name);
     hl.set(s.f.properties.n, {
-      color, amount: interpolate(lt, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (s === st ? 1 : 0.6),
+      color, amount: interpolate(lt, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
+        // 15/12 notte: i paesi già visitati si spengono (quelli enormi di più), così il colore resta sul paese di cui si parla
+        (s.local ? 0.3 : 1) * (s === st ? 1 : s.cam.span > 25 ? 0.22 : 0.45),
       nameP: s === st && !seen ? spring({frame: lt, fps, config: {damping: 11, stiffness: 160}}) * fade : 0,
     });
   });
@@ -305,9 +308,24 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
             </g>
           );
         })}
+        {/* 15/12 notte: scala "paese" -> il nome della regione/città in alto e un punto sul posto (prima non si vedeva) */}
+        {st.local && t >= st.t0 ? (() => {
+          const lp = spring({frame: (t - st.t0 - fly * 0.6) * fps, fps, config: {damping: 12, stiffness: 150}});
+          const p = visible(st.anchor) ? (proj(st.anchor) as [number, number]) : null;
+          const name = st.name.toUpperCase();
+          const size = Math.min(120, (W * 0.85) / (name.length * 0.5));
+          return <g opacity={Math.min(1, lp * 1.5)}>
+            {p ? <circle cx={p[0]} cy={p[1]} r={16 * lp} fill="white" stroke={BRIGHT[((seg.seed || 0) + i) % BRIGHT.length]} strokeWidth={7} /> : null}
+            <text x={W / 2} y={170} textAnchor="middle" dominantBaseline="central" fontFamily="Anton, Montserrat" fontSize={size * (0.6 + 0.4 * lp)}
+              fill="white" stroke="rgba(0,0,0,0.75)" strokeWidth={size * 0.09} paintOrder="stroke" strokeLinejoin="round" letterSpacing={size * 0.03}>{name}</text>
+          </g>;
+        })() : null}
       </svg>
       {stops.flatMap((s, j) => {
         if (t < s.t0 || !visible(s.anchor)) return [];
+        // 15/12 notte: al ritorno sullo stesso paese (loop) l'adesivo vecchio sparisce quando esce quello nuovo, niente doppioni
+        const again = stops.slice(j + 1).find((p) => p.name === s.name);
+        if (again && t >= (again.items[0]?.t ?? again.t0) - 0.1) return [];
         let [ax, ay] = proj(s.anchor) as [number, number];
         // paese piccolo (Corea, Bhutan...): l'adesivo non lo copre, sta sopra con una linea che lo indica
         let pin: [number, number] | null = null;
