@@ -126,6 +126,10 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         render.WANTED[0] = sc.get("musica", "") or ""  # musica adatta alla storia, scelta da chi scrive il copione
         try:
             from . import remotion_render
+            import re as _re
+            arg = (sc.get("titolo", "") + " " + (ready_doc.get("argomento", "") if ready_path else "")).lower()
+            remotion_render.PERSONE[0] = (ready_doc.get("soggetto") if ready_path else "") == "persone" or bool(_re.search(
+                r"cantant|attor|attric|calciator|sportiv|campion|president|re |regin|personagg|person|famos|scienziat|inventor|artist|pittor|scrittor|youtuber|influencer|sant", arg))
             remotion_render.STILE[0] = sc.get("stile") or (ready_doc.get("stile") if ready_path else "") or ""
         except Exception:
             pass

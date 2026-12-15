@@ -1,0 +1,100 @@
+name: Riprova ogni ora
+
+# Gio 15/12: "quando non ti fa caricare un video riprova dopo 1 ora fino a che lo carica".
+# Ogni ora: 1) se c'è un video in uscita con l'orario già passato (caricamento fallito o GitHub ha saltato l'orario),
+# rilancia "Pubblica all'orario"; 2) riprova le copertine rifiutate da YouTube (data/copertine_da_rifare.json);
+# 3) se ci sono video montati ma non caricati (data/da_caricare.json) rilancia "Video giornaliero".
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: riprova-ora
+  cancel-in-progress: false
+
+jobs:
+  riprova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cosa c'è da riprovare?
+        id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          ld = lambda p: json.load(open(p)) if os.path.exists(p) else []
+          now = datetime.now(timezone.utc)
+          late = [i for i in ld("data/in_uscita.json") if datetime.fromisoformat(i["ora"]) + timedelta(minutes=10) <= now]
+          print("late=%d" % len(late))
+          print("covers=%d" % len(ld("data/copertine_da_rifare.json")))
+          print("pending=%d" % len(ld("data/da_caricare.json")))
+          PY
+          cat "$GITHUB_OUTPUT"
+      - name: Video in ritardo -> Pubblica all'orario
+        if: steps.c.outputs.late != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          busy=$(gh api "repos/${{ github.repository }}/actions/workflows/pubblica.yml/runs?status=in_progress" --jq '.total_count')
+          [ "$busy" -gt 0 ] && { echo "Pubblica già in corso"; exit 0; }
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/pubblica.yml/dispatches" -f ref=main
+          echo "Rilanciato Pubblica all'orario"
+      - name: Video montati non caricati -> Video giornaliero
+        if: steps.c.outputs.pending != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          busy=$(gh api "repos/${{ github.repository }}/actions/workflows/giornaliero.yml/runs?status=in_progress" --jq '.total_count')
+          [ "$busy" -gt 0 ] && { echo "Video giornaliero già in corso"; exit 0; }
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/giornaliero.yml/dispatches" -f ref=main
+      - uses: actions/setup-python@v5
+        if: steps.c.outputs.covers != '0'
+        with:
+          python-version: "3.11"
+      - name: Riprova le copertine
+        if: steps.c.outputs.covers != '0'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pyyaml requests google-api-python-client google-auth cryptography pillow numpy
+          python3 - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, ".")
+          from clipping import youtube
+          p = Path("data/copertine_da_rifare.json")
+          left = []
+          for it in json.loads(p.read_text()):
+              r = subprocess.run(["gh", "release", "download", "anteprime", "-p", it["asset"] + ".jpg", "-D", "/tmp", "--clobber"])
+              f = Path("/tmp") / (it["asset"] + ".jpg")
+              if r.returncode != 0 or not f.exists():
+                  print("copertina non trovata", it); left.append(it); continue
+              if youtube.set_cover(it["video_id"], f, wait_s=10):
+                  print("Copertina messa:", it["video_id"])
+              else:
+                  left.append(it)
+          p.write_text(json.dumps(left, ensure_ascii=False, indent=1))
+          PY
+      - name: Salva
+        if: always() && steps.c.outputs.covers != '0'
+        run: |
+          git config user.name "mappamondo-bot"
+          git config user.email "mappamondo-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Copertine riprovate"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done

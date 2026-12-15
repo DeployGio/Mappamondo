@@ -173,6 +173,7 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
 
 
 _REMBG = [None]
+PERSONE = [False]  # il video parla di persone (cantanti, sportivi, personaggi): le foto di persone sono giuste
 
 
 def _cutout(im):
@@ -205,7 +206,7 @@ def _sticker(el: dict, run: Path, name: str, ritaglio: bool = False) -> tuple[st
     for q in [el.get("cerca", "")] + list(el.get("alternative", [])) + [el.get("nome", "")]:
         if not q:
             continue
-        found = animate.commons_image(q, max_year=0, check=el.get("nome") or q)
+        found = animate.commons_image(q, max_year=0, check=el.get("nome") or q, persone=PERSONE[0] or bool(el.get("persona")))
         if found:
             if ritaglio:
                 cut = _cutout(found[0])

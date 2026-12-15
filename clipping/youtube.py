@@ -121,8 +121,21 @@ def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None, co
         _, resp = req.next_chunk()
     cover = cover or video.parent / "copertina.jpg"
     if cover.exists():
-        set_cover(resp["id"], cover, yt)
+        if not set_cover(resp["id"], cover, yt):
+            copertina_da_rifare(resp["id"], cover.stem)
     return resp["id"]
+
+
+def copertina_da_rifare(video_id: str, asset: str) -> None:
+    """Gio 15/12: se YouTube rifiuta la copertina (es. 429 "troppe copertine"), si riprova ogni ora
+    (workflow "Riprova ogni ora") finché non passa. Coda in data/copertine_da_rifare.json."""
+    import json
+    p = Path("data/copertine_da_rifare.json")
+    items = json.loads(p.read_text()) if p.exists() else []
+    if not any(i["video_id"] == video_id for i in items):
+        items.append({"video_id": video_id, "asset": asset})
+        p.write_text(json.dumps(items, ensure_ascii=False, indent=1))
+        print(f"Copertina di {video_id} in coda: si riprova ogni ora")
 
 
 def set_cover(video_id: str, cover: Path, yt=None, wait_s: int = 600) -> bool:

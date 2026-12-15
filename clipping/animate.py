@@ -299,7 +299,7 @@ def _clip_score(img: Image.Image, text: str) -> float | None:
         return None
 
 
-def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Image.Image, str] | None:
+def commons_image(query: str, max_year: int = 1950, check: str = "", persone: bool = False) -> tuple[Image.Image, str] | None:
     """Cerca su Wikimedia Commons un'immagine D'EPOCA (dipinto, incisione, foto storica):
     scarta le foto moderne guardando la data dell'opera e, tra i candidati, sceglie con CLIP
     quello che somiglia di più a ciò che si deve vedere (scarta quelli fuori tema)."""
@@ -348,8 +348,10 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
         if not max_year:
             # Gio 15/12: nel video dei dolci è uscito un cantante al posto dello zelten. Per le foto moderne scarto
             # quelle che CLIP vede più come "persone a un concerto / edificio / scritta" che come la cosa cercata.
-            NEG = ["a photo of a singer on stage", "a photo of a crowd of people", "a portrait photo of a person",
-                   "a photo of a building", "a photo of a sign with text"]
+            # Gio 15/12: dipende dall'argomento. Se il video parla di persone (cantanti, sportivi...) le persone vanno bene.
+            NEG = ["a photo of a building", "a photo of a sign with text"]
+            if not persone:
+                NEG += ["a photo of a singer on stage", "a photo of a crowd of people", "a portrait photo of a person"]
             kept = []
             for sc, c in scored:
                 if sc is None:
