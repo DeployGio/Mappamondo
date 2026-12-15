@@ -165,6 +165,84 @@ def pesca(n: int = 6, seme: int | None = None) -> list[dict]:
     return out
 
 
+# --- Paesi (Gio 16/12): "alcuni paesi non li dici mai, alcuni li ripeti sempre": anche i paesi si pescano a caso,
+# più probabili quelli usati meno. Nomi come li dice la voce.
+PAESI: dict[str, list[str]] = {
+    "Europa": ["Italia", "Francia", "Spagna", "Portogallo", "Germania", "Regno Unito", "Irlanda", "Islanda", "Norvegia",
+               "Svezia", "Finlandia", "Danimarca", "Paesi Bassi", "Belgio", "Svizzera", "Austria", "Polonia",
+               "Repubblica Ceca", "Slovacchia", "Ungheria", "Romania", "Bulgaria", "Grecia", "Croazia", "Serbia",
+               "Bosnia", "Albania", "Macedonia del Nord", "Slovenia", "Montenegro", "Ucraina", "Lituania", "Lettonia",
+               "Estonia", "Moldavia", "Bielorussia", "Malta", "Cipro", "Lussemburgo", "Georgia", "Armenia"],
+    "Africa": ["Marocco", "Algeria", "Tunisia", "Libia", "Egitto", "Sudan", "Etiopia", "Somalia", "Kenya", "Tanzania",
+               "Uganda", "Ruanda", "Nigeria", "Ghana", "Senegal", "Mali", "Niger", "Ciad", "Camerun", "Costa d'Avorio",
+               "Burkina Faso", "Guinea", "Congo", "Angola", "Zambia", "Zimbabwe", "Mozambico", "Madagascar",
+               "Namibia", "Botswana", "Sudafrica", "Eritrea", "Gabon", "Benin", "Togo", "Sierra Leone", "Capo Verde", "Mauritania"],
+    "Asia": ["Turchia", "Iran", "Iraq", "Arabia Saudita", "Emirati Arabi", "Israele", "Giordania", "Libano", "Siria",
+             "Oman", "Yemen", "Qatar", "Kazakistan", "Uzbekistan", "Afghanistan", "Pakistan", "India", "Nepal", "Bhutan",
+             "Bangladesh", "Sri Lanka", "Maldive", "Myanmar", "Thailandia", "Laos", "Cambogia", "Vietnam", "Malesia",
+             "Singapore", "Indonesia", "Filippine", "Cina", "Mongolia", "Corea del Sud", "Corea del Nord", "Giappone",
+             "Taiwan", "Russia", "Azerbaigian", "Kirghizistan", "Tagikistan", "Turkmenistan"],
+    "America": ["Canada", "Stati Uniti", "Messico", "Guatemala", "Cuba", "Giamaica", "Haiti", "Repubblica Dominicana",
+                "Honduras", "Nicaragua", "Costa Rica", "Panama", "Colombia", "Venezuela", "Ecuador", "Perù", "Bolivia",
+                "Brasile", "Paraguay", "Uruguay", "Argentina", "Cile", "Groenlandia", "Porto Rico", "Bahamas", "El Salvador"],
+    "Oceania": ["Australia", "Nuova Zelanda", "Papua Nuova Guinea", "Figi", "Samoa", "Tonga", "Vanuatu"],
+}
+CONTINENTE = {p: c for c, ps in PAESI.items() for p in ps}
+
+
+def _paesi_in(testo: str) -> list[str]:
+    t = _norm(testo)
+    return [p for p in CONTINENTE if f" {_norm(p).strip()} " in t]
+
+
+def paesi_usati() -> dict[str, int]:
+    """Quante volte ogni paese è uscito nei video fatti (testo letto dalla voce) e nei copioni in coda."""
+    from collections import Counter
+    c: Counter = Counter()
+    for e in _load(DATA / "esecuzioni.json"):
+        if e.get("testo") and e.get("esito", "ok") != "errore":
+            c.update(set(_paesi_in(e["testo"])))
+    for p in sorted((DATA / "copioni_pronti").glob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        c.update(set(_paesi_in(" ".join(s.get("testo", "") for s in d.get("copione", {}).get("scene", [])))))
+    return dict(c)
+
+
+def pesca_paesi(n: int = 8, continente: str = "", seme: int | None = None) -> list[str]:
+    """n paesi a caso: più un paese è già uscito, meno è probabile (mai zero)."""
+    import random
+    rnd = random.Random(seme)
+    usati = paesi_usati()
+    cand = list(PAESI.get(continente, CONTINENTE))
+    out = []
+    while cand and len(out) < n:
+        p = rnd.choices(cand, weights=[1 / (1 + usati.get(x, 0)) ** 2 for x in cand])[0]
+        cand.remove(p)
+        out.append(p)
+    return out
+
+
+def problemi_paesi(scene: list[dict], scala: str = "") -> list[str]:
+    """Blocca un video "mondo" fatto quasi solo dei soliti paesi, o tutto in Europa."""
+    if scala != "mondo":
+        return []
+    nomi = [((s.get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "") for s in scene]
+    nomi = [x for x in nomi if x in CONTINENTE and x != "Italia"]  # l'Italia alla fine ci sta (formato di casa)
+    if len(nomi) < 3:
+        return []
+    usati = paesi_usati()
+    soliti = sorted(usati, key=lambda x: -usati[x])[:12]
+    err = []
+    n_sol = sum(x in soliti and usati[x] >= 3 for x in nomi)
+    if n_sol > len(nomi) / 2:
+        err.append(f"paesi: {n_sol} su {len(nomi)} sono i soliti ({', '.join(x for x in nomi if x in soliti)}). "
+                   f"Pesca paesi nuovi con python3 -m clipping.varieta, es. {', '.join(pesca_paesi(5))}")
+    cont = {CONTINENTE[x] for x in nomi}
+    if len(cont) < 3:
+        err.append(f"paesi: solo {len(cont)} continenti ({', '.join(sorted(cont))}) in un video su tutto il mondo: almeno 3")
+    return err
+
+
 if __name__ == "__main__":  # python -m clipping.varieta "argomento"  |  python -m clipping.varieta  (idee a caso)
     import sys
     arg = " ".join(sys.argv[1:])
@@ -174,3 +252,5 @@ if __name__ == "__main__":  # python -m clipping.varieta "argomento"  |  python 
     else:
         for x in pesca():
             print(x)
+        print("Paesi poco usati:", ", ".join(pesca_paesi(10)))
+        print("Africa poco usata:", ", ".join(pesca_paesi(5, "Africa")))

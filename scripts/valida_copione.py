@@ -47,6 +47,8 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         prima = varieta.recenti() + varieta.in_coda_prima(path)
         for p in varieta.problemi(d["argomento"], prima, d.get("famiglia", "")):
             err.append(f"varietà: {p}. Trova un'idea nuova (python -m clipping.varieta dà spunti a caso)")
+        for p in varieta.problemi_paesi(sc["scene"], d.get("scala", "")):
+            err.append(p)
         for p in varieta.avvisi(d["argomento"], prima, d.get("famiglia", "")):
             warn.append(f"varietà: {p}")
     fatti = sc.get("ricerca", {}).get("fatti", [])

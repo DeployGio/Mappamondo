@@ -42,6 +42,10 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   un'idea già fatta**: `scripts/valida_copione.py` dà ERRORE se il soggetto è quasi uguale a un video già uscito o già
   in coda, e l'orario salta da solo un copione così (`topics.next_ready` prende il successivo). Il tema uguale al video
   appena prima è solo un avviso: decidi tu se l'idea vale.
+  **Paesi a caso (Gio 16/12: "alcuni paesi non li dici mai, alcuni li ripeti sempre"):** `python3 -m clipping.varieta`
+  stampa anche paesi poco usati (pesati sul conteggio di `varieta.paesi_usati()`): usali. In un video "mondo" il
+  validatore blocca più di metà dei soliti paesi (i più usati, già 3+ volte) e meno di 3 continenti. L'Italia alla fine
+  resta (formato di casa), ma in mezzo vanno paesi sempre diversi, anche Africa, Asia centrale, America Latina, Oceania.
   **Come trovare idee (randomizza):** per ogni copione lancia `python3 -m clipping.varieta`: pesca temi a caso (più
   probabili quelli non usati da tempo), con presentazione e scala a caso. Parti dal primo spunto e inventa un'idea
   nuova e forte dentro quel tema; se non ne trovi una buona, passa allo spunto dopo. `python3 -m clipping.varieta "argomento"`
