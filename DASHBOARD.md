@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 00:26_
+_Aggiornata: 16/12/2026 00:47_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 16 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 17 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 00:30 | Gli animali più pericolosi di ogni paese 🐊🌍 | atlante mondo | 27.4 s | in uscita 16/12 11:30 | 16/12 11:30 | — |
 | 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
 | 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
@@ -74,25 +75,25 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**I dolci di Natale di ogni paese 🎄🍰🌍**
+**Gli animali più pericolosi di ogni paese 🐊🌍**
 
-- Argomento: I dolci di Natale di ogni paese (test formula B)
+- Argomento: Gli animali più pericolosi di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 24.1s, sottotitoli 15.5s, remotion 1314.5s, controllo qualità 7.0s
+- Tempi: copione 0.0s, voce 15.5s, sottotitoli 9.2s, remotion 933.2s, controllo qualità 4.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 36.1s · 2.88 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 27.4s · 2.81 parole/s · Volume -15.3 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261215-2241-i-dolci-di-natale-di-ogni-paese-test-formula-b.jpg)
+![Anteprima scene](data/anteprime/20261215-2330-gli-animali-pi-pericolosi-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Regno Unito ha il pudding in fiamme e le mince pie. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. La Polonia ha il makowiec, ai semi di papavero. Il Giappone ha la torta panna e fragole. L'Australia ha la pavlova: lì è estate. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
+L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la cubomedusa. Gli Stati Uniti hanno l'alligatore, il grizzly e il serpente a sonagli. L'India ha il cobra reale e la tigre. Il Sudafrica ha l'ippopotamo, il leone e il mamba nero. Il Brasile ha l'anaconda, i piranha e il ragno più velenoso. Il Giappone ha il calabrone gigante. E qui in Italia abbiamo la vipera, la vedova nera, la tracina, il lupo e l'orso.
 
 </details>
 
@@ -105,15 +106,13 @@ Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i
 5. 
 6. 
 7. 
-8. 
-9. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- niente intro: si parte con la prima tappa
-- roscón: dei Re Magi (6 gennaio), non di Natale in senso stretto, detto come tale
+- niente cibo (Gio 16/12)
+- Italia alla fine con 5 animali
 
 </details>
 
