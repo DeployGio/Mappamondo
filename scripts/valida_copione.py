@@ -180,7 +180,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 err.append('video quiz: metti "⏱" prima della risposta in almeno 2-3 tappe (es. "In Giappone si chiama... ⏱ gyoza!")')
             # Gio 16/12: alla fine il pannello "quante ne hai indovinate?" (Globe.tsx ScoreCard, ultimi 1,8 s): la voce lo dice
             if "indovinat" not in sc["scene"][-1].get("testo", "").lower():
-                err.append('video quiz: l\'ultima scena finisce con "Quante ne hai indovinate?" (pannello veloce col punteggio)')
+                err.append('video quiz: l\'ultima scena finisce con "Quante ne hai indovinate? Scrivilo nei commenti!" (pannello veloce ?/N)')
         if d.get("presentazione") == "vero o falso":
             import re as _re
             ver = [_re.split(r"⏱", s.get("testo", ""), 1)[1].strip().split(" ")[0].lower() for s in sc["scene"] if "⏱" in s.get("testo", "")]

@@ -32,9 +32,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   voli e partenza dell'intro cambiano a ogni video e a ogni tappa); 3) i tempi giusti per il format: elenchi più
   veloci (`voce.ritmo_format` in config.yaml), pause con ⏱ solo dove servono (quiz, vero o falso).
   Vero o falso: circa metà vero e metà falso, mai tre uguali di fila (il validatore e il mescolamento lo garantiscono).
-  Indovina (Gio 16/12, "qualcosa di veloce"): l'ultima scena finisce con "Quante ne hai indovinate?": negli ultimi 1,8 s
-  esce un pannello giallo con "?/N" (il ? lampeggia): il numero lo scrivono loro nei commenti, a voce NON si chiede
-  di commentare. Il validatore esige la frase.
+  Indovina (Gio 16/12, "qualcosa di veloce"): l'ultima scena finisce con "Quante ne hai indovinate? Scrivilo nei commenti!": negli ultimi 1,8 s
+  esce un pannello giallo con "?/N" (il ? lampeggia): il numero lo scrivono loro nei commenti (sotto: "SCRIVILO NEI COMMENTI!").
+  Il validatore esige la frase.
   Copertine (Gio 16/12): una per format, scelta in automatico da "presentazione" (Cover.tsx: classico = GIRO DEL MONDO,
   vero o falso = bottoni VERO/FALSO su verde e rosso, quiz = INDOVINA! con un grande punto di domanda).
 - **Varietà (Gio 16/12): chi apre il canale deve vedere argomenti SEMPRE diversi. È nel codice (`clipping/varieta.py`).**

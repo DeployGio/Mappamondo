@@ -141,6 +141,7 @@ const ScoreCard: React.FC<{n: number; age: number; fps: number}> = ({n, age, fps
         <span style={{display: 'inline-block', color: '#DC2626', opacity: blink, transform: `rotate(${wob}deg)`}}>?</span>
         <span style={{fontSize: 130}}>/{n}</span>
       </div>
+      <div style={{fontSize: 50, marginBottom: 10, color: '#1D4ED8'}}>SCRIVILO NEI COMMENTI!</div>
     </div>
   );
 };
