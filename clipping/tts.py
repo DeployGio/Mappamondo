@@ -68,6 +68,11 @@ def pick_voice(cfg: dict) -> str:
         i = names.index(cfg["_voce_copione"])
     v["edge_voce"] = rot[i]["voce"]
     v["edge_velocita"] = rot[i].get("velocita", "+5%")
+    # Gio 16/12: "tempi giusti per il format": elenchi più rapidi, quiz e vero o falso al ritmo normale (le pause le fa ⏱)
+    extra = int(cfg.get("_ritmo_extra") or 0)
+    if extra:
+        base = int(str(v["edge_velocita"]).replace("%", "") or 0)
+        v["edge_velocita"] = f"{base + extra:+d}%"
     v["edge_tono"] = rot[i].get("tono", "+0Hz")
     return v["edge_voce"]
 

@@ -27,6 +27,11 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   tappa (tutti detti a voce, in fila), e l'ultima tappa è SEMPRE "E qui in Italia abbiamo..." con 4-5 cose (non si torna
   alla prima tappa). `"ordine": "fisso"`. Per le regioni d'Italia: tutte le regioni, da nord a sud. Il primo video B è
   privato per la revisione di Gio (`"solo_privato": true` = mai sugli orari pubblici). Diventa la regola solo dopo l'ok di Gio.
+- **LE 3 REGOLE FISSE (Gio 16/12, da oggi sempre):** 1) argomenti a caso, mai un'idea già fatta (vedi Varietà sotto);
+  2) animazioni fatte bene e rapide, che sembrano casuali e si muovono (Globe.tsx: direzione delle scivolate, curva dei
+  voli e partenza dell'intro cambiano a ogni video e a ogni tappa); 3) i tempi giusti per il format: elenchi più
+  veloci (`voce.ritmo_format` in config.yaml), pause con ⏱ solo dove servono (quiz, vero o falso).
+  Vero o falso: circa metà vero e metà falso, mai tre uguali di fila (il validatore e il mescolamento lo garantiscono).
 - **Varietà (Gio 16/12): chi apre il canale deve vedere argomenti SEMPRE diversi. È nel codice (`clipping/varieta.py`).**
   Nessun tema è vietato e nessuno è obbligatorio: i temi si scelgono a caso. Quello che è vietato è **rifare
   un'idea già fatta**: `scripts/valida_copione.py` dà ERRORE se il soggetto è quasi uguale a un video già uscito o già

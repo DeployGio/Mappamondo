@@ -27,10 +27,17 @@ def _mescola_tappe(sc: dict) -> None:
         return
     import random
     rng = random.Random()
-    for _ in range(5):  # evita di lasciare per caso lo stesso ordine scritto nel copione
+    def verd(i):  # "vero"/"falso" dopo ⏱ (video vero o falso), se c'è
+        t = sce[i].get("testo", "")
+        return re.sub(r"[^\w]", "", t.split("⏱", 1)[1].strip().split(" ")[0].lower()) if "⏱" in t else ""
+
+    def tre_uguali(order):  # Gio 16/12: mai tre "vero" (o tre "falso") di fila, deve sembrare casuale
+        v = [verd(i) for i in idx[:1] + order + idx[-1:]]
+        return any(v[k] and v[k] == v[k + 1] == v[k + 2] for k in range(len(v) - 2))
+    for _ in range(40):  # evita lo stesso ordine scritto nel copione e tre verdetti uguali di fila
         perm = mid[:]
         rng.shuffle(perm)
-        if perm != mid:
+        if perm != mid and not tre_uguali(perm):
             break
     moved = [sce[i] for i in perm]
     for i, s in zip(mid, moved):
@@ -189,6 +196,8 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         except Exception:
             pass
         cfg["_voce_copione"] = sc.get("voce") or (ready_doc.get("voce") if ready_path else "") or ""  # il copione può chiedere una voce (varianti di prova)
+        pres = (ready_doc.get("presentazione") if ready_path else "") or sc.get("presentazione") or ""
+        cfg["_ritmo_extra"] = cfg.get("voce", {}).get("ritmo_format", {}).get(pres, 0)
         voce = tts.pick_voice(cfg)
         run.set(voce_edge=voce)
         print(f"Voce: {voce}")

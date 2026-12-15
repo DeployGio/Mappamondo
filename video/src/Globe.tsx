@@ -308,16 +308,22 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   const flyOf = (j: number) => (j === 0 ? Math.min(1.0, (stops[j].t1 - stops[j].t0) * 0.4) : Math.min(0.55, (stops[j].t1 - stops[j].t0) * 0.35)); // transizioni rapide
   const holdOf = (j: number, tt: number) => Math.max(0, tt - t0cOf(j) - flyOf(j));
   // mai ferma: nella pausa sul paese la camera scivola piano (il globo gira) e si avvicina un po'
+  // Gio 16/12: "deve sembrare casuale, si deve muovere": ogni video e ogni tappa hanno direzioni diverse
+  // (numeri pseudo-casuali ma fissi per video, così ogni fotogramma del render è coerente)
+  const seed = stops.reduce((a, s2) => a + [...(s2.name || '')].reduce((b, ch) => (b * 31 + ch.charCodeAt(0)) % 9973, 7), 0);
+  const rnd = (k: number) => {const x = Math.sin((k + 1) * 12.9898 + seed * 78.233) * 43758.5453; return x - Math.floor(x);};
   const restOf = (j: number, tt: number) => {
     const h = holdOf(j, tt);
     const sp = spanOf(stops[j].cam.span);
     const d = Math.min(1, h / 0.6) * h * sp * 0.035;
-    return {lon: stops[j].cam.lon + d, lat: stops[j].cam.lat + d * 0.25, span: sp * (1 - Math.min(0.12, h * 0.05))};
+    const a = rnd(j) * 2 * Math.PI;  // direzione della scivolata, diversa a ogni tappa
+    const zin = 0.06 + rnd(j + 50) * 0.1;  // quanto si avvicina, diverso a ogni tappa
+    return {lon: stops[j].cam.lon + d * Math.cos(a), lat: stops[j].cam.lat + d * 0.6 * Math.sin(a), span: sp * (1 - Math.min(zin, h * 0.05))};
   };
   const cur = {lon: st.cam.lon, lat: st.cam.lat, span: spanOf(st.cam.span)};
   // si parte dal globo intero, che gira piano verso la prima tappa; il volo parte da dove la camera era davvero
   // Gio 16/12 00:12: l'animazione iniziale del globo ci deve essere SEMPRE, anche nella formula B
-  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 35, lat: cur.lat - 12, span: 100}  // Gio 15/12: l'intro parte SEMPRE dal globo intero nello spazio e si tuffa sul primo paese (entro 1 s)
+  const prev = i > 0 ? restOf(i - 1, t0cOf(i)) : {lon: cur.lon + 38 * Math.cos(rnd(99) * 2 * Math.PI), lat: cur.lat + 22 * Math.sin(rnd(99) * 2 * Math.PI), span: 100}  // Gio 15/12: l'intro parte SEMPRE dal globo intero nello spazio e si tuffa sul primo paese (entro 1 s)
   const fly = flyOf(i);
   const t0c = t0cOf(i);
   const u = Math.max(0, Math.min(1, (t - t0c) / fly));
@@ -327,8 +333,10 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
   const hold = holdOf(i, t);
   const rest = restOf(i, t);
   const [lon0, lat0] = ip(e);
-  const lon = lon0 + (rest.lon - cur.lon), lat = lat0 + (rest.lat - cur.lat);
   const dist = geoDistance([prev.lon, prev.lat], [cur.lon, cur.lat]) / DEG; // gradi di arco
+  // il volo non è una linea dritta: curva un po' a destra o a sinistra (a caso), come un aereo che vira
+  const curva = Math.sin(Math.PI * e) * (rnd(i + 200) < 0.5 ? -1 : 1) * Math.min(14, dist * 0.18) * (i === 0 ? 0.5 : 1);
+  const lon = lon0 + (rest.lon - cur.lon) + curva * 0.5, lat = lat0 + (rest.lat - cur.lat) + curva;
   // durante il volo la camera si allontana tanto più quanto è lungo il viaggio: si vede il globo girare
   const out = Math.min(130, Math.max(prev.span, cur.span, dist * 1.5));
   const base = prev.span * Math.pow(cur.span / prev.span, e);

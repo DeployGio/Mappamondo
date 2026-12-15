@@ -53,6 +53,9 @@ voce:
   motore: "edge"               # voci neurali Edge, gratis
   edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
   edge_velocita: "+5%"
+  # Gio 16/12: tempi giusti per ogni format (punti % in più sulla velocità della voce). Quiz e vero o falso
+  # restano al ritmo normale: lì contano le pause con l'orologio (⏱).
+  ritmo_format: {elenco: 6, classifica: 4, record: 6, sorpresa: 4, confronto: 3, quiz: 0, "vero o falso": 0}
   edge_tono: "+0Hz"
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
     # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco).

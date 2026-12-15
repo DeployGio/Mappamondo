@@ -184,8 +184,15 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             ver = [_re.sub(r"[^\w]", "", v) for v in ver]
             if len(ver) < 2 or not all(v in {"vero", "falso"} for v in ver):
                 err.append('vero o falso: in almeno 2 tappe metti "⏱" subito prima di "Vero!" o "Falso!" (velo verde/rosso)')
-            elif "falso" not in ver:
-                err.append("vero o falso: serve almeno una tappa falsa")
+            else:
+                # Gio 16/12: il primo vero o falso diceva troppe volte "vero": equilibrio e ordine imprevedibile
+                nf = ver.count("falso")
+                if not (0.35 <= nf / len(ver) <= 0.65):
+                    err.append(f"vero o falso: {len(ver) - nf} vero e {nf} falso. Metà e metà (circa), se no si indovina sempre")
+                for k in range(len(ver) - 2):
+                    if ver[k] == ver[k + 1] == ver[k + 2]:
+                        err.append(f"vero o falso: tre '{ver[k]}' di fila, alternali in modo imprevedibile")
+                        break
         for s in sc["scene"]:
             if "⏱" in s.get("testo", "") and s["testo"].strip().startswith("⏱"):
                 err.append("⏱ va DENTRO la frase (dopo la domanda, prima della risposta), non all'inizio")
