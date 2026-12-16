@@ -10,5 +10,17 @@
   "publish_id": "v_inbox_file~v2.7720007345186752534",
   "inviato": "2026-12-16T20:55:28.640496+00:00",
   "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "20261215-0707-il-portafortuna-di-ogni-paese.mp4",
+  "release": "anteprime",
+  "titolo": "20261215-0707-il-portafortuna-di-ogni-paese",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-16T21:03:04.253508+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720010300178810902",
+  "inviato": "2026-12-16T21:05:16.630745+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
