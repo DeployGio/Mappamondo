@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 18:59_
+_Aggiornata: 16/12/2026 20:29_
 
 ## Stato
 
