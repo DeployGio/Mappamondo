@@ -14,7 +14,9 @@ export const Captions: React.FC<{groups: CaptionGroup[]; theme: Theme}> = ({grou
   if (!g) return null;
   const enter = spring({frame: Math.round((t - g.s) * fps), fps, config: {damping: 14, stiffness: 180}});
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center'}}>
+    // Gio 16/12 (video sulla zona sicura): a destra ci sono i pulsanti like/commenti, in basso la descrizione:
+    // le parole stanno in x 50-910, non sotto i pulsanti
+    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'flex-start'}}>
       {/* 16/12 (autocontrollo animali): sopra il Sahara, l'Arabia o i ghiacci le parole gialle e quelle che entrano
           si perdevano. Una fascia scura e morbida dietro i sottotitoli tiene il contrasto su qualsiasi terreno. */}
       <div style={{
@@ -22,7 +24,7 @@ export const Captions: React.FC<{groups: CaptionGroup[]; theme: Theme}> = ({grou
         background: 'linear-gradient(to bottom, rgba(4,8,18,0) 0%, rgba(4,8,18,0.5) 28%, rgba(4,8,18,0.5) 72%, rgba(4,8,18,0) 100%)',
       }} />
       <div style={{
-        position: 'absolute', top: 1250, width: 1000, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', rowGap: 4,
+        position: 'absolute', top: 1250, left: 50, width: 860, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', rowGap: 4,
         transform: `scale(${0.85 + 0.15 * enter})`, opacity: Math.min(1, enter * 1.6), // piena prima: niente parole trasparenti sul terreno chiaro
       }}>
         {g.words.map((w, i) => {

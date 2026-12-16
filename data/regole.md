@@ -37,3 +37,7 @@
 - Prima di salvare un copione chiediti per ogni tappa: "il paese è conosciuto e la cosa si capisce al volo?". Se no, via.
 - "ordine": "fisso" e "voce" vanno nel copione: senza, i paesi vengono mescolati e la voce gira a caso.
 - Il controllo a 1 fotogramma al secondo trova sempre qualcosa: guardare soprattutto i primi 5 secondi e le foto sbagliate.
+
+## Zona sicura (Gio 16/12, dal video "everything has a space on screen")
+- Testi, sottotitoli e adesivi della tappa attuale restano in x 50-900, y 200-1450 (su 1080x1920): a destra ci sono i pulsanti like/commenti/condividi, in basso nome del canale e descrizione, in alto la barra.
+- Sottotitoli: 1-3 parole, al centro-basso (y ~1250), mai sotto i pulsanti. Immagini al centro dello schermo.

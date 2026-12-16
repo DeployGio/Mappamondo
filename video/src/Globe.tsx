@@ -491,7 +491,7 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const size = (big - (B ? 230 : 190) * shrink) * k * (0.6 + 0.4 * depth);
           const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
           const xx = ax + offs[q][0] * k * (1 - 0.4 * shrink);
-          return <PopSticker key={`${j}-${q}`} x={B && s === st ? Math.max(size * 0.75, Math.min(W - size * 0.75, xx)) : xx}
+          return <PopSticker key={`${j}-${q}`} x={s === st ? Math.max(40 + size * 0.55, Math.min(900 - size * 0.55, xx)) : xx /* zona sicura (Gio 16/12): niente adesivi sotto i pulsanti a destra */}
             y={(s === st ? Math.max(B ? 260 : 220, Math.min(B ? 1250 : 1180, yy)) : yy) + bob}
             it={it} age={t - it.t} size={size} tilt={(q % 2 ? 4 : -4) * (seg.stile === 'cartolina' ? 2 : 1)} color={color} fps={fps}
             forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
