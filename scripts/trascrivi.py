@@ -47,7 +47,11 @@ def main() -> int:
             continue
         r = requests.get(a["url"], headers={**h, "Accept": "application/octet-stream"}, timeout=600)
         Path("/tmp/v.mp4").write_bytes(r.content)
-        segs, _ = model.transcribe("/tmp/v.mp4", language="it", beam_size=5)
+        # audio letto con ffmpeg (la lettura interna con PyAV si rompe con alcune versioni di av)
+        import subprocess, numpy as np
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "/tmp/v.mp4", "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True, check=True).stdout
+        segs, _ = model.transcribe(np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0, language="it", beam_size=5)
         trascritto = " ".join(s.text.strip() for s in segs)
         # testo del copione: l'esecuzione con l'anteprima dello stesso nome
         testo = next((e.get("testo", "") for e in reversed(esec) if stem in (e.get("anteprima") or "")), "")
