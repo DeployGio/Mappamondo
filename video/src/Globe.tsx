@@ -154,7 +154,7 @@ const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: 
   const r = 92, c = 2 * Math.PI * r;
   const left = Math.max(1, Math.ceil((b - t) / ((b - a) / 3)));
   return (
-    <div style={{position: 'absolute', left: W / 2 - 130, top: 130, width: 260, height: 340, transform: `scale(${sc * 1.15})`, transformOrigin: '50% 40%'}}>
+    <div style={{position: 'absolute', left: W / 2 - 130, top: 300, width: 260, height: 340, transform: `scale(${sc * 1.15})`, transformOrigin: '50% 40%'}}>
       <svg width={260} height={260}>
         <circle cx={130} cy={130} r={112} fill="white" stroke="#111" strokeWidth={6} />
         <circle cx={130} cy={130} r={r} fill="none" stroke="#E5E7EB" strokeWidth={26} />
