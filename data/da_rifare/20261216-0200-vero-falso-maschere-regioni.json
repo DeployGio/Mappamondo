@@ -108,8 +108,8 @@
     ]
    },
    {
-    "testo": "In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930.",
-    "cosa_si_vede": "Toscana: Burlamacco",
+    "testo": "In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista.",
+    "cosa_si_vede": "Emilia: Balanzone",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -128,96 +128,19 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Toscana",
-       "lon": 10.25,
-       "lat": 43.87
+       "nome": "Emilia",
+       "lon": 11.34,
+       "lat": 44.49
       },
       "elementi": [
        {
-        "nome": "Burlamacco",
-        "cerca": "Burlamacco Viareggio",
+        "nome": "Balanzone",
+        "cerca": "Dottor Balanzone",
         "alternative": [
-         "Burlamacco carnevale Viareggio",
-         "Carnevale di Viareggio Burlamacco"
+         "Il Dottore commedia dell'arte",
+         "Balanzone Bologna mask"
         ],
-        "nota": "1930"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo.",
-    "cosa_si_vede": "Lombardia: Arlecchino",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Lombardia",
-       "lon": 9.67,
-       "lat": 45.7
-      },
-      "elementi": [
-       {
-        "nome": "Arlecchino",
-        "cerca": "Arlecchino commedia dell'arte",
-        "alternative": [
-         "Harlequin commedia dell'arte costume",
-         "Arlecchino maschera"
-        ],
-        "nota": "BERGAMO"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "In Veneto, Pantalone è un mercante tirchio. ⏱ Vero!",
-    "cosa_si_vede": "Veneto: Pantalone",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Veneto",
-       "lon": 12.33,
-       "lat": 45.44
-      },
-      "elementi": [
-       {
-        "nome": "Pantalone",
-        "cerca": "Pantalone commedia dell'arte",
-        "alternative": [
-         "Pantalone Venice mask",
-         "Pantalone costume"
-        ]
+        "nota": "GIURISTA"
        }
       ]
      }
@@ -262,8 +185,8 @@
     ]
    },
    {
-    "testo": "In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista.",
-    "cosa_si_vede": "Emilia: Balanzone",
+    "testo": "In Veneto, Pantalone è un mercante tirchio. ⏱ Vero!",
+    "cosa_si_vede": "Veneto: Pantalone",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -282,19 +205,57 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Emilia",
-       "lon": 11.34,
-       "lat": 44.49
+       "nome": "Veneto",
+       "lon": 12.33,
+       "lat": 45.44
       },
       "elementi": [
        {
-        "nome": "Balanzone",
-        "cerca": "Dottor Balanzone",
+        "nome": "Pantalone",
+        "cerca": "Pantalone commedia dell'arte",
         "alternative": [
-         "Il Dottore commedia dell'arte",
-         "Balanzone Bologna mask"
+         "Pantalone Venice mask",
+         "Pantalone costume"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930.",
+    "cosa_si_vede": "Toscana: Burlamacco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Toscana",
+       "lon": 10.25,
+       "lat": 43.87
+      },
+      "elementi": [
+       {
+        "nome": "Burlamacco",
+        "cerca": "Burlamacco Viareggio",
+        "alternative": [
+         "Burlamacco carnevale Viareggio",
+         "Carnevale di Viareggio Burlamacco"
         ],
-        "nota": "GIURISTA"
+        "nota": "1930"
        }
       ]
      }
@@ -330,10 +291,48 @@
         "nome": "Gianduja",
         "cerca": "Gianduja maschera Torino",
         "alternative": [
-         "Gianduja mask Turin",
-         "Gianduiotto"
+         "Pantalone Venice mask",
+         "Pantalone costume"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo.",
+    "cosa_si_vede": "Lombardia: Arlecchino",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Lombardia",
+       "lon": 9.67,
+       "lat": 45.7
+      },
+      "elementi": [
+       {
+        "nome": "Arlecchino",
+        "cerca": "Arlecchino commedia dell'arte",
+        "alternative": [
+         "Harlequin commedia dell'arte costume",
+         "Arlecchino maschera"
         ],
-        "nota": "GIANDUIOTTO"
+        "nota": "BERGAMO"
        }
       ]
      }
@@ -388,13 +387,12 @@
    "Burlamacco, maschera del Carnevale di Viareggio, è stato creato nel 1930 da Uberto Bonetti."
   ],
   "credits": [
-   "Immagine: Wikimedia Commons, File:Sardegna, mamoiada, maschera visera de mamuthone, 2004.jpg (CC BY 3.0)",
-   "Immagine: Wikimedia Commons, File:Viareggio, burlamacco.JPG (CC BY 2.5)",
-   "Immagine: Wikimedia Commons, File:Arlecchino Commedia dell’arte Pastellzeichnung.jpg (CC BY-SA 4.0)",
-   "Immagine: Wikimedia Commons, File:Pantalone - commedia dell'arte.JPG (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Mamoiada, murale con mamuthones.jpg (Public domain)",
    "Immagine: Wikimedia Commons, File:La maschera di Pulcinella 2.jpg (CC BY-SA 2.0)",
-   "Immagine: Wikimedia Commons, File:Il Dottore Eric Claus Voorstraat Beesd.JPG (CC BY-SA 3.0)",
-   "Immagine: Wikimedia Commons, File:Gianduiotti.jpg (Public domain)"
+   "Immagine: Wikimedia Commons, File:Gianduiotti.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Viareggio, burlamacco.JPG (CC BY 2.5)",
+   "Immagine: Wikimedia Commons, File:Pantalone - commedia dell'arte.JPG (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Arlecchino Commedia dell’arte Pastellzeichnung.jpg (CC BY-SA 4.0)"
   ]
  },
  "rifacimento": "bloccato dal controllo qualità: durata 59s"

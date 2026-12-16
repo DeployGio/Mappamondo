@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 02:47_
+_Aggiornata: 16/12/2026 03:40_
 
 ## Stato
 
@@ -55,9 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
-| 16/12 02:32 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
-| 16/12 02:18 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
-| 16/12 01:57 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
+| 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
+| 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
+| 16/12 02:52 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
 | 16/12 00:30 | Gli animali più pericolosi di ogni paese 🐊🌍 | atlante mondo | 27.4 s | in uscita 16/12 11:30 | 16/12 11:30 | — |
 | 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
 | 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
@@ -82,7 +82,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Le razze di cane di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 11.1s, sottotitoli 8.8s, remotion 859.1s, controllo qualità 3.9s
+- Tempi: copione 0.0s, voce 8.8s, sottotitoli 7.5s, remotion 948.0s, controllo qualità 4.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **80/100**
@@ -93,7 +93,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 - ⚠️ Narrazione troppo veloce (3.06 parole/s)
 
-![Anteprima scene](data/anteprime/20261216-0132-le-razze-di-cane-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261216-0224-le-razze-di-cane-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
