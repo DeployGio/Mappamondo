@@ -177,9 +177,14 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
             warn.append('manca "presentazione" al primo livello (es. "elenco", "quiz", "vero o falso", "classifica", "sorpresa")')
         # Gio 15/12: nei quiz/indovina un orologio (⏱ nel testo, prima della risposta) lascia il tempo di rispondere
         if d.get("presentazione") in {"quiz", "indovina"}:
-            n_t = sum("⏱" in s.get("testo", "") for s in sc["scene"])
-            if n_t < 2:
-                err.append('video quiz: metti "⏱" prima della risposta in almeno 2-3 tappe (es. "In Giappone si chiama... ⏱ gyoza!")')
+            # Gio 16/12: "non hai lasciato il tempo" -> il video strumenti aveva l'orologio solo dalla 4a tappa (17 s):
+            # ora OGNI tappa ha la pausa, a partire dalla prima, così si gioca da subito
+            senza = [i for i, s in enumerate(sc["scene"], 1)
+                     if (s.get("visuals") or [{}])[0].get("tipo") == "atlante" and "⏱" not in s.get("testo", "")
+                     and not (i == len(sc["scene"]) and "indovinat" in s.get("testo", "").lower() and len(s.get("testo", "").split()) < 12)]
+            if senza:
+                err.append(f'video quiz: OGNI tappa deve avere "⏱" prima della risposta, dalla prima (mancano scene {senza}). '
+                           'Es. "In Giappone si chiama... ⏱ gyoza!". Max 6 tappe per restare sotto i 55 s')
             # Gio 16/12: alla fine il pannello "quante ne hai indovinate?" (Globe.tsx ScoreCard, ultimi 1,8 s): la voce lo dice
             if "indovinat" not in sc["scene"][-1].get("testo", "").lower():
                 err.append('video quiz: l\'ultima scena finisce con "Quante ne hai indovinate? Scrivilo nei commenti!" (pannello veloce ?/N)')

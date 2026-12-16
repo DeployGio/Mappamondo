@@ -66,7 +66,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Quiz / indovina con l'orologio (Gio 15/12):** almeno 1 video quiz al giorno (es. "indovina il frutto"). In ogni tappa
   quiz metti `⏱` nel testo tra la domanda e la risposta: "In Giappone si chiama... ⏱ gyoza!". La voce si ferma 1,6 s,
   compare un orologio "INDOVINA!" con tic-tac, poi la risposta con l'adesivo. Il `nome` dell'elemento è la risposta
-  (detta dopo ⏱). Non tutte le tappe: 3-5 per video, così il ritmo resta veloce. Mai `⏱` a inizio frase.
+  (detta dopo ⏱). **Tutte le tappe, dalla prima** (Gio 16/12: nel video strumenti l'orologio partiva solo alla 4a tappa e lui non l'ha visto). Per restare nei tempi: 5-6 tappe, frasi corte. Mai `⏱` a inizio frase.
 - **Vero o falso con verdetto (Gio 15/12):** in ogni tappa `⏱` prima del verdetto, e la parola dopo `⏱` deve essere
   "Vero" o "Falso": "In Germania a Natale si mangiano i würstel... ⏱ Vero!". Così parte il velo verde con ding
   (vero) o rosso con buzzer (falso), il video resta visibile sotto. Almeno una tappa falsa.

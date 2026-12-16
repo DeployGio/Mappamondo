@@ -115,7 +115,8 @@ def _blocco_qualita(cfg: dict, segs, qc) -> list[str]:
     if qc:
         lo, hi = cfg["video"]["durata_secondi"]
         d = qc.get("durata_s") or 0
-        if d and not lo - 6 <= d <= hi + 10:
+        pause = sum(len(st.get("timer") or []) for sg in (segs or []) for st in (sg.get("stops") or []) if isinstance(st, dict))
+        if d and not lo - 6 <= d <= hi + 10 + 1.6 * pause:  # le pause dei quiz allungano il video di proposito
             motivi.append(f"durata {d:.0f}s")
         if (qc.get("voto_qualita") or 100) < 55:
             motivi.append(f"voto qualità {qc.get('voto_qualita')}/100")
