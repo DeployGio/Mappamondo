@@ -20,10 +20,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 # famiglia -> radici di parole (minuscolo, senza accenti). Un argomento può stare in più famiglie.
+# una radice che finisce con lo spazio vale solo come parola intera ("carne " non prende "carnevale", 16/12)
 FAMIGLIE: dict[str, list[str]] = {
     "cibo": ["cibo", "mangi", "piatt", "dolc", "frutt", "colazion", "panin", "pasta", "raviol", "formagg", "pane",
              "pizz", "ricett", "cucin", "torta", "biscott", "gelat", "salum", "zupp", "spezi", "snack", "street food",
-             "carne", "pesce", "cena", "pranzo", "merend", "caramell", "cioccolat"],
+             "carne ", "pesce", "cena", "pranzo", "merend", "caramell", "cioccolat"],
     "bevande": ["bevand", "bere", "caff", "te ", "vino", "birra", "liquor", "succo", "cocktail"],
     "natale": ["natal", "regal", "babbo", "capodann", "befana"],
     "animali": ["animal", "cane", "cani", "gatt", "uccell", "pesci", "insett", "serpent", "ragn", "zoo", "razza"],

@@ -1,0 +1,36 @@
+name: Trascrivi video (Whisper)
+
+# 16/12: la sessione notturna non può scaricare Whisper (huggingface.co bloccato).
+# Questo workflow trascrive gli ultimi video della release "anteprime" e salva il confronto con il copione
+# in data/trascrizioni/, così la notte dopo si correggono i nomi stranieri in data/pronuncia.json.
+# Solo a mano o lanciato dalla sessione notturna (niente schedule: vedi docs/claude-qui.md).
+on:
+  workflow_dispatch:
+    inputs:
+      quanti:
+        description: "Quanti video (gli ultimi)"
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  trascrivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install faster-whisper requests
+      - env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/trascrivi.py ${{ inputs.quanti }}
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trascrizioni
+          git commit -m "Trascrizioni Whisper degli ultimi video" || exit 0
+          git pull --rebase && git push

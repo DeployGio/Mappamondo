@@ -21,6 +21,9 @@
 - Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta. Con l'orologio: "Ha la buccia di serpente, in Indonesia... ⏱ il salak!" (pausa 1,6 s, tic-tac, poi risposta). Nel vero o falso: "... ⏱ Vero!" / "... ⏱ Falso!" -> velo verde + ding o rosso + buzzer.
 - Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
 
+- Indovina: la scalata di difficoltà (facili e veloci senza orologio, poi sempre più difficili con ⏱) è in prova sul video del 16/12 (strumenti): se tiene, diventa la regola dei quiz.
+- Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
+
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
 - Globo satellitare NASA, paese che si alza in 3D, camera che vola.
 - Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.

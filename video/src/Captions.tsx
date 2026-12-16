@@ -15,9 +15,15 @@ export const Captions: React.FC<{groups: CaptionGroup[]; theme: Theme}> = ({grou
   const enter = spring({frame: Math.round((t - g.s) * fps), fps, config: {damping: 14, stiffness: 180}});
   return (
     <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center'}}>
+      {/* 16/12 (autocontrollo animali): sopra il Sahara, l'Arabia o i ghiacci le parole gialle e quelle che entrano
+          si perdevano. Una fascia scura e morbida dietro i sottotitoli tiene il contrasto su qualsiasi terreno. */}
+      <div style={{
+        position: 'absolute', left: 0, right: 0, top: 1150, height: 460, opacity: Math.min(1, enter * 1.6),
+        background: 'linear-gradient(to bottom, rgba(4,8,18,0) 0%, rgba(4,8,18,0.5) 28%, rgba(4,8,18,0.5) 72%, rgba(4,8,18,0) 100%)',
+      }} />
       <div style={{
         position: 'absolute', top: 1250, width: 1000, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', rowGap: 4,
-        transform: `scale(${0.85 + 0.15 * enter})`, opacity: enter,
+        transform: `scale(${0.85 + 0.15 * enter})`, opacity: Math.min(1, enter * 1.6), // piena prima: niente parole trasparenti sul terreno chiaro
       }}>
         {g.words.map((w, i) => {
           const active = t >= w.s && t < w.e;

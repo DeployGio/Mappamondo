@@ -1,0 +1,389 @@
+{
+ "argomento": "Indovina lo strumento musicale tipico di ogni paese",
+ "angolo": "gli strumenti nazionali più strani, dal più facile al più difficile",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "quiz",
+ "ordine": "fisso",
+ "famiglia": "musica",
+ "soggetto": "oggetti",
+ "stile": "cartolina",
+ "voce": "it-IT-IsabellaNeural",
+ "test": "difficoltà crescente (ordine fisso, dal più facile al più difficile) con la promessa iniziale 'l'ultimo è difficilissimo' e l'orologio solo sulle ultime 5: se la retention arriva più in fondo della media, la scalata di difficoltà passa a tutti gli indovina",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-16",
+ "copione": {
+  "filo_narrativo": "una scalata: i primi tre strumenti si riconoscono subito (niente orologio, ritmo veloce), poi cinque sempre più difficili con l'orologio; l'ultimo (Madagascar) è la promessa dell'inizio",
+  "titolo": "Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍",
+  "descrizione": "Didgeridoo, corno delle Alpi, bandoneón... fino all'ultimo, difficilissimo. Quanti strumenti hai indovinato? Scrivilo nei commenti!\n\n#shorts #musica #strumenti #quiz #mondo #mappa",
+  "tag": [
+   "strumenti musicali",
+   "musica",
+   "quiz",
+   "indovina",
+   "mondo",
+   "mappa",
+   "didgeridoo",
+   "steelpan",
+   "charango",
+   "shorts"
+  ],
+  "musica": "Energica-06",
+  "copertina": [
+   "L'ULTIMO",
+   "È DIFFICILE"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cartolina",
+  "ordine": "fisso",
+  "pronuncia": {
+   "didgeridoo": "digeridù",
+   "bandoneón": "bandoneòn",
+   "steelpan": "stìlpan",
+   "charango": "ciaràngo",
+   "morin khuur": "mòrin kùur",
+   "valiha": "valìa",
+   "Trinidad": "Trìnidad"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Italia al secondo posto (facile) e non alla fine: la promessa è che l'ultimo sia il più difficile",
+   "orologio solo su 5 tappe su 8, le prime tre veloci",
+   "bandoneón: 'il cuore del tango' invece di 'fisarmonica' (è un tipo di concertina)",
+   "charango: 'fatta col guscio dell'armadillo' è la versione tradizionale, oggi spesso di legno"
+  ],
+  "ricerca": {
+   "storia_vera": "gli strumenti considerati nazionali o simbolo in vari paesi",
+   "fatti": [
+    "Il didgeridoo è lo strumento a fiato degli aborigeni australiani, ricavato da un tronco svuotato dalle termiti.",
+    "Il mandolino è considerato lo strumento simbolo dell'Italia (Napoli).",
+    "Il corno delle Alpi (alphorn) è lo strumento nazionale svizzero, lungo di solito circa 3,5 metri.",
+    "Il bandoneón è considerato lo strumento nazionale argentino, legato al tango.",
+    "Lo steelpan è nato a Trinidad e Tobago ricavandolo dai bidoni di petrolio ed è lo strumento nazionale.",
+    "Il charango boliviano tradizionalmente ha la cassa fatta col guscio di un armadillo.",
+    "Il morin khuur, violino a testa di cavallo, è lo strumento nazionale della Mongolia.",
+    "La valiha è una cetra a tubo di bambù, strumento nazionale del Madagascar."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/National_instrument_(music)",
+    "https://en.wikipedia.org/wiki/Steelpan",
+    "https://www.daviddarling.info/encyclopedia_of_music/S/steel_pan.html",
+    "https://www.wikipedia.com/wiki/Tube_zither",
+    "https://boingboing.net/2018/03/09/listen-to-valiha-music-offici.html",
+    "https://www.thomann.de/blog/en/inspire/traditional-musical-instruments/",
+    "https://blog.remitly.com/en-gb/culture/traditional-instruments-around-the-world"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Indovina lo strumento: l'ultimo è difficilissimo. In Australia, un tronco cavo: il didgeridoo.",
+    "cosa_si_vede": "Australia: didgeridoo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "didgeridoo",
+        "cerca": "Didgeridoo",
+        "alternative": [
+         "Didgeridoo player",
+         "Didgeridoo instrument"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, quello delle serenate: il mandolino.",
+    "cosa_si_vede": "Italia: mandolino",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "mandolino",
+        "cerca": "Neapolitan mandolin",
+        "alternative": [
+         "Mandolin",
+         "Mandolino napoletano"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Svizzera, un corno lungo tre metri: il corno delle Alpi.",
+    "cosa_si_vede": "Svizzera: corno delle Alpi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Svizzera",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "corno delle Alpi",
+        "cerca": "Alphorn",
+        "alternative": [
+         "Alphorn players Switzerland",
+         "Alpenhorn"
+        ],
+        "nota": "3 METRI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Argentina, il cuore del tango... ⏱ il bandoneón!",
+    "cosa_si_vede": "Argentina: bandoneón",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "bandoneón",
+        "cerca": "Bandoneon",
+        "alternative": [
+         "Bandoneón instrument",
+         "Bandoneon tango"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Trinidad, un vecchio bidone di petrolio... ⏱ lo steelpan!",
+    "cosa_si_vede": "Trinidad e Tobago: steelpan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Trinidad e Tobago",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "steelpan",
+        "cerca": "Steelpan",
+        "alternative": [
+         "Steel pan Trinidad",
+         "Steel drum instrument"
+        ],
+        "nota": "BIDONE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Bolivia, una chitarrina col guscio di armadillo... ⏱ il charango!",
+    "cosa_si_vede": "Bolivia: charango",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Bolivia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "charango",
+        "cerca": "Charango armadillo",
+        "alternative": [
+         "Charango",
+         "Charango instrument"
+        ],
+        "nota": "ARMADILLO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Mongolia, un violino con la testa di cavallo... ⏱ il morin khuur!",
+    "cosa_si_vede": "Mongolia: morin khuur",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Mongolia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "morin khuur",
+        "cerca": "Morin khuur",
+        "alternative": [
+         "Horsehead fiddle Mongolia",
+         "Morin khuur instrument"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Madagascar, una canna di bambù con le corde tutt'intorno... ⏱ la valiha! Quante ne hai indovinate? Scrivilo nei commenti!",
+    "cosa_si_vede": "Madagascar: valiha",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Madagascar",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "valiha",
+        "cerca": "Valiha",
+        "alternative": [
+         "Valiha Madagascar",
+         "Valiha bamboo zither"
+        ],
+        "nota": "BAMBÙ",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
