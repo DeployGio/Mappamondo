@@ -223,45 +223,6 @@
     ]
    },
    {
-    "testo": "In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930.",
-    "cosa_si_vede": "Toscana: Burlamacco",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Toscana",
-       "lon": 10.25,
-       "lat": 43.87
-      },
-      "elementi": [
-       {
-        "nome": "Burlamacco",
-        "cerca": "Burlamacco Viareggio",
-        "alternative": [
-         "Burlamacco carnevale Viareggio",
-         "Carnevale di Viareggio Burlamacco"
-        ],
-        "nota": "1930"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "testo": "In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero!",
     "cosa_si_vede": "Piemonte: Gianduja",
     "ricerca_video": "",
@@ -395,5 +356,5 @@
    "Immagine: Wikimedia Commons, File:Arlecchino Commedia dell’arte Pastellzeichnung.jpg (CC BY-SA 4.0)"
   ]
  },
- "rifacimento": "bloccato dal controllo qualità: durata 59s"
+ "rifacimento": "Gio 16/12: vero o falso per le 18:00 (tolta la Toscana per stare sotto i 55 s)"
 }
