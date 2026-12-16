@@ -154,7 +154,7 @@ const QuizClock: React.FC<{a: number; b: number; t: number; fps: number; color: 
   const r = 92, c = 2 * Math.PI * r;
   const left = Math.max(1, Math.ceil((b - t) / ((b - a) / 3)));
   return (
-    <div style={{position: 'absolute', left: W / 2 - 130, top: 300, width: 260, height: 340, transform: `scale(${sc * 1.15})`, transformOrigin: '50% 40%'}}>
+    <div style={{position: 'absolute', left: 475 - 130, top: 110, width: 260, height: 340, transform: `scale(${sc * 1.15})`, transformOrigin: '50% 40%'}}>
       <svg width={260} height={260}>
         <circle cx={130} cy={130} r={112} fill="white" stroke="#111" strokeWidth={6} />
         <circle cx={130} cy={130} r={r} fill="none" stroke="#E5E7EB" strokeWidth={26} />
@@ -433,9 +433,10 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const p = proj(c) as [number, number];
           const b = path.bounds(main as any);
           const name = shortName(f.properties.n).toUpperCase();
-          const size = Math.max(60, Math.min(170, (Math.min(b[1][0] - b[0][0], W * 0.9) * 0.85) / (name.length * 0.47)));
-          const x = Math.max(size * name.length * 0.24 + 20, Math.min(W - size * name.length * 0.24 - 20, p[0]));
-          const y = Math.max(180, Math.min(H * 0.6, p[1]));
+          const size = Math.max(60, Math.min(170, (Math.min(b[1][0] - b[0][0], 850) * 0.85) / (name.length * 0.47)));
+          // zona sicura (Gio 16/12 "centra bene le cose"): il nome sta tra x 50 e 900 e sotto la barra in alto
+          const x = Math.max(size * name.length * 0.24 + 50, Math.min(900 - size * name.length * 0.24, p[0]));
+          const y = Math.max(250, Math.min(H * 0.6, p[1]));
           return (
             <g key={`n${k}`} transform={`translate(${x},${y}) scale(${0.5 + 0.5 * h.nameP})`} opacity={Math.min(1, h.nameP * 1.5)}>
               <text textAnchor="middle" dominantBaseline="central" fontFamily="Anton, Montserrat" fontSize={size} fill="white"
@@ -448,10 +449,10 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
           const lp = spring({frame: (t - st.t0 - fly * 0.6) * fps, fps, config: {damping: 12, stiffness: 150}});
           const p = visible(st.anchor) ? (proj(st.anchor) as [number, number]) : null;
           const name = st.name.toUpperCase();
-          const size = Math.min(120, (W * 0.85) / (name.length * 0.5));
+          const size = Math.min(120, 820 / (name.length * 0.5));
           return <g opacity={Math.min(1, lp * 1.5)}>
             {p ? <circle cx={p[0]} cy={p[1]} r={16 * lp} fill="white" stroke={BRIGHT[((seg.seed || 0) + i) % BRIGHT.length]} strokeWidth={7} /> : null}
-            <text x={W / 2} y={170} textAnchor="middle" dominantBaseline="central" fontFamily="Anton, Montserrat" fontSize={size * (0.6 + 0.4 * lp)}
+            <text x={475} y={250} textAnchor="middle" dominantBaseline="central" fontFamily="Anton, Montserrat" fontSize={size * (0.6 + 0.4 * lp)}
               fill="white" stroke="rgba(0,0,0,0.75)" strokeWidth={size * 0.09} paintOrder="stroke" strokeLinejoin="round" letterSpacing={size * 0.03}>{name}</text>
           </g>;
         })() : null}
