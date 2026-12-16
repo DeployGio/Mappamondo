@@ -1,0 +1,13 @@
+# 20261215-2330-gli-animali-pi-pericolosi-di-ogni-paese
+
+## Copione
+L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la cubomedusa. Gli Stati Uniti hanno l'alligatore, il grizzly e il serpente a sonagli. L'India ha il cobra reale e la tigre. Il Sudafrica ha l'ippopotamo, il leone e il mamba nero. Il Brasile ha l'anaconda, i piranha e il ragno più velenoso. Il Giappone ha il calabrone gigante. E qui in Italia abbiamo la vipera, la vedova nera, la tracina, il lupo e l'orso.
+
+## Whisper ha capito
+L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la cubo medusa. I Stati uniti hanno l'alligatore, il grizzly e il serpente a sonagli. L'India ha il cobra reale e la tigre. Il sudafricale il popotamo, il leone e il mamma nero. Il Brasile alla naconda, i pirania e il ragno più velenoso. Il Giappone ha il calabrone gigante. E qui in Italia abbiamo la vipera, la vedova nera, la traccina, il lupo e l'orso.
+
+## Nomi stranieri controllati (0)
+-
+
+## Da controllare (Whisper non li ha riconosciuti)
+- nessuno

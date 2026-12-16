@@ -1,0 +1,13 @@
+# 20261215-2241-i-dolci-di-natale-di-ogni-paese-test-formula-b
+
+## Copione
+Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il Regno Unito ha il pudding in fiamme e le mince pie. La Francia ha il tronchetto e, in Provenza, tredici dolci. La Spagna ha il turrón, i polvorones e il roscón dei Re Magi. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. La Polonia ha il makowiec, ai semi di papavero. Il Giappone ha la torta panna e fragole. L'Australia ha la pavlova: lì è estate. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
+
+## Whisper ha capito
+Gli Stati Uniti hanno i bastoncini di zucchero, la casetta di pan di zenzero e i biscotti. Il regno unito ha i pudding in fiamme e le mispai. La Francia ha il tronchetto e, in Provenza, 13 dolci. La Spagna ha il turron, i polvorone se il rosconde i remaggi. La Svezia ha i biscotti allo zenzero e le brioche allo zafferano. La Polonia ha i macoviez, ai semi di papavero. Il Giappone ha la torta panna e fragole. L'Australia ha la pavlova, lì è estate. E qui in Italia abbiamo il panettone, il pandoro, il torrone, gli struffoli e il panforte.
+
+## Nomi stranieri controllati (2)
+pavlova, pudding
+
+## Da controllare (Whisper non li ha riconosciuti)
+- nessuno
