@@ -22,5 +22,17 @@
   "publish_id": "v_inbox_file~v2.7720010300178810902",
   "inviato": "2026-12-16T21:05:16.630745+00:00",
   "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "20261216-1741-il-raviolo-in-ogni-paese-del-mondo.mp4",
+  "release": "anteprime",
+  "titolo": "20261216-1741-il-raviolo-in-ogni-paese-del-mondo",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-16T21:23:27.017684+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720015004044953623",
+  "inviato": "2026-12-16T21:25:40.550616+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
