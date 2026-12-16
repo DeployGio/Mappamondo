@@ -1328,5 +1328,245 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T00:57:27.616011+00:00",
+  "argomento": "Vero o falso: le maschere di Carnevale delle regioni d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.4,
+   "sottotitoli": 12.5,
+   "remotion": 1246.7,
+   "controllo qualità": 7.0
+  },
+  "esito": "bloccato: durata 59s",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: le maschere d'Italia 🎭🇮🇹",
+  "descrizione": "Arlecchino è veneziano? Pulcinella è vestito di rosso? Balanzone è un medico? Vero o falso sulle maschere di ogni regione. Quante ne indovini? La tua regione che maschera ha?\n\n#shorts #carnevale #maschere #italia #regioni #veroofalso",
+  "tag": [
+   "carnevale",
+   "maschere",
+   "maschere italiane",
+   "regioni",
+   "italia",
+   "vero o falso",
+   "arlecchino",
+   "pulcinella",
+   "mamuthones",
+   "shorts"
+  ],
+  "testo": "Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ Vero! In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930. In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo. In Veneto, Pantalone è un mercante tirchio. ⏱ Vero! In Campania, Pulcinella è vestito di rosso. ⏱ Falso! Di bianco. In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista. In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero! E in Sardegna? Maschere di legno e trenta chili di campanacci: i Mamuthones.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Balanzone: le fonti lo descrivono come giurista/dottore in legge, non medico (la falsa credenza è il gancio)",
+   "Meneghino tolto: senza foto libera sicura",
+   "Rugantino tolto: le foto su Commons sono di attori (diritti)",
+   "3 vere e 4 false, mai tre uguali di fila"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 59.2,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261216-0057-vero-o-falso-le-maschere-di-carnevale-delle-region.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 59s fuori dall'obiettivo 25-45s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.6,
+   "durata_s": 59.2,
+   "parole_al_secondo": 1.47,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "bloccato": [
+   "durata 59s"
+  ],
+  "durata_totale_s": 1282.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-16T01:18:49.913898+00:00",
+  "argomento": "Indovina lo strumento musicale tipico di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.9,
+   "sottotitoli": 12.7,
+   "remotion": 793.4,
+   "controllo qualità": 5.7
+  },
+  "esito": "in uscita 16/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍",
+  "descrizione": "Didgeridoo, corno delle Alpi, bandoneón... fino all'ultimo, difficilissimo. Quanti strumenti hai indovinato? Scrivilo nei commenti!\n\n#shorts #musica #strumenti #quiz #mondo #mappa",
+  "tag": [
+   "strumenti musicali",
+   "musica",
+   "quiz",
+   "indovina",
+   "mondo",
+   "mappa",
+   "didgeridoo",
+   "steelpan",
+   "charango",
+   "shorts"
+  ],
+  "testo": "Indovina lo strumento: l'ultimo è difficilissimo. In Australia, un tronco cavo: il didgeridoo. In Italia, quello delle serenate: il mandolino. In Svizzera, un corno lungo tre metri: il corno delle Alpi. In Argentina, il cuore del tango... ⏱ il bandoneón! A Trinidad, un vecchio bidone di petrolio... ⏱ lo steelpan! In Bolivia, una chitarrina col guscio di armadillo... ⏱ il charango! In Mongolia, un violino con la testa di cavallo... ⏱ il morin khuur! In Madagascar, una canna di bambù con le corde tutt'intorno... ⏱ la valiha! Quante ne hai indovinate? Scrivilo nei commenti!",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Italia al secondo posto (facile) e non alla fine: la promessa è che l'ultimo sia il più difficile",
+   "orologio solo su 5 tappe su 8, le prime tre veloci",
+   "bandoneón: 'il cuore del tango' invece di 'fisarmonica' (è un tipo di concertina)",
+   "charango: 'fatta col guscio dell'armadillo' è la versione tradizionale, oggi spesso di legno"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 48.8,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261216-0118-indovina-lo-strumento-musicale-tipico-di-ogni-paes.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 48.8,
+   "parole_al_secondo": 1.82,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-16T13:00:00+01:00",
+  "durata_totale_s": 832.1,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-16T01:32:42.008984+00:00",
+  "argomento": "Le razze di cane di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.1,
+   "sottotitoli": 8.8,
+   "remotion": 859.1,
+   "controllo qualità": 3.9
+  },
+  "esito": "in uscita 16/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "La razza di cane di ogni paese 🐕🌍",
+  "descrizione": "Il chihuahua è messicano, il dalmata croato, il San Bernardo svizzero... e in Italia? Il tuo cane da dove viene? Scrivilo nei commenti!\n\n#shorts #cani #razze #mondo #mappa #animali",
+  "tag": [
+   "cani",
+   "razze di cani",
+   "animali",
+   "mondo",
+   "mappa",
+   "chihuahua",
+   "dalmata",
+   "cane corso",
+   "lagotto",
+   "shorts"
+  ],
+  "testo": "Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia",
+   "barboncino tolto: Francia e Germania se lo contendono",
+   "Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 30.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261216-0132-le-razze-di-cane-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Narrazione troppo veloce (3.06 parole/s)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 30.4,
+   "parole_al_secondo": 3.06,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "pubblicazione": "2026-12-16T18:00:00+01:00",
+  "durata_totale_s": 886.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

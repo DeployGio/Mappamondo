@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 00:47_
+_Aggiornata: 16/12/2026 02:47_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 16/12/2026 00:47_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 3 — orari: 11:30, 15:30, 19:30 |
+| Video al giorno | 3 — orari: 09:00, 13:00, 18:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
 | Argomenti in coda | 11 |
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 17 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 20 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 02:32 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
+| 16/12 02:18 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
+| 16/12 01:57 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
 | 16/12 00:30 | Gli animali più pericolosi di ogni paese 🐊🌍 | atlante mondo | 27.4 s | in uscita 16/12 11:30 | 16/12 11:30 | — |
 | 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
 | 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
@@ -75,25 +78,26 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Gli animali più pericolosi di ogni paese 🐊🌍**
+**La razza di cane di ogni paese 🐕🌍**
 
-- Argomento: Gli animali più pericolosi di ogni paese
+- Argomento: Le razze di cane di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 15.5s, sottotitoli 9.2s, remotion 933.2s, controllo qualità 4.7s
+- Tempi: copione 0.0s, voce 11.1s, sottotitoli 8.8s, remotion 859.1s, controllo qualità 3.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 27.4s · 2.81 parole/s · Volume -15.3 LUFS
+- Voto copione: 8/10 · Durata 30.4s · 3.06 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Narrazione troppo veloce (3.06 parole/s)
 
-![Anteprima scene](data/anteprime/20261215-2330-gli-animali-pi-pericolosi-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261216-0132-le-razze-di-cane-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la cubomedusa. Gli Stati Uniti hanno l'alligatore, il grizzly e il serpente a sonagli. L'India ha il cobra reale e la tigre. Il Sudafrica ha l'ippopotamo, il leone e il mamba nero. Il Brasile ha l'anaconda, i piranha e il ragno più velenoso. Il Giappone ha il calabrone gigante. E qui in Italia abbiamo la vipera, la vedova nera, la tracina, il lupo e l'orso.
+Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.
 
 </details>
 
@@ -106,13 +110,15 @@ L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la c
 5. 
 6. 
 7. 
+8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- niente cibo (Gio 16/12)
-- Italia alla fine con 5 animali
+- husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia
+- barboncino tolto: Francia e Germania se lo contendono
+- Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)
 
 </details>
 
@@ -143,6 +149,9 @@ L'Australia ha il coccodrillo marino, il serpente più velenoso del mondo e la c
 - Scala "paese": il nome della regione compare grande in alto; usa nomi brevi ("Trentino", non "Trentino-Alto Adige") per leggerlo in 1 s.
 - Quiz: prima l'indizio, il nome alla fine della frase ("Ha la buccia di serpente, in Indonesia: il salak"), così l'adesivo arriva come risposta. Con l'orologio: "Ha la buccia di serpente, in Indonesia... ⏱ il salak!" (pausa 1,6 s, tic-tac, poi risposta). Nel vero o falso: "... ⏱ Vero!" / "... ⏱ Falso!" -> velo verde + ding o rosso + buzzer.
 - Vero o falso: almeno una tappa falsa, se no il gioco non regge e lo spettatore smette di indovinare.
+
+- Indovina: la scalata di difficoltà (facili e veloci senza orologio, poi sempre più difficili con ⏱) è in prova sul video del 16/12 (strumenti): se tiene, diventa la regola dei quiz.
+- Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
 - Globo satellitare NASA, paese che si alza in 3D, camera che vola.

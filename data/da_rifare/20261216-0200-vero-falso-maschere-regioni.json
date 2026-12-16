@@ -108,6 +108,45 @@
     ]
    },
    {
+    "testo": "In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930.",
+    "cosa_si_vede": "Toscana: Burlamacco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Toscana",
+       "lon": 10.25,
+       "lat": 43.87
+      },
+      "elementi": [
+       {
+        "nome": "Burlamacco",
+        "cerca": "Burlamacco Viareggio",
+        "alternative": [
+         "Burlamacco carnevale Viareggio",
+         "Carnevale di Viareggio Burlamacco"
+        ],
+        "nota": "1930"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "testo": "In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo.",
     "cosa_si_vede": "Lombardia: Arlecchino",
     "ricerca_video": "",
@@ -147,8 +186,8 @@
     ]
    },
    {
-    "testo": "In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero!",
-    "cosa_si_vede": "Piemonte: Gianduja",
+    "testo": "In Veneto, Pantalone è un mercante tirchio. ⏱ Vero!",
+    "cosa_si_vede": "Veneto: Pantalone",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -167,19 +206,18 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Piemonte",
-       "lon": 7.68,
-       "lat": 45.07
+       "nome": "Veneto",
+       "lon": 12.33,
+       "lat": 45.44
       },
       "elementi": [
        {
-        "nome": "Gianduja",
-        "cerca": "Gianduja maschera Torino",
+        "nome": "Pantalone",
+        "cerca": "Pantalone commedia dell'arte",
         "alternative": [
-         "Gianduja mask Turin",
-         "Gianduiotto"
-        ],
-        "nota": "GIANDUIOTTO"
+         "Pantalone Venice mask",
+         "Pantalone costume"
+        ]
        }
       ]
      }
@@ -263,8 +301,8 @@
     ]
    },
    {
-    "testo": "In Veneto, Pantalone è un mercante tirchio. ⏱ Vero!",
-    "cosa_si_vede": "Veneto: Pantalone",
+    "testo": "In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero!",
+    "cosa_si_vede": "Piemonte: Gianduja",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -283,57 +321,19 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Veneto",
-       "lon": 12.33,
-       "lat": 45.44
+       "nome": "Piemonte",
+       "lon": 7.68,
+       "lat": 45.07
       },
       "elementi": [
        {
-        "nome": "Pantalone",
-        "cerca": "Pantalone commedia dell'arte",
+        "nome": "Gianduja",
+        "cerca": "Gianduja maschera Torino",
         "alternative": [
-         "Pantalone Venice mask",
-         "Pantalone costume"
-        ]
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "In Toscana, Burlamacco ha cinquecento anni. ⏱ Falso! È nato nel 1930.",
-    "cosa_si_vede": "Toscana: Burlamacco",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Toscana",
-       "lon": 10.25,
-       "lat": 43.87
-      },
-      "elementi": [
-       {
-        "nome": "Burlamacco",
-        "cerca": "Burlamacco Viareggio",
-        "alternative": [
-         "Burlamacco carnevale Viareggio",
-         "Carnevale di Viareggio Burlamacco"
+         "Gianduja mask Turin",
+         "Gianduiotto"
         ],
-        "nota": "1930"
+        "nota": "GIANDUIOTTO"
        }
       ]
      }
@@ -377,6 +377,25 @@
      }
     ]
    }
+  ],
+  "affermazioni": [
+   "I Mamuthones di Mamoiada portano sulla schiena campanacci (sa carriga) fino a circa 30 kg e una maschera di legno (ontano o pero selvatico).",
+   "Arlecchino è la maschera di Bergamo (servitore della Commedia dell'Arte), non di Venezia.",
+   "Gianduja è la maschera di Torino e del Piemonte; il gianduiotto prende il nome da lui.",
+   "Pulcinella, maschera di Napoli, veste di bianco con mezza maschera nera.",
+   "Il Dottor Balanzone di Bologna è un giurista saccente, dottore in legge, non un medico.",
+   "Pantalone, maschera di Venezia, è un vecchio mercante ricco e avaro.",
+   "Burlamacco, maschera del Carnevale di Viareggio, è stato creato nel 1930 da Uberto Bonetti."
+  ],
+  "credits": [
+   "Immagine: Wikimedia Commons, File:Sardegna, mamoiada, maschera visera de mamuthone, 2004.jpg (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Viareggio, burlamacco.JPG (CC BY 2.5)",
+   "Immagine: Wikimedia Commons, File:Arlecchino Commedia dell’arte Pastellzeichnung.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Pantalone - commedia dell'arte.JPG (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:La maschera di Pulcinella 2.jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Il Dottore Eric Claus Voorstraat Beesd.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Gianduiotti.jpg (Public domain)"
   ]
- }
+ },
+ "rifacimento": "bloccato dal controllo qualità: durata 59s"
 }
