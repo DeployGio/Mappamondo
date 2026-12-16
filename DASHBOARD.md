@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 16:16_
+_Aggiornata: 16/12/2026 17:27_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 21 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 22 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
 | 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
@@ -74,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
 | 14/12 23:06 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.2 s | generato (non caricato) | — | — |
-| 14/12 22:39 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.5 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Vero o falso: le maschere d'Italia 🎭🇮🇹**
+**Le feste più pazze d'Europa 🍅🧀🎉**
 
-- Argomento: Vero o falso: le maschere di Carnevale delle regioni d'Italia
+- Argomento: Le feste più pazze di ogni paese d'Europa
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 14.4s, sottotitoli 7.7s, remotion 1024.5s, controllo qualità 5.9s
+- Tempi: copione 0.0s, voce 26.7s, sottotitoli 20.0s, remotion 1238.5s, controllo qualità 7.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 50.4s · 1.51 parole/s · Volume -16.8 LUFS
+- Voto copione: 8/10 · Durata 35.8s · 2.6 parole/s · Volume -15.6 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 50s fuori dall'obiettivo 25-45s
 
-![Anteprima scene](data/anteprime/20261216-1458-vero-o-falso-le-maschere-di-carnevale-delle-region.jpg)
+![Anteprima scene](data/anteprime/20261216-1605-le-feste-pi-pazze-di-ogni-paese-d-europa.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ Vero! In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero! In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista. In Veneto, Pantalone è un mercante tirchio. ⏱ Vero! In Campania, Pulcinella è vestito di rosso. ⏱ Falso! Di bianco. In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo. E in Sardegna? Maschere di legno e trenta chili di campanacci: i Mamuthones.
+Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si vince il suo peso in birra. In Ungheria, mostri cornuti scacciano l'inverno: i Busó. In Spagna, a Buñol, una battaglia a colpi di pomodori: la Tomatina. In Inghilterra, si rincorre una forma di formaggio giù da una collina. In Grecia, a Galaxidi, una guerra con la farina colorata. In Belgio, a Binche, si lanciano arance alla folla. In Italia, a Ivrea, la battaglia delle arance. E in Finlandia? La moglie si porta a testa in giù, sulla schiena.
 
 </details>
 
@@ -110,15 +109,15 @@ Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ 
 5. 
 6. 
 7. 
+8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Balanzone: le fonti lo descrivono come giurista/dottore in legge, non medico (la falsa credenza è il gancio)
-- Meneghino tolto: senza foto libera sicura
-- Rugantino tolto: le foto su Commons sono di attori (diritti)
-- 3 vere e 4 false, mai tre uguali di fila
+- Tomatina: niente tonnellate precise (numeri diversi ogni anno)
+- cheese rolling: 'Inghilterra' detto a voce, sul globo Regno Unito
+- Finale: la presa estone (moglie a testa in giù) è la più usata, non obbligatoria: 'si porta' resta vero come usanza
 
 </details>
 

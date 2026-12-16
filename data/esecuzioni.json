@@ -1647,5 +1647,83 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T16:05:25.688208+00:00",
+  "argomento": "Le feste più pazze di ogni paese d'Europa",
+  "formato": "atlante continente",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 26.7,
+   "sottotitoli": 20.0,
+   "remotion": 1238.5,
+   "controllo qualità": 7.2
+  },
+  "esito": "in uscita 17/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le feste più pazze d'Europa 🍅🧀🎉",
+  "descrizione": "Si vince il peso della moglie in birra, si rincorre un formaggio giù da una collina, si lanciano arance alla folla... Sono tutte vere! Quale faresti tu?\n\n#shorts #feste #europa #mappa #tradizioni #curiosità",
+  "tag": [
+   "feste",
+   "tradizioni",
+   "europa",
+   "mappa",
+   "tomatina",
+   "battaglia delle arance",
+   "cheese rolling",
+   "carnevale",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si vince il suo peso in birra. In Ungheria, mostri cornuti scacciano l'inverno: i Busó. In Spagna, a Buñol, una battaglia a colpi di pomodori: la Tomatina. In Inghilterra, si rincorre una forma di formaggio giù da una collina. In Grecia, a Galaxidi, una guerra con la farina colorata. In Belgio, a Binche, si lanciano arance alla folla. In Italia, a Ivrea, la battaglia delle arance. E in Finlandia? La moglie si porta a testa in giù, sulla schiena.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Tomatina: niente tonnellate precise (numeri diversi ogni anno)",
+   "cheese rolling: 'Inghilterra' detto a voce, sul globo Regno Unito",
+   "Finale: la presa estone (moglie a testa in giù) è la più usata, non obbligatoria: 'si porta' resta vero come usanza"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 35.8,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261216-1605-le-feste-pi-pazze-di-ogni-paese-d-europa.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 35.8,
+   "parole_al_secondo": 2.6,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-17T13:00:00+01:00",
+  "durata_totale_s": 1297.1,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
