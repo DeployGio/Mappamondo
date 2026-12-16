@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 08:50_
+_Aggiornata: 16/12/2026 16:16_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 20 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 21 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
 | 16/12 02:52 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
@@ -74,30 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
 | 14/12 23:06 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.2 s | generato (non caricato) | — | — |
 | 14/12 22:39 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.5 s | generato (non caricato) | — | — |
-| 14/12 22:14 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 48.2 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**La razza di cane di ogni paese 🐕🌍**
+**Vero o falso: le maschere d'Italia 🎭🇮🇹**
 
-- Argomento: Le razze di cane di ogni paese
+- Argomento: Vero o falso: le maschere di Carnevale delle regioni d'Italia
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 8.8s, sottotitoli 7.5s, remotion 948.0s, controllo qualità 4.9s
+- Tempi: copione 0.0s, voce 14.4s, sottotitoli 7.7s, remotion 1024.5s, controllo qualità 5.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 30.4s · 3.06 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 50.4s · 1.51 parole/s · Volume -16.8 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Narrazione troppo veloce (3.06 parole/s)
+- ⚠️ Durata 50s fuori dall'obiettivo 25-45s
 
-![Anteprima scene](data/anteprime/20261216-0224-le-razze-di-cane-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261216-1458-vero-o-falso-le-maschere-di-carnevale-delle-region.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.
+Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ Vero! In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero! In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista. In Veneto, Pantalone è un mercante tirchio. ⏱ Vero! In Campania, Pulcinella è vestito di rosso. ⏱ Falso! Di bianco. In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo. E in Sardegna? Maschere di legno e trenta chili di campanacci: i Mamuthones.
 
 </details>
 
@@ -110,15 +110,15 @@ Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pel
 5. 
 6. 
 7. 
-8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia
-- barboncino tolto: Francia e Germania se lo contendono
-- Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)
+- Balanzone: le fonti lo descrivono come giurista/dottore in legge, non medico (la falsa credenza è il gancio)
+- Meneghino tolto: senza foto libera sicura
+- Rugantino tolto: le foto su Commons sono di attori (diritti)
+- 3 vere e 4 false, mai tre uguali di fila
 
 </details>
 

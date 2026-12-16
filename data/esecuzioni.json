@@ -1568,5 +1568,84 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T14:58:25.909455+00:00",
+  "argomento": "Vero o falso: le maschere di Carnevale delle regioni d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 14.4,
+   "sottotitoli": 7.7,
+   "remotion": 1024.5,
+   "controllo qualità": 5.9
+  },
+  "esito": "in uscita 16/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: le maschere d'Italia 🎭🇮🇹",
+  "descrizione": "Arlecchino è veneziano? Pulcinella è vestito di rosso? Balanzone è un medico? Vero o falso sulle maschere di ogni regione. Quante ne indovini? La tua regione che maschera ha?\n\n#shorts #carnevale #maschere #italia #regioni #veroofalso",
+  "tag": [
+   "carnevale",
+   "maschere",
+   "maschere italiane",
+   "regioni",
+   "italia",
+   "vero o falso",
+   "arlecchino",
+   "pulcinella",
+   "mamuthones",
+   "shorts"
+  ],
+  "testo": "Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ Vero! In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero! In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista. In Veneto, Pantalone è un mercante tirchio. ⏱ Vero! In Campania, Pulcinella è vestito di rosso. ⏱ Falso! Di bianco. In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo. E in Sardegna? Maschere di legno e trenta chili di campanacci: i Mamuthones.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Balanzone: le fonti lo descrivono come giurista/dottore in legge, non medico (la falsa credenza è il gancio)",
+   "Meneghino tolto: senza foto libera sicura",
+   "Rugantino tolto: le foto su Commons sono di attori (diritti)",
+   "3 vere e 4 false, mai tre uguali di fila"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 50.4,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261216-1458-vero-o-falso-le-maschere-di-carnevale-delle-region.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 50s fuori dall'obiettivo 25-45s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.8,
+   "durata_s": 50.4,
+   "parole_al_secondo": 1.51,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "pubblicazione": "2026-12-16T18:00:00+01:00",
+  "durata_totale_s": 1056.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
