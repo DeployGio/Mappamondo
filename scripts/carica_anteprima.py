@@ -20,6 +20,9 @@ if meta.get("privato"):  # Gio 15/12 sera: i video test si caricano PRIVATI
 vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, None,
                      cover if cover.exists() else None)
 print(f"Caricato ({cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
+if not meta.get("privato"):  # Gio 16/12: anche nelle bozze TikTok (se collegato)
+    from clipping import tiktok
+    tiktok.accoda(video, {"titolo": meta["titolo"], "tag": meta.get("tag", [])}, vid)
 log = DATA / "pubblicati_a_mano.json"
 items = json.loads(log.read_text()) if log.exists() else []
 items.append({"video_id": vid, "titolo": meta["titolo"], "asset": meta["asset"], "quando": datetime.now(timezone.utc).isoformat()})
