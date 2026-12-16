@@ -42,6 +42,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
+      - name: Libera spazio sul disco
+        # 16/12: una partenza è fallita con "No space left on device" (torch + modelli + Remotion riempiono il runner)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h / | tail -1
+
       - uses: actions/checkout@v4
 
       - name: Interruttore
