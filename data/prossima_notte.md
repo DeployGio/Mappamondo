@@ -5,6 +5,7 @@
   con un nome che venga PRIMA della riserva feste (es. `20261216-0305-...` e `20261216-0306-...`), oppure rinomina le riserve.
 - Riserva ravioli (`20261219-0900`): il validatore dà errore (solo Asia+Europa): aggiungi un paese di un altro continente o cambiala.
 - Leggi `data/trascrizioni/` (workflow "Trascrivi video (Whisper)", lanciato il 16/12): ogni nome "da controllare" va corretto in `data/pronuncia.json`.
+- Trascrizioni del 16/12: "mamba" sentito come "mamma", "makowiec" come "macovic". `scripts/trascrivi.py` controlla solo i nomi di `data/pronuncia.json`: salvare anche la pronuncia del copione nell'esecuzione (`data/esecuzioni.json`) così li controlla tutti.
 - Varietà: oggi usati maschere (feste), strumenti (musica), e in riserva cani (animali) e feste. Evita feste/carnevale per qualche giorno.
 
 # Lavoro per la prossima notte
