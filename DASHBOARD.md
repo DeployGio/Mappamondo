@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 17:27_
+_Aggiornata: 16/12/2026 18:59_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 22 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 23 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.4 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
 | 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
 | 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 00:48 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 37.7 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
-| 14/12 23:06 | Il dolce simbolo di ogni paese 🍰🌍 | atlante mondo | 42.2 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Le feste più pazze d'Europa 🍅🧀🎉**
+**Il raviolo ha mille nomi 🥟🌍**
 
-- Argomento: Le feste più pazze di ogni paese d'Europa
+- Argomento: Il raviolo in ogni paese del mondo
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 26.7s, sottotitoli 20.0s, remotion 1238.5s, controllo qualità 7.2s
+- Tempi: copione 0.0s, voce 17.3s, sottotitoli 12.0s, remotion 1004.4s, controllo qualità 6.0s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 35.8s · 2.6 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 42.4s · 1.93 parole/s · Volume -16.1 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261216-1605-le-feste-pi-pazze-di-ogni-paese-d-europa.jpg)
+![Anteprima scene](data/anteprime/20261216-1741-il-raviolo-in-ogni-paese-del-mondo.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si vince il suo peso in birra. In Ungheria, mostri cornuti scacciano l'inverno: i Busó. In Spagna, a Buñol, una battaglia a colpi di pomodori: la Tomatina. In Inghilterra, si rincorre una forma di formaggio giù da una collina. In Grecia, a Galaxidi, una guerra con la farina colorata. In Belgio, a Binche, si lanciano arance alla folla. In Italia, a Ivrea, la battaglia delle arance. E in Finlandia? La moglie si porta a testa in giù, sulla schiena.
+Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina, jiaozi, per il Capodanno. In Corea del Sud, mandu. In Russia, pelmeni, congelati nella neve. In Italia, ravioli e tortellini. In Turchia, manti: i migliori, quaranta in un cucchiaio. In Mongolia, buuz, col montone. In Nepal, momo, al vapore. In Polonia, pierogi. In Giappone, gyoza, croccanti da un lato. In Ucraina, varenyky, con le patate. E in Georgia? Khinkali: lo prendi dal codino e bevi il brodo.
 
 </details>
 
@@ -110,14 +110,16 @@ Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si
 6. 
 7. 
 8. 
+9. 
+10. 
+11. 
+12. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Tomatina: niente tonnellate precise (numeri diversi ogni anno)
-- cheese rolling: 'Inghilterra' detto a voce, sul globo Regno Unito
-- Finale: la presa estone (moglie a testa in giù) è la più usata, non obbligatoria: 'si porta' resta vero come usanza
+- manti: 'quaranta in un cucchiaio' detto come modo di dire, non come regola
 
 </details>
 
@@ -165,6 +167,10 @@ Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si
 - Prima di salvare un copione chiediti per ogni tappa: "il paese è conosciuto e la cosa si capisce al volo?". Se no, via.
 - "ordine": "fisso" e "voce" vanno nel copione: senza, i paesi vengono mescolati e la voce gira a caso.
 - Il controllo a 1 fotogramma al secondo trova sempre qualcosa: guardare soprattutto i primi 5 secondi e le foto sbagliate.
+
+## Zona sicura (Gio 16/12, dal video "everything has a space on screen")
+- Testi, sottotitoli e adesivi della tappa attuale restano in x 50-900, y 200-1450 (su 1080x1920): a destra ci sono i pulsanti like/commenti/condividi, in basso nome del canale e descrizione, in alto la barra.
+- Sottotitoli: 1-3 parole, al centro-basso (y ~1250), mai sotto i pulsanti. Immagini al centro dello schermo.
 
 ### Ultima analisi settimanale
 

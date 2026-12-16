@@ -1725,5 +1725,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T17:41:41.279165+00:00",
+  "argomento": "Il raviolo in ogni paese del mondo",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.3,
+   "sottotitoli": 12.0,
+   "remotion": 1004.4,
+   "controllo qualità": 6.0
+  },
+  "esito": "in uscita 17/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il raviolo ha mille nomi 🥟🌍",
+  "descrizione": "Pasta ripiena: ogni paese ha la sua. Khinkali, jiaozi, gyoza, pierogi, momo, manti... e in Georgia il codino non si mangia! Qual è il tuo preferito? #shorts #ravioli #cibo #mondo #mappa",
+  "tag": [
+   "ravioli",
+   "dumplings",
+   "cibo",
+   "mondo",
+   "mappa",
+   "khinkali",
+   "gyoza",
+   "pierogi",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina, jiaozi, per il Capodanno. In Corea del Sud, mandu. In Russia, pelmeni, congelati nella neve. In Italia, ravioli e tortellini. In Turchia, manti: i migliori, quaranta in un cucchiaio. In Mongolia, buuz, col montone. In Nepal, momo, al vapore. In Polonia, pierogi. In Giappone, gyoza, croccanti da un lato. In Ucraina, varenyky, con le patate. E in Georgia? Khinkali: lo prendi dal codino e bevi il brodo.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "manti: 'quaranta in un cucchiaio' detto come modo di dire, non come regola"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 42.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261216-1741-il-raviolo-in-ogni-paese-del-mondo.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.1,
+   "durata_s": 42.4,
+   "parole_al_secondo": 1.93,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-17T18:00:00+01:00",
+  "durata_totale_s": 1044.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

@@ -81,5 +81,46 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261216-1741-il-raviolo-in-ogni-paese-del-mondo.mp4",
+    "ora": "2026-12-17T18:00:00+01:00",
+    "ora_locale": "2026-12-17 18:00",
+    "item": {
+      "argomento": "Il raviolo in ogni paese del mondo",
+      "angolo": "la stessa idea (pasta ripiena) con nomi e regole diverse in ogni paese",
+      "formato": "atlante mondo"
+    },
+    "copione": {
+      "titolo": "Il raviolo ha mille nomi 🥟🌍",
+      "descrizione": "Pasta ripiena: ogni paese ha la sua. Khinkali, jiaozi, gyoza, pierogi, momo, manti... e in Georgia il codino non si mangia! Qual è il tuo preferito?\n\n#shorts #storia #curiosità #ravioli #dumplings #cibo #mondo #mappa\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:Khinkali, Restaurant Aragvi.jpg (CC BY-SA 2.0)\nImmagine: Wikimedia Commons, File:Jiaozi al Mindou.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Korean mandu dumplings.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Pelmeni Russian.jpg (CC BY 2.0)\nImmagine: Wikimedia Commons, File:Liat Portal for Foodie Disorder - Four cheese ravioli with cream sauce.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Tortellini Bolognesi.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Turkish mantı in Ankara.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Buuza 01.jpg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Momo 2.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Pierogi 01.jpg (CC BY 4.0)\nImmagine: Wikimedia Commons, File:Gyoza - Tora.jpg (CC BY-SA 4.0)",
+      "tag": [
+        "ravioli",
+        "dumplings",
+        "cibo",
+        "mondo",
+        "mappa",
+        "khinkali",
+        "gyoza",
+        "pierogi",
+        "curiosità",
+        "shorts"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:Khinkali, Restaurant Aragvi.jpg (CC BY-SA 2.0)",
+        "Immagine: Wikimedia Commons, File:Jiaozi al Mindou.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Korean mandu dumplings.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Pelmeni Russian.jpg (CC BY 2.0)",
+        "Immagine: Wikimedia Commons, File:Liat Portal for Foodie Disorder - Four cheese ravioli with cream sauce.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Tortellini Bolognesi.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Turkish mantı in Ankara.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Buuza 01.jpg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Momo 2.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Pierogi 01.jpg (CC BY 4.0)",
+        "Immagine: Wikimedia Commons, File:Gyoza - Tora.jpg (CC BY-SA 4.0)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]
