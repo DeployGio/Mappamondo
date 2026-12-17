@@ -211,8 +211,13 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         nome0 = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")
         k = t0.lower().find(nome0.lower().split()[0]) if nome0 else -1
         prima = t0[:k] if k > 0 else ""
-        if len(prima.split()) > 7:
-            err.append(f"intro troppo lunga ({len(prima.split())} parole prima del primo paese): massimo 6-7 parole, cioè 2 secondi")
+        # Gio 17/12: nel giro del mondo classico niente intro né titolo a voce, si parte dalla prima tappa
+        # ("In Belgio ci sono i bretzel."). Solo quiz e vero o falso possono aprire con 1-3 parole.
+        gioco = d.get("presentazione") in {"quiz", "indovina", "vero o falso"}
+        if gioco and len(prima.split()) > 4:
+            err.append(f"intro troppo lunga ({len(prima.split())} parole prima del primo paese): al massimo 'Vero o falso?' / 'Indovina!'")
+        if not gioco and (len(prima.split()) > 2 or re.search(r"[.?!:]", prima)):
+            err.append(f"giro del mondo classico: niente intro né titolo a voce (\"{prima.strip()}\"). La prima frase è già la prima tappa: \"In Belgio ci sono i bretzel.\"")
         primo = ((sc["scene"][0].get("visuals") or [{}])[0].get("luogo1") or {}).get("nome", "")
         if primo.lower() == "italia":
             warn.append("si parte dall'Italia: va bene ogni tanto, ma Gio vuole partenze diverse (il paese più sorprendente)")

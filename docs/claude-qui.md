@@ -74,8 +74,12 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Vero o falso con verdetto (Gio 15/12):** in ogni tappa `⏱` prima del verdetto, e la parola dopo `⏱` deve essere
   "Vero" o "Falso": "In Germania a Natale si mangiano i würstel... ⏱ Vero!". Così parte il velo verde con ding
   (vero) o rosso con buzzer (falso), il video resta visibile sotto. Almeno una tappa falsa.
-- **Intro di massimo 2 secondi (Gio 15/12):** la frase prima del primo paese ha al massimo 6-7 parole
-  ("Lo sport di ogni paese.", "Chi porta i regali in Europa?"), poi subito la prima tappa. La camera parte già vicina.
+- **Giro del mondo classico: NIENTE intro, niente titolo a voce (Gio 17/12, sostituisce "intro di 2 secondi"):**
+  si va dritti al punto, è così che i video vanno meglio. La prima frase è già la prima tappa: "In Belgio ci sono i
+  bretzel." e NON "Il cibo di ogni paese. In Belgio...". Il titolo resta solo nel campo `"titolo"` (YouTube) e sulla
+  copertina, mai detto a voce. Vale per ogni presentazione classica (elenco, classifica, sorpresa, confronto, record).
+  Solo quiz/indovina e vero o falso possono aprire con 1-3 parole ("Vero o falso?", "Indovina!"), poi subito la tappa.
+  Il validatore dà errore se prima del primo paese c'è una frase a parte. La camera parte già vicina.
 - **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`
   metti parte del nome (es. "Energica-03"). Cambia traccia da un video all'altro. Le classiche solo se il tema lo chiede.
   Altre tracce: workflow "Aggiungi musiche" (tipo energiche).
