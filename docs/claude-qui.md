@@ -10,6 +10,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   Modello: `docs/copione_modello.json` (dolci del mondo).
 - **Niente animazioni nuove per ogni video:** l'animazione è sempre l'atlante. Il lavoro notturno migliora l'atlante
   stesso (globo, camera, adesivi, suoni, regioni, pronuncia in data/pronuncia.json) per tutti i video, non crea scene su misura.
+- **Immagini mai sovrapposte (Gio 17/12, vale per tutti i video):** gli adesivi non si toccano mai, e quelli del paese
+  precedente spariscono quando si passa al successivo (`layoutNoOverlap` in Globe.tsx). Il video dei cani del 17/12 è stato
+  tolto da YouTube per questo. Ogni modifica a Globe.tsx deve mantenere la regola; controllarla nell'autocontrollo.
 - **Categorie originali e scala che varia:** a volte tutto il mondo, a volte un continente, a volte un solo paese
   diviso in regioni (es. la pasta di ogni regione d'Italia). Mai copiare titoli o grafica di altri canali (Il Cartografo).
 - **Scala a rotazione (Gio 15/12), campo `"scala"` obbligatorio:** `"mondo"` (paesi di tutti i continenti),

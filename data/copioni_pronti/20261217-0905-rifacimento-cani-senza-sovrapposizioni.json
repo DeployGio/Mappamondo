@@ -1,0 +1,464 @@
+{
+ "argomento": "Le razze di cane di ogni paese",
+ "angolo": "formula B: le razze nate in ogni paese, ritagliate sul globo, e alla fine 'E qui in Italia abbiamo...'",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "animali",
+ "soggetto": "animali",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "ognuno ha un cane o ne vuole uno: giro del mondo delle razze, si parte dal Messico (il più piccolo) e si finisce in Italia con 5 razze nostre; chi guarda cerca la sua",
+  "titolo": "La razza di cane di ogni paese 🐕🌍",
+  "descrizione": "Il chihuahua è messicano, il dalmata croato, il San Bernardo svizzero... e in Italia? Il tuo cane da dove viene? Scrivilo nei commenti!\n\n#shorts #cani #razze #mondo #mappa #animali",
+  "tag": [
+   "cani",
+   "razze di cani",
+   "animali",
+   "mondo",
+   "mappa",
+   "chihuahua",
+   "dalmata",
+   "cane corso",
+   "lagotto",
+   "shorts"
+  ],
+  "musica": "Energica-03",
+  "copertina": [
+   "IL TUO CANE",
+   "DA DOVE?"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "ritaglio",
+  "ordine": "fisso",
+  "formula": "B",
+  "durata_max": 50,
+  "pronuncia": {
+   "chihuahua": "ciuàua",
+   "chow chow": "ciàu ciàu",
+   "shar pei": "sciàr pèi",
+   "basenji": "basèngi",
+   "puli": "pùli",
+   "vizsla": "vìsla",
+   "Bernese": "Bernése"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia",
+   "barboncino tolto: Francia e Germania se lo contendono",
+   "Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)"
+  ],
+  "ricerca": {
+   "storia_vera": "le razze canine e il paese a cui le attribuisce la FCI",
+   "fatti": [
+    "Il chihuahua viene dal Messico (stato di Chihuahua) ed è la razza più piccola del mondo.",
+    "Lo xoloitzcuintle, cane senza pelo messicano, era già allevato dagli Aztechi.",
+    "Il chow chow cinese ha la lingua blu-nera; anche shar pei e pechinese sono razze cinesi.",
+    "Il basenji, dall'Africa centrale (Congo), non abbaia: emette un verso simile a uno jodel.",
+    "Il puli ungherese ha il pelo a cordoni simili a dreadlock; il vizsla è un cane da ferma ungherese.",
+    "Il dalmata è attribuito dalla FCI alla Croazia (Dalmazia).",
+    "Cane corso, maremmano-abruzzese, bracco italiano, lagotto romagnolo (cane da tartufi) e mastino napoletano sono razze italiane."
+   ],
+   "fonti": [
+    "https://www.akc.org/expert-advice/lifestyle/mexican-dog-breeds-xoloitzcuintli-chihuahua/",
+    "https://www.akc.org/dog-breeds/xoloitzcuintli/",
+    "https://www.akc.org/expert-advice/lifestyle/chow-fascinating-facts-breed/",
+    "https://www.wikipedia.org/wiki/Chow_Chow",
+    "https://www.akc.org/expert-advice/lifestyle/7-things-you-didnt-know-about-the-basenji/",
+    "https://en.wikipedia.org/wiki/Basenji",
+    "https://en.wikipedia.org/wiki/Dalmatian_dog",
+    "https://en.wikipedia.org/wiki/Lagotto_Romagnolo"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi.",
+    "cosa_si_vede": "Messico: chihuahua, cane senza pelo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "chihuahua",
+        "cerca": "Chihuahua dog",
+        "alternative": [
+         "Chihuahua (dog)",
+         "Long-haired Chihuahua"
+        ],
+        "nota": "IL PIÙ PICCOLO"
+       },
+       {
+        "nome": "cane senza pelo",
+        "cerca": "Xoloitzcuintle",
+        "alternative": [
+         "Xoloitzcuintli dog",
+         "Mexican hairless dog"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese.",
+    "cosa_si_vede": "Cina: chow chow, shar pei, pechinese",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "chow chow",
+        "cerca": "Chow Chow dog",
+        "alternative": [
+         "Chow Chow tongue",
+         "Chow chow"
+        ],
+        "nota": "LINGUA BLU",
+        "anim": "grande"
+       },
+       {
+        "nome": "shar pei",
+        "cerca": "Shar Pei dog",
+        "alternative": [
+         "Shar pei",
+         "Chinese Shar-Pei"
+        ]
+       },
+       {
+        "nome": "pechinese",
+        "cerca": "Pekingese dog",
+        "alternative": [
+         "Pekingese",
+         "Pekinese dog"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Svizzera ha il San Bernardo e il bovaro del Bernese.",
+    "cosa_si_vede": "Svizzera: San Bernardo, bovaro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Svizzera",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "San Bernardo",
+        "cerca": "St. Bernard dog",
+        "alternative": [
+         "Saint Bernard dog",
+         "St Bernard (dog)"
+        ]
+       },
+       {
+        "nome": "bovaro",
+        "cerca": "Bernese Mountain Dog",
+        "alternative": [
+         "Berner Sennenhund",
+         "Bernese mountain dog portrait"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Congo ha il basenji, il cane che non abbaia.",
+    "cosa_si_vede": "Repubblica Democratica del Congo: basenji",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Repubblica Democratica del Congo",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "basenji",
+        "cerca": "Basenji dog",
+        "alternative": [
+         "Basenji",
+         "Basenji portrait"
+        ],
+        "nota": "NON ABBAIA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Ungheria ha il puli, con i dreadlock, e il vizsla.",
+    "cosa_si_vede": "Ungheria: puli, vizsla",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Ungheria",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "puli",
+        "cerca": "Puli dog",
+        "alternative": [
+         "Hungarian Puli",
+         "Puli (dog)"
+        ]
+       },
+       {
+        "nome": "vizsla",
+        "cerca": "Vizsla dog",
+        "alternative": [
+         "Hungarian Vizsla",
+         "Vizsla"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Croazia ha il dalmata.",
+    "cosa_si_vede": "Croazia: dalmata",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Croazia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "dalmata",
+        "cerca": "Dalmatian dog",
+        "alternative": [
+         "Dalmatian (dog)",
+         "Dalmatian puppy"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Afghanistan ha il levriero afgano.",
+    "cosa_si_vede": "Afghanistan: levriero afgano",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Afghanistan",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "levriero afgano",
+        "cerca": "Afghan Hound",
+        "alternative": [
+         "Afghan hound dog",
+         "Afghan Hound portrait"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.",
+    "cosa_si_vede": "Italia: cane corso, maremmano, bracco, lagotto, mastino",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "cane corso",
+        "cerca": "Cane Corso",
+        "alternative": [
+         "Cane corso dog",
+         "Cane Corso Italiano"
+        ]
+       },
+       {
+        "nome": "maremmano",
+        "cerca": "Maremma Sheepdog",
+        "alternative": [
+         "Maremmano-Abruzzese sheepdog",
+         "Maremma sheepdog"
+        ]
+       },
+       {
+        "nome": "bracco",
+        "cerca": "Bracco Italiano",
+        "alternative": [
+         "Bracco italiano dog",
+         "Italian pointer"
+        ]
+       },
+       {
+        "nome": "lagotto",
+        "cerca": "Lagotto Romagnolo",
+        "alternative": [
+         "Lagotto romagnolo dog",
+         "Lagotto"
+        ],
+        "nota": "TARTUFI"
+       },
+       {
+        "nome": "mastino",
+        "cerca": "Neapolitan Mastiff",
+        "alternative": [
+         "Mastino napoletano",
+         "Neapolitan mastiff dog"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "rifacimento": "Gio 17/12: tolto da YouTube perché gli adesivi si sovrapponevano; rifatto con la regola 'immagini mai sovrapposte' e il filtro foto fuori tema (levriero afgano = cuore, pechinese = roccia)",
+ "solo_privato": true
+}

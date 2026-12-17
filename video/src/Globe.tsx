@@ -194,6 +194,38 @@ const NoPhoto: React.FC<{label: string; size: number}> = ({label, size}) => {
   );
 };
 
+// Gio 17/12 — REGOLA FISSA per tutti i video: le immagini NON si sovrappongono mai.
+// 1) dentro una tappa le distanze tra gli adesivi si allargano finché gli ingombri (foto + etichetta) non si toccano;
+// 2) il gruppo intero si rimpicciolisce (foto e distanze insieme) se non sta nella zona sicura, poi si sposta dentro;
+// 3) quando la camera va al paese successivo gli adesivi vecchi spariscono (niente collage che si accumula).
+const SAFE = {x0: 50, x1: 900, y0: 200, y1: 1450};
+const GAP = 26;
+export const layoutNoOverlap = (offs: [number, number][], size: number, ax: number, ay: number, forma: string) => {
+  const fwOf = (sz: number) => sz * (forma === 'ritaglio' ? 1.3 : 1.06) + GAP;
+  const fhOf = (sz: number) => sz * (forma === 'ritaglio' ? 1.32 : forma === 'cartolina' ? 1.2 : 1.16) + GAP;
+  let fw = fwOf(size), fh = fhOf(size);
+  // 1) allarga le distanze: per ogni coppia basta essere separati in x OPPURE in y
+  let g = 1;
+  for (let a = 0; a < offs.length; a++) for (let b = a + 1; b < offs.length; b++) {
+    const dx = Math.abs(offs[a][0] - offs[b][0]), dy = Math.abs(offs[a][1] - offs[b][1]);
+    g = Math.max(g, Math.min(dx > 0 ? fw / dx : Infinity, dy > 0 ? fh / dy : Infinity));
+  }
+  let pts = offs.map(([x, y]) => [x * g, y * g]);
+  // 2) se il gruppo non sta nella zona sicura, rimpicciolisce tutto in proporzione (così resta senza sovrapposizioni)
+  const bw = Math.max(...pts.map((p) => p[0])) - Math.min(...pts.map((p) => p[0])) + fw;
+  const bh = Math.max(...pts.map((p) => p[1])) - Math.min(...pts.map((p) => p[1])) + fh;
+  const f = Math.min(1, (SAFE.x1 - SAFE.x0) / bw, (SAFE.y1 - SAFE.y0) / bh);
+  pts = pts.map(([x, y]) => [x * f, y * f]);
+  const sz = size * f;
+  fw = fwOf(sz) - GAP; fh = fhOf(sz) - GAP;
+  // 3) sposta il gruppo intero (non il singolo adesivo) dentro la zona sicura
+  const minx = Math.min(...pts.map((p) => p[0])) - fw / 2, maxx = Math.max(...pts.map((p) => p[0])) + fw / 2;
+  const miny = Math.min(...pts.map((p) => p[1])) - fh / 2, maxy = Math.max(...pts.map((p) => p[1])) + fh / 2;
+  const cx = Math.max(SAFE.x0 - minx, Math.min(SAFE.x1 - maxx, ax));
+  const cy = Math.max(SAFE.y0 - miny, Math.min(SAFE.y1 - maxy, ay));
+  return {size: sz, pos: pts.map(([x, y]) => [cx + x, cy + y] as [number, number])};
+};
+
 export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15, grande: 0.05};
 
 // Gio 14/12: pop-up vari che "compaiono dal nulla" o "cadono dal cielo", ognuno col suo suono (clipping/sfx.py).
@@ -498,21 +530,25 @@ export const GlobeScene: React.FC<{seg: Segment; theme: Theme; countries: string
         const offs = OF[Math.min(OF.length - 1, nIt - 1)] || [];
         const color = BRIGHT[((seg.seed || 0) + j) % BRIGHT.length];
         const lines = pin && t >= (s.items[0]?.t ?? 0) - 0.4 ? [<svg key={`pin${j}`} width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
-          <line x1={pin[0]} y1={pin[1]} x2={ax} y2={ay + 120} stroke="white" strokeWidth={6} strokeDasharray="14 10" strokeLinecap="round" />
+          <line x1={pin[0]} y1={pin[1]} x2={ax} y2={ay} stroke="white" strokeWidth={6} strokeDasharray="14 10" strokeLinecap="round" />
           <circle cx={pin[0]} cy={pin[1]} r={14} fill={color} stroke="white" strokeWidth={5} />
         </svg>] : [];
+        // Gio 17/12: gli adesivi della tappa precedente escono (si rimpiccioliscono e svaniscono) appena la camera riparte
+        const nxt = stops[j + 1];
+        const leave = s === st || !nxt ? 0 : Math.max(0, Math.min(1, (t - (nxt.t0 - LEAD - 0.1)) / 0.3));
+        if (s !== st && (leave >= 1 || stops.indexOf(st) < j)) return lines;
+        const big = (B ? (nIt <= 2 ? 480 : nIt === 3 ? 420 : nIt === 4 ? 360 : 320) : 340) * k * (0.6 + 0.4 * depth);
+        const lay = layoutNoOverlap(offs.slice(0, nIt).map(([x, y]) => [x * k, y * k] as [number, number]), big, ax, ay, seg.stile || 'cerchio');
+        const ex = Easing.in(Easing.cubic)(leave);
         return [...lines, ...s.items.slice(0, nIt).map((it, q) => {
           const bob = Math.sin(t * 2.2 + q * 1.7 + j) * 6;
-          // l'adesivo della tappa attuale è grande; quando la camera riparte si rimpicciolisce con una molla
-          const shrink = s === st ? 0 : spring({frame: (t - s.t1) * fps, fps, config: {damping: 14, stiffness: 120}});
-          const big = B ? (nIt <= 2 ? 480 : nIt === 3 ? 420 : nIt === 4 ? 360 : 320) : 340;
-          const size = (big - (B ? 230 : 190) * shrink) * k * (0.6 + 0.4 * depth);
-          const yy = ay + offs[q][1] * k * (1 - 0.4 * shrink);
-          const xx = ax + offs[q][0] * k * (1 - 0.4 * shrink);
-          return <PopSticker key={`${j}-${q}`} x={s === st ? Math.max(40 + size * 0.55, Math.min(900 - size * 0.55, xx)) : xx /* zona sicura (Gio 16/12): niente adesivi sotto i pulsanti a destra */}
-            y={(s === st ? Math.max(B ? 260 : 220, Math.min(B ? 1250 : 1180, yy)) : yy) + bob}
-            it={it} age={t - it.t} size={size} tilt={(q % 2 ? 4 : -4) * (seg.stile === 'cartolina' ? 2 : 1)} color={color} fps={fps}
-            forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />;
+          const [px, py] = lay.pos[q];
+          return <div key={`${j}-${q}`} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, opacity: 1 - ex,
+            transform: `scale(${1 - 0.6 * ex})`, transformOrigin: `${px}px ${py}px`}}>
+            <PopSticker x={px} y={py + bob}
+              it={it} age={t - it.t} size={lay.size} tilt={(q % 2 ? 4 : -4) * (seg.stile === 'cartolina' ? 2 : 1)} color={color} fps={fps}
+              forma={seg.stile || 'cerchio'} sx0={W / 2} sy0={H * 0.42} />
+          </div>;
         })];
       })}
       {stops.flatMap((s, j) => (s.timer || []).filter(([a, b]) => t >= a && t <= b + 0.3).map(([a, b, ver], q) =>

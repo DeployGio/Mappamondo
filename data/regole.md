@@ -31,6 +31,7 @@
 - Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
 - Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
+- **Immagini MAI sovrapposte (Gio 17/12, regola fissa per tutti i video):** gli adesivi di una tappa stanno distanziati e dentro la zona sicura; quando la camera passa al paese successivo quelli vecchi spariscono (niente collage che si accumula). Lo fa da solo `layoutNoOverlap` in `video/src/Globe.tsx`: non toglierlo e non aggirarlo. Nell'autocontrollo, un fotogramma con due immagini che si toccano è un difetto da correggere.
 
 ## Lezioni dal video test dei dolci di Natale (Gio 16/12: "impara e applica")
 - Ogni elemento deve avere una FOTO CHIARA su Commons, riconoscibile in 1 secondo: se dubiti, cambia elemento
