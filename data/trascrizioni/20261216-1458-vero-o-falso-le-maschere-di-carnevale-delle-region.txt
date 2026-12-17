@@ -1,0 +1,13 @@
+# 20261216-1458-vero-o-falso-le-maschere-di-carnevale-delle-region
+
+## Copione
+Vero o falso? In Sardegna, i Mamuthones portano trenta chili di campanacci. ⏱ Vero! In Piemonte, Gianduja ha dato il nome a un cioccolatino. ⏱ Vero! In Emilia, il Dottor Balanzone è un medico. ⏱ Falso! È un giurista. In Veneto, Pantalone è un mercante tirchio. ⏱ Vero! In Campania, Pulcinella è vestito di rosso. ⏱ Falso! Di bianco. In Lombardia, Arlecchino è veneziano. ⏱ Falso! È di Bergamo. E in Sardegna? Maschere di legno e trenta chili di campanacci: i Mamuthones.
+
+## Whisper ha capito
+vero o falso? In Sardegna i mamutone sportano 30 kg di campanacci vero in Piemonte Gianduia ha dato il nome a un cioccolatino vero in Emilia il dottor Balanzone è un medico falso è un giurista in Veneto pantalone è un mercante tirchio vero in Campania Pulcinella è vestito di rosso falso di bianco in Lombardia Arlecchino e Veneziano falso è di Bergamo e in Sardegna maschere di legno e 30 kg di campanacci i mamutones
+
+## Nomi stranieri controllati (2)
+Mamuthones, Gianduja
+
+## Da controllare (Whisper non li ha riconosciuti)
+- nessuno

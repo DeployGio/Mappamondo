@@ -1,0 +1,13 @@
+# 20261216-1605-le-feste-pi-pazze-di-ogni-paese-d-europa
+
+## Copione
+Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla: si vince il suo peso in birra. In Ungheria, mostri cornuti scacciano l'inverno: i Busó. In Spagna, a Buñol, una battaglia a colpi di pomodori: la Tomatina. In Inghilterra, si rincorre una forma di formaggio giù da una collina. In Grecia, a Galaxidi, una guerra con la farina colorata. In Belgio, a Binche, si lanciano arance alla folla. In Italia, a Ivrea, la battaglia delle arance. E in Finlandia? La moglie si porta a testa in giù, sulla schiena.
+
+## Whisper ha capito
+Le feste più pazze d'Europa. In Finlandia, si corre con la moglie in spalla, si vince il suo peso in birra. In Ungheria, mostri cornuti scacciano l'inverno, i buscho. In Spagna, a Buñol, una battaglia a colpi di pomodori, la tomatina. In Inghilterra, si rincorre una forma di formaggio giuda una collina. In Grecia, a Galaxidi, una buerra con la farina colorata. In Belgio, a Bensk, si lanciano arance alla folla. In Italia, a Ivrea, la battaglia delle arance. E in Finlandia? La moglie si porta a testa in giù, sulla schiena.
+
+## Nomi stranieri controllati (4)
+Buñol, Galaxidi, Binche, Busó
+
+## Da controllare (Whisper non li ha riconosciuti)
+- Binche (detto come 'Bènsc')

@@ -1,0 +1,14 @@
+# 20261216-1741-il-raviolo-in-ogni-paese-del-mondo
+
+## Copione
+Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina, jiaozi, per il Capodanno. In Corea del Sud, mandu. In Russia, pelmeni, congelati nella neve. In Italia, ravioli e tortellini. In Turchia, manti: i migliori, quaranta in un cucchiaio. In Mongolia, buuz, col montone. In Nepal, momo, al vapore. In Polonia, pierogi. In Giappone, gyoza, croccanti da un lato. In Ucraina, varenyky, con le patate. E in Georgia? Khinkali: lo prendi dal codino e bevi il brodo.
+
+## Whisper ha capito
+Il raviolo ha mille nomi. In Georgia, Kinkali, il codino non si mangia. In Cina, Giaozzi, per il capodanno. In Corea del Sud, Mando. In Russia, pelmeni, congelati nella neve. In Italia, ravioli e tortellini. In Turquia, Manti, i migliori, 40 in un cucchiaio. In Mongolia, Boots, Colmontone. In Nepal, Momo, Alvapore. In Polonia, Pierogi. In Giappone, Giozza, croccanti da un lato. In Ukraine, Vareniki, con le patate. E in Georgia, Kinkali, lo prendi dal codino e bevi il brodo.
+
+## Nomi stranieri controllati (10)
+khinkali, jiaozi, gyoza, pierogi, pelmeni, momo, manti, mandu, buuz, varenyky
+
+## Da controllare (Whisper non li ha riconosciuti)
+- gyoza (detto come 'ghiòza')
+- buuz (detto come 'bùz')
