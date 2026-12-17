@@ -178,12 +178,30 @@ const OFFS_B: [number, number][][] = [
   [[0, -400], [-290, -70], [290, -70], [-190, 320], [190, 320]],
 ];
 
+// adesivo senza foto: la parola intera su 1-2 righe, grande quanto ci sta (prima: solo l'iniziale, "f" per farina colorata)
+const NoPhoto: React.FC<{label: string; size: number}> = ({label, size}) => {
+  const words = label.toUpperCase().split(/\s+/).filter(Boolean);
+  const half = Math.ceil(words.length / 2);
+  const lines = words.length > 1 && label.length > 9 ? [words.slice(0, half).join(' '), words.slice(half).join(' ')] : [words.join(' ')];
+  const longest = Math.max(...lines.map((l) => l.length), 1);
+  const fs = Math.min(size * 0.3, (size * 0.82) / (longest * 0.5));
+  return (
+    <div style={{width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
+      fontFamily: 'Anton, Montserrat', fontSize: fs, lineHeight: 1.05, color: 'white', textAlign: 'center',
+      textShadow: '0 3px 8px rgba(0,0,0,0.45)'}}>
+      {lines.map((l, i) => <div key={i}>{l}</div>)}
+    </div>
+  );
+};
+
 export const PRE: Record<string, number> = {pop: 0, drop: 0.38, spin: 0.1, zoom: 0.15, grande: 0.05};
 
 // Gio 14/12: pop-up vari che "compaiono dal nulla" o "cadono dal cielo", ognuno col suo suono (clipping/sfx.py).
 const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: number; color: string; tilt: number; fps: number;
   forma?: string; sx0?: number; sy0?: number}> = ({x, y, it, age, size, color, tilt, fps, forma = 'cerchio', sx0 = 540, sy0 = 820}) => {
-  const anim = it.anim || 'pop';
+  // 17/12: senza foto (Commons non l'ha trovata) niente entrata "grande": un cartellino gigante con una lettera
+  // copriva mezzo schermo (feste d'Europa, sec. 22). Entra piccolo e mostra la parola intera, non solo l'iniziale.
+  const anim = !it.src && it.anim === 'grande' ? 'pop' : (it.anim || 'pop');
   const pre = PRE[anim] ?? 0;
   const a = age + pre; // secondi dall'inizio dell'entrata
   if (a < 0) return null;
@@ -267,8 +285,7 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
               borderRadius: 8, boxShadow: '0 20px 36px rgba(0,0,0,0.55)', padding: size * 0.05, boxSizing: 'border-box'}}>
               <div style={{width: '100%', height: size * 0.8, overflow: 'hidden', background: color, borderRadius: 3}}>
                 {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
-                  <div style={{width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontFamily: 'Anton, Montserrat', fontSize: size * 0.4, color: 'white'}}>{it.label.slice(0, 1)}</div>}
+                  <NoPhoto label={it.label} size={size * 0.9} />}
               </div>
               <div style={{textAlign: 'center', fontFamily: 'Anton, Montserrat', color: '#222', fontSize: Math.min(size * 0.13, size * 1.4 / Math.max(6, it.label.length)),
                 marginTop: size * 0.025, opacity: Math.min(1, lab)}}>{it.label.toUpperCase()}</div>
@@ -280,7 +297,7 @@ const PopSticker: React.FC<{x: number; y: number; it: GItem; age: number; size: 
             boxShadow: '0 18px 34px rgba(0,0,0,0.55)', boxSizing: 'border-box',
             display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
             {it.src ? <Img src={staticFile(it.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> :
-              <span style={{fontFamily: 'Anton, Montserrat', fontSize: size * 0.42, color: 'white'}}>{it.label.slice(0, 1)}</span>}
+              <NoPhoto label={it.label} size={size} />}
           </div>)}
         </div>
         {it.nota && lab > 0.01 ? <div style={{position: 'absolute', left: size * 0.18, top: -size * 0.62, transform: `scale(${lab}) rotate(8deg)`,

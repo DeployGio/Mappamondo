@@ -1,12 +1,11 @@
-# PRIMA DI TUTTO (notte del 17/12)
-- Oggi 16/12: 9:00 animali pericolosi (formula B), 13:00 vero o falso maschere (`20261216-0200`), 18:00 indovina strumenti (`20261216-0210`, TEST scalata di difficoltà).
-- **Domani 17/12 gli orari prendono i copioni in ordine alfabetico:** ora in coda ci sono `20261216-0300` cani (formula B, va bene per le 9:00)
-  e `20261216-0310` feste d'Europa (presentazione "sorpresa", NON vero o falso). Scrivi il vero o falso e l'indovina del 17/12
-  con un nome che venga PRIMA della riserva feste (es. `20261216-0305-...` e `20261216-0306-...`), oppure rinomina le riserve.
-- Riserva ravioli (`20261219-0900`): il validatore dà errore (solo Asia+Europa): aggiungi un paese di un altro continente o cambiala.
-- Leggi `data/trascrizioni/` (workflow "Trascrivi video (Whisper)", lanciato il 16/12): ogni nome "da controllare" va corretto in `data/pronuncia.json`.
-- Trascrizioni del 16/12: "mamba" sentito come "mamma", "makowiec" come "macovic". `scripts/trascrivi.py` controlla solo i nomi di `data/pronuncia.json`: salvare anche la pronuncia del copione nell'esecuzione (`data/esecuzioni.json`) così li controlla tutti.
-- Varietà: oggi usati maschere (feste), strumenti (musica), e in riserva cani (animali) e feste. Evita feste/carnevale per qualche giorno.
+# PRIMA DI TUTTO (notte del 18/12)
+- 17/12: 9:00 cani (formula B), 13:00 feste d'Europa, 18:00 raviolo. 18/12: 9:00 cappelli d'Europa (`20261217-0100`, formula B),
+  13:00 vero o falso invenzioni (`20261217-0110`), 18:00 indovina la casa (`20261217-0120`, TEST indovina corto).
+- Riserve: mostri delle leggende (`20261219-0800`, mondo) e pasta delle regioni (`20261220-0900`, paese). I copioni nuovi devono avere un nome che viene PRIMA di `20261219`.
+- Scala del 18/12 sera = mondo: il 19/12 alle 9:00 NON mondo.
+- Varietà: usati invenzioni (storia), cappelli (vestiti), case. Prima dei cani c'erano animali, feste, cibo (ravioli): cibo già 4 volte negli ultimi 12.
+- Lanciato stanotte "Trascrivi video (Whisper)" sugli ultimi 3: leggi `data/trascrizioni/` e correggi i nomi capiti male.
+- Guardare a 1 fps i cappelli: le foto di persone (evzoni, gondolieri, Sami) passano col ritaglio? Il copione ha "soggetto": "persone".
 
 # Lavoro per la prossima notte
 
@@ -14,7 +13,9 @@
 - Leggere i risultati del test "gancio aperto" (cena di Natale, vero o falso) appena ci sono statistiche: retention contro la media.
 - Polo nord: alone bianco a raggi e anello chiaro (texture del globo vicino al polo) in tutti i video del Nord Europa; e ovale chiaro in Antartide. Correggere in `video/src/Globe.tsx` (GlobeRaster) o in `scripts/texture_globo.py`, provare con still su Islanda/Svezia.
 - Ritagli sporchi (16/12: grizzly, orso, coccodrillo col bordo dritto): scartare il ritaglio se la maschera tocca il bordo della foto, usare la forma "cerchio" per quell'adesivo.
-- Arrivo su un paese: 1-2 s senza adesivo (Giappone, India, Sudafrica nel video animali). Far uscire il primo adesivo prima.
+- Arrivo su un paese: 2-3 s senza adesivo (Giappone, India, Sudafrica negli animali; Ungheria, Spagna nelle feste). Far uscire il primo adesivo prima (in `_atlas_stop`: `first` e `_word_time`).
+- trascrivi.py: salvare la pronuncia del copione in `data/esecuzioni.json` e controllare anche quei nomi.
+- Gyoza del video raviolo: la foto era zucchero filato. Controllare se il filtro CLIP "sembra altro" può aggiungere "a photo of candy" per i cibi.
 - Guardare a 1 fps il primo video con il nome della regione in alto (dolci di Natale delle regioni): leggibile? copre gli adesivi?
 
 ## Da prima (ancora aperti)
@@ -22,6 +23,9 @@
 - Prima tappa: l'adesivo deve uscire quando la voce dice il nome anche nella frase con l'intro (controllare _word_time sulla prima scena).
 - Durata montaggio ~45 min (Commons lento): cache delle immagini già usate.
 - Copertine: YouTube le rifiuta finché il canale non è verificato col telefono.
+
+## Fatto il 17/12 (tolto dalla lista)
+- Adesivo senza foto gigante con una lettera (ora parola intera, niente "grande"); filtro sui nomi dei file Commons (cuore, roccia...).
 
 ## Fatto il 15/12 (tolto dalla lista)
 - Doppio adesivo al ritorno, paesi visitati troppo accesi, Russia rimpicciolita, nome della regione nella scala paese.

@@ -13,6 +13,7 @@ from __future__ import annotations
 import io
 import json
 import math
+import re
 import random
 import subprocess
 from pathlib import Path
@@ -299,6 +300,27 @@ def _clip_score(img: Image.Image, text: str) -> float | None:
         return None
 
 
+# 17/12: il nome del file tradisce spesso un'immagine sbagliata che CLIP lascia passare (cani del 17/12:
+# "Dog heart (Afghan Hound).jpg" = un cuore sezionato per il levriero afgano, "View of Pekingese Dog Rock.jpg" = una roccia
+# per il pechinese; feste del 16/12: un disegno a linee per "moglie in spalla"). Se il titolo contiene una di queste
+# parole e la ricerca no, il file è un'altra cosa: si scarta prima ancora di scaricarlo.
+FUORI_TEMA = {"heart", "rock", "rocks", "skull", "skeleton", "bone", "bones", "anatomy", "dissection", "x-ray",
+              "map", "logo", "stamp", "coin", "banknote", "flag", "poster", "sign", "diagram", "chart",
+              "drawing", "sketch", "clipart", "icon", "cartoon", "lineart", "silhouette", "svg"}
+
+
+def titolo_fuori_tema(title: str, query: str) -> str:
+    """Restituisce la parola che rende il file fuori tema ("" se va bene)."""
+    t = set(re.findall(r"[a-z][a-z\-]+", title.lower().rsplit(".", 1)[0]))
+    q = set(re.findall(r"[a-z][a-z\-]+", query.lower()))
+    for w in sorted(FUORI_TEMA & t):
+        if w not in q:
+            return w
+    if "coat of arms" in title.lower() and "coat of arms" not in query.lower():
+        return "coat of arms"
+    return ""
+
+
 def commons_image(query: str, max_year: int = 1950, check: str = "", persone: bool = False) -> tuple[Image.Image, str] | None:
     """Cerca su Wikimedia Commons un'immagine D'EPOCA (dipinto, incisione, foto storica):
     scarta le foto moderne guardando la data dell'opera e, tra i candidati, sceglie con CLIP
@@ -322,6 +344,10 @@ def commons_image(query: str, max_year: int = 1950, check: str = "", persone: bo
         for pg in pages:
             ii = (pg.get("imageinfo") or [{}])[0]
             if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 700:
+                continue
+            ft = titolo_fuori_tema(pg.get("title", ""), f"{query} {check}")
+            if ft:
+                print(f"Commons '{query}': scartata {pg.get('title')} (nel nome c'è '{ft}')")
                 continue
             lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
             y = _year(ii.get("extmetadata", {}))
