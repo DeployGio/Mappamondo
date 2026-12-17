@@ -21,7 +21,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720010300178810902",
   "inviato": "2026-12-16T21:05:16.630745+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "20261216-1741-il-raviolo-in-ogni-paese-del-mondo.mp4",
@@ -74,7 +74,7 @@
   "didascalia": "Il raviolo ha mille nomi 🥟🌍 #ravioli #dumplings #cibo #mondo #mappa",
   "youtube": "tlOdTAVsz0g",
   "quando": "2026-12-17T16:56:38.242509+00:00",
-  "tentativi": 1,
+  "tentativi": 2,
   "errore": "file non trovato nella release tiktok"
  }
 ]
