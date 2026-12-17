@@ -104,10 +104,10 @@
       "elementi": [
        {
         "nome": "chihuahua",
-        "cerca": "Chihuahua dog",
+        "cerca": "Smooth-coated Chihuahua",
         "alternative": [
          "Chihuahua (dog)",
-         "Long-haired Chihuahua"
+         "Chihuahua puppy"
         ],
         "nota": "IL PIÙ PICCOLO"
        },
@@ -422,10 +422,10 @@
        },
        {
         "nome": "maremmano",
-        "cerca": "Maremma Sheepdog",
+        "cerca": "Maremma Sheepdog portrait",
         "alternative": [
-         "Maremmano-Abruzzese sheepdog",
-         "Maremma sheepdog"
+         "Cane da pastore maremmano abruzzese",
+         "Maremmano-Abruzzese dog"
         ]
        },
        {
@@ -438,10 +438,10 @@
        },
        {
         "nome": "lagotto",
-        "cerca": "Lagotto Romagnolo",
+        "cerca": "Lagotto Romagnolo dog standing",
         "alternative": [
-         "Lagotto romagnolo dog",
-         "Lagotto"
+         "Lagotto romagnolo",
+         "Lagotto Romagnolo puppy"
         ],
         "nota": "TARTUFI"
        },
@@ -459,6 +459,6 @@
    }
   ]
  },
- "rifacimento": "Gio 17/12: tolto da YouTube perché gli adesivi si sovrapponevano; rifatto con la regola 'immagini mai sovrapposte' e il filtro foto fuori tema (levriero afgano = cuore, pechinese = roccia)",
+ "rifacimento": "Gio 17/12: tolto da YouTube perché gli adesivi si sovrapponevano; rifatto con la regola 'immagini mai sovrapposte' e il filtro foto fuori tema (levriero afgano = cuore, pechinese = roccia); v3: chihuahua con rettangolo bianco, maremmano = gregge di pecore, lagotto sfocato -> ricerche cambiate",
  "solo_privato": true
 }

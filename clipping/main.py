@@ -278,6 +278,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             return "bloccato"
 
         sc["descrizione"] = _with_hashtags(sc)
+        run.set(crediti=sc.get("credits") or [])  # 17/12: servono per caricare a mano un video di prova (Carica anteprima approvata)
         video_id, when = None, None
         if upload and not publish_now and uscita.diretta(cfg):
             # Gio 14/12: niente programmazione su YouTube; il video aspetta montato e esce pubblico all'ora giusta
