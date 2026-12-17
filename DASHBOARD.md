@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 02:05_
+_Aggiornata: 17/12/2026 10:02_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 17/12/2026 02:05_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 3 — orari: 09:00, 13:00, 18:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
-| Argomenti in coda | 11 |
+| Argomenti in coda | 12 |
 
 ## Connessioni
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 23 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 16.4 min |
+| Esecuzioni totali | 24 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 26 | 14 | 0 | 0 | 0 |
+| 0 | 24 | 13 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
 | 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
 | 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
@@ -74,29 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 02:03 | Cosa si mangia a colazione nel mondo? ☕🌍 | atlante mondo | 38.2 s | in uscita 15/12 07:30 | 15/12 07:30 | — |
 | 15/12 00:48 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 37.7 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 | 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
-| 14/12 23:35 | L'animale simbolo di ogni paese 🌍🐺 | atlante mondo | 44.3 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il raviolo ha mille nomi 🥟🌍**
+**La razza di cane di ogni paese 🐕🌍**
 
-- Argomento: Il raviolo in ogni paese del mondo
+- Argomento: Le razze di cane di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 17.3s, sottotitoli 12.0s, remotion 1004.4s, controllo qualità 6.0s
+- Tempi: copione 0.0s, voce 12.8s, sottotitoli 10.5s, remotion 882.9s, controllo qualità 4.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 42.4s · 1.93 parole/s · Volume -16.1 LUFS
+- Voto copione: 8/10 · Durata 30.4s · 3.06 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Narrazione troppo veloce (3.06 parole/s)
 
-![Anteprima scene](data/anteprime/20261216-1741-il-raviolo-in-ogni-paese-del-mondo.jpg)
+![Anteprima scene](data/anteprime/20261217-0847-le-razze-di-cane-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina, jiaozi, per il Capodanno. In Corea del Sud, mandu. In Russia, pelmeni, congelati nella neve. In Italia, ravioli e tortellini. In Turchia, manti: i migliori, quaranta in un cucchiaio. In Mongolia, buuz, col montone. In Nepal, momo, al vapore. In Polonia, pierogi. In Giappone, gyoza, croccanti da un lato. In Ucraina, varenyky, con le patate. E in Georgia? Khinkali: lo prendi dal codino e bevi il brodo.
+Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.
 
 </details>
 
@@ -110,16 +111,14 @@ Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina
 6. 
 7. 
 8. 
-9. 
-10. 
-11. 
-12. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- manti: 'quaranta in un cucchiaio' detto come modo di dire, non come regola
+- husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia
+- barboncino tolto: Francia e Germania se lo contendono
+- Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)
 
 </details>
 
@@ -161,6 +160,7 @@ Il raviolo ha mille nomi. In Georgia, khinkali: il codino non si mangia. In Cina
 - Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
 - Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
+- **Immagini MAI sovrapposte (Gio 17/12, regola fissa per tutti i video):** gli adesivi di una tappa stanno distanziati e dentro la zona sicura; quando la camera passa al paese successivo quelli vecchi spariscono (niente collage che si accumula). Lo fa da solo `layoutNoOverlap` in `video/src/Globe.tsx`: non toglierlo e non aggirarlo. Nell'autocontrollo, un fotogramma con due immagini che si toccano è un difetto da correggere.
 
 ## Lezioni dal video test dei dolci di Natale (Gio 16/12: "impara e applica")
 - Ogni elemento deve avere una FOTO CHIARA su Commons, riconoscibile in 1 secondo: se dubiti, cambia elemento
@@ -180,16 +180,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
-2. La razza di cane di ogni paese _( atlante mondo )_
-3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
-4. La festa più pazza di ogni paese _( atlante mondo )_
-5. Il costume tradizionale di ogni paese _( atlante mondo )_
-6. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-7. L'animale più pericoloso di ogni paese _( atlante mondo )_
-8. Il portafortuna di ogni paese _( atlante mondo )_
-9. Il dolce simbolo di ogni paese _( atlante mondo )_
-10. Lo sport nazionale di ogni paese _( atlante mondo )_
+1. Le razze di cane di ogni paese _( atlante mondo )_
+2. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+3. La razza di cane di ogni paese _( atlante mondo )_
+4. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+5. La festa più pazza di ogni paese _( atlante mondo )_
+6. Il costume tradizionale di ogni paese _( atlante mondo )_
+7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+8. L'animale più pericoloso di ogni paese _( atlante mondo )_
+9. Il portafortuna di ogni paese _( atlante mondo )_
+10. Il dolce simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
