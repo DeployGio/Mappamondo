@@ -74,12 +74,14 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Vero o falso con verdetto (Gio 15/12):** in ogni tappa `⏱` prima del verdetto, e la parola dopo `⏱` deve essere
   "Vero" o "Falso": "In Germania a Natale si mangiano i würstel... ⏱ Vero!". Così parte il velo verde con ding
   (vero) o rosso con buzzer (falso), il video resta visibile sotto. Almeno una tappa falsa.
-- **Giro del mondo classico: NIENTE intro, niente titolo a voce (Gio 17/12, sostituisce "intro di 2 secondi"):**
-  si va dritti al punto, è così che i video vanno meglio. La prima frase è già la prima tappa: "In Belgio ci sono i
-  bretzel." e NON "Il cibo di ogni paese. In Belgio...". Il titolo resta solo nel campo `"titolo"` (YouTube) e sulla
-  copertina, mai detto a voce. Vale per ogni presentazione classica (elenco, classifica, sorpresa, confronto, record).
-  Solo quiz/indovina e vero o falso possono aprire con 1-3 parole ("Vero o falso?", "Indovina!"), poi subito la tappa.
-  Il validatore dà errore se prima del primo paese c'è una frase a parte. La camera parte già vicina.
+- **Giro del mondo classico: di base niente intro né titolo a voce (Gio 17/12, via di mezzo):** si va dritti al
+  punto, è così che i video vanno meglio. La prima frase è già la prima tappa: "In Belgio ci sono i bretzel." e NON
+  "Il cibo di ogni paese. In Belgio...". Il titolo resta nel campo `"titolo"` (YouTube) e sulla copertina.
+  **Eccezione:** una frase iniziale breve (massimo 6-7 parole) solo quando senza di lei non si capisce l'argomento,
+  es. "Il raviolo ha tanti nomi." (altrimenti "In Cina, jiaozi" non si capisce cos'è) o "La pasta di ogni regione."
+  (su filindeu non lo conosce nessuno). Se le risposte si riconoscono da sole (bretzel, drago, cani), niente intro.
+  Quiz/indovina e vero o falso possono aprire con 1-3 parole ("Vero o falso?", "Indovina!"), poi subito la tappa.
+  Il validatore blocca intro oltre 7 parole e avvisa per ogni intro nel classico. La camera parte già vicina.
 - **Musica (Gio 15/12):** di base una delle tracce `music/Energica-*` (moderne, veloci, CC0): nel campo `"musica"`
   metti parte del nome (es. "Energica-03"). Cambia traccia da un video all'altro. Le classiche solo se il tema lo chiede.
   Altre tracce: workflow "Aggiungi musiche" (tipo energiche).

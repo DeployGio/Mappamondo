@@ -1,4 +1,6 @@
 # PRIMA DI TUTTO (notte del 18/12)
+- Gio 17/12 sera (via di mezzo): nel giro del mondo classico di base niente intro, la prima frase è già la prima tappa
+  ("In Belgio ci sono i bretzel."). Frase breve solo se serve a capire l'argomento (raviolo, pasta). Vedi claude-qui.md.
 - NUOVO SCHEMA (Gio 17/12): 9:00 classico, 13:00 indovina/vero o falso a giorni alterni, 18:00 classico. Il programma ora
   sceglie il copione per format (clipping/palinsesto.py): lancia `python3 -m clipping.palinsesto` prima e dopo aver scritto.
 - Piano al 17/12 12:30: 17/12 18:00 raviolo (montato). 18/12: 9:00 cappelli (montato), 13:00 indovina la casa (`20261217-0120`, TEST indovina corto),
