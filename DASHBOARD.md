@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 10:35_
+_Aggiornata: 17/12/2026 13:02_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 17/12/2026 10:35_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 3 — orari: 09:00, 13:00, 18:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
-| Argomenti in coda | 12 |
+| Argomenti in coda | 11 |
 
 ## Connessioni
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 25 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 26 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
@@ -74,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
 | 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
 | 15/12 02:03 | Cosa si mangia a colazione nel mondo? ☕🌍 | atlante mondo | 38.2 s | in uscita 15/12 07:30 | 15/12 07:30 | — |
-| 15/12 00:48 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 37.7 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**La razza di cane di ogni paese 🐕🌍**
+**Il cappello di ogni paese d'Europa 🎩🌍**
 
-- Argomento: Le razze di cane di ogni paese
+- Argomento: Il cappello tipico di ogni paese d'Europa
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 16.5s, sottotitoli 11.5s, remotion 938.6s, controllo qualità 5.8s
+- Tempi: copione 0.0s, voce 13.6s, sottotitoli 8.1s, remotion 812.5s, controllo qualità 4.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 30.4s · 3.06 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 33.7s · 2.73 parole/s · Volume -15.4 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Narrazione troppo veloce (3.06 parole/s)
 
-![Anteprima scene](data/anteprime/20261217-0918-le-razze-di-cane-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261217-1148-il-cappello-tipico-di-ogni-paese-d-europa.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.
+Il Regno Unito ha la bombetta, nata a Londra nel 1849, e il cilindro. La Francia ha il basco, nato tra i pastori dei Pirenei. La Grecia ha il farion delle guardie, col fiocco nero lunghissimo. L'Albania ha la qeleshe, un berretto bianco di lana. La Turchia ha il fez, messo fuorilegge nel 1925. La Russia ha l'ushanka, il colbacco con le orecchie. La Norvegia ha il cappello dei quattro venti, quello dei Sami. E qui in Italia abbiamo la coppola, il borsalino, il cappello degli alpini e la paglietta del gondoliere.
 
 </details>
 
@@ -116,9 +115,10 @@ Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pel
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia
-- barboncino tolto: Francia e Germania se lo contendono
-- Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)
+- fez: 'vietato' detto con prudenza come 'messo fuorilegge nel 1925' (legge sui cappelli di Atatürk, 25/11/1925)
+- basco: 'nato tra i pastori dei Pirenei' (Béarn e Paesi Baschi), non 'inventato a Parigi'
+- Spagna, Austria e Germania lasciate fuori: paesi già usati spesso; dentro Albania, Grecia e Norvegia (mai o quasi mai usati)
+- Grecia: il nome giusto del berretto delle guardie è farion (berretto rosso col fiocco nero)
 
 </details>
 
@@ -180,16 +180,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Le razze di cane di ogni paese _( atlante mondo )_
-2. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
-3. La razza di cane di ogni paese _( atlante mondo )_
-4. Il panino di strada di ogni regione d'Italia _( atlante paese )_
-5. La festa più pazza di ogni paese _( atlante mondo )_
-6. Il costume tradizionale di ogni paese _( atlante mondo )_
-7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-8. L'animale più pericoloso di ogni paese _( atlante mondo )_
-9. Il portafortuna di ogni paese _( atlante mondo )_
-10. Il dolce simbolo di ogni paese _( atlante mondo )_
+1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+2. La razza di cane di ogni paese _( atlante mondo )_
+3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+4. La festa più pazza di ogni paese _( atlante mondo )_
+5. Il costume tradizionale di ogni paese _( atlante mondo )_
+6. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+7. L'animale più pericoloso di ogni paese _( atlante mondo )_
+8. Il portafortuna di ogni paese _( atlante mondo )_
+9. Il dolce simbolo di ogni paese _( atlante mondo )_
+10. Lo sport nazionale di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
