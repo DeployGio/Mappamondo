@@ -1,6 +1,6 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API) — Il Mappamondo
 
-> **TRASLOCO IN CORSO (Gio 17/12, vale sopra tutto il resto del file):** il codice si sta spostando in un motore unico (DeployGio/motore). Fino a nuovo avviso NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`). Fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore".
+> **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
 
 
 ## PRIMA DI TUTTO: cosa cambia rispetto a Clipping (Gio 14/12)
