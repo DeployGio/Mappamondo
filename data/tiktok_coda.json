@@ -33,7 +33,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720015004044953623",
   "inviato": "2026-12-16T21:25:40.550616+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261217-080015-20261216-0224-le-razze-di-cane-di-ogni-paese.mp4",
@@ -74,7 +74,7 @@
   "didascalia": "Il raviolo ha mille nomi 🥟🌍 #ravioli #dumplings #cibo #mondo #mappa",
   "youtube": "tlOdTAVsz0g",
   "quando": "2026-12-17T16:56:38.242509+00:00",
-  "tentativi": 3,
+  "tentativi": 4,
   "errore": "file non trovato nella release tiktok"
  }
 ]
