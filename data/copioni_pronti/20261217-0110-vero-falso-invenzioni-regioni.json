@@ -1,0 +1,348 @@
+{
+ "argomento": "Vero o falso: cosa è stato inventato in ogni regione d'Italia",
+ "angolo": "le invenzioni che crediamo di sapere dove sono nate: 3 vere e 3 false, con la risposta sullo schermo",
+ "formato": "atlante paese",
+ "scala": "paese",
+ "presentazione": "vero o falso",
+ "famiglia": "storia",
+ "soggetto": "persone",
+ "stile": "cartolina",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "si parte dalla risposta che sorprende di più (l'espresso è nato a Torino, non a Napoli) e si torna lì per il loop; le false sono credenze diffuse (fisarmonica marchigiana, telefono toscano, spaghetti napoletani)",
+  "titolo": "Vero o falso: cosa è nato in Italia? ☕🇮🇹",
+  "descrizione": "L'espresso è nato a Torino? La fisarmonica nelle Marche? Il telefono in Toscana? Vero o falso sulle invenzioni di ogni regione. Quante ne indovini? Cosa è nato nella tua regione?\n\n#shorts #italia #invenzioni #regioni #veroofalso #storia",
+  "tag": [
+   "invenzioni",
+   "italia",
+   "regioni",
+   "vero o falso",
+   "espresso",
+   "marconi",
+   "volta",
+   "meucci",
+   "storia",
+   "shorts"
+  ],
+  "musica": "Energica-08",
+  "copertina": [
+   "NATO",
+   "IN ITALIA?"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cartolina",
+  "durata_max": 45,
+  "pronuncia": {
+   "Meucci": "Meùcci",
+   "Moriondo": "Moriòndo"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "telefono: Meucci era di Firenze ma ci lavorò all'Avana e a Staten Island: 'lo inventò in America' (Cuba e New York sono entrambe in America)",
+   "spaghetti: non 'nati in Sicilia' ma 'la prima pasta lunga è documentata in Sicilia' (al-Idrisi, 1154, itriyya a Trabia)",
+   "pila: detto solo 'Alessandro Volta, nel 1799' senza la città (Como o Pavia, le fonti variano; tutte e due in Lombardia)",
+   "fisarmonica: Castelfidardo è la capitale dell'industria (Paolo Soprani, 1863) ma il brevetto è di Cyrill Demian, Vienna 1829",
+   "maschere del 16/12 duravano 50-59 s: qui 6 tappe e frasi corte per stare sotto i 45 s",
+   "3 vere e 3 false, alternate"
+  ],
+  "ricerca": {
+   "storia_vera": "dove sono nate davvero alcune invenzioni attribuite alle regioni italiane",
+   "fatti": [
+    "Angelo Moriondo brevettò a Torino nel 1884 la prima macchina per il caffè espresso, presentata all'Esposizione Generale di Torino.",
+    "La fisarmonica fu brevettata a Vienna nel 1829 da Cyrill Demian; a Castelfidardo l'industria nasce con Paolo Soprani nel 1863.",
+    "Guglielmo Marconi fece i primi esperimenti di telegrafia senza fili nel 1895 a Villa Griffone, Pontecchio, vicino a Bologna.",
+    "Antonio Meucci nacque a Firenze nel 1808 e sviluppò il telettrofono all'Avana e poi a Staten Island, New York.",
+    "Alessandro Volta costruì la pila nel 1799 e la annunciò nel 1800; era di Como e insegnava a Pavia.",
+    "Al-Idrisi nel 1154 descrive a Trabia, in Sicilia, la produzione di itriyya, pasta a fili esportata via nave."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Angelo_Moriondo",
+    "https://www.smithsonianmag.com/innovation/the-long-history-of-the-espresso-machine-126012814/",
+    "https://en.wikipedia.org/wiki/Cyrill_Demian",
+    "https://artsandculture.google.com/story/the-accordions-of-castelfidardo-unioncamere/CgVhQIkSRxwA8A?hl=en",
+    "https://ethw.org/Milestones:Marconi's_Early_Experiments_in_Wireless_Telegraphy,_1895",
+    "https://scienzagiovane.unibo.it/English/scientists/marconi-2.html",
+    "https://en.wikipedia.org/wiki/Antonio_Meucci",
+    "https://www.bbvaopenmind.com/en/science/leading-figures/antonio-meucci-the-italian-immigrant-who-couldnt-patent-the-telephone/",
+    "https://www.ilpost.it/2015/02/18/alessandro-volta/",
+    "https://www.aps.org/apsnews/2006/03/this-month-in-physics-history",
+    "https://enjoysicilia.it/en/curiosities/trabia-citta-spaghetti"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Vero o falso? In Piemonte è nata la macchina dell'espresso. ⏱ Vero! Torino, 1884.",
+    "cosa_si_vede": "Piemonte: macchina dell'espresso",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Piemonte",
+       "lon": 7.68,
+       "lat": 45.07
+      },
+      "elementi": [
+       {
+        "nome": "macchina dell'espresso",
+        "cerca": "Moriondo espresso machine patent",
+        "alternative": [
+         "Angelo Moriondo",
+         "Espresso machine lever vintage"
+        ],
+        "nota": "1884",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nelle Marche è stata inventata la fisarmonica. ⏱ Falso! È nata a Vienna.",
+    "cosa_si_vede": "Marche: fisarmonica",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Marche",
+       "lon": 13.5,
+       "lat": 43.4
+      },
+      "elementi": [
+       {
+        "nome": "fisarmonica",
+        "cerca": "Accordion Castelfidardo",
+        "alternative": [
+         "Piano accordion",
+         "Accordion"
+        ],
+        "nota": "VIENNA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Emilia è nata la radio. ⏱ Vero! Guglielmo Marconi, nel 1895.",
+    "cosa_si_vede": "Emilia: radio",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Emilia",
+       "lon": 11.34,
+       "lat": 44.49
+      },
+      "elementi": [
+       {
+        "nome": "radio",
+        "cerca": "Guglielmo Marconi wireless apparatus",
+        "alternative": [
+         "Guglielmo Marconi 1896",
+         "Marconi transmitter"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Toscana è stato inventato il telefono. ⏱ Falso! Meucci era fiorentino, ma lo inventò in America.",
+    "cosa_si_vede": "Toscana: Meucci",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Toscana",
+       "lon": 11.25,
+       "lat": 43.77
+      },
+      "elementi": [
+       {
+        "nome": "Meucci",
+        "cerca": "Antonio Meucci",
+        "alternative": [
+         "Antonio Meucci portrait",
+         "Meucci telephone"
+        ],
+        "nota": "AMERICA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Lombardia è nata la pila elettrica. ⏱ Vero! Alessandro Volta, nel 1799.",
+    "cosa_si_vede": "Lombardia: pila",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Lombardia",
+       "lon": 9.08,
+       "lat": 45.81
+      },
+      "elementi": [
+       {
+        "nome": "pila",
+        "cerca": "Voltaic pile",
+        "alternative": [
+         "Voltaic pile replica",
+         "Volta battery Tempio Voltiano"
+        ],
+        "nota": "1799"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Campania sono nati gli spaghetti. ⏱ Falso! La prima pasta lunga è documentata in Sicilia.",
+    "cosa_si_vede": "Campania: spaghetti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Campania",
+       "lon": 14.27,
+       "lat": 40.85
+      },
+      "elementi": [
+       {
+        "nome": "spaghetti",
+        "cerca": "Spaghetti",
+        "alternative": [
+         "Dry spaghetti",
+         "Spaghetti pasta"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Piemonte? Torino, 1884: la macchina dell'espresso.",
+    "cosa_si_vede": "Piemonte: macchina dell'espresso",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Piemonte",
+       "lon": 7.68,
+       "lat": 45.07
+      },
+      "elementi": [
+       {
+        "nome": "macchina dell'espresso",
+        "cerca": "Espresso machine lever vintage",
+        "alternative": [
+         "Moriondo espresso machine patent",
+         "Vintage espresso machine"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

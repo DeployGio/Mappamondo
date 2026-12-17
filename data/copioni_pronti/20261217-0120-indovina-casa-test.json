@@ -1,0 +1,268 @@
+{
+ "argomento": "Indovina la casa tradizionale di ogni paese",
+ "angolo": "case che si riconoscono in un colpo d'occhio: sottoterra, di canne, a forma di barca; indovina prima della risposta",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "quiz",
+ "famiglia": "case",
+ "soggetto": "luoghi",
+ "stile": "quadrato",
+ "voce": "it-IT-DiegoNeural",
+ "test": "indovina CORTO: 5 tappe e ~30 s invece di 6-8 tappe e ~45-49 s (strumenti 16/12: 48,8 s). Su uno Short più corto la percentuale vista e i loop salgono: se la retention supera la media degli altri indovina, i quiz passano a 5 tappe",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "cinque case incredibili, ognuna con un indizio che si vede (sottoterra, rotonda, tetto a barca, isola di canne, tetto a cono); si parte dalla più sorprendente (Tunisia, set di Star Wars) e si chiude in Italia coi trulli",
+  "titolo": "Indovina la casa di ogni paese 🏠🌍",
+  "descrizione": "Case scavate sottoterra, isole di canne, tetti a forma di barca... Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #quiz #indovina #case #mondo #mappa #viaggi",
+  "tag": [
+   "quiz",
+   "indovina",
+   "case",
+   "case tradizionali",
+   "mondo",
+   "mappa",
+   "yurta",
+   "trulli",
+   "viaggi",
+   "shorts"
+  ],
+  "musica": "Energica-10",
+  "copertina": [
+   "INDOVINA",
+   "LA CASA"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "quadrato",
+  "pronuncia": {
+   "tongkonan": "tongkònan",
+   "Uros": "Ùros",
+   "Star Wars": "Star uòrs",
+   "Matmata": "Matmàta"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "igloo tolto: era una casa da caccia, non 'la casa' degli Inuit (e serve una tappa in meno per il test)",
+   "yurta: 'si smonta in poche ore' (le fonti dicono da 1 a 3 ore), non un numero preciso",
+   "Star Wars: a Matmata l'hotel Sidi Driss è stato la casa di Luke (1977): detto solo 'set di Star Wars'",
+   "Italia alla fine, la più facile, così la frase del pannello arriva sui trulli"
+  ],
+  "ricerca": {
+   "storia_vera": "case tradizionali riconoscibili",
+   "fatti": [
+    "A Matmata, in Tunisia, i berberi vivono in case troglodite scavate attorno a un cortile sotterraneo.",
+    "L'hotel Sidi Driss di Matmata è stato la casa dei Lars (la casa di Luke) in Star Wars del 1977.",
+    "La ger (yurta) mongola si smonta e si rimonta in poche ore e si trasporta su animali o carri.",
+    "Il tongkonan è la casa ancestrale dei Toraja di Sulawesi, col tetto a forma di barca.",
+    "Gli Uros vivono su isole galleggianti costruite con le canne totora sul lago Titicaca, in Perù.",
+    "I trulli di Alberobello, case di pietra a secco col tetto a cono, sono patrimonio UNESCO dal 1996."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Matmata,_Tunisia",
+    "https://www.atlasobscura.com/places/matmata-underground-houses",
+    "https://www.slate.com/blogs/atlas_obscura/2014/06/27/hotel_sidi_driss_star_wars_lars_homestead.html",
+    "https://www.nationalgeographic.org/encyclopedia/yurt/",
+    "https://www.worldwildlife.org/stories/the-home-and-life-of-mongolian-nomadic-herders",
+    "https://en.wikipedia.org/wiki/Tongkonan",
+    "https://indonesia.travel/nl-nl/travel-ideas/tongkonan-traditional-house",
+    "https://www.smithsonianmag.com/travel/people-peru-live-manmade-islands-constructed-plants-180956218/",
+    "https://whc.unesco.org/en/list/787/"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le case troglodite!",
+    "cosa_si_vede": "Tunisia: case troglodite",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Tunisia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "case troglodite",
+        "cerca": "Matmata troglodyte house",
+        "alternative": [
+         "Matmata Tunisia underground house",
+         "Hotel Sidi Driss Matmata"
+        ],
+        "nota": "STAR WARS",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Mongolia, rotonda, si smonta in poche ore... ⏱ la yurta!",
+    "cosa_si_vede": "Mongolia: yurta",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Mongolia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "yurta",
+        "cerca": "Mongolian ger",
+        "alternative": [
+         "Yurt Mongolia",
+         "Ger yurt steppe"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Indonesia, col tetto a forma di barca... ⏱ il tongkonan!",
+    "cosa_si_vede": "Indonesia: tongkonan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Indonesia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "tongkonan",
+        "cerca": "Tongkonan",
+        "alternative": [
+         "Tongkonan Toraja",
+         "Toraja traditional house"
+        ],
+        "nota": "BARCA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Perù, su isole di canne che galleggiano... ⏱ le case degli Uros!",
+    "cosa_si_vede": "Perù: Uros",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Perù",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Uros",
+        "cerca": "Uros floating islands",
+        "alternative": [
+         "Uros island reed house",
+         "Uros Titicaca"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, di pietra col tetto a cono... ⏱ i trulli! Quante ne hai indovinate? Scrivilo nei commenti!",
+    "cosa_si_vede": "Italia: trulli",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "trulli",
+        "cerca": "Trulli Alberobello",
+        "alternative": [
+         "Trullo Alberobello",
+         "Alberobello trulli houses"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "argomento": "Il cappello tipico di ogni paese d'Europa",
+ "angolo": "formula B: il cappello simbolo di ogni paese europeo, ritagliato sul globo, e alla fine 'E qui in Italia abbiamo...'",
+ "formato": "atlante continente",
+ "scala": "continente",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "vestiti",
+ "soggetto": "persone",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "ognuno ha un cappello in testa d'inverno: giro d'Europa dei cappelli simbolo, si parte dal Regno Unito (bombetta, riconoscibile da tutti) e si finisce in Italia con 4 cappelli nostri; chi guarda pensa al suo",
+  "titolo": "Il cappello di ogni paese d'Europa 🎩🌍",
+  "descrizione": "La bombetta inglese, il basco francese, il fez turco (vietato dal 1925!)... e in Italia? Coppola o borsalino? Scrivilo nei commenti!\n\n#shorts #cappelli #europa #mappa #moda #tradizioni",
+  "tag": [
+   "cappelli",
+   "europa",
+   "mappa",
+   "tradizioni",
+   "bombetta",
+   "basco",
+   "fez",
+   "coppola",
+   "borsalino",
+   "shorts"
+  ],
+  "musica": "Energica-07",
+  "copertina": [
+   "IL TUO",
+   "CAPPELLO?"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "ritaglio",
+  "ordine": "fisso",
+  "formula": "B",
+  "durata_max": 45,
+  "pronuncia": {
+   "qeleshe": "kelèsce",
+   "ushanka": "uciànka",
+   "farion": "fàrion",
+   "Sami": "Sàmi",
+   "borsalino": "borsalìno"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "fez: 'vietato' detto con prudenza come 'messo fuorilegge nel 1925' (legge sui cappelli di Atatürk, 25/11/1925)",
+   "basco: 'nato tra i pastori dei Pirenei' (Béarn e Paesi Baschi), non 'inventato a Parigi'",
+   "Spagna, Austria e Germania lasciate fuori: paesi già usati spesso; dentro Albania, Grecia e Norvegia (mai o quasi mai usati)",
+   "Grecia: il nome giusto del berretto delle guardie è farion (berretto rosso col fiocco nero)"
+  ],
+  "ricerca": {
+   "storia_vera": "i cappelli tradizionali dei paesi europei",
+   "fatti": [
+    "La bombetta fu creata nel 1849 a Londra (James Lock & Co., cappellai Thomas e William Bowler) per Edward Coke.",
+    "Il basco nasce come berretto dei pastori del Béarn e dei Paesi Baschi, ai piedi dei Pirenei.",
+    "Le guardie presidenziali greche (evzoni) portano il farion, berretto rosso con un lungo fiocco nero.",
+    "La qeleshe (o plis) è il berretto bianco di feltro di lana tradizionale albanese.",
+    "Con la legge sui cappelli del 25 novembre 1925 la Turchia di Atatürk mise al bando il fez.",
+    "L'ushanka è il colbacco russo di pelliccia con i paraorecchie.",
+    "Il cappello dei quattro venti è il copricapo tradizionale dei Sami del nord della Norvegia.",
+    "Borsalino fu fondata ad Alessandria nel 1857 da Giuseppe Borsalino."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Bowler_hat",
+    "https://lockhatters.com/blogs/news/why-is-it-called-a-bowler-hat-2",
+    "https://en.wikipedia.org/wiki/Hat_Revolution",
+    "https://en.wikipedia.org/wiki/Fez_(hat)",
+    "https://en.wikipedia.org/wiki/Qeleshe",
+    "https://www.albanian-folklore.com/costumes/articles/qeleshe,_the_albanian_skullcaps.html",
+    "https://www.presidency.gr/en/organisation-operation/presidential-guard/",
+    "https://en.wikipedia.org/wiki/Borsalino",
+    "https://www.italia.it/it/piemonte/alessandria/musei/museo-del-cappello-borsalino",
+    "https://gammelgardenmuseum.org/product/sami-four-winds-hat/"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Il Regno Unito ha la bombetta, nata a Londra nel 1849, e il cilindro.",
+    "cosa_si_vede": "Regno Unito: bombetta, cilindro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "bombetta",
+        "cerca": "Bowler hat",
+        "alternative": [
+         "Bowler hat black",
+         "Derby hat"
+        ],
+        "nota": "1849"
+       },
+       {
+        "nome": "cilindro",
+        "cerca": "Top hat",
+        "alternative": [
+         "Silk top hat",
+         "Top hat black"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Francia ha il basco, nato tra i pastori dei Pirenei.",
+    "cosa_si_vede": "Francia: basco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Francia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "basco",
+        "cerca": "Beret",
+        "alternative": [
+         "Basque beret",
+         "Black beret"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Grecia ha il farion delle guardie, col fiocco nero lunghissimo.",
+    "cosa_si_vede": "Grecia: farion",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Grecia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "farion",
+        "cerca": "Evzones Athens",
+        "alternative": [
+         "Evzone Presidential Guard",
+         "Evzones changing of the guard"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Albania ha la qeleshe, un berretto bianco di lana.",
+    "cosa_si_vede": "Albania: qeleshe",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Albania",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "qeleshe",
+        "cerca": "Qeleshe",
+        "alternative": [
+         "Albanian plis hat",
+         "Albanian traditional white cap"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Turchia ha il fez, messo fuorilegge nel 1925.",
+    "cosa_si_vede": "Turchia: fez",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Turchia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "fez",
+        "cerca": "Fez hat",
+        "alternative": [
+         "Red fez",
+         "Ottoman fez"
+        ],
+        "nota": "DAL 1925",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Russia ha l'ushanka, il colbacco con le orecchie.",
+    "cosa_si_vede": "Russia: ushanka",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "ushanka",
+        "cerca": "Ushanka",
+        "alternative": [
+         "Ushanka hat",
+         "Russian fur hat"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Norvegia ha il cappello dei quattro venti, quello dei Sami.",
+    "cosa_si_vede": "Norvegia: cappello dei quattro venti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Norvegia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "cappello dei quattro venti",
+        "cerca": "Sami four winds hat",
+        "alternative": [
+         "Sami traditional costume",
+         "Sami hat Norway"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E qui in Italia abbiamo la coppola, il borsalino, il cappello degli alpini e la paglietta del gondoliere.",
+    "cosa_si_vede": "Italia: coppola, borsalino, cappello degli alpini, paglietta",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "coppola",
+        "cerca": "Coppola cap",
+        "alternative": [
+         "Flat cap Sicily",
+         "Coppola siciliana"
+        ]
+       },
+       {
+        "nome": "borsalino",
+        "cerca": "Borsalino hat",
+        "alternative": [
+         "Borsalino fedora",
+         "Fedora hat"
+        ],
+        "nota": "DAL 1857"
+       },
+       {
+        "nome": "cappello degli alpini",
+        "cerca": "Alpini hat",
+        "alternative": [
+         "Alpini hat feather",
+         "Cappello alpino"
+        ]
+       },
+       {
+        "nome": "paglietta",
+        "cerca": "Gondolier Venice",
+        "alternative": [
+         "Gondolier straw hat",
+         "Straw boater hat"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

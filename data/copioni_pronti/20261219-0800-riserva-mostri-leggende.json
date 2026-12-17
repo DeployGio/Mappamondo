@@ -1,0 +1,384 @@
+{
+ "argomento": "Il mostro delle leggende di ogni paese",
+ "angolo": "il mostro o la creatura che ogni paese racconta ai bambini, con un dettaglio vero sorprendente (statua che sputa fuoco, foto finta, strade spostate per gli elfi)",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "famiglia": "leggende",
+ "soggetto": "oggetti",
+ "stile": "cerchio",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "giro del mondo dei mostri delle leggende, ognuno con un fatto vero che sorprende; si parte e si torna in Polonia dal drago che sputa fuoco davvero (loop)",
+  "titolo": "Il mostro delle leggende di ogni paese 🐉🌍",
+  "descrizione": "Il drago di Cracovia sputa fuoco davvero, la foto di Nessie era un trucco, in Islanda si spostano le strade per gli elfi... E il mostro del tuo paese? Scrivilo nei commenti!\n\n#shorts #leggende #mostri #mondo #mappa #folklore",
+  "tag": [
+   "leggende",
+   "mostri",
+   "folklore",
+   "mondo",
+   "mappa",
+   "nessie",
+   "troll",
+   "golem",
+   "kappa",
+   "shorts"
+  ],
+  "musica": "Energica-01",
+  "copertina": [
+   "MOSTRI",
+   "DEL MONDO"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cerchio",
+  "pronuncia": {
+   "Wawel": "Vàvel",
+   "Nessie": "Nèssi",
+   "Loch Ness": "Lok Nèss",
+   "Golem": "Gòlem",
+   "Tío": "Tìo"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Nessie: 'la foto più famosa era un trucco' (la 'foto del chirurgo' del 1934, svelata nel 1994), non 'Nessie non esiste'",
+   "elfi: 'a volte si spostano le strade' (casi documentati, es. Gálgahraun 2014), non 'sempre'",
+   "drago di Wawel: la statua di Chromy (1972) sputa fuoco a intervalli; detto senza numeri",
+   "paesi poco usati: Repubblica Ceca, Norvegia, Islanda, Bolivia; soliti solo 3 su 7"
+  ],
+  "ricerca": {
+   "storia_vera": "creature delle leggende nazionali",
+   "fatti": [
+    "La statua del drago di Wawel a Cracovia (Bronisław Chromy, 1972) sputa fuoco a intervalli grazie a un ugello a gas.",
+    "La 'foto del chirurgo' di Nessie del 1934 fu dichiarata un falso nel 1994: era un modellino su un sottomarino giocattolo.",
+    "Nel folklore scandinavo i troll si trasformano in pietra se colpiti dalla luce del sole.",
+    "Secondo la leggenda il rabbino Loew creò a Praga il Golem con l'argilla della Moldava.",
+    "Il kappa è uno yokai dei fiumi giapponesi che ama i cetrioli; da lì il nome del sushi kappamaki.",
+    "In Islanda lavori stradali sono stati fermati o deviati per le proteste a difesa dei luoghi degli elfi (es. Gálgahraun, 2014).",
+    "Nelle miniere del Cerro Rico di Potosí i minatori offrono coca, alcol e sigarette alla statua del Tío."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Wawel_Dragon_(statue)",
+    "https://www.inyourpocket.com/poland/krakow/venues/the-wawel-dragon",
+    "https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+    "https://en.wikipedia.org/wiki/Troll",
+    "https://en.wikipedia.org/wiki/Golem",
+    "https://en.wikipedia.org/wiki/Kappa_(folklore)",
+    "https://en.wikipedia.org/wiki/Elves_in_Icelandic_folklore",
+    "https://en.wikipedia.org/wiki/El_T%C3%ADo",
+    "https://www.mining.com/web/in-bolivias-silver-mountain-artisanal-miners-turn-to-coca-and-the-devil/"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "I mostri delle leggende. In Polonia, il drago di Wawel: la sua statua sputa fuoco davvero.",
+    "cosa_si_vede": "Polonia: drago di Wawel",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Polonia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "drago di Wawel",
+        "cerca": "Wawel Dragon statue",
+        "alternative": [
+         "Wawel Dragon statue fire",
+         "Smok Wawelski"
+        ],
+        "nota": "FUOCO",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Scozia, nel Loch Ness, Nessie: la foto più famosa era un trucco.",
+    "cosa_si_vede": "Regno Unito: Nessie",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Nessie",
+        "cerca": "Nessie sculpture",
+        "alternative": [
+         "Loch Ness monster statue",
+         "Loch Ness Monster model"
+        ],
+        "nota": "FOTO FINTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Norvegia, i troll: se li tocca il sole diventano pietra.",
+    "cosa_si_vede": "Norvegia: troll",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Norvegia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "troll",
+        "cerca": "Troll sculpture Norway",
+        "alternative": [
+         "Troll statue Norway",
+         "Norwegian troll figure"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Repubblica Ceca, il Golem di Praga, fatto d'argilla.",
+    "cosa_si_vede": "Repubblica Ceca: Golem",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Repubblica Ceca",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Golem",
+        "cerca": "Golem Prague statue",
+        "alternative": [
+         "Golem Prague",
+         "Golem sculpture"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Giappone, il kappa, mostro dei fiumi che adora i cetrioli.",
+    "cosa_si_vede": "Giappone: kappa",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "kappa",
+        "cerca": "Kappa statue Japan",
+        "alternative": [
+         "Kappa yokai statue",
+         "Kappa sculpture"
+        ],
+        "nota": "CETRIOLI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Islanda, gli elfi: per loro si spostano perfino strade.",
+    "cosa_si_vede": "Islanda: elfi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Islanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "elfi",
+        "cerca": "Elf house Iceland",
+        "alternative": [
+         "Icelandic elf houses",
+         "Alfholl elf house"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Bolivia, il Tío delle miniere: i minatori gli portano coca.",
+    "cosa_si_vede": "Bolivia: Tío",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Bolivia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Tío",
+        "cerca": "El Tio Potosi",
+        "alternative": [
+         "El Tio mine Potosi",
+         "Tio Cerro Rico"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Polonia? Il drago di Wawel, che sputa fuoco davvero.",
+    "cosa_si_vede": "Polonia: drago di Wawel",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Polonia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "drago di Wawel",
+        "cerca": "Smok Wawelski Krakow",
+        "alternative": [
+         "Wawel Dragon statue",
+         "Wawel Dragon"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
