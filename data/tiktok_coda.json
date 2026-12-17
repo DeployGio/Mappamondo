@@ -41,6 +41,7 @@
   "didascalia": "La razza di cane di ogni paese 🐕🌍 #cani #razzedicani #animali #mondo #mappa",
   "youtube": "alcYwJvVWYs",
   "quando": "2026-12-17T08:00:19.118423+00:00",
-  "tentativi": 0
+  "tentativi": 1,
+  "errore": "Expecting value: line 1 column 1 (char 0)"
  }
 ]
