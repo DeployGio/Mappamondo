@@ -75,5 +75,43 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261217-1838-il-mostro-delle-leggende-di-ogni-paese.mp4",
+    "ora": "2026-12-18T18:00:00+01:00",
+    "ora_locale": "2026-12-18 18:00",
+    "item": {
+      "argomento": "Il mostro delle leggende di ogni paese",
+      "angolo": "il mostro o la creatura che ogni paese racconta ai bambini, con un dettaglio vero sorprendente (statua che sputa fuoco, foto finta, strade spostate per gli elfi)",
+      "formato": "atlante mondo"
+    },
+    "copione": {
+      "titolo": "Il mostro delle leggende di ogni paese 🐉🌍",
+      "descrizione": "Il drago di Cracovia sputa fuoco davvero, la foto di Nessie era un trucco, in Islanda si spostano le strade per gli elfi... E il mostro del tuo paese? Scrivilo nei commenti!\n\n#shorts #storia #curiosità #leggende #mostri #folklore #mondo #mappa\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:Wawel 2010-6.JPG (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Statue of a troll in Vestland.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Sculpture Passarellen-Wurm Hannover main station Mitte Hannover Germany.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Clay-golem.jpg (CC BY 4.0)\nImmagine: Wikimedia Commons, File:Tio.JPG (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:ASUS ROG Summer 2012 68.jpg (CC BY 2.0)\nImmagine: Wikimedia Commons, File:Kappa-dera Temple Buddha.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Kraków- smok wawelski - panoramio.jpg (CC BY-SA 3.0)",
+      "tag": [
+        "leggende",
+        "mostri",
+        "folklore",
+        "mondo",
+        "mappa",
+        "nessie",
+        "troll",
+        "golem",
+        "kappa",
+        "shorts"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:Wawel 2010-6.JPG (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Statue of a troll in Vestland.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Sculpture Passarellen-Wurm Hannover main station Mitte Hannover Germany.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Clay-golem.jpg (CC BY 4.0)",
+        "Immagine: Wikimedia Commons, File:Tio.JPG (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:ASUS ROG Summer 2012 68.jpg (CC BY 2.0)",
+        "Immagine: Wikimedia Commons, File:Kappa-dera Temple Buddha.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Kraków- smok wawelski - panoramio.jpg (CC BY-SA 3.0)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]

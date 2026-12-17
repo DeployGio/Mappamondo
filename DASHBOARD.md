@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 16:53_
+_Aggiornata: 17/12/2026 19:52_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 27 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 28 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 19:38 | Il mostro delle leggende di ogni paese 🐉🌍 | atlante mondo | 35.3 s | in uscita 18/12 18:00 | 18/12 18:00 | — |
 | 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
 | 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
 | 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
-| 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Indovina la casa di ogni paese 🏠🌍**
+**Il mostro delle leggende di ogni paese 🐉🌍**
 
-- Argomento: Indovina la casa tradizionale di ogni paese
+- Argomento: Il mostro delle leggende di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 11.6s, sottotitoli 6.4s, remotion 556.6s, controllo qualità 4.5s
+- Tempi: copione 0.0s, voce 16.0s, sottotitoli 11.8s, remotion 809.1s, controllo qualità 5.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 36.3s · 1.73 parole/s · Volume -16.2 LUFS
+- Voto copione: 8/10 · Durata 35.3s · 2.61 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261217-1838-il-mostro-delle-leggende-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le case troglodite! In Perù, su isole di canne che galleggiano... ⏱ le case degli Uros! In Indonesia, col tetto a forma di barca... ⏱ il tongkonan! In Mongolia, rotonda, si smonta in poche ore... ⏱ la yurta! In Italia, di pietra col tetto a cono... ⏱ i trulli! Quante ne hai indovinate? Scrivilo nei commenti!
+I mostri delle leggende. In Polonia, il drago di Wawel: la sua statua sputa fuoco davvero. In Norvegia, i troll: se li tocca il sole diventano pietra. In Scozia, nel Loch Ness, Nessie: la foto più famosa era un trucco. In Repubblica Ceca, il Golem di Praga, fatto d'argilla. In Bolivia, il Tío delle miniere: i minatori gli portano coca. In Islanda, gli elfi: per loro si spostano perfino strade. In Giappone, il kappa, mostro dei fiumi che adora i cetrioli. E in Polonia? Il drago di Wawel, che sputa fuoco davvero.
 
 </details>
 
@@ -107,15 +107,18 @@ Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le cas
 3. 
 4. 
 5. 
+6. 
+7. 
+8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- igloo tolto: era una casa da caccia, non 'la casa' degli Inuit (e serve una tappa in meno per il test)
-- yurta: 'si smonta in poche ore' (le fonti dicono da 1 a 3 ore), non un numero preciso
-- Star Wars: a Matmata l'hotel Sidi Driss è stato la casa di Luke (1977): detto solo 'set di Star Wars'
-- Italia alla fine, la più facile, così la frase del pannello arriva sui trulli
+- Nessie: 'la foto più famosa era un trucco' (la 'foto del chirurgo' del 1934, svelata nel 1994), non 'Nessie non esiste'
+- elfi: 'a volte si spostano le strade' (casi documentati, es. Gálgahraun 2014), non 'sempre'
+- drago di Wawel: la statua di Chromy (1972) sputa fuoco a intervalli; detto senza numeri
+- paesi poco usati: Repubblica Ceca, Norvegia, Islanda, Bolivia; soliti solo 3 su 7
 
 </details>
 

@@ -2160,5 +2160,94 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T18:38:21.041420+00:00",
+  "argomento": "Il mostro delle leggende di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 16.0,
+   "sottotitoli": 11.8,
+   "remotion": 809.1,
+   "controllo qualità": 5.2
+  },
+  "esito": "in uscita 18/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il mostro delle leggende di ogni paese 🐉🌍",
+  "descrizione": "Il drago di Cracovia sputa fuoco davvero, la foto di Nessie era un trucco, in Islanda si spostano le strade per gli elfi... E il mostro del tuo paese? Scrivilo nei commenti!\n\n#shorts #leggende #mostri #mondo #mappa #folklore",
+  "tag": [
+   "leggende",
+   "mostri",
+   "folklore",
+   "mondo",
+   "mappa",
+   "nessie",
+   "troll",
+   "golem",
+   "kappa",
+   "shorts"
+  ],
+  "testo": "I mostri delle leggende. In Polonia, il drago di Wawel: la sua statua sputa fuoco davvero. In Norvegia, i troll: se li tocca il sole diventano pietra. In Scozia, nel Loch Ness, Nessie: la foto più famosa era un trucco. In Repubblica Ceca, il Golem di Praga, fatto d'argilla. In Bolivia, il Tío delle miniere: i minatori gli portano coca. In Islanda, gli elfi: per loro si spostano perfino strade. In Giappone, il kappa, mostro dei fiumi che adora i cetrioli. E in Polonia? Il drago di Wawel, che sputa fuoco davvero.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Nessie: 'la foto più famosa era un trucco' (la 'foto del chirurgo' del 1934, svelata nel 1994), non 'Nessie non esiste'",
+   "elfi: 'a volte si spostano le strade' (casi documentati, es. Gálgahraun 2014), non 'sempre'",
+   "drago di Wawel: la statua di Chromy (1972) sputa fuoco a intervalli; detto senza numeri",
+   "paesi poco usati: Repubblica Ceca, Norvegia, Islanda, Bolivia; soliti solo 3 su 7"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 35.3,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cerchio",
+  "anteprima": "data/anteprime/20261217-1838-il-mostro-delle-leggende-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 35.3,
+   "parole_al_secondo": 2.61,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Wawel 2010-6.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Statue of a troll in Vestland.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Sculpture Passarellen-Wurm Hannover main station Mitte Hannover Germany.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Clay-golem.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Tio.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:ASUS ROG Summer 2012 68.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Kappa-dera Temple Buddha.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Kraków- smok wawelski - panoramio.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-18T18:00:00+01:00",
+  "durata_totale_s": 845.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
