@@ -10,7 +10,12 @@ attivo: true
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
 solo_test: false   # Mappamondo: prove senza caricare finché Gio non dà il via
 
+# Motore unico (Gio 17/12): i video li monta DeployGio/motore (repo pubblico, minuti gratis) e li mette nella release
+# "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui. Per tornare a montare qui: togli la riga.
+montaggio: "motore"
+
 canale:
+  motore: "atlante"           # format del motore: atlante (globo) / omini (storie con gli omini)
   nicchia: "giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "curiosi 13-40 anni"
