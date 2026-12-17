@@ -1885,5 +1885,104 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T09:18:52.530403+00:00",
+  "argomento": "Le razze di cane di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 16.5,
+   "sottotitoli": 11.5,
+   "remotion": 938.6,
+   "controllo qualità": 5.8
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "La razza di cane di ogni paese 🐕🌍",
+  "descrizione": "Il chihuahua è messicano, il dalmata croato, il San Bernardo svizzero... e in Italia? Il tuo cane da dove viene? Scrivilo nei commenti!\n\n#shorts #cani #razze #mondo #mappa #animali",
+  "tag": [
+   "cani",
+   "razze di cani",
+   "animali",
+   "mondo",
+   "mappa",
+   "chihuahua",
+   "dalmata",
+   "cane corso",
+   "lagotto",
+   "shorts"
+  ],
+  "testo": "Il Messico ha il chihuahua, la razza più piccola del mondo, e il cane senza pelo degli Aztechi. La Cina ha il chow chow, con la lingua blu, lo shar pei e il pechinese. La Svizzera ha il San Bernardo e il bovaro del Bernese. Il Congo ha il basenji, il cane che non abbaia. L'Ungheria ha il puli, con i dreadlock, e il vizsla. La Croazia ha il dalmata. L'Afghanistan ha il levriero afgano. E qui in Italia abbiamo il cane corso, il maremmano, il bracco, il lagotto e il mastino napoletano.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "husky tolto: razza riconosciuta come statunitense (FCI), anche se nata in Siberia",
+   "barboncino tolto: Francia e Germania se lo contendono",
+   "Giappone e Regno Unito lasciati fuori: paesi già usati spesso (varietà)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 30.4,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261217-0918-le-razze-di-cane-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Narrazione troppo veloce (3.06 parole/s)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 30.4,
+   "parole_al_secondo": 3.06,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Nelly Rose - Smooth-coated Chihuahua.png (CC0)",
+   "Immagine: Wikimedia Commons, File:Xoloitzcuintle sitting.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:01 Chow Chow.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Dog. Galiza.jpg (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Pekingese001.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:A St. Bernard dog with barrel.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:3-BerneseMountainDogInGrass.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:A basenji.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Puli in Riga 2.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Vizsla at Cow Palace Dog Show (4321102194).jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:DALMATIAN ARGOS. THE IMMORTAL MEXICAN DALMATIAN..jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Afghan Hound in Tallinn.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Anita Cane Corso Italiano allevato in Italia.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Cane da Pastore Maremmano Abruzzese.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:BIR Grupp 7- BRACCO ITALIANO, Nuits Di Montemassi (23866391829).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Lagotto-brown2.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Cannon - Male Neapolitan Mastiff 1998.jpeg (CC BY-SA 3.0)"
+  ],
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 973.4,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

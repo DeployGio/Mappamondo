@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 10:02_
+_Aggiornata: 17/12/2026 10:35_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 24 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 25 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -49,12 +49,13 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 0 | 24 | 13 | 0 | 0 | 0 |
+| 0 | 23 | 13 | 0 | 0 | 0 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
 | 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
@@ -74,7 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
 | 15/12 02:03 | Cosa si mangia a colazione nel mondo? ☕🌍 | atlante mondo | 38.2 s | in uscita 15/12 07:30 | 15/12 07:30 | — |
 | 15/12 00:48 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 37.7 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
-| 15/12 00:23 | Chi porta i regali in Europa? 🎁🌍 | atlante continente | 36.2 s | in uscita 15/12 03:30 | 15/12 03:30 | — |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,7 +82,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Le razze di cane di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 12.8s, sottotitoli 10.5s, remotion 882.9s, controllo qualità 4.1s
+- Tempi: copione 0.0s, voce 16.5s, sottotitoli 11.5s, remotion 938.6s, controllo qualità 5.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **80/100**
@@ -93,7 +93,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 - ⚠️ Narrazione troppo veloce (3.06 parole/s)
 
-![Anteprima scene](data/anteprime/20261217-0847-le-razze-di-cane-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261217-0918-le-razze-di-cane-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
