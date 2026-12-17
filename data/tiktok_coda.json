@@ -42,6 +42,8 @@
   "youtube": "alcYwJvVWYs",
   "quando": "2026-12-17T08:00:19.118423+00:00",
   "tentativi": 1,
-  "errore": "Expecting value: line 1 column 1 (char 0)"
+  "publish_id": "v_inbox_file~v2.7720189102859864086",
+  "inviato": "2026-12-17T08:40:32.219604+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
