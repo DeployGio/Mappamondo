@@ -129,8 +129,26 @@ def take(argomento: str) -> dict | None:
 READY = DATA / "copioni_pronti"
 
 
-def next_ready(only: str = "") -> tuple[Path, dict] | None:
-    """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
+def next_ready(only: str = "", voluto: str = "") -> tuple[Path, dict] | None:
+    """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è.
+    `voluto` = format che spetta all'orario (clipping/palinsesto.py, Gio 17/12): si prende prima un copione di quel
+    format; se non ce n'è nessuno, il primo disponibile (meglio un video che un orario vuoto)."""
+    if voluto and not only:
+        from . import palinsesto
+        tutti = []
+        for p in sorted(READY.glob("*.json")) if READY.exists() else []:
+            try:
+                tutti.append((p, json.loads(p.read_text(encoding="utf-8"))))
+            except Exception:
+                pass
+        giusti = [p.name for p, d in tutti if palinsesto.format_di(d) == voluto]
+        for nome in giusti:
+            r = next_ready(nome)
+            if r and r[0].name == nome and not (r[1].get("solo_privato")) and (
+                    r[1].get("rifacimento") or not varieta.problemi(r[1].get("argomento", ""), varieta.recenti(), r[1].get("famiglia", ""))):
+                print(f"Orario da {voluto}: prendo {nome}")
+                return r
+        print(f"Nessun copione {voluto} pronto con un'idea nuova: prendo il primo disponibile")
     seen = [h["argomento"] for h in history()]  # solo quelli già fatti, non la coda
     scartati: list[tuple[Path, dict]] = []
     for p in sorted(READY.glob("*.json")) if READY.exists() else []:

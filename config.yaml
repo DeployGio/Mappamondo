@@ -21,7 +21,12 @@ video:
   durata_secondi: [25, 45]     # durata target del parlato (min, max)
   video_al_giorno: 3   # Gio 15/12 sera: "non più 6 video ma 3 fatti bene"
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["09:00", "13:00", "18:00"]   # Gio 16/12: mattina formula B, pomeriggio vero o falso, sera indovina (li lancia anche il task "Mappamondo orari 9-13-18")
+  orari_pubblicazione: ["09:00", "13:00", "18:00"]   # li lancia anche il task "Mappamondo orari 9-13-18"
+  # Gio 17/12 (sostituisce lo schema del 16/12): il format principale è il giro del mondo classico, alle 9:00 e alle 18:00;
+  # alle 13:00 un giorno indovina e un giorno vero o falso (lista = alternanza, il primo vale il giorno "alterna_dal").
+  # Lo applica clipping/palinsesto.py; `python3 -m clipping.palinsesto` mostra quale copione va a quale orario.
+  format_orari: {"09:00": classico, "13:00": [indovina, "vero o falso"], "18:00": classico}
+  alterna_dal: "2026-12-18"   # 18/12 indovina, 19/12 vero o falso, 20/12 indovina...
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"

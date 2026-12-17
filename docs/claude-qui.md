@@ -65,8 +65,9 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   Natale, il frutto più strano, come si dice "salute", il gesto vietato, la colazione tipica, il nome del nonno...),
   mai banali. E alterna il modo: `elenco` ("in X, Y"), `quiz` ("indovina prima che compaia"), `vero o falso`,
   `classifica` (dal meno al più, ordine fisso), `sorpresa` (tutti pensano X, invece è Y), `confronto` (stessa cosa,
-  nomi diversi), `record` (il più alto, il più caro...). Mai due video di fila con la stessa presentazione.
-- **Quiz / indovina con l'orologio (Gio 15/12):** almeno 1 video quiz al giorno (es. "indovina il frutto"). In ogni tappa
+  nomi diversi), `record` (il più alto, il più caro...). Quiz e vero o falso solo alle 13:00 (Gio 17/12); i due classici del
+  giorno alternano le altre presentazioni, mai due video di fila con la stessa.
+- **Quiz / indovina con l'orologio (Gio 15/12):** solo alle 13:00, a giorni alterni col vero o falso (vedi Orari e format). In ogni tappa
   quiz metti `⏱` nel testo tra la domanda e la risposta: "In Giappone si chiama... ⏱ gyoza!". La voce si ferma 1,6 s,
   compare un orologio "INDOVINA!" con tic-tac, poi la risposta con l'adesivo. Il `nome` dell'elemento è la risposta
   (detta dopo ⏱). **Tutte le tappe, dalla prima** (Gio 16/12: nel video strumenti l'orologio partiva solo alla 4a tappa e lui non l'ha visto). Per restare nei tempi: 5-6 tappe, frasi corte. Mai `⏱` a inizio frase.
@@ -97,7 +98,16 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.
 - **Immagini:** foto moderne ammesse solo con licenza libera da Commons; niente loghi o personaggi protetti.
 - Le parti su storia, immagini d'epoca, "dipinto", "story time" non si applicano.
-- Orari (Gio 16/12): 3 video al giorno, 9:00 (formula B/classico), 13:00 (vero o falso), 18:00 (indovina) Zurigo. Il task programmato "Mappamondo orari 9-13-18" lancia "Pubblica all'orario" alle 8:57/12:57/17:57.
+- **Orari e format (Gio 17/12, sostituisce lo schema del 16/12):** 3 video al giorno Zurigo. **9:00 giro del mondo classico,
+  13:00 un giorno indovina e un giorno vero o falso (18/12 indovina, 19/12 vero o falso, 20/12 indovina...), 18:00 giro del
+  mondo classico.** Il format principale del canale è il giro del mondo; quiz e vero o falso solo alle 13:00. "Classico" = qualsiasi
+  presentazione che non sia `quiz`/`indovina`/`vero o falso` (elenco, classifica, sorpresa, confronto, record).
+  Lo schema è in config.yaml (`format_orari`, `alterna_dal`) e lo applica il programma (clipping/palinsesto.py): a ogni orario
+  prende il primo copione pronto del format giusto, NON più semplicemente il primo in ordine alfabetico.
+  **Ogni notte, dopo aver scritto i copioni: `python3 -m clipping.palinsesto`** mostra quale copione andrà a quale orario
+  nei prossimi giorni; non devono restare righe "manca un copione" o "NESSUN COPIONE" per il giorno dopo.
+  Quindi ogni notte servono di solito 2 classici + 1 quiz o vero o falso (quello che tocca), più le riserve (almeno una classica).
+  Il task programmato "Mappamondo orari 9-13-18" lancia "Pubblica all'orario" alle 8:57/12:57/17:57.
 - **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive 3 copioni nuovi FATTI BENE (Gio 15/12 sera: "non più 6 video ma 3 fatti bene") + tiene 2 copioni di
   riserva (scorta minima in `data/copioni_pronti/` = 5). Il tempo risparmiato va nella qualità di ogni copione. Durante la scrittura NON si migliora niente dopo ogni copione:
   prima si fanno tutti i copioni, poi, SOLO ALLA FINE, il giro di miglioramenti (autocontrollo a 1 fps dei video del giorno,

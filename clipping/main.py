@@ -136,7 +136,14 @@ def _da_rifare(ready_path, doc, item, motivi) -> None:
 
 
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None, hold: bool = False) -> str:
-    ready = topics.next_ready(cfg.get("_solo_copione", "")) if cfg.get("claude_qui", {}).get("copioni", True) else None
+    voluto = ""
+    if not cfg.get("_solo_copione"):  # Gio 17/12: 9:00 e 18:00 giro del mondo classico, 13:00 vero o falso / indovina a giorni alterni
+        try:
+            from . import palinsesto, youtube
+            voluto = palinsesto.voluto(cfg, at or youtube.next_publish_time(cfg, slot))
+        except Exception as e:
+            print(f"Schema orari non calcolabile: {e}")
+    ready = topics.next_ready(cfg.get("_solo_copione", ""), voluto) if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
         item = topics.take(ready_doc["argomento"]) or {k: ready_doc.get(k, "") for k in ("argomento", "angolo", "formato")}

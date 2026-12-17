@@ -1,8 +1,11 @@
 # PRIMA DI TUTTO (notte del 18/12)
-- 17/12: 9:00 cani (formula B), 13:00 feste d'Europa, 18:00 raviolo. 18/12: 9:00 cappelli d'Europa (`20261217-0100`, formula B),
-  13:00 vero o falso invenzioni (`20261217-0110`), 18:00 indovina la casa (`20261217-0120`, TEST indovina corto).
-- Riserve: mostri delle leggende (`20261219-0800`, mondo) e pasta delle regioni (`20261220-0900`, paese). I copioni nuovi devono avere un nome che viene PRIMA di `20261219`.
-- Scala del 18/12 sera = mondo: il 19/12 alle 9:00 NON mondo.
+- NUOVO SCHEMA (Gio 17/12): 9:00 classico, 13:00 indovina/vero o falso a giorni alterni, 18:00 classico. Il programma ora
+  sceglie il copione per format (clipping/palinsesto.py): lancia `python3 -m clipping.palinsesto` prima e dopo aver scritto.
+- Piano al 17/12 12:30: 17/12 18:00 raviolo (montato). 18/12: 9:00 cappelli (montato), 13:00 indovina la casa (`20261217-0120`, TEST indovina corto),
+  18:00 mostri delle leggende (`20261219-0800`, era riserva, mondo). 19/12: 9:00 pasta delle regioni (`20261220-0900`, era riserva, paese),
+  13:00 vero o falso invenzioni (`20261217-0110`), 18:00 MANCA un classico.
+- Stanotte quindi: 1 classico per il 19/12 18:00 + 2 classici e 1 indovina per il 20/12 come scorta/riserva (le riserve sono state usate).
+- Scala del 18/12 sera = mondo (mostri): il 19/12 alle 9:00 è la pasta delle regioni (paese), ok.
 - Varietà: usati invenzioni (storia), cappelli (vestiti), case. Prima dei cani c'erano animali, feste, cibo (ravioli): cibo già 4 volte negli ultimi 12.
 - Lanciato stanotte "Trascrivi video (Whisper)" sugli ultimi 3: leggi `data/trascrizioni/` e correggi i nomi capiti male.
 - Guardare a 1 fps i cappelli: le foto di persone (evzoni, gondolieri, Sami) passano col ritaglio? Il copione ha "soggetto": "persone".

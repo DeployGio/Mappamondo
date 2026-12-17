@@ -239,6 +239,14 @@ def main() -> int:
         for w in warn:
             print(f"  avviso: {w}")
         bad += bool(err)
+    try:  # Gio 17/12: quale copione andrà a quale orario (9 classico, 13 indovina/vero o falso, 18 classico)
+        sys.path.insert(0, str(ROOT))
+        from clipping import palinsesto
+        print("\nSchema dei prossimi orari (python3 -m clipping.palinsesto):")
+        for o, f, c in palinsesto.piano(cfg):
+            print(f"  {o}  {f:13}  {c}")
+    except Exception as e:
+        print(f"(schema orari non calcolabile: {e})")
     return 1 if bad else 0
 
 
