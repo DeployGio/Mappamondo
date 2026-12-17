@@ -2077,5 +2077,88 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T13:54:25.366384+00:00",
+  "argomento": "Indovina la casa tradizionale di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.6,
+   "sottotitoli": 6.4,
+   "remotion": 556.6,
+   "controllo qualità": 4.5
+  },
+  "esito": "in uscita 18/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Indovina la casa di ogni paese 🏠🌍",
+  "descrizione": "Case scavate sottoterra, isole di canne, tetti a forma di barca... Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #quiz #indovina #case #mondo #mappa #viaggi",
+  "tag": [
+   "quiz",
+   "indovina",
+   "case",
+   "case tradizionali",
+   "mondo",
+   "mappa",
+   "yurta",
+   "trulli",
+   "viaggi",
+   "shorts"
+  ],
+  "testo": "Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le case troglodite! In Perù, su isole di canne che galleggiano... ⏱ le case degli Uros! In Indonesia, col tetto a forma di barca... ⏱ il tongkonan! In Mongolia, rotonda, si smonta in poche ore... ⏱ la yurta! In Italia, di pietra col tetto a cono... ⏱ i trulli! Quante ne hai indovinate? Scrivilo nei commenti!",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "igloo tolto: era una casa da caccia, non 'la casa' degli Inuit (e serve una tappa in meno per il test)",
+   "yurta: 'si smonta in poche ore' (le fonti dicono da 1 a 3 ore), non un numero preciso",
+   "Star Wars: a Matmata l'hotel Sidi Driss è stato la casa di Luke (1977): detto solo 'set di Star Wars'",
+   "Italia alla fine, la più facile, così la frase del pannello arriva sui trulli"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 36.3,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "quadrato",
+  "anteprima": "data/anteprime/20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.2,
+   "durata_s": 36.3,
+   "parole_al_secondo": 1.73,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Matmata House.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Islas flotantes de los Uros, Lago Titicaca, Perú, 2015-08-01, DD 21.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Tongkonan, Toraja houses.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Mongolian yurt (ger) display - Toronto Zoo.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Trulli in Alberobello 3.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-18T13:00:00+01:00",
+  "durata_totale_s": 584.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

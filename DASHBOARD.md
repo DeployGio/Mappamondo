@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 13:02_
+_Aggiornata: 17/12/2026 15:04_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 26 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 27 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
 | 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
 | 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
-| 15/12 02:03 | Cosa si mangia a colazione nel mondo? ☕🌍 | atlante mondo | 38.2 s | in uscita 15/12 07:30 | 15/12 07:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il cappello di ogni paese d'Europa 🎩🌍**
+**Indovina la casa di ogni paese 🏠🌍**
 
-- Argomento: Il cappello tipico di ogni paese d'Europa
+- Argomento: Indovina la casa tradizionale di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 13.6s, sottotitoli 8.1s, remotion 812.5s, controllo qualità 4.2s
+- Tempi: copione 0.0s, voce 11.6s, sottotitoli 6.4s, remotion 556.6s, controllo qualità 4.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 33.7s · 2.73 parole/s · Volume -15.4 LUFS
+- Voto copione: 8/10 · Durata 36.3s · 1.73 parole/s · Volume -16.2 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261217-1148-il-cappello-tipico-di-ogni-paese-d-europa.jpg)
+![Anteprima scene](data/anteprime/20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il Regno Unito ha la bombetta, nata a Londra nel 1849, e il cilindro. La Francia ha il basco, nato tra i pastori dei Pirenei. La Grecia ha il farion delle guardie, col fiocco nero lunghissimo. L'Albania ha la qeleshe, un berretto bianco di lana. La Turchia ha il fez, messo fuorilegge nel 1925. La Russia ha l'ushanka, il colbacco con le orecchie. La Norvegia ha il cappello dei quattro venti, quello dei Sami. E qui in Italia abbiamo la coppola, il borsalino, il cappello degli alpini e la paglietta del gondoliere.
+Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le case troglodite! In Perù, su isole di canne che galleggiano... ⏱ le case degli Uros! In Indonesia, col tetto a forma di barca... ⏱ il tongkonan! In Mongolia, rotonda, si smonta in poche ore... ⏱ la yurta! In Italia, di pietra col tetto a cono... ⏱ i trulli! Quante ne hai indovinate? Scrivilo nei commenti!
 
 </details>
 
@@ -107,18 +107,15 @@ Il Regno Unito ha la bombetta, nata a Londra nel 1849, e il cilindro. La Francia
 3. 
 4. 
 5. 
-6. 
-7. 
-8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- fez: 'vietato' detto con prudenza come 'messo fuorilegge nel 1925' (legge sui cappelli di Atatürk, 25/11/1925)
-- basco: 'nato tra i pastori dei Pirenei' (Béarn e Paesi Baschi), non 'inventato a Parigi'
-- Spagna, Austria e Germania lasciate fuori: paesi già usati spesso; dentro Albania, Grecia e Norvegia (mai o quasi mai usati)
-- Grecia: il nome giusto del berretto delle guardie è farion (berretto rosso col fiocco nero)
+- igloo tolto: era una casa da caccia, non 'la casa' degli Inuit (e serve una tappa in meno per il test)
+- yurta: 'si smonta in poche ore' (le fonti dicono da 1 a 3 ore), non un numero preciso
+- Star Wars: a Matmata l'hotel Sidi Driss è stato la casa di Luke (1977): detto solo 'set di Star Wars'
+- Italia alla fine, la più facile, così la frase del pannello arriva sui trulli
 
 </details>
 
@@ -141,6 +138,7 @@ Il Regno Unito ha la bombetta, nata a Londra nel 1849, e il cilindro. La Francia
 - Scala a rotazione (Gio 15/12): mondo, continente, un solo paese per regioni/città. Campo "scala" nel copione.
 - Ordine delle tappe casuale a ogni video (lo mescola il programma, tranne prima e ultima): frasi indipendenti.
 - Argomenti curiosi e commentabili, presentati ogni volta in modo diverso (elenco, quiz, vero o falso, classifica, sorpresa, confronto, record). Campo "presentazione".
+- Schema del giorno (Gio 17/12): 9:00 giro del mondo classico, 13:00 un giorno indovina e un giorno vero o falso, 18:00 giro del mondo classico. Il giro del mondo è il format principale; quiz e vero o falso solo alle 13:00. Il programma assegna i copioni agli orari per format (`python3 -m clipping.palinsesto` per controllare).
 - Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
 - Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente e si torna lì per il loop.
 - Intro massimo 2 secondi (Gio 15/12): 6-7 parole al massimo prima del primo paese, poi subito nel vivo.
