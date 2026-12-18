@@ -106,7 +106,7 @@
   "didascalia": "Indovina la casa di ogni paese 🏠🌍 #quiz #indovina #case #casetradizionali #mondo",
   "youtube": "Bg2L0WsWREM",
   "quando": "2026-12-18T11:56:17.454375+00:00",
-  "tentativi": 11,
+  "tentativi": 12,
   "errore": "file non trovato nella release tiktok"
  },
  {
@@ -138,6 +138,9 @@
   "didascalia": "Il mostro delle leggende di ogni paese 🐉🌍 #leggende #mostri #folklore #mondo #mappa",
   "youtube": "S2f8493i5F4",
   "quando": "2026-12-18T16:59:48.851180+00:00",
-  "tentativi": 0
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720689974420506626",
+  "inviato": "2026-12-18T17:00:49.811392+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  }
 ]
