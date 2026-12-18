@@ -1,0 +1,574 @@
+{
+ "argomento": "Dove sono nati i giocatori della Serie A",
+ "angolo": "giro del mondo dei luoghi di nascita di 12 giocatori di Serie A, con le sorprese; si parte e si torna in Italia (loop)",
+ "formato": "atlante paese",
+ "scala": "mondo",
+ "presentazione": "sorpresa",
+ "famiglia": "sport",
+ "soggetto": "persone",
+ "stile": "cerchio",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "richiesto_da_gio": true,
+ "copione": {
+  "filo_narrativo": "giro del mondo dei luoghi di nascita di 10 giocatori della Serie A 2026-27; partenza e ritorno in Italia (loop)",
+  "titolo": "Dove sono nati i giocatori della Serie A ⚽🌍",
+  "descrizione": "Thuram è nato a Parma, Maignan in Sud America, Pulisic nella città del cioccolato, Mkhitaryan in Armenia... e il tuo giocatore preferito dov'è nato? Scrivilo nei commenti!\n\n#shorts #seriea #calcio #mappa #mondo #calciatori",
+  "tag": [
+   "serie a",
+   "calcio",
+   "calciatori",
+   "dove sono nati",
+   "thuram",
+   "lautaro",
+   "pulisic",
+   "lucca",
+   "mappa",
+   "shorts"
+  ],
+  "musica": "Energica-03",
+  "copertina": [
+   "DOVE",
+   "SONO NATI?"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "cerchio",
+  "pronuncia": {
+   "Maignan": "Megnàn",
+   "Caienna": "Caiènna",
+   "Pulisic": "Pùlisic",
+   "Hershey": "Hèrsci",
+   "McTominay": "Mactòminei",
+   "Yaoundé": "Iaundé",
+   "Modrić": "Mòdric",
+   "Moncalieri": "Moncalièri",
+   "Bahía": "Baìa",
+   "Yildiz": "Yìldiz",
+   "Mkhitaryan": "Mchitariàn",
+   "Erevan": "Èrevan",
+   "Leão": "Leàu",
+   "Gand": "Gan"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "rose verificate sulla Serie A 2026-27 (diretta.it); nessuna squadra detta a voce, così resta vero anche se uno cambia squadra"
+  ],
+  "ricerca": {
+   "storia_vera": "luoghi di nascita dei calciatori di Serie A",
+   "fatti": [
+    "Marcus Thuram è nato a Parma il 6 agosto 1997.",
+    "Mike Maignan è nato a Caienna (Guyana francese).",
+    "Christian Pulisic è nato a Hershey, Pennsylvania.",
+    "Lautaro Martínez è nato a Bahía Blanca.",
+    "Scott McTominay è nato a Lancaster, Inghilterra, e gioca con la Scozia.",
+    "André-Frank Zambo Anguissa è nato a Yaoundé.",
+    "Nico Paz è nato a Santa Cruz de Tenerife e gioca con l'Argentina.",
+    "Luka Modrić è nato a Zara.",
+    "Lorenzo Lucca è nato a Moncalieri.",
+    "Kevin De Bruyne è nato a Drongen (Gand), Belgio.",
+    "Henrikh Mkhitaryan è nato a Erevan, Armenia.",
+    "Rafael Leão è nato ad Almada, Portogallo."
+   ],
+   "fonti": [
+    "https://www.diretta.it/news/calcio-serie-a-serie-a-2026-27-tutte-le-rose-complete-le-20-squadre-divise-per-ruolo/8UPVU78M/",
+    "https://en.wikipedia.org/wiki/Lorenzo_Lucca"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "A Parma è nato Thuram, francese.",
+    "cosa_si_vede": "Italia: Marcus Thuram",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 10.328,
+       "lat": 44.801
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Thuram",
+        "cerca": "intitle:\"Marcus Thuram\"",
+        "alternative": [
+         "Marcus Thuram Inter 2024",
+         "Marcus Thuram"
+        ],
+        "nota": "PARMA",
+        "anim": "grande",
+        "nel_titolo": "Marcus Thuram"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Caienna, in Sud America, è nato Maignan.",
+    "cosa_si_vede": "Guyana francese: Mike Maignan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Guyana francese",
+       "lon": -52.33,
+       "lat": 4.93
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Maignan",
+        "cerca": "Mike Maignan",
+        "alternative": [
+         "Mike Maignan Milan",
+         "Mike Maignan France"
+        ],
+        "nota": "CAIENNA",
+        "anim": "grande",
+        "nel_titolo": "Maignan"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Hershey, città del cioccolato, è nato Pulisic.",
+    "cosa_si_vede": "Stati Uniti: Christian Pulisic",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": -76.65,
+       "lat": 40.286
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Pulisic",
+        "cerca": "Christian Pulisic Milan",
+        "alternative": [
+         "Christian Pulisic USA",
+         "Christian Pulisic"
+        ],
+        "nota": "HERSHEY",
+        "anim": "grande",
+        "nel_titolo": "Pulisic"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Bahía Blanca è nato Lautaro.",
+    "cosa_si_vede": "Argentina: Lautaro Martínez",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": -62.27,
+       "lat": -38.72
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Lautaro",
+        "cerca": "Lautaro Martínez Inter",
+        "alternative": [
+         "Lautaro Martínez Argentina",
+         "Lautaro Martínez"
+        ],
+        "nota": "BAHÍA BLANCA",
+        "anim": "grande",
+        "nel_titolo": "Lautaro Martínez"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Inghilterra è nato McTominay, scozzese.",
+    "cosa_si_vede": "Inghilterra: Scott McTominay",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Inghilterra",
+       "lon": -2.8,
+       "lat": 54.047
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "McTominay",
+        "cerca": "Scott McTominay Napoli",
+        "alternative": [
+         "Scott McTominay Scotland",
+         "Scott McTominay"
+        ],
+        "nota": "LANCASTER",
+        "anim": "grande",
+        "nel_titolo": "McTominay"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Yaoundé è nato Anguissa.",
+    "cosa_si_vede": "Camerun: Anguissa",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Camerun",
+       "lon": 11.502,
+       "lat": 3.848
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Anguissa",
+        "cerca": "Frank Anguissa Napoli",
+        "alternative": [
+         "André-Frank Zambo Anguissa",
+         "Zambo Anguissa Cameroon"
+        ],
+        "nota": "YAOUNDÉ",
+        "anim": "grande",
+        "nel_titolo": "Anguissa"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Tenerife è nato Nico Paz, argentino.",
+    "cosa_si_vede": "Spagna: Nico Paz",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": -16.25,
+       "lat": 28.46
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Nico Paz",
+        "cerca": "Nico Paz Como",
+        "alternative": [
+         "Nico Paz Real Madrid",
+         "Nico Paz footballer"
+        ],
+        "nota": "TENERIFE",
+        "anim": "grande",
+        "nel_titolo": "Nico Paz"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Zara è nato Modrić.",
+    "cosa_si_vede": "Croazia: Luka Modrić",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Croazia",
+       "lon": 15.231,
+       "lat": 44.119
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Modrić",
+        "cerca": "Luka Modrić Milan",
+        "alternative": [
+         "Luka Modrić Croatia",
+         "Luka Modrić"
+        ],
+        "nota": "ZARA",
+        "anim": "grande",
+        "nel_titolo": "Modrić"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Gand è nato De Bruyne.",
+    "cosa_si_vede": "Belgio: De Bruyne",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Belgio",
+       "lon": 3.65,
+       "lat": 51.05
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "De Bruyne",
+        "cerca": "Kevin De Bruyne",
+        "alternative": [
+         "Kevin De Bruyne Belgium",
+         "Kevin De Bruyne Manchester City"
+        ],
+        "nel_titolo": "De Bruyne",
+        "nota": "GAND",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Armenia è nato Mkhitaryan.",
+    "cosa_si_vede": "Armenia: Mkhitaryan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Armenia",
+       "lon": 44.51,
+       "lat": 40.18
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Mkhitaryan",
+        "cerca": "Henrikh Mkhitaryan",
+        "alternative": [
+         "Henrikh Mkhitaryan Inter",
+         "Henrikh Mkhitaryan Armenia"
+        ],
+        "nel_titolo": "Mkhitaryan",
+        "nota": "EREVAN",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Ad Almada è nato Leão.",
+    "cosa_si_vede": "Portogallo: Leão",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Portogallo",
+       "lon": -9.156,
+       "lat": 38.679
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Leão",
+        "cerca": "Rafael Leão",
+        "alternative": [
+         "Rafael Leão Milan",
+         "Rafael Leão Portugal"
+        ],
+        "nel_titolo": "Leão",
+        "nota": "ALMADA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E a Moncalieri? È nato Lucca.",
+    "cosa_si_vede": "Italia: Lorenzo Lucca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 7.68,
+       "lat": 44.998
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Lucca",
+        "cerca": "Lorenzo Lucca Napoli",
+        "alternative": [
+         "Lorenzo Lucca Udinese",
+         "Lorenzo Lucca"
+        ],
+        "nota": "MONCALIERI",
+        "anim": "grande",
+        "nel_titolo": "Lorenzo Lucca"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "rifacimento": "Gio 18/12: rifacimento del video Serie A (cancellato) con foto, pop-up e copertina corretti"
+}
