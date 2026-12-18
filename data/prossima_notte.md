@@ -1,4 +1,6 @@
 # PRIMA DI TUTTO (notte del 19/12)
+- Gio 17/12 sera (via di mezzo): nel giro del mondo classico di base niente intro, la prima frase è già la prima tappa
+  ("In Belgio ci sono i bretzel."). Frase breve solo se serve a capire l'argomento (raviolo, pasta). Vedi claude-qui.md.
 - Piano dopo la notte del 18/12 (`python3 -m clipping.palinsesto`): 19/12 9:00 pasta delle regioni, 13:00 vero o falso invenzioni,
   18:00 taxi (TEST giro corto). 20/12: 9:00 castelli delle regioni, 13:00 indovina il gioco, 18:00 balli d'Europa.
   21/12: 9:00 fiori simbolo, 13:00 vero o falso monumenti, **18:00 MANCA un classico**.
