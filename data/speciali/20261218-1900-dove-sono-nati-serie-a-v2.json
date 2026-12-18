@@ -153,7 +153,8 @@
         ],
         "nota": "BAHÍA BLANCA",
         "anim": "grande",
-        "nel_titolo": "Lautaro Martínez"
+        "nel_titolo": "Lautaro Martínez",
+        "file": "File:Lautaro Martínez (cropped).jpg"
        }
       ]
      }
@@ -400,47 +401,6 @@
         ],
         "nel_titolo": "Mkhitaryan",
         "nota": "EREVAN",
-        "anim": "grande"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Ad Almada è nato Leão.",
-    "cosa_si_vede": "Portogallo: Leão",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo1": {
-       "nome": "Portogallo",
-       "lon": -9.156,
-       "lat": 38.679
-      },
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "elementi": [
-       {
-        "nome": "Leão",
-        "cerca": "Rafael Leão",
-        "alternative": [
-         "Rafael Leão Milan",
-         "Rafael Leão Portugal"
-        ],
-        "nel_titolo": "Leão",
-        "nota": "ALMADA",
         "anim": "grande"
        }
       ]
