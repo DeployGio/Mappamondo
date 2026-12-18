@@ -90,6 +90,8 @@ montaggio:
   colore_evidenziato: "&H0000E5FF"  # giallo
   volume_musica: 0.15          # volume della musica quando la voce tace (si abbassa da sola sotto la voce). Gio 18/12: a 0.24 nelle pause dei quiz la musica saliva di colpo e dava fastidio
   zoom_lento: true
+  inquadratura: "volto"        # Gio 18/12: adesivi centrati sulla faccia, mai teste tagliate (attrezzo del motore)
+  popup_dopo_volo: true        # Gio 18/12: l'adesivo esce quando la camera è arrivata sul paese, non durante il volo
 
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
