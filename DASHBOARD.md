@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 16:44_
+_Aggiornata: 18/12/2026 19:16_
 
 ## Stato
 
@@ -136,7 +136,7 @@ Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La 
 - La prima frase dice subito la categoria ("Il dolce simbolo di ogni paese").
 - Ogni cosa nominata compare sulla mappa come adesivo nel momento in cui la voce la dice.
 - Almeno 2 tappe con un fatto vero che sorprende (controllato su 2 fonti), detto in mezza frase.
-- Si chiude tornando alla prima tappa, così il video riparte in loop. Niente "seguimi" a voce.
+- **Niente paese ripetuto (Gio 18/12, sostituisce il ritorno alla prima tappa):** ogni paese compare una volta sola e niente frase detta due volte (il video dei mostri partiva e finiva in Polonia col drago due volte). Il finale è una tappa nuova, la più forte. Niente "seguimi" a voce.
 - Categorie originali e varie: mai due video di fila con la stessa categoria o la stessa scala.
 - Solo immagini con licenza libera (Wikimedia Commons). Niente loghi e personaggi protetti da copyright.
 - Scala a rotazione (Gio 15/12): mondo, continente, un solo paese per regioni/città. Campo "scala" nel copione.
@@ -144,7 +144,7 @@ Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La 
 - Argomenti curiosi e commentabili, presentati ogni volta in modo diverso (elenco, quiz, vero o falso, classifica, sorpresa, confronto, record). Campo "presentazione".
 - Schema del giorno (Gio 17/12): 9:00 giro del mondo classico, 13:00 un giorno indovina e un giorno vero o falso, 18:00 giro del mondo classico. Il giro del mondo è il format principale; quiz e vero o falso solo alle 13:00. Il programma assegna i copioni agli orari per format (`python3 -m clipping.palinsesto` per controllare).
 - Gio 15/12 ha tolto il video "animali" perché era uguale al primo (dolci): due video di fila devono sembrare diversi a colpo d'occhio (scala, presentazione, apertura, musica, voce), non solo cambiare categoria.
-- Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente e si torna lì per il loop.
+- Partenza variabile (Gio 15/12): il primo paese non è sempre l'Italia; si parte dal più sorprendente (senza tornarci alla fine, Gio 18/12).
 - Intro massimo 2 secondi (Gio 15/12): 6-7 parole al massimo prima del primo paese, poi subito nel vivo.
 
 ## Lezioni dalle anteprime
@@ -156,11 +156,14 @@ Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La 
 - Indovina corto in prova (17/12, case): 5 tappe e ~30 s invece di 6-8 e ~45 s. Se la retention supera gli altri indovina, i quiz passano a 5 tappe.
 - Vero o falso: 6 tappe al massimo e frasi corte (le maschere del 16/12 duravano 50-59 s, fuori obiettivo).
 - Giro corto in prova (18/12, taxi del 19/12): 5 paesi e ~25 s. Se tiene meglio dei classici da 7-8 tappe, i giri del mondo passano a 5-6 tappe.
+- **Durata e numero di tappe casuali (Gio 18/12, vale per i giri del mondo):** non sempre video rapidi da 20 s. A ogni copione scegli a caso una durata tra 20 e 40 secondi e metti le tappe che servono (da 6 fino a 14-15, non fermarti a 5): un giorno 7 tappe e 22 s, un altro 12 tappe e 35 s. Mai due giri di fila con la stessa durata.
+- **Il nome dopo il luogo (Gio 18/12, Serie A: "i pop-up non escono quando li dice"):** la frase parte dal luogo e il nome della cosa/persona arriva dopo ("A Parma è nato Thuram", non "Thuram è nato a Parma"), così l'adesivo esce quando la camera è già sul paese.
+- **Persone (Gio 18/12):** per ogni persona metti `"nel_titolo": "Nome Cognome"` (accetta solo foto col nome nel file: niente persone sbagliate) e, se conosci il file giusto, `"file": "File:...jpg"`. Prima di montare lancia "Monta i video" con `prova` + `solo_foto` e guarda `foto-<copione>.jpg` in anteprime; poi monta con `riprendi` (riusa le foto controllate). Per correggere 2-3 dettagli: `riprendi`, non da capo.
 - Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
 - Globo satellitare NASA, paese che si alza in 3D, camera che vola.
-- Forma delle immagini varia da video a video (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
+- Forma delle immagini varia da video a video (Gio 18/12: mai la stessa di quella del video prima, guarda `stile_adesivi` delle ultime esecuzioni) (cerchio, cartolina, quadrato, bolla, ritaglio senza sfondo) finché le statistiche non dicono quale va meglio. Entrata "grande" sulla tappa più sorprendente, etichette gialle con numeri.
 - Cambiano solo argomento, paesi, scala, domanda iniziale. Le novità passano dal video test e diventano regola solo se funzionano.
 - Intro fissa (Gio 15/12, "perfetta"): si parte sempre dal globo intero nello spazio e ci si tuffa sul primo paese entro 1 secondo. Fa parte del format di casa, non si cambia.
 - **Immagini MAI sovrapposte (Gio 17/12, regola fissa per tutti i video):** gli adesivi di una tappa stanno distanziati e dentro la zona sicura; quando la camera passa al paese successivo quelli vecchi spariscono (niente collage che si accumula). Lo fa da solo `layoutNoOverlap` in `video/src/Globe.tsx`: non toglierlo e non aggirarlo. Nell'autocontrollo, un fotogramma con due immagini che si toccano è un difetto da correggere.
