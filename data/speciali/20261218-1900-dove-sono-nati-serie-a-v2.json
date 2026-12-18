@@ -1,6 +1,6 @@
 {
  "argomento": "Dove sono nati i giocatori della Serie A",
- "angolo": "giro del mondo dei luoghi di nascita di 12 giocatori di Serie A; si parte dalla Guyana francese (Maignan) e si finisce in Italia con Lucca e Thuram, senza ripetere paesi",
+ "angolo": "giro del mondo dei luoghi di nascita di 12 giocatori di Serie A; si parte da Hershey (Pulisic) e si finisce in Italia con Lucca e Thuram, senza ripetere paesi",
  "formato": "atlante paese",
  "scala": "mondo",
  "presentazione": "sorpresa",
@@ -14,7 +14,7 @@
  "copione": {
   "filo_narrativo": "giro del mondo dei luoghi di nascita di 10 giocatori della Serie A 2026-27; partenza e ritorno in Italia (loop)",
   "titolo": "Dove sono nati i giocatori della Serie A ⚽🌍",
-  "descrizione": "Thuram è nato a Parma, Maignan in Sud America, Pulisic nella città del cioccolato, Mkhitaryan in Armenia... e il tuo giocatore preferito dov'è nato? Scrivilo nei commenti!\n\n#shorts #seriea #calcio #mappa #mondo #calciatori",
+  "descrizione": "Pulisic è nato nella città del cioccolato, Thuram a Parma, Mkhitaryan in Armenia... e il tuo giocatore preferito dov'è nato? Scrivilo nei commenti!\n\n#shorts #seriea #calcio #mappa #mondo #calciatori",
   "tag": [
    "serie a",
    "calcio",
@@ -77,47 +77,6 @@
   },
   "scene": [
    {
-    "testo": "A Caienna, in Sud America, è nato Maignan del Milan.",
-    "cosa_si_vede": "Guyana francese: Mike Maignan",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo1": {
-       "nome": "Guyana francese",
-       "lon": -52.33,
-       "lat": 4.93
-      },
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "elementi": [
-       {
-        "nome": "Maignan",
-        "cerca": "Mike Maignan",
-        "alternative": [
-         "Mike Maignan Milan",
-         "Mike Maignan France"
-        ],
-        "nota": "CAIENNA",
-        "anim": "grande",
-        "nel_titolo": "Maignan"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "testo": "A Hershey, città del cioccolato, è nato Pulisic.",
     "cosa_si_vede": "Stati Uniti: Christian Pulisic",
     "ricerca_video": "",
@@ -152,7 +111,8 @@
         ],
         "nota": "HERSHEY",
         "anim": "grande",
-        "nel_titolo": "Pulisic"
+        "nel_titolo": "Pulisic",
+        "file": "File:Christian Pulisic Belgium v USA 6 July 2026-078.jpg"
        }
       ]
      }
@@ -316,7 +276,8 @@
         ],
         "nota": "TENERIFE",
         "anim": "grande",
-        "nel_titolo": "Nico Paz"
+        "nel_titolo": "Nico Paz",
+        "file": "File:Nico Paz Argentina v Spain 19 July 2026-026.jpg"
        }
       ]
      }
