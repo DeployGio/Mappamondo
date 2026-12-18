@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 01:54_
+_Aggiornata: 18/12/2026 14:24_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 28 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 31 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
+| 18/12 13:25 | Vero o falso: cosa è nato in Italia? ☕🇮🇹 | atlante paese | 60.3 s | bloccato: durata 60s | — | — |
+| 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
 | 17/12 19:38 | Il mostro delle leggende di ogni paese 🐉🌍 | atlante mondo | 35.3 s | in uscita 18/12 18:00 | 18/12 18:00 | — |
 | 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
@@ -72,31 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 | 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
 | 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
-| 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
-| 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
-| 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il mostro delle leggende di ogni paese 🐉🌍**
+**Vero o falso: i monumenti d'Europa 🗼🌍**
 
-- Argomento: Il mostro delle leggende di ogni paese
+- Argomento: Vero o falso: i monumenti più famosi d'Europa
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 16.0s, sottotitoli 11.8s, remotion 809.1s, controllo qualità 5.2s
+- Tempi: copione 0.0s, voce 10.3s, sottotitoli 6.8s, remotion 451.1s, controllo qualità 3.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 35.3s · 2.61 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 51.2s · 1.68 parole/s · Volume -16.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Durata 51s fuori dall'obiettivo 25-45s
 
-![Anteprima scene](data/anteprime/20261217-1838-il-mostro-delle-leggende-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261218-1234-vero-o-falso-i-monumenti-pi-famosi-d-europa.jpg)
 
 <details><summary>📝 Copione</summary>
 
-I mostri delle leggende. In Polonia, il drago di Wawel: la sua statua sputa fuoco davvero. In Norvegia, i troll: se li tocca il sole diventano pietra. In Scozia, nel Loch Ness, Nessie: la foto più famosa era un trucco. In Repubblica Ceca, il Golem di Praga, fatto d'argilla. In Bolivia, il Tío delle miniere: i minatori gli portano coca. In Islanda, gli elfi: per loro si spostano perfino strade. In Giappone, il kappa, mostro dei fiumi che adora i cetrioli. E in Polonia? Il drago di Wawel, che sputa fuoco davvero.
+Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La salvò la radio. In Germania, Neuschwanstein ha ispirato il castello di Disney. ⏱ Vero! In Danimarca, la Sirenetta è alta più di dieci metri. ⏱ Falso! Poco più di un metro. In Italia, la Torre di Pisa è storta apposta. ⏱ Falso! Colpa del terreno. In Belgio, il Manneken Pis ha più di mille vestiti. ⏱ Vero! A Londra, Big Ben è il nome della torre. ⏱ Falso! È la campana. E in Francia? La Torre Eiffel.
 
 </details>
 
@@ -109,16 +110,16 @@ I mostri delle leggende. In Polonia, il drago di Wawel: la sua statua sputa fuoc
 5. 
 6. 
 7. 
-8. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Nessie: 'la foto più famosa era un trucco' (la 'foto del chirurgo' del 1934, svelata nel 1994), non 'Nessie non esiste'
-- elfi: 'a volte si spostano le strade' (casi documentati, es. Gálgahraun 2014), non 'sempre'
-- drago di Wawel: la statua di Chromy (1972) sputa fuoco a intervalli; detto senza numeri
-- paesi poco usati: Repubblica Ceca, Norvegia, Islanda, Bolivia; soliti solo 3 su 7
+- Eiffel: permesso di 20 anni, salvata perché utile come antenna radio (sito ufficiale della torre)
+- Pisa: falso che sia storta apposta, pende per il terreno molle
+- Manneken Pis: 'più di mille vestiti' (il millesimo è del 2018, oggi oltre 1.100)
+- Sirenetta: 1,25 m
+- credenze false scelte tra quelle diffuse (Big Ben = torre, Pisa apposta), non inventate
 
 </details>
 
