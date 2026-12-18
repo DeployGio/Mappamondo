@@ -23,7 +23,7 @@ canale:
   cta_finale: ""   # niente CTA a voce: il finale fa ripartire il video in loop
 
 video:
-  durata_secondi: [25, 45]     # durata target del parlato (min, max)
+  durata_secondi: [20, 40]     # durata target del parlato (min, max). Gio 18/12: tra 20 e 40 s, scelta a caso per ogni giro
   video_al_giorno: 3   # Gio 15/12 sera: "non più 6 video ma 3 fatti bene"
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["09:00", "13:00", "18:00"]   # li lancia anche il task "Mappamondo orari 9-13-18"
