@@ -9,6 +9,7 @@
 - Whisper di feste e raviolo: "Turquia" e "Ukraine" invece di Turchia/Ucraina (la voce dice male i nomi italiani dei paesi?), gyoza capita "Giozza".
 
 ## Per il motore (il codice non si tocca qui: proposte da portare in DeployGio/motore con le sue regole)
+- Musica che "pompa" (Gio 18/12, video delle case): in `clipping/render.py` (mix_audio) il ducking è `sidechaincompress threshold=0.015 ratio=12 release=350`: la musica sparisce sotto la voce e torna su di colpo in ogni pausa (nei quiz a ogni ⏱). Proposta: release 900-1200 ms e ratio 4-6, così sale e scende piano. Intanto `volume_musica` del Mappamondo è passato da 0.24 a 0.15.
 - Primo adesivo prima: 2-5 s di paese vuoto all'arrivo (cappelli: Albania, Turchia; case: Tunisia, Italia; mostri: Polonia del loop).
 - Indovina: tenere la risposta a schermo almeno 1,5 s prima del volo; l'adesivo non deve uscire quando la camera è già partita (Uros, case sec. 13-14).
 - Ritaglio di persone: scartare il ritaglio se la figura è capovolta o la maschera tocca il bordo (evzone dei cappelli, sec. 9-11) e usare il cerchio.
