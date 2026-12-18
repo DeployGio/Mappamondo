@@ -1,0 +1,384 @@
+{
+ "argomento": "Il castello più incredibile di ogni regione d'Italia",
+ "angolo": "un castello per regione, ognuno col suo record o segreto: sulla moneta da un centesimo, il più alto, tomba di un imperatore, sala di Leonardo",
+ "formato": "atlante paese",
+ "scala": "paese",
+ "presentazione": "record",
+ "famiglia": "storia",
+ "soggetto": "luoghi",
+ "stile": "cartolina",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "volo sull'Italia di castello in castello, ognuno con un record o un segreto; si parte e si torna in Puglia a Castel del Monte, quello che hai in tasca (loop)",
+  "titolo": "Il castello più incredibile di ogni regione 🏰🇮🇹",
+  "descrizione": "Castel del Monte è sulla moneta da un centesimo, Rocca Calascio a 1.460 metri, Castel Sant'Angelo era una tomba... Qual è il castello della tua regione? Scrivilo nei commenti!\n\n#shorts #castelli #italia #regioni #mappa #storia",
+  "tag": [
+   "castelli",
+   "italia",
+   "regioni",
+   "castel del monte",
+   "rocca calascio",
+   "gradara",
+   "storia",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-06",
+  "copertina": [
+   "CE L'HAI",
+   "IN TASCA"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cartolina",
+  "pronuncia": {
+   "Fénis": "Fenìs",
+   "Calascio": "Calàscio",
+   "Ladyhawke": "Lèidi hok",
+   "Gradara": "Gràdara",
+   "Miramare": "Miramàre"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Rocca Calascio: 1.460 metri (Wikipedia, italia.it), 'tra i più alti' invece di 'il più alto d'Italia'",
+   "Castel Sant'Angelo: 'prima era la tomba di un imperatore' (mausoleo di Adriano)",
+   "Sforzesco: la Sala delle Asse è dipinta da Leonardo (restaurata), detto senza date",
+   "nomi delle regioni brevi per la scritta in alto (Friuli, non Friuli-Venezia Giulia)"
+  ],
+  "ricerca": {
+   "storia_vera": "castelli italiani famosi",
+   "fatti": [
+    "Castel del Monte (Puglia) è raffigurato sulla moneta italiana da 1 centesimo di euro.",
+    "Rocca Calascio è a circa 1.460 metri ed è stata set del film Ladyhawke (1985).",
+    "Castel Sant'Angelo nacque come mausoleo dell'imperatore Adriano.",
+    "Il castello di Gradara è legato alla storia di Paolo e Francesca raccontata da Dante.",
+    "Il castello di Miramare a Trieste fu costruito sul mare per l'arciduca Massimiliano d'Asburgo.",
+    "Nel Castello Sforzesco la Sala delle Asse è decorata da Leonardo da Vinci."
+   ],
+   "fonti": [
+    "https://www.ecb.europa.eu/euro/coins/html/it.it.html",
+    "https://en.wikipedia.org/wiki/Italian_euro_coins",
+    "https://en.wikipedia.org/wiki/Castle_of_Rocca_Calascio",
+    "https://www.italyformovies.com/location/detail/16301",
+    "https://www.turismoroma.it/it/luoghi/mausoleo-di-adriano-castel-santangelo",
+    "https://en.wikipedia.org/wiki/Gradara_Castle",
+    "https://www.italia.it/it/marche/cosa-fare/gradara",
+    "https://miramare.cultura.gov.it/en/massimiliano-d-asburgo/",
+    "https://www.italia.it/it/friuli-venezia-giulia/trieste/musei/castello-di-miramare"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "In Puglia, Castel del Monte: ce l'hai in tasca, è sul centesimo.",
+    "cosa_si_vede": "Puglia: Castel del Monte",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Puglia",
+       "lon": 16.271,
+       "lat": 41.085
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Castel del Monte",
+        "cerca": "Castel del Monte Andria",
+        "alternative": [
+         "Castel del Monte",
+         "Castel del Monte aerial"
+        ],
+        "nota": "1 CENTESIMO",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Abruzzo, Rocca Calascio, a 1.460 metri: set di Ladyhawke.",
+    "cosa_si_vede": "Abruzzo: Rocca Calascio",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Abruzzo",
+       "lon": 13.69,
+       "lat": 42.33
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Rocca Calascio",
+        "cerca": "Rocca Calascio",
+        "alternative": [
+         "Rocca Calascio castle",
+         "Calascio fortress"
+        ],
+        "nota": "1.460 M"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nel Lazio, Castel Sant'Angelo: prima era la tomba di un imperatore.",
+    "cosa_si_vede": "Lazio: Castel Sant'Angelo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Lazio",
+       "lon": 12.466,
+       "lat": 41.903
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Castel Sant'Angelo",
+        "cerca": "Castel Sant'Angelo Rome",
+        "alternative": [
+         "Castel Sant'Angelo Tiber",
+         "Castel Sant'Angelo"
+        ],
+        "nota": "TOMBA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nelle Marche, Gradara, il castello di Paolo e Francesca.",
+    "cosa_si_vede": "Marche: Gradara",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Marche",
+       "lon": 12.77,
+       "lat": 43.94
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Gradara",
+        "cerca": "Gradara castle",
+        "alternative": [
+         "Rocca di Gradara",
+         "Gradara"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Friuli, Miramare, costruito sul mare per un arciduca.",
+    "cosa_si_vede": "Friuli: Miramare",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Friuli",
+       "lon": 13.712,
+       "lat": 45.702
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Miramare",
+        "cerca": "Miramare Castle Trieste",
+        "alternative": [
+         "Castello di Miramare",
+         "Miramare castle"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Valle d'Aosta, Fénis, tutto torri e merli.",
+    "cosa_si_vede": "Valle d'Aosta: Fénis",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Valle d'Aosta",
+       "lon": 7.49,
+       "lat": 45.737
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Fénis",
+        "cerca": "Fénis Castle",
+        "alternative": [
+         "Castello di Fénis",
+         "Fenis castle Aosta"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Lombardia, il Castello Sforzesco: dentro c'è una sala dipinta da Leonardo.",
+    "cosa_si_vede": "Lombardia: Castello Sforzesco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Lombardia",
+       "lon": 9.179,
+       "lat": 45.47
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Castello Sforzesco",
+        "cerca": "Castello Sforzesco Milan",
+        "alternative": [
+         "Sforza Castle Milan",
+         "Castello Sforzesco"
+        ],
+        "nota": "LEONARDO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Puglia? Castel del Monte, quello sulla moneta da un centesimo.",
+    "cosa_si_vede": "Puglia: Castel del Monte",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Puglia",
+       "lon": 16.271,
+       "lat": 41.085
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Castel del Monte",
+        "cerca": "Italian 1 euro cent coin",
+        "alternative": [
+         "Castel del Monte",
+         "Castel del Monte Andria"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

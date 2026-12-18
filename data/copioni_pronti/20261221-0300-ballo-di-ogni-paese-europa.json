@@ -1,0 +1,384 @@
+{
+ "argomento": "Il ballo tipico di ogni paese d'Europa",
+ "angolo": "i balli che crediamo antichissimi o di un altro paese: il sirtaki nato per un film, la polka che non è polacca, la tarantella contro il morso del ragno",
+ "formato": "atlante continente",
+ "scala": "continente",
+ "presentazione": "sorpresa",
+ "famiglia": "musica",
+ "soggetto": "persone",
+ "stile": "ritaglio",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "giro d'Europa dei balli tipici, ognuno con una sorpresa vera; si parte e si torna in Grecia dal sirtaki che sembra antico ma è del 1964 (loop)",
+  "titolo": "Il ballo di ogni paese d'Europa 💃🌍",
+  "descrizione": "Il sirtaki è nato per un film, la polka non è polacca, la tarantella doveva guarire dal morso della tarantola... E il ballo del tuo paese? Scrivilo nei commenti!\n\n#shorts #ballo #danza #europa #mappa #curiosità",
+  "tag": [
+   "ballo",
+   "danza",
+   "europa",
+   "sirtaki",
+   "polka",
+   "flamenco",
+   "tarantella",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-09",
+  "copertina": [
+   "NON È",
+   "POLACCA"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "ritaglio",
+  "pronuncia": {
+   "sirtaki": "sirtàki",
+   "Schuhplattler": "Sciùplattler",
+   "csárdás": "ciàrdasc",
+   "Boemia": "Boèmia",
+   "step dance": "stèp dèns"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Irlanda: niente leggenda delle braccia 'vietate dalla Chiesa' (è un mito): solo il fatto che si balla con le braccia ferme",
+   "tarantella: 'secondo la leggenda' guariva dal morso della tarantola (tarantismo), non un fatto medico",
+   "Schuhplattler: 'in Baviera', perché è tipico di Baviera e Tirolo, non di tutta la Germania",
+   "csárdás: dal nome delle osterie di campagna (csárda)"
+  ],
+  "ricerca": {
+   "storia_vera": "danze tradizionali europee",
+   "fatti": [
+    "Il sirtaki fu creato nel 1964 per il film Zorba il greco, non è una danza antica.",
+    "La polka nacque in Boemia (oggi Repubblica Ceca) negli anni '30 dell'Ottocento, non in Polonia.",
+    "Il flamenco è patrimonio immateriale dell'UNESCO dal 2010.",
+    "Nella danza irlandese a passo si tengono le braccia ferme lungo i fianchi.",
+    "Nello Schuhplattler bavarese i ballerini si battono le mani su cosce e suole delle scarpe.",
+    "Il nome csárdás viene da csárda, l'osteria di campagna ungherese.",
+    "Secondo la tradizione la tarantella era legata al tarantismo: si ballava per guarire dal morso della tarantola."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Sirtaki",
+    "https://greekreporter.com/2017/12/15/syrtaki-the-traditional-greek-dance-that-is-not-really-traditional-video/",
+    "https://en.wikipedia.org/wiki/Polka",
+    "https://culture.pl/en/article/polka-kings-does-polka-music-really-come-from-poland",
+    "https://ich.unesco.org/en/RL/flamenco-00363",
+    "https://ireland-calling.com/lifestyle/irish-dancing-straight-arms",
+    "https://www.popsci.com/science/tarantella-history-spider-bite/",
+    "https://www.italia.it/it/puglia/lecce/galatina/cosa-fare/luoghi-taranta-galatina"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "In Grecia si balla il sirtaki: sembra antico, ma è nato per un film del 1964.",
+    "cosa_si_vede": "Grecia: sirtaki",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Grecia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "sirtaki",
+        "cerca": "Sirtaki dance",
+        "alternative": [
+         "Syrtaki dancers",
+         "Greek folk dance Zorba"
+        ],
+        "nota": "1964",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Repubblica Ceca, la polka: non è polacca, è nata in Boemia.",
+    "cosa_si_vede": "Repubblica Ceca: polka",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Repubblica Ceca",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "polka",
+        "cerca": "Polka dancers Czech folk costume",
+        "alternative": [
+         "Czech folk dance",
+         "Polka dance"
+        ],
+        "nota": "BOEMIA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Spagna, il flamenco, patrimonio dell'UNESCO.",
+    "cosa_si_vede": "Spagna: flamenco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "flamenco",
+        "cerca": "Flamenco dancer",
+        "alternative": [
+         "Flamenco dancer Seville",
+         "Bailaora flamenco"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Irlanda, lo step dance: braccia ferme lungo i fianchi.",
+    "cosa_si_vede": "Irlanda: step dance",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Irlanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "step dance",
+        "cerca": "Irish dancers",
+        "alternative": [
+         "Irish stepdance",
+         "Irish dance competition"
+        ],
+        "nota": "BRACCIA FERME"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Baviera, nello Schuhplattler, ci si batte le mani sulle scarpe.",
+    "cosa_si_vede": "Germania: Schuhplattler",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Germania",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Schuhplattler",
+        "cerca": "Schuhplattler",
+        "alternative": [
+         "Schuhplattler Bavaria",
+         "Bavarian folk dance"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Ungheria, la csárdás, il ballo delle osterie.",
+    "cosa_si_vede": "Ungheria: csárdás",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Ungheria",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "csárdás",
+        "cerca": "Csárdás dancers",
+        "alternative": [
+         "Hungarian folk dance",
+         "Csardas"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, la tarantella: si diceva che guarisse dal morso della tarantola.",
+    "cosa_si_vede": "Italia: tarantella",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tarantella",
+        "cerca": "Tarantella dancers",
+        "alternative": [
+         "Pizzica dancers Salento",
+         "Tarantella"
+        ],
+        "nota": "TARANTOLA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E in Grecia? Il sirtaki, nato per un film.",
+    "cosa_si_vede": "Grecia: sirtaki",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Grecia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "sirtaki",
+        "cerca": "Syrtaki dancers",
+        "alternative": [
+         "Sirtaki dance",
+         "Greek folk dance"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

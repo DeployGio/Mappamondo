@@ -1,0 +1,267 @@
+{
+ "argomento": "Indovina il gioco da tavolo di ogni paese",
+ "angolo": "giochi che si riconoscono in un colpo d'occhio, con un indizio per paese; si chiude in Italia con la tombola di Natale",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "quiz",
+ "famiglia": "giochi",
+ "soggetto": "oggetti",
+ "stile": "cerchio",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "cinque giochi da tavolo, un indizio ciascuno con l'orologio; si parte dal senet di Tutankhamon in Egitto e si chiude in Italia con la tombola, il gioco di questi giorni",
+  "titolo": "Indovina il gioco di ogni paese 🎲🌍",
+  "descrizione": "Il gioco dei faraoni in Egitto, 144 tessere in Cina, semi e buche in Ghana... Quanti ne hai indovinati? Scrivilo nei commenti!\n\n#shorts #quiz #indovina #giochi #mondo #mappa #natale",
+  "tag": [
+   "quiz",
+   "indovina",
+   "giochi da tavolo",
+   "senet",
+   "mahjong",
+   "tombola",
+   "mondo",
+   "mappa",
+   "natale",
+   "shorts"
+  ],
+  "musica": "Energica-10",
+  "copertina": [
+   "INDOVINA",
+   "IL GIOCO"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cerchio",
+  "pronuncia": {
+   "mahjong": "magiòng",
+   "oware": "ouàre",
+   "lotería": "loterìa",
+   "Ghana": "Gàna",
+   "senet": "sènet",
+   "Tutankhamon": "Tutankàmon"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "India e scacchi tolti (troppi paesi soliti): al loro posto l'Egitto col senet di Tutankhamon, gancio più forte",
+   "tombola: niente data precisa (1734 è la tradizione napoletana), solo 'a Natale coi numeri da 1 a 90'",
+   "5 tappe come l'indovina corto in prova: ⏱ in ogni tappa dalla prima"
+  ],
+  "ricerca": {
+   "storia_vera": "giochi tradizionali",
+   "fatti": [
+    "Il senet è uno dei giochi da tavolo più antichi: nella tomba di Tutankhamon c'erano più tavolieri da senet.",
+    "Il mahjong cinese si gioca con 144 tessere (set completo).",
+    "L'oware, gioco della famiglia mancala, è diffuso in Ghana: si spostano semi in 12 buche.",
+    "La lotería messicana è una tombola con 54 carte illustrate al posto dei numeri.",
+    "La tombola si gioca con 90 numeri ed è tipica del Natale; secondo la tradizione nasce a Napoli nel Settecento."
+   ],
+   "fonti": [
+    "https://www.metmuseum.org/perspectives/ancient-egypt-board-games",
+    "https://www.worldhistory.org/image/5697/game-of-senet/",
+    "https://en.wikipedia.org/wiki/Mahjong",
+    "https://www.nationalgeographic.com/culture/article/mahjong-global-history",
+    "https://en.wikipedia.org/wiki/Oware",
+    "https://blogs.loc.gov/families/2021/09/juego-de-loteria/",
+    "https://en.wikipedia.org/wiki/Tombola_(game)",
+    "https://www.napolike.it/la-storia-della-tombola-napoletana-e-la-sua-invenzione-nel-xviii-secolo"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Indovina il gioco! In Egitto, ci giocava Tutankhamon... ⏱ il senet!",
+    "cosa_si_vede": "Egitto: senet",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "senet",
+        "cerca": "Senet Tutankhamun",
+        "alternative": [
+         "Senet game board",
+         "Senet Egyptian Museum"
+        ],
+        "nota": "FARAONI",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Cina, con 144 tessere... ⏱ il mahjong!",
+    "cosa_si_vede": "Cina: mahjong",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "mahjong",
+        "cerca": "Mahjong tiles",
+        "alternative": [
+         "Mahjong game",
+         "Mahjong set"
+        ],
+        "nota": "144"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Ghana, semi da spostare in 12 buche... ⏱ l'oware!",
+    "cosa_si_vede": "Ghana: oware",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Ghana",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "oware",
+        "cerca": "Oware board",
+        "alternative": [
+         "Oware game Ghana",
+         "Mancala board seeds"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Messico, una tombola con le figure... ⏱ la lotería!",
+    "cosa_si_vede": "Messico: lotería",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "lotería",
+        "cerca": "Loteria cards Mexico",
+        "alternative": [
+         "Loteria mexicana",
+         "Loteria game cards"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Italia, a Natale, coi numeri da 1 a 90... ⏱ la tombola! Quante ne hai indovinate? Scrivilo nei commenti!",
+    "cosa_si_vede": "Italia: tombola",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tombola",
+        "cerca": "Tombola cartelle",
+        "alternative": [
+         "Tombola napoletana",
+         "Tombola game Italy"
+        ],
+        "nota": "90"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

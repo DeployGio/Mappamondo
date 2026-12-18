@@ -1,0 +1,306 @@
+{
+ "argomento": "Il taxi tipico di ogni paese",
+ "angolo": "il mezzo che in ogni paese fa da taxi, ognuno con un fatto vero: jeep di guerra, esame di 25.000 strade, nome dal rumore del motore",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "confronto",
+ "famiglia": "trasporti",
+ "soggetto": "oggetti",
+ "stile": "quadrato",
+ "voce": "it-IT-DiegoNeural",
+ "test": "giro del mondo CORTO: 5 paesi e circa 25 s invece di 7-8 paesi e 35-40 s. È la stessa prova dell'indovina corto (case, 18/12) ma sul format principale: se la retention e le rivisioni superano la media dei classici, i giri del mondo passano a 5-6 tappe",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "cinque taxi che si riconoscono al volo, dal jeepney filippino al boda boda ugandese; si parte e si torna nelle Filippine (loop)",
+  "titolo": "Il taxi di ogni paese 🚕🌍",
+  "descrizione": "Il jeepney nato dalle jeep di guerra, il taxi nero di Londra con l'esame più difficile, il cocotaxi di Cuba... E nel tuo paese come ti sposti? Scrivilo nei commenti!\n\n#shorts #taxi #viaggi #mondo #mappa #curiosità",
+  "tag": [
+   "taxi",
+   "jeepney",
+   "tuk tuk",
+   "cocotaxi",
+   "boda boda",
+   "viaggi",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-04",
+  "copertina": [
+   "IL TAXI",
+   "DEL MONDO"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "quadrato",
+  "pronuncia": {
+   "jeepney": "gìpni",
+   "tuk-tuk": "tuk tùk",
+   "boda boda": "bòda bòda",
+   "border": "bòrder",
+   "cocotaxi": "còco tàxi"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Londra: 'circa 25.000 strade' (le fonti dicono 25.000 strade nel raggio di 6 miglia da Charing Cross)",
+   "boda boda: il nome viene da 'border border', il grido al confine Kenya-Uganda (Busia): detto 'nato per passare il confine'",
+   "tuk-tuk: nome dal rumore del motore, versione prudente senza date",
+   "solo 5 paesi (test corto), 4 continenti, nessuno dei soliti tranne Regno Unito"
+  ],
+  "ricerca": {
+   "storia_vera": "taxi tradizionali nel mondo",
+   "fatti": [
+    "I jeepney filippini nacquero dalle jeep militari americane lasciate dopo la Seconda guerra mondiale.",
+    "Per guidare un taxi nero a Londra bisogna superare 'The Knowledge': circa 25.000 strade e migliaia di luoghi a memoria.",
+    "Il nome tuk-tuk imita il rumore del motore a due tempi.",
+    "Il cocotaxi dell'Avana è un triciclo a motore con una scocca a forma di mezza noce di cocco.",
+    "Il nome boda boda viene da 'border border', il richiamo dei tassisti in bici al confine tra Kenya e Uganda."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Jeepney",
+    "https://globalvoices.org/2014/04/20/philippine-jeepney-world-war-ii-surplus-vehicle-that-became-a-cultural-icon/",
+    "https://www.nationalgeographic.com/culture/article/140808-london-cabbies-knowledge-cabs-hansom-uber-hippocampus-livery",
+    "https://www.npr.org/sections/parallels/2015/10/21/450235327/londons-cabbies-say-the-knowledge-is-better-than-uber-and-a-gps",
+    "https://www.scmp.com/magazines/post-magazine/short-reads/article/2059529/how-term-tuk-tuk-has-travelled-world",
+    "https://en.wikipedia.org/wiki/Cocotaxi",
+    "https://en.wikipedia.org/wiki/Boda_boda",
+    "https://www.monitor.co.ug/uganda/oped/columnists/charles-onyango-obbo/when-boda-boda-made-it-into-the-oxford-dictionary-the-untold-story-1705736"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Il taxi di ogni paese. Nelle Filippine, il jeepney, nato dalle jeep di guerra.",
+    "cosa_si_vede": "Filippine: jeepney",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Filippine",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "jeepney",
+        "cerca": "Jeepney Manila",
+        "alternative": [
+         "Jeepney Philippines",
+         "Jeepney"
+        ],
+        "nota": "JEEP DI GUERRA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Londra, il taxi nero: per guidarlo impari a memoria 25.000 strade.",
+    "cosa_si_vede": "Regno Unito: taxi nero",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "taxi nero",
+        "cerca": "London black cab TX4",
+        "alternative": [
+         "Hackney carriage London",
+         "London taxi FX4"
+        ],
+        "nota": "25.000 STRADE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Thailandia, il tuk-tuk: si chiama così per il rumore del motore.",
+    "cosa_si_vede": "Thailandia: tuk-tuk",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Thailandia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tuk-tuk",
+        "cerca": "Tuk-tuk Bangkok",
+        "alternative": [
+         "Auto rickshaw Thailand",
+         "Tuk tuk"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "A Cuba, il cocotaxi, a forma di noce di cocco.",
+    "cosa_si_vede": "Cuba: cocotaxi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Cuba",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "cocotaxi",
+        "cerca": "Cocotaxi Havana",
+        "alternative": [
+         "Coco taxi Cuba",
+         "Cocotaxi"
+        ],
+        "nota": "COCCO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Uganda, la moto taxi boda boda: il nome viene da «border, border».",
+    "cosa_si_vede": "Uganda: boda boda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Uganda",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "boda boda",
+        "cerca": "Boda boda Kampala",
+        "alternative": [
+         "Boda boda Uganda",
+         "Boda boda motorcycle taxi"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E nelle Filippine? Il jeepney, la jeep diventata autobus.",
+    "cosa_si_vede": "Filippine: jeepney",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Filippine",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "jeepney",
+        "cerca": "Jeepney Philippines",
+        "alternative": [
+         "Jeepney Manila",
+         "Jeepney"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

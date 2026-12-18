@@ -1,0 +1,383 @@
+{
+ "argomento": "Il fiore simbolo di ogni paese",
+ "angolo": "il fiore nazionale di ogni paese, con il dettaglio che non sai: il tulipano olandese viene dalla Turchia, il cardo fermò i vichinghi",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "famiglia": "natura",
+ "soggetto": "oggetti",
+ "stile": "cerchio",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "giro del mondo dei fiori simbolo, ognuno riconoscibile al volo; si parte e si torna nei Paesi Bassi dal tulipano che in realtà viene dalla Turchia (loop)",
+  "titolo": "Il fiore simbolo di ogni paese 🌷🌍",
+  "descrizione": "Il tulipano olandese arrivava dalla Turchia, la protea sembra un carciofo gigante, il cardo scozzese fermò i vichinghi... Qual è il fiore del tuo paese? Scrivilo nei commenti!\n\n#shorts #fiori #natura #mondo #mappa #curiosità",
+  "tag": [
+   "fiori",
+   "fiore nazionale",
+   "tulipano",
+   "sakura",
+   "protea",
+   "loto",
+   "natura",
+   "mondo",
+   "mappa",
+   "shorts"
+  ],
+  "musica": "Energica-03",
+  "copertina": [
+   "NON È",
+   "OLANDESE"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cerchio",
+  "pronuncia": {
+   "sakura": "sakùra",
+   "kantuta": "kantùta",
+   "protea": "protèa"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "cardo: 'secondo la leggenda' fermò i vichinghi (battaglia di Largs, 1263), non un fatto storico",
+   "dalia: 'la coltivavano già gli Aztechi' (fiore nazionale del Messico dal 1963)",
+   "kantuta: ha i colori della bandiera boliviana (rosso, giallo, verde)",
+   "paesi poco usati: Paesi Bassi, Sudafrica, Bolivia; soliti solo Giappone e India"
+  ],
+  "ricerca": {
+   "storia_vera": "fiori nazionali",
+   "fatti": [
+    "I tulipani arrivarono in Olanda nel Cinquecento dall'Impero ottomano (Turchia).",
+    "La dalia è il fiore nazionale del Messico dal 1963 ed era già coltivata dagli Aztechi.",
+    "La protea regina (Protea cynaroides) è il fiore nazionale del Sudafrica; 'cynaroides' significa simile al carciofo.",
+    "Il fiore di loto è il fiore nazionale dell'India.",
+    "Secondo la leggenda un vichingo scalzo calpestò un cardo e con un urlo svegliò gli scozzesi.",
+    "La kantuta, fiore nazionale della Bolivia, ha i colori della bandiera."
+   ],
+   "fonti": [
+    "https://www.europeana.eu/blog/how-the-tulip-became-a-symbol-of-turkey-and-the-netherlands",
+    "https://en.wikipedia.org/wiki/Tulip",
+    "https://mexconnect.com/?p=13116",
+    "https://www.landuum.com/en/history-and-culture/dahlia-the-representative-flower-of-mexico/",
+    "https://www.gov.za/about-sa/national-symbols/national-flower",
+    "https://en.wikipedia.org/wiki/Protea_cynaroides",
+    "https://www.nts.org.uk/stories/the-thistle-scotlands-national-flower",
+    "https://www.historic-uk.com/HistoryUK/HistoryofScotland/The-Thistle-National-Emblem-of-Scotland",
+    "https://en.wikipedia.org/wiki/List_of_Bolivian_flags",
+    "https://www.wikipedia.org/wiki/Cantuta"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Nei Paesi Bassi, il tulipano: ma all'inizio arrivava dalla Turchia.",
+    "cosa_si_vede": "Paesi Bassi: tulipano",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Paesi Bassi",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tulipano",
+        "cerca": "Tulip field Netherlands",
+        "alternative": [
+         "Tulipa",
+         "Red tulip"
+        ],
+        "nota": "DALLA TURCHIA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Giappone, il fiore di ciliegio, il sakura.",
+    "cosa_si_vede": "Giappone: sakura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "sakura",
+        "cerca": "Cherry blossom Japan",
+        "alternative": [
+         "Sakura blossoms",
+         "Prunus serrulata flowers"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Messico, la dalia: la coltivavano già gli Aztechi.",
+    "cosa_si_vede": "Messico: dalia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "dalia",
+        "cerca": "Dahlia flower",
+        "alternative": [
+         "Dahlia pinnata",
+         "Dahlia"
+        ],
+        "nota": "AZTECHI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Sudafrica, la protea, che sembra un carciofo gigante.",
+    "cosa_si_vede": "Sudafrica: protea",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Sudafrica",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "protea",
+        "cerca": "Protea cynaroides",
+        "alternative": [
+         "King protea",
+         "Protea cynaroides flower"
+        ],
+        "nota": "CARCIOFO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In India, il fiore di loto.",
+    "cosa_si_vede": "India: loto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "India",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "loto",
+        "cerca": "Nelumbo nucifera flower",
+        "alternative": [
+         "Lotus flower pink",
+         "Sacred lotus"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Scozia, il cardo: la leggenda dice che fermò i vichinghi.",
+    "cosa_si_vede": "Regno Unito: cardo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "cardo",
+        "cerca": "Thistle flower Scotland",
+        "alternative": [
+         "Onopordum acanthium flower",
+         "Cirsium vulgare flower"
+        ],
+        "nota": "VICHINGHI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Bolivia, la kantuta, con i colori della bandiera.",
+    "cosa_si_vede": "Bolivia: kantuta",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Bolivia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "kantuta",
+        "cerca": "Cantua buxifolia",
+        "alternative": [
+         "Kantuta flower",
+         "Cantua buxifolia flowers"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E nei Paesi Bassi? Il tulipano, arrivato dalla Turchia.",
+    "cosa_si_vede": "Paesi Bassi: tulipano",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Paesi Bassi",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tulipano",
+        "cerca": "Tulips Keukenhof",
+        "alternative": [
+         "Tulip field Netherlands",
+         "Tulipa"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
