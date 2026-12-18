@@ -1,6 +1,6 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API) — Il Mappamondo
 
-> **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
+> **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le capacità nuove (animazioni, scene, sticker, effetti) si aggiungono nel motore seguendo DeployGio/motore `docs/regole-motore.md` (Gio 18/12): solo aggiunte con un interruttore, mai cambiare quello che c'è, ramo + PR + prova di ogni canale, Gio unisce. Se il repo motore non è disponibile, scrivi l'idea in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
 
 
 ## PRIMA DI TUTTO: cosa cambia rispetto a Clipping (Gio 14/12)
