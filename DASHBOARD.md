@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 16:53_
+_Aggiornata: 18/12/2026 16:44_
 
 ## Stato
 
@@ -31,7 +31,7 @@ _Aggiornata: 17/12/2026 16:53_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 1.00 $ ✅ dentro il budget |
+| Previsione a fine mese | 0.93 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 27 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 31 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,10 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
+| 18/12 13:25 | Vero o falso: cosa è nato in Italia? ☕🇮🇹 | atlante paese | 60.3 s | bloccato: durata 60s | — | — |
+| 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
+| 17/12 19:38 | Il mostro delle leggende di ogni paese 🐉🌍 | atlante mondo | 35.3 s | in uscita 18/12 18:00 | 18/12 18:00 | — |
 | 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
@@ -71,32 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 | 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
 | 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
-| 15/12 02:45 | Il record di ogni paese del Sud America 🏔️🌎 | atlante continente | 35.4 s | in uscita 15/12 23:30 | 15/12 23:30 | — |
-| 15/12 02:34 | Vero o falso: la cena di Natale nel mondo 🎄🌍 | atlante mondo | 46.1 s | in uscita 15/12 19:30 | 15/12 19:30 | — |
-| 15/12 02:24 | Indovina il frutto più strano dell'Asia 🍈🌏 | atlante continente | 39.0 s | in uscita 15/12 15:30 | 15/12 15:30 | — |
-| 15/12 02:13 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 41.0 s | in uscita 15/12 11:30 | 15/12 11:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Indovina la casa di ogni paese 🏠🌍**
+**Vero o falso: i monumenti d'Europa 🗼🌍**
 
-- Argomento: Indovina la casa tradizionale di ogni paese
+- Argomento: Vero o falso: i monumenti più famosi d'Europa
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 11.6s, sottotitoli 6.4s, remotion 556.6s, controllo qualità 4.5s
+- Tempi: copione 0.0s, voce 10.3s, sottotitoli 6.8s, remotion 451.1s, controllo qualità 3.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 36.3s · 1.73 parole/s · Volume -16.2 LUFS
+- Voto copione: 8/10 · Durata 51.2s · 1.68 parole/s · Volume -16.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Durata 51s fuori dall'obiettivo 25-45s
 
-![Anteprima scene](data/anteprime/20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261218-1234-vero-o-falso-i-monumenti-pi-famosi-d-europa.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le case troglodite! In Perù, su isole di canne che galleggiano... ⏱ le case degli Uros! In Indonesia, col tetto a forma di barca... ⏱ il tongkonan! In Mongolia, rotonda, si smonta in poche ore... ⏱ la yurta! In Italia, di pietra col tetto a cono... ⏱ i trulli! Quante ne hai indovinate? Scrivilo nei commenti!
+Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La salvò la radio. In Germania, Neuschwanstein ha ispirato il castello di Disney. ⏱ Vero! In Danimarca, la Sirenetta è alta più di dieci metri. ⏱ Falso! Poco più di un metro. In Italia, la Torre di Pisa è storta apposta. ⏱ Falso! Colpa del terreno. In Belgio, il Manneken Pis ha più di mille vestiti. ⏱ Vero! A Londra, Big Ben è il nome della torre. ⏱ Falso! È la campana. E in Francia? La Torre Eiffel.
 
 </details>
 
@@ -107,15 +108,18 @@ Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le cas
 3. 
 4. 
 5. 
+6. 
+7. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- igloo tolto: era una casa da caccia, non 'la casa' degli Inuit (e serve una tappa in meno per il test)
-- yurta: 'si smonta in poche ore' (le fonti dicono da 1 a 3 ore), non un numero preciso
-- Star Wars: a Matmata l'hotel Sidi Driss è stato la casa di Luke (1977): detto solo 'set di Star Wars'
-- Italia alla fine, la più facile, così la frase del pannello arriva sui trulli
+- Eiffel: permesso di 20 anni, salvata perché utile come antenna radio (sito ufficiale della torre)
+- Pisa: falso che sia storta apposta, pende per il terreno molle
+- Manneken Pis: 'più di mille vestiti' (il millesimo è del 2018, oggi oltre 1.100)
+- Sirenetta: 1,25 m
+- credenze false scelte tra quelle diffuse (Big Ben = torre, Pisa apposta), non inventate
 
 </details>
 
@@ -151,6 +155,7 @@ Indovina la casa! In Tunisia, scavata sottoterra, set di Star Wars... ⏱ le cas
 - Indovina: la scalata di difficoltà (facili e veloci senza orologio, poi sempre più difficili con ⏱) è in prova sul video del 16/12 (strumenti): se tiene, diventa la regola dei quiz.
 - Indovina corto in prova (17/12, case): 5 tappe e ~30 s invece di 6-8 e ~45 s. Se la retention supera gli altri indovina, i quiz passano a 5 tappe.
 - Vero o falso: 6 tappe al massimo e frasi corte (le maschere del 16/12 duravano 50-59 s, fuori obiettivo).
+- Giro corto in prova (18/12, taxi del 19/12): 5 paesi e ~25 s. Se tiene meglio dei classici da 7-8 tappe, i giri del mondo passano a 5-6 tappe.
 - Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)

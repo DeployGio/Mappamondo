@@ -1,0 +1,433 @@
+{
+ "argomento": "Dove sono nati i giocatori della Serie A",
+ "angolo": "giro del mondo dei luoghi di nascita dei giocatori di Serie A, con le sorprese (Thuram a Parma, Maignan in Sud America, McTominay in Inghilterra, Nico Paz a Tenerife); si parte e si torna in Italia (loop), finale con Lucca a Moncalieri",
+ "formato": "atlante paese",
+ "scala": "mondo",
+ "presentazione": "sorpresa",
+ "famiglia": "sport",
+ "soggetto": "persone",
+ "stile": "cerchio",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "richiesto_da_gio": true,
+ "copione": {
+  "filo_narrativo": "giro del mondo dei luoghi di nascita di 10 giocatori della Serie A 2026-27; partenza e ritorno in Italia (loop)",
+  "titolo": "Dove sono nati i giocatori della Serie A ⚽🌍",
+  "descrizione": "Thuram è nato a Parma, Maignan in Sud America, Pulisic nella città del cioccolato... e il tuo giocatore preferito dov'è nato? Scrivilo nei commenti!\n\n#shorts #seriea #calcio #mappa #mondo #calciatori",
+  "tag": [
+   "serie a",
+   "calcio",
+   "calciatori",
+   "dove sono nati",
+   "thuram",
+   "lautaro",
+   "pulisic",
+   "lucca",
+   "mappa",
+   "shorts"
+  ],
+  "musica": "Energica-03",
+  "copertina": [
+   "DOVE",
+   "SONO NATI?"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "cerchio",
+  "pronuncia": {
+   "Maignan": "Megnàn",
+   "Caienna": "Caiènna",
+   "Pulisic": "Pùlisic",
+   "Hershey": "Hèrsci",
+   "McTominay": "Mactòminei",
+   "Yaoundé": "Iaundé",
+   "Modrić": "Mòdric",
+   "Moncalieri": "Moncalièri",
+   "Bahía": "Baìa"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "rose verificate sulla Serie A 2026-27 (diretta.it); nessuna squadra detta a voce, così resta vero anche se uno cambia squadra"
+  ],
+  "ricerca": {
+   "storia_vera": "luoghi di nascita dei calciatori di Serie A",
+   "fatti": [
+    "Marcus Thuram è nato a Parma il 6 agosto 1997.",
+    "Mike Maignan è nato a Caienna (Guyana francese).",
+    "Christian Pulisic è nato a Hershey, Pennsylvania.",
+    "Lautaro Martínez è nato a Bahía Blanca.",
+    "Scott McTominay è nato a Lancaster, Inghilterra, e gioca con la Scozia.",
+    "André-Frank Zambo Anguissa è nato a Yaoundé.",
+    "Nico Paz è nato a Santa Cruz de Tenerife e gioca con l'Argentina.",
+    "Luka Modrić è nato a Zara.",
+    "Lorenzo Lucca è nato a Moncalieri."
+   ],
+   "fonti": [
+    "https://www.diretta.it/news/calcio-serie-a-serie-a-2026-27-tutte-le-rose-complete-le-20-squadre-divise-per-ruolo/8UPVU78M/",
+    "https://en.wikipedia.org/wiki/Lorenzo_Lucca"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Thuram è francese, ma è nato a Parma.",
+    "cosa_si_vede": "Italia: Marcus Thuram",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 10.328,
+       "lat": 44.801
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Thuram",
+        "cerca": "intitle:\"Marcus Thuram\"",
+        "alternative": [
+         "Marcus Thuram Inter 2024",
+         "Marcus Thuram"
+        ],
+        "nota": "PARMA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Maignan è nato a Caienna, in Sud America.",
+    "cosa_si_vede": "Guyana francese: Mike Maignan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Guyana francese",
+       "lon": -52.33,
+       "lat": 4.93
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Maignan",
+        "cerca": "intitle:\"Maignan\" intitle:\"Casa Milan\"",
+        "alternative": [
+         "Mike Maignan Milan",
+         "Mike Maignan"
+        ],
+        "nota": "CAIENNA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Pulisic viene da Hershey, la città del cioccolato.",
+    "cosa_si_vede": "Stati Uniti: Christian Pulisic",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": -76.65,
+       "lat": 40.286
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Pulisic",
+        "cerca": "Christian Pulisic Milan",
+        "alternative": [
+         "Christian Pulisic USA",
+         "Christian Pulisic"
+        ],
+        "nota": "HERSHEY",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Lautaro è di Bahía Blanca, in Argentina.",
+    "cosa_si_vede": "Argentina: Lautaro Martínez",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": -62.27,
+       "lat": -38.72
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Lautaro",
+        "cerca": "intitle:\"Lautaro Martínez\"",
+        "alternative": [
+         "intitle:\"Lautaro Martinez\"",
+         "Lautaro Martínez Argentina 2022"
+        ],
+        "nota": "BAHÍA BLANCA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "McTominay gioca con la Scozia, ma è nato in Inghilterra.",
+    "cosa_si_vede": "Inghilterra: Scott McTominay",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Inghilterra",
+       "lon": -2.8,
+       "lat": 54.047
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "McTominay",
+        "cerca": "Scott McTominay Napoli",
+        "alternative": [
+         "Scott McTominay Scotland",
+         "Scott McTominay"
+        ],
+        "nota": "LANCASTER",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Anguissa è nato a Yaoundé, in Camerun.",
+    "cosa_si_vede": "Camerun: Anguissa",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Camerun",
+       "lon": 11.502,
+       "lat": 3.848
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Anguissa",
+        "cerca": "Frank Anguissa Napoli",
+        "alternative": [
+         "André-Frank Zambo Anguissa",
+         "Zambo Anguissa Cameroon"
+        ],
+        "nota": "YAOUNDÉ",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Nico Paz è argentino, ma è nato a Tenerife.",
+    "cosa_si_vede": "Spagna: Nico Paz",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": -16.25,
+       "lat": 28.46
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Nico Paz",
+        "cerca": "Nico Paz Como",
+        "alternative": [
+         "Nico Paz Real Madrid",
+         "Nico Paz footballer"
+        ],
+        "nota": "TENERIFE",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Modrić è nato a Zara, in Croazia.",
+    "cosa_si_vede": "Croazia: Luka Modrić",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Croazia",
+       "lon": 15.231,
+       "lat": 44.119
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Modrić",
+        "cerca": "Luka Modrić Milan",
+        "alternative": [
+         "Luka Modrić Croatia",
+         "Luka Modrić"
+        ],
+        "nota": "ZARA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E Lucca? È nato a Moncalieri, vicino Torino.",
+    "cosa_si_vede": "Italia: Lorenzo Lucca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 7.68,
+       "lat": 44.998
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Lucca",
+        "cerca": "Lorenzo Lucca Napoli",
+        "alternative": [
+         "Lorenzo Lucca Udinese",
+         "Lorenzo Lucca"
+        ],
+        "nota": "MONCALIERI",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

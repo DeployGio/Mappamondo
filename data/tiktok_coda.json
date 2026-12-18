@@ -21,7 +21,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720010300178810902",
   "inviato": "2026-12-16T21:05:16.630745+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "20261216-1741-il-raviolo-in-ogni-paese-del-mondo.mp4",
@@ -33,7 +33,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720015004044953623",
   "inviato": "2026-12-16T21:25:40.550616+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261217-080015-20261216-0224-le-razze-di-cane-di-ogni-paese.mp4",
@@ -44,7 +44,7 @@
   "tentativi": 1,
   "publish_id": "v_inbox_file~v2.7720189102859864086",
   "inviato": "2026-12-17T08:40:32.219604+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261217-094222-20261217-0918-le-razze-di-cane-di-ogni-paese.mp4",
@@ -74,7 +74,62 @@
   "didascalia": "Il raviolo ha mille nomi 🥟🌍 #ravioli #dumplings #cibo #mondo #mappa",
   "youtube": "tlOdTAVsz0g",
   "quando": "2026-12-17T16:56:38.242509+00:00",
-  "tentativi": 1,
+  "tentativi": 12,
   "errore": "file non trovato nella release tiktok"
+ },
+ {
+  "file": "tt-20261218-080016-20261217-1148-il-cappello-tipico-di-ogni-paese-d-europa.mp4",
+  "titolo": "Il cappello di ogni paese d'Europa 🎩🌍",
+  "didascalia": "Il cappello di ogni paese d'Europa 🎩🌍 #cappelli #europa #mappa #tradizioni #bombetta",
+  "youtube": "Ssh_8OeTj3Y",
+  "quando": "2026-12-18T08:00:19.269396+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720550940452866070",
+  "inviato": "2026-12-18T08:02:57.749010+00:00",
+  "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "20261218-0925-la-pasta-tipica-di-ogni-regione-d-italia.mp4",
+  "release": "anteprime",
+  "titolo": "20261218-0925-la-pasta-tipica-di-ogni-regione-d-italia",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-18T11:51:02.540088+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720610176335677462",
+  "inviato": "2026-12-18T11:53:14.282900+00:00",
+  "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "tt-20261218-115614-20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.mp4",
+  "titolo": "Indovina la casa di ogni paese 🏠🌍",
+  "didascalia": "Indovina la casa di ogni paese 🏠🌍 #quiz #indovina #case #casetradizionali #mondo",
+  "youtube": "Bg2L0WsWREM",
+  "quando": "2026-12-18T11:56:17.454375+00:00",
+  "tentativi": 10,
+  "errore": "file non trovato nella release tiktok"
+ },
+ {
+  "file": "20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.mp4",
+  "release": "anteprime",
+  "titolo": "20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-18T12:02:22.906104+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720613176853088259",
+  "inviato": "2026-12-18T12:04:36.181903+00:00",
+  "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "tt-20261218-163835-motore-prova-20261218-1627-dove-sono-nati-i-giocatori-della-serie-a.mp4",
+  "titolo": "Dove sono nati i giocatori della Serie A ⚽🌍",
+  "didascalia": "Dove sono nati i giocatori della Serie A ⚽🌍 #seriea #calcio #calciatori #dovesononati #thuram",
+  "youtube": "CBEO79frR70",
+  "quando": "2026-12-18T16:38:38.825210+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720684307131942934",
+  "inviato": "2026-12-18T16:40:04.133279+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  }
 ]

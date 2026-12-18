@@ -1,22 +1,27 @@
-# PRIMA DI TUTTO (notte del 18/12)
+# PRIMA DI TUTTO (notte del 19/12)
 - Gio 17/12 sera (via di mezzo): nel giro del mondo classico di base niente intro, la prima frase è già la prima tappa
   ("In Belgio ci sono i bretzel."). Frase breve solo se serve a capire l'argomento (raviolo, pasta). Vedi claude-qui.md.
-- NUOVO SCHEMA (Gio 17/12): 9:00 classico, 13:00 indovina/vero o falso a giorni alterni, 18:00 classico. Il programma ora
-  sceglie il copione per format (clipping/palinsesto.py): lancia `python3 -m clipping.palinsesto` prima e dopo aver scritto.
-- Piano al 17/12 12:30: 17/12 18:00 raviolo (montato). 18/12: 9:00 cappelli (montato), 13:00 indovina la casa (`20261217-0120`, TEST indovina corto),
-  18:00 mostri delle leggende (`20261219-0800`, era riserva, mondo). 19/12: 9:00 pasta delle regioni (`20261220-0900`, era riserva, paese),
-  13:00 vero o falso invenzioni (`20261217-0110`), 18:00 MANCA un classico.
-- Stanotte quindi: 1 classico per il 19/12 18:00 + 2 classici e 1 indovina per il 20/12 come scorta/riserva (le riserve sono state usate).
-- Scala del 18/12 sera = mondo (mostri): il 19/12 alle 9:00 è la pasta delle regioni (paese), ok.
-- Varietà: usati invenzioni (storia), cappelli (vestiti), case. Prima dei cani c'erano animali, feste, cibo (ravioli): cibo già 4 volte negli ultimi 12.
-- Lanciato stanotte "Trascrivi video (Whisper)" sugli ultimi 3: leggi `data/trascrizioni/` e correggi i nomi capiti male.
-- Guardare a 1 fps i cappelli: le foto di persone (evzoni, gondolieri, Sami) passano col ritaglio? Il copione ha "soggetto": "persone".
+- Piano dopo la notte del 18/12 (`python3 -m clipping.palinsesto`): 19/12 9:00 pasta delle regioni, 13:00 vero o falso invenzioni,
+  18:00 taxi (TEST giro corto). 20/12: 9:00 castelli delle regioni, 13:00 indovina il gioco, 18:00 balli d'Europa.
+  21/12: 9:00 fiori simbolo, 13:00 vero o falso monumenti, **18:00 MANCA un classico**.
+- Stanotte quindi: 1 classico per il 21/12 18:00 (scala paese o mondo: il 21/12 alle 13 è continente) + 22/12 (indovina alle 13) + 2 riserve classiche.
+  I nomi dei file nuovi devono venire DOPO `20261221-0600` (l'orario prende il primo in ordine alfabetico per format).
+- Varietà: usati stanotte trasporti, castelli (storia), giochi, danze (musica), fiori (natura), monumenti (arte). Cibo fermo da 2 giorni.
+- Lanciato stanotte "Trascrivi video (Whisper)" sugli ultimi 3 (cappelli, case, mostri): leggi `data/trascrizioni/` e correggi i nomi.
+- Whisper di feste e raviolo: "Turquia" e "Ukraine" invece di Turchia/Ucraina (la voce dice male i nomi italiani dei paesi?), gyoza capita "Giozza".
+
+## Per il motore (il codice non si tocca qui: proposte da portare in DeployGio/motore con le sue regole)
+- Musica che "pompa" (Gio 18/12, video delle case): in `clipping/render.py` (mix_audio) il ducking è `sidechaincompress threshold=0.015 ratio=12 release=350`: la musica sparisce sotto la voce e torna su di colpo in ogni pausa (nei quiz a ogni ⏱). Proposta: release 900-1200 ms e ratio 4-6, così sale e scende piano. Intanto `volume_musica` del Mappamondo è passato da 0.24 a 0.15.
+- Primo adesivo prima: 2-5 s di paese vuoto all'arrivo (cappelli: Albania, Turchia; case: Tunisia, Italia; mostri: Polonia del loop).
+- Indovina: tenere la risposta a schermo almeno 1,5 s prima del volo; l'adesivo non deve uscire quando la camera è già partita (Uros, case sec. 13-14).
+- Ritaglio di persone: scartare il ritaglio se la figura è capovolta o la maschera tocca il bordo (evzone dei cappelli, sec. 9-11) e usare il cerchio.
+- Calotta del polo nord bianca e seghettata (cappelli sec. 0 e 23-26): texture del globo vicino ai poli.
 
 # Lavoro per la prossima notte
 
 ## Per primi
 - Leggere i risultati del test "gancio aperto" (cena di Natale, vero o falso) appena ci sono statistiche: retention contro la media.
-- Polo nord: alone bianco a raggi e anello chiaro (texture del globo vicino al polo) in tutti i video del Nord Europa; e ovale chiaro in Antartide. Correggere in `video/src/Globe.tsx` (GlobeRaster) o in `scripts/texture_globo.py`, provare con still su Islanda/Svezia.
+- (anche nel motore) Polo nord: alone bianco a raggi e anello chiaro (texture del globo vicino al polo) in tutti i video del Nord Europa; e ovale chiaro in Antartide. Correggere in `video/src/Globe.tsx` (GlobeRaster) o in `scripts/texture_globo.py`, provare con still su Islanda/Svezia.
 - Ritagli sporchi (16/12: grizzly, orso, coccodrillo col bordo dritto): scartare il ritaglio se la maschera tocca il bordo della foto, usare la forma "cerchio" per quell'adesivo.
 - Arrivo su un paese: 2-3 s senza adesivo (Giappone, India, Sudafrica negli animali; Ungheria, Spagna nelle feste). Far uscire il primo adesivo prima (in `_atlas_stop`: `first` e `_word_time`).
 - trascrivi.py: salvare la pronuncia del copione in `data/esecuzioni.json` e controllare anche quei nomi.
