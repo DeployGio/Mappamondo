@@ -121,6 +121,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m clipping.analytics
+      - name: Views vere (contatore pubblico, 0 crediti, per il giro di miglioramento)
+        if: steps.switch.outputs.on == 'true'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m clipping.views
 
       - name: Aggiorna dashboard
         if: always() && steps.switch.outputs.on == 'true'
