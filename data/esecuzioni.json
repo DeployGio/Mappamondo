@@ -2249,5 +2249,96 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-18T09:25:52.338532+00:00",
+  "argomento": "La pasta tipica di ogni regione d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 18.4,
+   "sottotitoli": 12.0,
+   "remotion": 580.5,
+   "controllo qualità": 4.0
+  },
+  "esito": "in uscita 19/12 09:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "La pasta di ogni regione d'Italia 🍝🇮🇹",
+  "descrizione": "La pasta tipica di ogni regione: orecchiette, pici, pizzoccheri... e in Sardegna su filindeu, la pasta più rara del mondo. La tua qual è? #shorts #pasta #italia #regioni #mappa",
+  "tag": [
+   "pasta",
+   "italia",
+   "regioni",
+   "cucina italiana",
+   "orecchiette",
+   "filindeu",
+   "mappa",
+   "cibo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La pasta di ogni regione. In Sardegna, su filindeu: la sanno fare in pochissimi. In Veneto, i bigoli, fatti col torchio. In Emilia-Romagna, i tortellini. In Abruzzo, gli spaghetti alla chitarra, tagliati sulle corde. Nel Lazio, i bucatini, col buco dentro. In Liguria, le trofie al pesto. In Puglia, le orecchiette, fatte a mano in strada. In Sicilia, le busiate, arrotolate su un ferro. In Toscana, i pici, grossi spaghetti fatti a mano. In Lombardia, i pizzoccheri, di grano saraceno. E in Sardegna? Su filindeu, fili sottilissimi, per i pellegrini.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "su filindeu: 'pochissime persone' invece di un numero (le fonti dicono da 3 a 10)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 42.3,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "bolla",
+  "anteprima": "data/anteprime/20261218-0925-la-pasta-tipica-di-ogni-regione-d-italia.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.0,
+   "durata_s": 42.3,
+   "parole_al_secondo": 2.13,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Filindeu in brodo.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Bigoli2.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Tortellini Bolognesi.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Spaghetti alla chitarra al ragù bianco.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Bucatini (amatriciana rossa).jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Trofie Ausschnitt.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Orecchiette Pasta.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Busiate bulk.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Pici bulk.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Pizzoccheri.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-19T09:00:00+01:00",
+  "durata_totale_s": 619.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
