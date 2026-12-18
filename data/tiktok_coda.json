@@ -87,5 +87,17 @@
   "publish_id": "v_inbox_file~v2.7720550940452866070",
   "inviato": "2026-12-18T08:02:57.749010+00:00",
   "stato": "PROCESSING_UPLOAD"
+ },
+ {
+  "file": "20261218-0925-la-pasta-tipica-di-ogni-regione-d-italia.mp4",
+  "release": "anteprime",
+  "titolo": "20261218-0925-la-pasta-tipica-di-ogni-regione-d-italia",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-18T11:51:02.540088+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720610176335677462",
+  "inviato": "2026-12-18T11:53:14.282900+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
