@@ -23,9 +23,10 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   regioni/città con `luogo1.lon/lat` e zoom `valore` in gradi, es. 6-8 per l'Italia). Mai due video di fila con la
   stessa scala; su 3 video al giorno: 1 mondo, 1 paese (regioni d'Italia), il terzo mondo o continente.
 - **Ordine dei paesi casuale (Gio 15/12):** il programma mescola da solo le tappe in mezzo a ogni video (restano fisse
-  la prima e l'ultima, il ritorno del loop). Quindi ogni frase deve stare in piedi da sola: niente "anche qui", "invece",
+  la prima e l'ultima). Quindi ogni frase deve stare in piedi da sola: niente "anche qui", "invece",
   "poi". **La prima tappa NON è per forza l'Italia (Gio 15/12):** scegli ogni volta un paese di partenza diverso, quello
-  con la risposta più sorprendente (è il gancio), e l'ultima tappa torna lì per il loop. Mai la stessa partenza di uno
+  con la risposta più sorprendente (è il gancio). **Gio 18/12: l'ultima tappa NON torna lì: ogni paese una volta sola,
+  niente frase detta due volte; il finale è una tappa nuova e forte.** Mai la stessa partenza di uno
   degli ultimi 3 video. Solo se l'ordine conta davvero (classifica, conto alla rovescia) metti `"ordine": "fisso"`.
 - **Formula B (Gio 15/12 sera, IN PROVA, non ancora format di casa):** copione con `"formula": "B"` (e `"stile": "ritaglio"`).
   Niente intro né titolo a voce: la prima frase è già la prima tappa ("Gli Stati Uniti hanno i bastoncini di zucchero, la
@@ -100,8 +101,8 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 - **Come si migliora:** piano piano, UNA cosa alla volta, mai una novità per ogni video. La novità si prova solo sul
   video "test" del giorno; passa al formato di casa solo se le statistiche sono migliori, e allora si scrive in
   `data/regole.md` e diventa la regola per tutti. Obiettivo: distinguersi sempre di più da Il Cartografo, ma con calma.
-- **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale che torna alla prima
-  tappa per il loop; niente CTA a voce.
+- **Il nostro angolo:** almeno 2 tappe con un fatto vero e sorprendente, controllato su 2 fonti; finale su una tappa nuova
+  (mai un paese ripetuto, Gio 18/12); niente CTA a voce.
 - **Pronuncia (Gio 14/12):** ogni nome straniero detto dalla voce deve avere la sua grafia "come si legge" in
   `data/pronuncia.json` (generale) o nel campo `"pronuncia": {"parola": "come si dice"}` del copione. Accento grave
   sulla sillaba forte (macaròn, Sàcher tòrte, mòci). Ogni notte: Whisper sul video, e ogni nome capito male va corretto.

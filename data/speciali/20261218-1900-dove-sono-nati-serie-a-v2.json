@@ -1,12 +1,12 @@
 {
  "argomento": "Dove sono nati i giocatori della Serie A",
- "angolo": "giro del mondo dei luoghi di nascita di 12 giocatori di Serie A, con le sorprese; si parte e si torna in Italia (loop)",
+ "angolo": "giro del mondo dei luoghi di nascita di 12 giocatori di Serie A; si parte dalla Guyana francese (Maignan) e si finisce in Italia con Lucca e Thuram, senza ripetere paesi",
  "formato": "atlante paese",
  "scala": "mondo",
  "presentazione": "sorpresa",
  "famiglia": "sport",
  "soggetto": "persone",
- "stile": "cerchio",
+ "stile": "cartolina",
  "voce": "it-IT-DiegoNeural",
  "scritto_da": "claude_qui",
  "data": "2026-12-18",
@@ -33,7 +33,7 @@
    "SONO NATI?"
   ],
   "voce": "it-IT-DiegoNeural",
-  "stile": "cerchio",
+  "stile": "cartolina",
   "pronuncia": {
    "Maignan": "Megnàn",
    "Caienna": "Caiènna",
@@ -77,48 +77,7 @@
   },
   "scene": [
    {
-    "testo": "A Parma è nato Thuram, francese.",
-    "cosa_si_vede": "Italia: Marcus Thuram",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo1": {
-       "nome": "Italia",
-       "lon": 10.328,
-       "lat": 44.801
-      },
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "elementi": [
-       {
-        "nome": "Thuram",
-        "cerca": "intitle:\"Marcus Thuram\"",
-        "alternative": [
-         "Marcus Thuram Inter 2024",
-         "Marcus Thuram"
-        ],
-        "nota": "PARMA",
-        "anim": "grande",
-        "nel_titolo": "Marcus Thuram"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "A Caienna, in Sud America, è nato Maignan.",
+    "testo": "A Caienna, in Sud America, è nato Maignan del Milan.",
     "cosa_si_vede": "Guyana francese: Mike Maignan",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -528,8 +487,8 @@
     ]
    },
    {
-    "testo": "E a Moncalieri? È nato Lucca.",
-    "cosa_si_vede": "Italia: Lorenzo Lucca",
+    "testo": "E in Italia? A Moncalieri è nato Lucca, e a Parma il francese Thuram!",
+    "cosa_si_vede": "Italia: Lucca e Thuram",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -542,8 +501,8 @@
       "valore": 5,
       "luogo1": {
        "nome": "Italia",
-       "lon": 7.68,
-       "lat": 44.998
+       "lon": 9.0,
+       "lat": 44.9
       },
       "luogo2": {
        "nome": "",
@@ -561,8 +520,19 @@
          "Lorenzo Lucca"
         ],
         "nota": "MONCALIERI",
-        "anim": "grande",
+        "anim": "pop",
         "nel_titolo": "Lorenzo Lucca"
+       },
+       {
+        "nome": "Thuram",
+        "cerca": "intitle:\"Marcus Thuram\"",
+        "alternative": [
+         "Marcus Thuram Inter 2024",
+         "Marcus Thuram"
+        ],
+        "nota": "PARMA",
+        "anim": "pop",
+        "nel_titolo": "Marcus Thuram"
        }
       ]
      }
