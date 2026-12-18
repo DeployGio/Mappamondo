@@ -76,5 +76,42 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261218-1234-vero-o-falso-i-monumenti-pi-famosi-d-europa.mp4",
+    "ora": "2026-12-19T13:00:00+01:00",
+    "ora_locale": "2026-12-19 13:00",
+    "item": {
+      "argomento": "Vero o falso: i monumenti più famosi d'Europa",
+      "angolo": "credenze diffuse sui monumenti che tutti conoscono: 3 vere e 3 false, con la risposta sullo schermo",
+      "formato": "atlante continente"
+    },
+    "copione": {
+      "titolo": "Vero o falso: i monumenti d'Europa 🗼🌍",
+      "descrizione": "La Torre Eiffel doveva essere smontata? Big Ben è la torre? La Sirenetta è gigante? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #storia #curiosità #veroofalso #quiz #monumenti #europa #torreeiffel\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Neuschwanstein Castle 2024.jpg (CC0)\nImmagine: Wikimedia Commons, File:Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg (CC0)\nImmagine: Wikimedia Commons, File:The Leaning Tower of Pisa SB.jpeg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Bruxelles - Manneken Pis - Habillé en docteur.jpg (CC0)\nImmagine: Wikimedia Commons, File:Big Ben Elizabeth Tower London 2023 01.jpg (CC BY 4.0)\nImmagine: Wikimedia Commons, File:Tour Eiffel Wikimedia Commons.jpg (Public domain)",
+      "tag": [
+        "vero o falso",
+        "quiz",
+        "monumenti",
+        "europa",
+        "torre eiffel",
+        "big ben",
+        "sirenetta",
+        "mappa",
+        "viaggi",
+        "shorts"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Neuschwanstein Castle 2024.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:The Leaning Tower of Pisa SB.jpeg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Bruxelles - Manneken Pis - Habillé en docteur.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:Big Ben Elizabeth Tower London 2023 01.jpg (CC BY 4.0)",
+        "Immagine: Wikimedia Commons, File:Tour Eiffel Wikimedia Commons.jpg (Public domain)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]

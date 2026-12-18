@@ -113,6 +113,44 @@
     ]
    },
    {
+    "testo": "In Campania sono nati gli spaghetti. ⏱ Falso! La prima pasta lunga è documentata in Sicilia.",
+    "cosa_si_vede": "Campania: spaghetti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Campania",
+       "lon": 14.27,
+       "lat": 40.85
+      },
+      "elementi": [
+       {
+        "nome": "spaghetti",
+        "cerca": "Spaghetti",
+        "alternative": [
+         "Dry spaghetti",
+         "Spaghetti pasta"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
     "testo": "Nelle Marche è stata inventata la fisarmonica. ⏱ Falso! È nata a Vienna.",
     "cosa_si_vede": "Marche: fisarmonica",
     "ricerca_video": "",
@@ -146,83 +184,6 @@
          "Accordion"
         ],
         "nota": "VIENNA"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "In Emilia è nata la radio. ⏱ Vero! Guglielmo Marconi, nel 1895.",
-    "cosa_si_vede": "Emilia: radio",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Emilia",
-       "lon": 11.34,
-       "lat": 44.49
-      },
-      "elementi": [
-       {
-        "nome": "radio",
-        "cerca": "Guglielmo Marconi wireless apparatus",
-        "alternative": [
-         "Guglielmo Marconi 1896",
-         "Marconi transmitter"
-        ]
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "In Toscana è stato inventato il telefono. ⏱ Falso! Meucci era fiorentino, ma lo inventò in America.",
-    "cosa_si_vede": "Toscana: Meucci",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 5,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Toscana",
-       "lon": 11.25,
-       "lat": 43.77
-      },
-      "elementi": [
-       {
-        "nome": "Meucci",
-        "cerca": "Antonio Meucci",
-        "alternative": [
-         "Antonio Meucci portrait",
-         "Meucci telephone"
-        ],
-        "nota": "AMERICA"
        }
       ]
      }
@@ -268,8 +229,8 @@
     ]
    },
    {
-    "testo": "In Campania sono nati gli spaghetti. ⏱ Falso! La prima pasta lunga è documentata in Sicilia.",
-    "cosa_si_vede": "Campania: spaghetti",
+    "testo": "In Toscana è stato inventato il telefono. ⏱ Falso! Meucci era fiorentino, ma lo inventò in America.",
+    "cosa_si_vede": "Toscana: Meucci",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -288,17 +249,56 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Campania",
-       "lon": 14.27,
-       "lat": 40.85
+       "nome": "Toscana",
+       "lon": 11.25,
+       "lat": 43.77
       },
       "elementi": [
        {
-        "nome": "spaghetti",
-        "cerca": "Spaghetti",
+        "nome": "Meucci",
+        "cerca": "Antonio Meucci",
         "alternative": [
-         "Dry spaghetti",
-         "Spaghetti pasta"
+         "Antonio Meucci portrait",
+         "Meucci telephone"
+        ],
+        "nota": "AMERICA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Emilia è nata la radio. ⏱ Vero! Guglielmo Marconi, nel 1895.",
+    "cosa_si_vede": "Emilia: radio",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Emilia",
+       "lon": 11.34,
+       "lat": 44.49
+      },
+      "elementi": [
+       {
+        "nome": "radio",
+        "cerca": "Guglielmo Marconi wireless apparatus",
+        "alternative": [
+         "Guglielmo Marconi 1896",
+         "Marconi transmitter"
         ]
        }
       ]
@@ -343,6 +343,23 @@
      }
     ]
    }
+  ],
+  "affermazioni": [
+   "Angelo Moriondo brevettò a Torino nel 1884 la prima macchina per il caffè espresso, presentata all'Esposizione Generale di Torino.",
+   "La fisarmonica fu brevettata a Vienna nel 1829 da Cyrill Demian; a Castelfidardo l'industria nasce con Paolo Soprani nel 1863.",
+   "Guglielmo Marconi fece i primi esperimenti di telegrafia senza fili nel 1895 a Villa Griffone, Pontecchio, vicino a Bologna.",
+   "Antonio Meucci nacque a Firenze nel 1808 e sviluppò il telettrofono all'Avana e poi a Staten Island, New York.",
+   "Alessandro Volta costruì la pila nel 1799 e la annunciò nel 1800; era di Como e insegnava a Pavia.",
+   "Al-Idrisi nel 1154 descrive a Trabia, in Sicilia, la produzione di itriyya, pasta a fili esportata via nave."
+  ],
+  "credits": [
+   "Immagine: Wikimedia Commons, File:Espresso-machine-first-patent-angelo-moriondo.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Spaghetti (53257476437) (cropped).png (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Castelfidardo z12.JPG (CC BY-SA 2.5)",
+   "Immagine: Wikimedia Commons, File:Pile de Volta.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Antonio Meucci.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Marconi and his wireless apparatus 1897.jpg (Public domain)"
   ]
- }
+ },
+ "rifacimento": "bloccato dal controllo qualità: durata 60s"
 }

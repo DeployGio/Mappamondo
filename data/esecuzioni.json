@@ -2340,5 +2340,177 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-18T12:25:19.795114+00:00",
+  "argomento": "Vero o falso: cosa è stato inventato in ogni regione d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.0,
+   "sottotitoli": 8.1,
+   "remotion": 554.7,
+   "controllo qualità": 4.2
+  },
+  "esito": "bloccato: durata 60s",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: cosa è nato in Italia? ☕🇮🇹",
+  "descrizione": "L'espresso è nato a Torino? La fisarmonica nelle Marche? Il telefono in Toscana? Vero o falso sulle invenzioni di ogni regione. Quante ne indovini? Cosa è nato nella tua regione?\n\n#shorts #italia #invenzioni #regioni #veroofalso #storia",
+  "tag": [
+   "invenzioni",
+   "italia",
+   "regioni",
+   "vero o falso",
+   "espresso",
+   "marconi",
+   "volta",
+   "meucci",
+   "storia",
+   "shorts"
+  ],
+  "testo": "Vero o falso? In Piemonte è nata la macchina dell'espresso. ⏱ Vero! Torino, 1884. In Campania sono nati gli spaghetti. ⏱ Falso! La prima pasta lunga è documentata in Sicilia. Nelle Marche è stata inventata la fisarmonica. ⏱ Falso! È nata a Vienna. In Lombardia è nata la pila elettrica. ⏱ Vero! Alessandro Volta, nel 1799. In Toscana è stato inventato il telefono. ⏱ Falso! Meucci era fiorentino, ma lo inventò in America. In Emilia è nata la radio. ⏱ Vero! Guglielmo Marconi, nel 1895. E in Piemonte? Torino, 1884: la macchina dell'espresso.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "telefono: Meucci era di Firenze ma ci lavorò all'Avana e a Staten Island: 'lo inventò in America' (Cuba e New York sono entrambe in America)",
+   "spaghetti: non 'nati in Sicilia' ma 'la prima pasta lunga è documentata in Sicilia' (al-Idrisi, 1154, itriyya a Trabia)",
+   "pila: detto solo 'Alessandro Volta, nel 1799' senza la città (Como o Pavia, le fonti variano; tutte e due in Lombardia)",
+   "fisarmonica: Castelfidardo è la capitale dell'industria (Paolo Soprani, 1863) ma il brevetto è di Cyrill Demian, Vienna 1829",
+   "maschere del 16/12 duravano 50-59 s: qui 6 tappe e frasi corte per stare sotto i 45 s",
+   "3 vere e 3 false, alternate"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 60.3,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261218-1225-vero-o-falso-cosa-stato-inventato-in-ogni-regione-.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 60s fuori dall'obiettivo 25-45s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.2,
+   "durata_s": 60.3,
+   "parole_al_secondo": 1.44,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "bloccato": [
+   "durata 60s"
+  ],
+  "durata_totale_s": 579.5,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-18T12:34:59.311833+00:00",
+  "argomento": "Vero o falso: i monumenti più famosi d'Europa",
+  "formato": "atlante continente",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 10.3,
+   "sottotitoli": 6.8,
+   "remotion": 451.1,
+   "controllo qualità": 3.5
+  },
+  "esito": "in uscita 19/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: i monumenti d'Europa 🗼🌍",
+  "descrizione": "La Torre Eiffel doveva essere smontata? Big Ben è la torre? La Sirenetta è gigante? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #verofalso #quiz #europa #monumenti #mappa",
+  "tag": [
+   "vero o falso",
+   "quiz",
+   "monumenti",
+   "europa",
+   "torre eiffel",
+   "big ben",
+   "sirenetta",
+   "mappa",
+   "viaggi",
+   "shorts"
+  ],
+  "testo": "Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La salvò la radio. In Germania, Neuschwanstein ha ispirato il castello di Disney. ⏱ Vero! In Danimarca, la Sirenetta è alta più di dieci metri. ⏱ Falso! Poco più di un metro. In Italia, la Torre di Pisa è storta apposta. ⏱ Falso! Colpa del terreno. In Belgio, il Manneken Pis ha più di mille vestiti. ⏱ Vero! A Londra, Big Ben è il nome della torre. ⏱ Falso! È la campana. E in Francia? La Torre Eiffel.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Eiffel: permesso di 20 anni, salvata perché utile come antenna radio (sito ufficiale della torre)",
+   "Pisa: falso che sia storta apposta, pende per il terreno molle",
+   "Manneken Pis: 'più di mille vestiti' (il millesimo è del 2018, oggi oltre 1.100)",
+   "Sirenetta: 1,25 m",
+   "credenze false scelte tra quelle diffuse (Big Ben = torre, Pisa apposta), non inventate"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 51.2,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261218-1234-vero-o-falso-i-monumenti-pi-famosi-d-europa.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 51s fuori dall'obiettivo 25-45s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.7,
+   "durata_s": 51.2,
+   "parole_al_secondo": 1.68,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Neuschwanstein Castle 2024.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:The Leaning Tower of Pisa SB.jpeg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Bruxelles - Manneken Pis - Habillé en docteur.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Big Ben Elizabeth Tower London 2023 01.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Tour Eiffel Wikimedia Commons.jpg (Public domain)"
+  ],
+  "pubblicazione": "2026-12-19T13:00:00+01:00",
+  "durata_totale_s": 476.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
