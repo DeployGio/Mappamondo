@@ -106,7 +106,7 @@
   "didascalia": "Indovina la casa di ogni paese 🏠🌍 #quiz #indovina #case #casetradizionali #mondo",
   "youtube": "Bg2L0WsWREM",
   "quando": "2026-12-18T11:56:17.454375+00:00",
-  "tentativi": 9,
+  "tentativi": 10,
   "errore": "file non trovato nella release tiktok"
  },
  {
@@ -127,6 +127,9 @@
   "didascalia": "Dove sono nati i giocatori della Serie A ⚽🌍 #seriea #calcio #calciatori #dovesononati #thuram",
   "youtube": "CBEO79frR70",
   "quando": "2026-12-18T16:38:38.825210+00:00",
-  "tentativi": 0
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720684307131942934",
+  "inviato": "2026-12-18T16:40:04.133279+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  }
 ]
