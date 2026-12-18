@@ -98,9 +98,9 @@
       "elementi": [
        {
         "nome": "Thuram",
-        "cerca": "Marcus Thuram Inter",
+        "cerca": "intitle:\"Marcus Thuram\"",
         "alternative": [
-         "Marcus Thuram 2023",
+         "Marcus Thuram Inter 2024",
          "Marcus Thuram"
         ],
         "nota": "PARMA",
@@ -138,9 +138,9 @@
       "elementi": [
        {
         "nome": "Maignan",
-        "cerca": "Mike Maignan Milan",
+        "cerca": "intitle:\"Mike Maignan\"",
         "alternative": [
-         "Mike Maignan France",
+         "Maignan France 2022",
          "Mike Maignan"
         ],
         "nota": "CAIENNA",
@@ -218,10 +218,10 @@
       "elementi": [
        {
         "nome": "Lautaro",
-        "cerca": "Lautaro Martínez Inter",
+        "cerca": "intitle:\"Lautaro Martínez\"",
         "alternative": [
-         "Lautaro Martinez Argentina",
-         "Lautaro Martínez"
+         "intitle:\"Lautaro Martinez\"",
+         "Lautaro Martínez Argentina 2022"
         ],
         "nota": "BAHÍA BLANCA",
         "anim": "grande"
@@ -298,10 +298,10 @@
       "elementi": [
        {
         "nome": "Yildiz",
-        "cerca": "Kenan Yıldız Juventus",
+        "cerca": "intitle:\"Kenan Yıldız\"",
         "alternative": [
-         "Kenan Yıldız Turkey",
-         "Kenan Yıldız"
+         "intitle:\"Kenan Yildiz\"",
+         "Kenan Yıldız Juventus 2024"
         ],
         "nota": "RATISBONA",
         "anim": "grande"
