@@ -1,6 +1,6 @@
 {
  "argomento": "Dove sono nati i giocatori della Serie A",
- "angolo": "giro del mondo dei luoghi di nascita dei giocatori di Serie A, con le sorprese (Thuram a Parma, Maignan in Sud America, McTominay in Inghilterra, Yildiz in Germania, Nico Paz a Tenerife); si parte e si torna in Italia (loop), finale con Lucca a Moncalieri",
+ "angolo": "giro del mondo dei luoghi di nascita dei giocatori di Serie A, con le sorprese (Thuram a Parma, Maignan in Sud America, McTominay in Inghilterra, Çalhanoğlu in Germania, Nico Paz a Tenerife); si parte e si torna in Italia (loop), finale con Lucca a Moncalieri",
  "formato": "atlante paese",
  "scala": "mondo",
  "presentazione": "sorpresa",
@@ -40,11 +40,11 @@
    "Pulisic": "Pùlisic",
    "Hershey": "Hèrsci",
    "McTominay": "Mactòminei",
-   "Yildiz": "Yìldiz",
    "Yaoundé": "Iaundé",
    "Modrić": "Mòdric",
    "Moncalieri": "Moncalièri",
-   "Bahía": "Baìa"
+   "Bahía": "Baìa",
+   "Çalhanoğlu": "Ciàlanolu"
   },
   "voto_revisione": 8,
   "problemi_corretti": [
@@ -58,7 +58,7 @@
     "Christian Pulisic è nato a Hershey, Pennsylvania.",
     "Lautaro Martínez è nato a Bahía Blanca.",
     "Scott McTominay è nato a Lancaster, Inghilterra, e gioca con la Scozia.",
-    "Kenan Yıldız è nato a Ratisbona (Regensburg) e gioca con la Turchia.",
+    "Hakan Çalhanoğlu è nato a Mannheim (Germania) e gioca con la Turchia.",
     "André-Frank Zambo Anguissa è nato a Yaoundé.",
     "Nico Paz è nato a Santa Cruz de Tenerife e gioca con l'Argentina.",
     "Luka Modrić è nato a Zara.",
@@ -138,9 +138,9 @@
       "elementi": [
        {
         "nome": "Maignan",
-        "cerca": "intitle:\"Mike Maignan\"",
+        "cerca": "intitle:\"Maignan\" intitle:\"Casa Milan\"",
         "alternative": [
-         "Maignan France 2022",
+         "Mike Maignan Milan",
          "Mike Maignan"
         ],
         "nota": "CAIENNA",
@@ -271,8 +271,8 @@
     ]
    },
    {
-    "testo": "Yildiz gioca con la Turchia, ma è nato in Germania.",
-    "cosa_si_vede": "Germania: Kenan Yildiz",
+    "testo": "Çalhanoğlu gioca con la Turchia, ma è nato in Germania.",
+    "cosa_si_vede": "Germania: Hakan Çalhanoğlu",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -285,8 +285,8 @@
       "valore": 5,
       "luogo1": {
        "nome": "Germania",
-       "lon": 12.1,
-       "lat": 49.013
+       "lon": 8.466,
+       "lat": 49.488
       },
       "luogo2": {
        "nome": "",
@@ -297,13 +297,13 @@
       "ora_a": "",
       "elementi": [
        {
-        "nome": "Yildiz",
-        "cerca": "intitle:\"Kenan Yıldız\"",
+        "nome": "Çalhanoğlu",
+        "cerca": "intitle:\"Çalhanoğlu\"",
         "alternative": [
-         "intitle:\"Kenan Yildiz\"",
-         "Kenan Yıldız Juventus 2024"
+         "Hakan Calhanoglu Inter",
+         "Hakan Çalhanoğlu"
         ],
-        "nota": "RATISBONA",
+        "nota": "MANNHEIM",
         "anim": "grande"
        }
       ]
