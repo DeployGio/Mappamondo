@@ -25,6 +25,7 @@
 - Indovina: la scalata di difficoltà (facili e veloci senza orologio, poi sempre più difficili con ⏱) è in prova sul video del 16/12 (strumenti): se tiene, diventa la regola dei quiz.
 - Indovina corto in prova (17/12, case): 5 tappe e ~30 s invece di 6-8 e ~45 s. Se la retention supera gli altri indovina, i quiz passano a 5 tappe.
 - Vero o falso: 6 tappe al massimo e frasi corte (le maschere del 16/12 duravano 50-59 s, fuori obiettivo).
+- Giro corto in prova (18/12, taxi del 19/12): 5 paesi e ~25 s. Se tiene meglio dei classici da 7-8 tappe, i giri del mondo passano a 5-6 tappe.
 - Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
