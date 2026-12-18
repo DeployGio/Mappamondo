@@ -97,3 +97,4 @@ montaggio:
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
   nuovi_per_volta: 20
+regia_testo: "fisso"   # Gio 18/12: il motore tiene il modo di raccontare di casa (data/regia/canale.md), niente cambia
