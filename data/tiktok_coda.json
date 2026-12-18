@@ -106,7 +106,19 @@
   "didascalia": "Indovina la casa di ogni paese 🏠🌍 #quiz #indovina #case #casetradizionali #mondo",
   "youtube": "Bg2L0WsWREM",
   "quando": "2026-12-18T11:56:17.454375+00:00",
-  "tentativi": 1,
+  "tentativi": 2,
   "errore": "file non trovato nella release tiktok"
+ },
+ {
+  "file": "20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese.mp4",
+  "release": "anteprime",
+  "titolo": "20261217-1354-indovina-la-casa-tradizionale-di-ogni-paese",
+  "didascalia": "",
+  "youtube": null,
+  "quando": "2026-12-18T12:02:22.906104+00:00",
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720613176853088259",
+  "inviato": "2026-12-18T12:04:36.181903+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
