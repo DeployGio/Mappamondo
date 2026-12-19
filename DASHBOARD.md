@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 21:48_
+_Aggiornata: 19/12/2026 02:00_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 18/12/2026 21:48_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 3 — orari: 09:00, 13:00, 18:00 |
+| Video al giorno | 2 — orari: 10:00, 13:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
 | Argomenti in coda | 11 |
 
@@ -31,7 +31,7 @@ _Aggiornata: 18/12/2026 21:48_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 0.93 $ ✅ dentro il budget |
+| Previsione a fine mese | 0.86 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -130,6 +130,16 @@ Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La 
 
 # Regole di stile del canale Il Mappamondo
 (Aggiornate dalla sessione notturna in base alle statistiche e ai commenti di Gio.)
+
+## Gio 19/12: vale sopra le regole qui sotto quando sono in contrasto
+- 2 video al giorno: 10:00 giro del mondo (40-60 s), 13:00 vero o falso. Niente indovina, niente 18:00.
+- Più lento: 7-10 tappe da 4-6 s nel giro del mondo (non 1,5-2,5 s).
+- Vero o falso: minimo 90 s, 8-10 affermazioni, pausa lunga per indovinare, dopo ogni verdetto la spiegazione in una frase, false = credenze diffuse, difficoltà che sale, `"durata_max": 75` nel copione.
+- Spiegare, non solo elencare: per ogni tappa la cosa + mezza frase sul perché è curiosa. Modello: animali pericolosi (22.800 views) e razze di cane (6.700).
+- Italia SEMPRE all'ultima tappa nei giri del mondo ("E qui in Italia abbiamo..." con 3-5 cose): con l'Italia alla fine ~8.300 views di media, senza ~1.500.
+- Pronuncia perfetta: ogni nome straniero in data/pronuncia.json, controllo Whisper dopo il montaggio.
+- Temi liberi e tutto vario. Immagine sempre centrata, intera e chiara. Zero errori: fatti su 2 fonti, prova foto prima di ogni montaggio.
+- Non valgono più: "durata 20-40 s", "1,5-2,5 secondi per tappa", "indovina alle 13:00 a giorni alterni", "giro corto 5 tappe", "vero o falso: 6 tappe al massimo".
 
 - Un video = una categoria vista sulla mappa (tutto il mondo, un continente o un solo paese diviso in regioni).
 - Una scena = una tappa: "In <paese>, <cosa>." Frasi cortissime, 1,5-2,5 secondi per tappa.
