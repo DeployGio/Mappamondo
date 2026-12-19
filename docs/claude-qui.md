@@ -1,7 +1,7 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API) — Il Mappamondo
 
 > **NUOVO SCHEMA (Gio 19/12, vale sopra TUTTO il resto di questo file e di data/regole.md quando sono in contrasto):**
-> - **2 video al giorno:** 10:00 **giro del mondo** (40-60 s di parlato), 13:00 **vero o falso** (tutti i giorni, minimo 90 s). Niente più indovina/quiz, niente più video delle 18:00. Ogni notte servono quindi 2 copioni nuovi (1 giro + 1 vero o falso) e in `data/copioni_pronti/` almeno 2 di riserva per tipo.
+> - **2 video al giorno:** 10:00 **giro del mondo** (40-60 s di parlato), 13:00 **vero o falso** (tutti i giorni, minimo 90 s). Niente più indovina/quiz, niente più video delle 18:00. Ogni notte si scrivono ESATTAMENTE 2 copioni nuovi (1 giro + 1 vero o falso) per il giorno che arriva, e si usano quel giorno. **NIENTE RISERVE (Gio 19/12 12:33):** niente copioni o video fatti in anticipo per altri giorni, niente scorta: le riserve finiscono per far uscire video vecchi che non seguono le regole nuove. Le parti sotto che parlano di 3 copioni, scorta di 5 o riserve non valgono più.
 > - **Zero errori (Gio: "togliere gli errori al 100%"):** ogni fatto controllato su 2 fonti; ogni tappa deve avere una foto chiara che si capisce in 1 secondo; per OGNI copione prima del montaggio lancia la prova del motore (`gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json"`, ~15 min) e guarda i fotogrammi di `motore-prova-*.mp4` nella release anteprime (`solo_foto` non esiste): foto sbagliata, minuscola, tagliata o a testa in giù = cambiala. Niente arrivo su un paese senza immagine: nelle frasi il nome della cosa arriva subito dopo il paese ("In Grecia il farion...", non "La Grecia ha, per le guardie, il..."). `cerca` molto precisi in inglese + 2 alternative (il controllo CLIP usa il `nome`). Nel dubbio togli la tappa.
 > - **Senza fretta (Gio 19/12: "non andare di fretta, abbassa un po' la velocità"):** voce più lenta (config), meno tappe e più tempo per ognuna: giro del mondo 7-10 tappe, 4-6 secondi l'una; vero o falso 5-6 tappe. Mai frasi telegrafiche in fila.
 > - **Spiegare, non solo elencare (Gio 19/12):** i video migliori sono quelli in cui spieghi. Per ogni tappa: la cosa + in mezza frase perché è curiosa ("il basenji, il cane che non abbaia"). Modello: i due video con più views, **"Gli animali più pericolosi di ogni paese" (22.800 views)** e **"La razza di cane di ogni paese" (6.700)**: paesi famosi, "Il Messico ha il chihuahua, la razza più piccola del mondo...", 1-3 cose per paese, cose che si riconoscono al volo, finale "E qui in Italia abbiamo..." con 4-5 cose. I video "solo elenco" telegrafici (raviolo, feste, case) sono andati peggio (1.000-1.400).
@@ -134,8 +134,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
   nei prossimi giorni; non devono restare righe "manca un copione" o "NESSUN COPIONE" per il giorno dopo.
   Quindi ogni notte servono di solito 2 classici + 1 quiz o vero o falso (quello che tocca), più le riserve (almeno una classica).
   Il task programmato "Mappamondo orari 9-13-18" lancia "Pubblica all'orario" alle 8:57/12:57/17:57.
-- **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive 3 copioni nuovi FATTI BENE (Gio 15/12 sera: "non più 6 video ma 3 fatti bene") + tiene 2 copioni di
-  riserva (scorta minima in `data/copioni_pronti/` = 5). Il tempo risparmiato va nella qualità di ogni copione. Durante la scrittura NON si migliora niente dopo ogni copione:
+- **Una sola sessione al giorno, alle 2 di notte (Gio 14/12):** scrive 3 copioni nuovi FATTI BENE (Gio 15/12 sera: "non più 6 video ma 3 fatti bene") (ORA 2, niente riserve: vedi NUOVO SCHEMA in cima). Il tempo risparmiato va nella qualità di ogni copione. Durante la scrittura NON si migliora niente dopo ogni copione:
   prima si fanno tutti i copioni, poi, SOLO ALLA FINE, il giro di miglioramenti (autocontrollo a 1 fps dei video del giorno,
   Whisper sulla pronuncia, criteri in `data/regole.md`, `data/miglioramenti.md`, rapporto). Altrimenti ci mette troppo.
 - **Prima di cambiare una feature si prova (Gio 14/12):** ogni giorno UNO dei 3 copioni è una variante di prova
@@ -183,7 +182,7 @@ poi un foglio unico con PIL) e guardalo con Read. Dai un voto 1-5 a ogni secondo
 Scrivi i voti nel rapporto.
 
 ### 3. Copioni pronti
-Obiettivo (Mappamondo): 3 copioni nuovi a notte, fatti benissimo, e in `data/copioni_pronti/` mai meno di 5 (3 del giorno + 2 di riserva). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
+Obiettivo (Mappamondo): 3 copioni nuovi a notte, fatti benissimo, (ORA: 2 copioni del giorno dopo, niente riserve, vedi NUOVO SCHEMA in cima). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
 `data/argomenti.json` (salta quelli che hanno già un copione pronto o sono in `data/storico.json`).
 
 Per ogni argomento:
