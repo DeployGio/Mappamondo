@@ -3068,5 +3068,88 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T14:31:29.271717+00:00",
+  "argomento": "Vero o falso: le bandiere del mondo",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 21.7,
+   "sottotitoli": 45.5,
+   "remotion": 1223.2,
+   "controllo qualità": 9.7
+  },
+  "esito": "bloccato: durata 106s",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: le bandiere del mondo 🚩🌍",
+  "descrizione": "La bandiera più antica è inglese? Le stelle americane sono 13? Il Giappone ha i raggi? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #veroofalso #quiz #bandiere #mondo #mappa #curiosità",
+  "tag": [
+   "vero o falso",
+   "quiz",
+   "bandiere",
+   "nepal",
+   "danimarca",
+   "tricolore",
+   "geografia",
+   "mondo",
+   "mappa",
+   "shorts"
+  ],
+  "testo": "Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. ⏱ Vero! Sono due triangoli. La bandiera più antica ancora in uso è quella inglese. ⏱ Falso! È quella della Danimarca, da più di sette secoli. La bandiera del Paraguay ha due facce diverse. ⏱ Vero! Davanti e dietro ha due stemmi. La bandiera della Svizzera è rettangolare come quasi tutte. ⏱ Falso! È quadrata, come quella del Vaticano. Il Mozambico ha un fucile sulla bandiera. ⏱ Vero! Un kalashnikov, simbolo dell'indipendenza. Le stelle della bandiera americana sono tredici. ⏱ Falso! Sono cinquanta, una per stato: tredici sono le strisce. La Libia ha avuto una bandiera tutta verde. ⏱ Vero! Dal 1977 al 2011. La bandiera del Giappone ha il sole con i raggi. ⏱ Falso! È solo un cerchio rosso. Il tricolore italiano è nato a Reggio Emilia. ⏱ Vero! Nel 1797. Quante ne hai indovinate? Scrivilo nei commenti!",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Danimarca: Dannebrog in uso almeno dal XIV secolo ('più di sette secoli', la leggenda dice 1219)",
+   "Svizzera: bandiera nazionale quadrata (la bandiera dei battelli è rettangolare)",
+   "Giappone: Hinomaru; il sol levante con raggi è la bandiera della marina/Forze di autodifesa marittime",
+   "Libia: bandiera verde di Gheddafi 1977-2011"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 106.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "bolla",
+  "anteprima": "data/anteprime/20261219-1431-vero-o-falso-le-bandiere-del-mondo.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 106s fuori dall'obiettivo 40-60s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -17.0,
+   "durata_s": 106.4,
+   "parole_al_secondo": 1.36,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "bloccato": [
+   "durata 106s"
+  ],
+  "durata_totale_s": 1300.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
