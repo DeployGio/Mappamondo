@@ -11,7 +11,9 @@ attivo: true
 solo_test: false   # Mappamondo: prove senza caricare finché Gio non dà il via
 
 # Motore unico (Gio 17/12): i video li monta DeployGio/motore (repo pubblico, minuti gratis) e li mette nella release
-# "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui. Per tornare a montare qui: togli la riga dove_montare.
+# "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui.
+# Pulizia 19/12: il vecchio codice di montaggio di questo repo è stato tolto (è tutto nel motore). Non togliere dove_montare:
+# per tornare a montare qui bisognerebbe prima annullare la PR "Pulizia: tolto il vecchio montaggio".
 dove_montare: "motore"
 
 canale:
