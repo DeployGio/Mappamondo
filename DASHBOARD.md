@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 13:48_
+_Aggiornata: 19/12/2026 15:59_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 36 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 38 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 19/12 15:31 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
+| 19/12 14:00 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 | 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
 | 19/12 12:11 | Il castello più incredibile di ogni regione 🏰🇮🇹 | atlante paese | 40.3 s | in uscita 19/12 12:50 | 19/12 12:50 | — |
 | 19/12 11:55 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:40 | 19/12 12:40 | — |
@@ -73,30 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
 | 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
-| 16/12 02:52 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
-| 16/12 00:30 | Gli animali più pericolosi di ogni paese 🐊🌍 | atlante mondo | 27.4 s | in uscita 16/12 11:30 | 16/12 11:30 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il marchio famoso di ogni paese 🏷️🌍**
+**Vero o falso: le bandiere del mondo 🚩🌍**
 
-- Argomento: Il marchio famoso di ogni paese
+- Argomento: Vero o falso: le bandiere del mondo
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 17.1s, sottotitoli 14.4s, remotion 770.3s, controllo qualità 4.9s
+- Tempi: copione 0.0s, voce 21.7s, sottotitoli 45.5s, remotion 1223.2s, controllo qualità 9.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 49.7s · 2.54 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 106.4s · 1.36 parole/s · Volume -17.0 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Durata 106s fuori dall'obiettivo 40-60s
 
-![Anteprima scene](data/anteprime/20261219-1123-il-marchio-famoso-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261219-1431-vero-o-falso-le-bandiere-del-mondo.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Negli Stati Uniti la Coca-Cola, inventata da un farmacista e venduta come medicina. In Finlandia la Nokia, che prima dei telefoni faceva carta e stivali di gomma. In Danimarca il LEGO: il nome viene dal danese leg godt, cioè gioca bene. In Giappone la Toyota, che all'inizio costruiva telai per tessere. In Brasile le Havaianas, le infradito copiate dai sandali di paglia giapponesi. In Corea del Sud la Samsung, che nacque vendendo pesce secco e spaghetti. In Germania l'Adidas: il fondatore litigò col fratello, che aprì la Puma nella stessa città. In Thailandia la Krating Daeng, toro rosso: la bevanda che ha ispirato la Red Bull. E qui in Italia abbiamo la Ferrari, la Vespa, la Barilla e la Nutella, nata perché il cacao costava troppo.
+Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. ⏱ Vero! Sono due triangoli. La bandiera più antica ancora in uso è quella inglese. ⏱ Falso! È quella della Danimarca, da più di sette secoli. La bandiera del Paraguay ha due facce diverse. ⏱ Vero! Davanti e dietro ha due stemmi. La bandiera della Svizzera è rettangolare come quasi tutte. ⏱ Falso! È quadrata, come quella del Vaticano. Il Mozambico ha un fucile sulla bandiera. ⏱ Vero! Un kalashnikov, simbolo dell'indipendenza. Le stelle della bandiera americana sono tredici. ⏱ Falso! Sono cinquanta, una per stato: tredici sono le strisce. La Libia ha avuto una bandiera tutta verde. ⏱ Vero! Dal 1977 al 2011. La bandiera del Giappone ha il sole con i raggi. ⏱ Falso! È solo un cerchio rosso. Il tricolore italiano è nato a Reggio Emilia. ⏱ Vero! Nel 1797. Quante ne hai indovinate? Scrivilo nei commenti!
 
 </details>
 
@@ -116,10 +117,10 @@ Negli Stati Uniti la Coca-Cola, inventata da un farmacista e venduta come medici
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Red Bull detta come ispirata alla Krating Daeng thailandese (l'azienda Red Bull è austriaca)
-- Samsung 1938: Samsung Sanghoe, commercio di pesce secco, verdure e spaghetti
-- Nokia: cartiera (1865) e poi fusione con la Finnish Rubber Works (stivali di gomma)
-- Italia alla fine (regola 19/12)
+- Danimarca: Dannebrog in uso almeno dal XIV secolo ('più di sette secoli', la leggenda dice 1219)
+- Svizzera: bandiera nazionale quadrata (la bandiera dei battelli è rettangolare)
+- Giappone: Hinomaru; il sol levante con raggi è la bandiera della marina/Forze di autodifesa marittime
+- Libia: bandiera verde di Gheddafi 1977-2011
 
 </details>
 
