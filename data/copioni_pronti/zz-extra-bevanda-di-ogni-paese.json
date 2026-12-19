@@ -1,0 +1,497 @@
+{
+ "argomento": "La bevanda nazionale di ogni paese",
+ "angolo": "la bevanda simbolo di ogni paese con mezza frase sul perché è curiosa (mate con una sola cannuccia, kvas di pane, kumis di latte di cavalla, caipirinha per legge); finale in Italia",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "famiglia": "cibo",
+ "soggetto": "bevande",
+ "stile": "ritaglio",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "extra": "Gio 19/12 01:28: video extra pubblicato appena pronto, fuori dal palinsesto",
+ "copione": {
+  "filo_narrativo": "giro del mondo delle bevande: una per paese, riconoscibile al volo, con il perché è curiosa; si parte dal mate in Argentina e si chiude in Italia",
+  "titolo": "La bevanda di ogni paese 🍹🌍",
+  "descrizione": "Il mate si beve tutti dalla stessa cannuccia, il kvas è fatto col pane, la caipirinha è bevanda nazionale per legge... e in Italia? Qual è la bevanda del tuo paese? Scrivilo nei commenti!\n\n#shorts #bevande #mondo #mappa #curiosità #caffè",
+  "tag": [
+   "bevande",
+   "bevanda nazionale",
+   "mate",
+   "sake",
+   "pisco",
+   "caipirinha",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-02",
+  "copertina": [
+   "COSA SI BEVE",
+   "NEL MONDO"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "ritaglio",
+  "ordine": "fisso",
+  "pronuncia": {
+   "kvas": "kvass",
+   "chai": "ciài",
+   "soju": "sogiù",
+   "Jinro": "Gìnro",
+   "caipirinha": "caipirìgna",
+   "sake": "sakè",
+   "kumis": "cumìs",
+   "pisco": "pìsco"
+  },
+  "scene": [
+   {
+    "testo": "In Argentina si beve il mate, tutti dalla stessa cannuccia di metallo.",
+    "cosa_si_vede": "Argentina: mate",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "mate",
+        "cerca": "Mate drink gourd bombilla",
+        "alternative": [
+         "Yerba mate gourd",
+         "Mate (drink)"
+        ],
+        "nota": "1 CANNUCCIA",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Giappone il sake: si fa col riso, fermentato come la birra.",
+    "cosa_si_vede": "Giappone: sake",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "sake",
+        "cerca": "Sake bottle and cup",
+        "alternative": [
+         "Japanese sake",
+         "Sake tokkuri choko"
+        ],
+        "nota": "RISO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Perù il pisco, un'acquavite d'uva: anche il Cile giura che è suo.",
+    "cosa_si_vede": "Perù: pisco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Perù",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "pisco",
+        "cerca": "Pisco sour",
+        "alternative": [
+         "Pisco bottle Peru",
+         "Pisco sour cocktail"
+        ],
+        "nota": "PERÙ O CILE?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Russia il kvas, una bevanda fatta col pane nero.",
+    "cosa_si_vede": "Russia: kvas",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "kvas",
+        "cerca": "Kvass glass",
+        "alternative": [
+         "Kvass",
+         "Russian kvass"
+        ],
+        "nota": "PANE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Kazakistan il kumis, latte di cavalla lasciato fermentare.",
+    "cosa_si_vede": "Kazakistan: kumis",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Kazakistan",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "kumis",
+        "cerca": "Kumis mare milk",
+        "alternative": [
+         "Kumis drink bowl",
+         "Kumys"
+        ],
+        "nota": "LATTE DI CAVALLA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In India il chai, tè bollito insieme al latte e alle spezie.",
+    "cosa_si_vede": "India: chai",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "India",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "chai",
+        "cerca": "Masala chai cup",
+        "alternative": [
+         "Masala chai",
+         "Indian chai tea glass"
+        ],
+        "nota": "SPEZIE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Corea del Sud il soju: il Jinro è il liquore più venduto al mondo.",
+    "cosa_si_vede": "Corea del Sud: soju",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Corea del Sud",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "soju",
+        "cerca": "Soju bottle",
+        "alternative": [
+         "Jinro soju bottles",
+         "Korean soju"
+        ],
+        "nota": "N.1 AL MONDO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Brasile la caipirinha: una legge la dichiara bevanda tipica del paese.",
+    "cosa_si_vede": "Brasile: caipirinha",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "caipirinha",
+        "cerca": "Caipirinha cocktail",
+        "alternative": [
+         "Caipirinha glass lime",
+         "Caipirinha"
+        ],
+        "nota": "PER LEGGE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Etiopia il caffè: la leggenda dice che lo scoprì un pastore guardando le sue capre.",
+    "cosa_si_vede": "Etiopia: caffè",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Etiopia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "caffè",
+        "cerca": "Ethiopian coffee ceremony jebena",
+        "alternative": [
+         "Jebena coffee pot",
+         "Ethiopian coffee ceremony"
+        ],
+        "nota": "LEGGENDA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E qui in Italia abbiamo l'espresso, lo spritz, il limoncello e il chinotto.",
+    "cosa_si_vede": "Italia: espresso, spritz, limoncello, chinotto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "espresso",
+        "cerca": "Espresso cup",
+        "alternative": [
+         "Caffè espresso",
+         "Espresso coffee cup"
+        ]
+       },
+       {
+        "nome": "spritz",
+        "cerca": "Aperol Spritz glass",
+        "alternative": [
+         "Spritz Veneziano",
+         "Spritz cocktail"
+        ]
+       },
+       {
+        "nome": "limoncello",
+        "cerca": "Limoncello bottle glass",
+        "alternative": [
+         "Limoncello",
+         "Limoncello di Sorrento"
+        ]
+       },
+       {
+        "nome": "chinotto",
+        "cerca": "Chinotto drink bottle",
+        "alternative": [
+         "Chinotto soft drink",
+         "Chinotto"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "soju: il primato è del marchio Jinro (liquore più venduto al mondo per volumi), detto così",
+   "caffè in Etiopia detto come leggenda (Kaldi)",
+   "caipirinha: decreto brasiliano 4.851/2003 la definisce bevanda tipica",
+   "Italia alla fine (regola 19/12)"
+  ],
+  "ricerca": {
+   "storia_vera": "bevande simbolo per paese",
+   "fatti": [
+    "Il mate si beve da una zucca con la bombilla, passandolo tra amici; in Argentina è infusione nazionale per legge (2013).",
+    "Il sake si ottiene dalla fermentazione del riso, con un processo simile alla birra.",
+    "Il kvas è una bevanda fermentata fatta col pane di segale, a bassissimo contenuto alcolico.",
+    "Il masala chai è tè nero bollito con latte e spezie.",
+    "Jinro soju è il marchio di liquore più venduto al mondo per volumi (Drinks International).",
+    "Il decreto brasiliano 4.851/2003 definisce la caipirinha bevanda tipica del Brasile.",
+    "Secondo la leggenda, il pastore etiope Kaldi scoprì il caffè vedendo le sue capre eccitate dalle bacche.",
+    "Il pisco è un'acquavite d'uva; Perù e Cile ne rivendicano entrambi l'origine.",
+    "Il kumis è latte di cavalla fermentato, bevanda tradizionale del Kazakistan e dell'Asia centrale."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Mate_(drink)",
+    "https://en.wikipedia.org/wiki/Sake",
+    "https://en.wikipedia.org/wiki/Kvass",
+    "https://en.wikipedia.org/wiki/Masala_chai",
+    "https://en.wikipedia.org/wiki/Jinro",
+    "https://en.wikipedia.org/wiki/Caipirinha",
+    "https://en.wikipedia.org/wiki/History_of_coffee",
+    "https://en.wikipedia.org/wiki/Pisco",
+    "https://en.wikipedia.org/wiki/Kumis"
+   ]
+  }
+ }
+}
