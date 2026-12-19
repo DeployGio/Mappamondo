@@ -193,7 +193,7 @@
   "didascalia": "Il marchio famoso di ogni paese 🏷️🌍 #marchi #marchifamosi #coca-cola #nokia #lego",
   "youtube": "oQJRkHxwFT4",
   "quando": "2026-12-19T11:41:51.292039+00:00",
-  "tentativi": 1,
-  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261219114230528198B5D36EFE7733E3'}"
+  "tentativi": 2,
+  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261219133901AF5FCDE1A18F8698885B'}"
  }
 ]
