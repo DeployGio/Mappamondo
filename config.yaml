@@ -100,6 +100,7 @@ montaggio:
   popup_dopo_volo: true        # Gio 18/12: l'adesivo esce quando la camera è arrivata sul paese, non durante il volo
   copertina_adesivi: 4          # Gio 18/12: in copertina 4 foto dei protagonisti del video, non solo la mappa (attrezzo del motore)
   regioni_delineate: true       # Gio 19/12: nei video per regioni la regione si vede delineata e colorata (attrezzo del motore)
+  nota_dopo_verdetto: true      # Gio 19/12: nel vero o falso la nota gialla esce solo dopo la risposta (attrezzo del motore, dopo il merge)
 
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
