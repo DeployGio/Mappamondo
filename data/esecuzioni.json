@@ -3323,5 +3323,103 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T16:26:01.106626+00:00",
+  "argomento": "Vero o falso: le cose che tutti credono sul mondo",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 22.9,
+   "sottotitoli": 22.9,
+   "remotion": 1400.6,
+   "controllo qualità": 10.0
+  },
+  "esito": "in uscita 20/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Vero o falso: le cose che tutti credono sul mondo 🌍",
+  "descrizione": "La Muraglia cinese si vede dallo spazio? La capitale dei Paesi Bassi è L'Aia? Il rosso fa arrabbiare i tori? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #veroofalso #quiz #geografia #mondo #mappa #curiosità",
+  "tag": [
+   "vero o falso",
+   "quiz",
+   "geografia",
+   "miti",
+   "muraglia cinese",
+   "canguri",
+   "islanda",
+   "mondo",
+   "mappa",
+   "shorts"
+  ],
+  "testo": "Vero o falso? In Australia ci sono più canguri che persone. ⏱ Vero! Quasi il doppio. La Grande Muraglia cinese si vede dallo spazio. ⏱ Falso! È lunga, ma stretta come una strada. In Islanda non ci sono zanzare. ⏱ Vero! È uno dei pochi paesi senza. La capitale dei Paesi Bassi è L'Aia. ⏱ Falso! È Amsterdam: all'Aia c'è il governo. La Russia ha undici fusi orari. ⏱ Vero! A ovest è sera, a est è già mattina. In Svizzera si parla lo svizzero. ⏱ Falso! Le lingue sono quattro: tedesco, francese, italiano e romancio. Il Sahara una volta era verde, con laghi e ippopotami. ⏱ Vero! Diecimila anni fa, in Ciad, c'era un lago enorme. In Spagna il rosso fa arrabbiare i tori. ⏱ Falso! Non vedono il rosso: caricano il drappo che si muove. L'Italia ha più patrimoni UNESCO di tutti. ⏱ Vero! Più di sessanta. Quante ne hai indovinate? Scrivilo nei commenti!",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "canguri: stime 2020-2023 tra 40 e 50 milioni contro circa 27 milioni di abitanti, 'quasi il doppio'",
+   "Paesi Bassi: Amsterdam capitale per la costituzione, all'Aia governo, parlamento e residenza del re",
+   "Svizzera: 'lingua svizzera non esiste', lo svizzero tedesco è un dialetto del tedesco",
+   "Sahara: periodo umido africano circa 11.000-5.000 anni fa, Mega-Ciad",
+   "tori: dicromatici, non vedono il rosso",
+   "UNESCO: Italia prima al mondo per numero di siti",
+   "Torre di Pisa evitata: era già nel vero o falso dei monumenti",
+   "prova 19/12: Paesi Bassi e Svizzera 7 s senza immagine prima del verdetto: aggiunto un adesivo sulla domanda; UNESCO con il Colosseo"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 102.0,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cerchio",
+  "anteprima": "data/anteprime/20261219-1626-vero-o-falso-le-cose-che-tutti-credono-sul-mondo.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 102s fuori dall'obiettivo 40-60s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.9,
+   "durata_s": 102.0,
+   "parole_al_secondo": 1.44,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Eastern Grey Kangaroo Feeding edited.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Badaling China Great-Wall-of-China-06.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Mosquito on human skin.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Binnenhof, The Hague 1867.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Amsterdam Canals - July 2006.jpg (CC BY 2.5)",
+   "Immagine: Wikimedia Commons, File:Swiss flag grandson.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Swiss Pass 2010.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:TORO BRAVO.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Colosseum of Rome and Roman forum.jpg (CC0)"
+  ],
+  "pubblicazione": "2026-12-20T13:00:00+01:00",
+  "durata_totale_s": 1461.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

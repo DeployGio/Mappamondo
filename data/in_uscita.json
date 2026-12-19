@@ -40,5 +40,46 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261219-1626-vero-o-falso-le-cose-che-tutti-credono-sul-mondo.mp4",
+    "ora": "2026-12-20T13:00:00+01:00",
+    "ora_locale": "2026-12-20 13:00",
+    "item": {
+      "argomento": "Vero o falso: le cose che tutti credono sul mondo",
+      "angolo": "credenze diffuse sul mondo (Muraglia dallo spazio, capitale dei Paesi Bassi, tori e rosso) alternate a verità incredibili (canguri, zanzare in Islanda, Sahara verde); finale in Italia",
+      "formato": "atlante mondo"
+    },
+    "copione": {
+      "titolo": "Vero o falso: le cose che tutti credono sul mondo 🌍",
+      "descrizione": "La Muraglia cinese si vede dallo spazio? La capitale dei Paesi Bassi è L'Aia? Il rosso fa arrabbiare i tori? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #storia #curiosità #veroofalso #quiz #geografia #miti #muragliacinese\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:Eastern Grey Kangaroo Feeding edited.jpg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Badaling China Great-Wall-of-China-06.jpg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Mosquito on human skin.jpg (CC0)\nImmagine: Wikimedia Commons, File:Binnenhof, The Hague 1867.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Amsterdam Canals - July 2006.jpg (CC BY 2.5)\nImmagine: Wikimedia Commons, File:Swiss flag grandson.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Swiss Pass 2010.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg (CC BY 4.0)\nImmagine: Wikimedia Commons, File:Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:TORO BRAVO.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Colosseum of Rome and Roman forum.jpg (CC0)",
+      "tag": [
+        "vero o falso",
+        "quiz",
+        "geografia",
+        "miti",
+        "muraglia cinese",
+        "canguri",
+        "islanda",
+        "mondo",
+        "mappa",
+        "shorts"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:Eastern Grey Kangaroo Feeding edited.jpg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Badaling China Great-Wall-of-China-06.jpg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Mosquito on human skin.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:Binnenhof, The Hague 1867.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Amsterdam Canals - July 2006.jpg (CC BY 2.5)",
+        "Immagine: Wikimedia Commons, File:Swiss flag grandson.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Swiss Pass 2010.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg (CC BY 4.0)",
+        "Immagine: Wikimedia Commons, File:Hipopótamo (Hippopotamus amphibius), parque nacional de Chobe, Botsuana, 2018-07-28, DD 82.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:TORO BRAVO.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Colosseum of Rome and Roman forum.jpg (CC0)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]
