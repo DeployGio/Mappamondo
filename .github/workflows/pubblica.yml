@@ -6,19 +6,16 @@ name: Pubblica all'orario
 # Ogni orario ha una partenza principale (3 minuti prima: GitHub di solito parte con qualche minuto di ritardo)
 # e una di riserva 15 minuti dopo, nel caso GitHub salti la prima. Se non c'è niente da pubblicare finisce subito.
 on:
+  # Gio 19/12: pubblica da solo agli orari del config (10:00 e 13:00 Zurigo), senza task di Claude.
+  # GitHub fa partire gli orari in ritardo (anche 40-60 minuti): per questo partenze ogni 15 minuti da 25 minuti prima;
+  # una corsa che arriva in anticipo ASPETTA l'orario esatto (vedi "C'è un video da pubblicare?"), le altre escono subito.
+  # Orari in UTC = Zurigo d'inverno meno 1 (con l'ora legale, da fine marzo, togliere 1 ora). Se cambiano gli orari nel
+  # config (video.orari_pubblicazione), cambiare anche qui.
   schedule:
-    - cron: "27 2 * * *"   # 03:30 Zurigo
-    - cron: "42 2 * * *"   # riserva
-    - cron: "27 6 * * *"   # 07:30 Zurigo
-    - cron: "42 6 * * *"   # riserva
-    - cron: "27 10 * * *"   # 11:30 Zurigo
-    - cron: "42 10 * * *"   # riserva
-    - cron: "27 14 * * *"   # 15:30 Zurigo
-    - cron: "42 14 * * *"   # riserva
-    - cron: "27 18 * * *"   # 19:30 Zurigo
-    - cron: "42 18 * * *"   # riserva
-    - cron: "27 22 * * *"   # 23:30 Zurigo
-    - cron: "42 22 * * *"   # riserva
+    - cron: "35,50 8 * * *"    # 10:00 Zurigo
+    - cron: "5,20,40 9 * * *"  # 10:00 riserve (se GitHub è in ritardo pubblica appena parte)
+    - cron: "35,50 11 * * *"   # 13:00 Zurigo
+    - cron: "5,20,40 12 * * *" # 13:00 riserve
   workflow_dispatch:
 
 permissions:
@@ -31,7 +28,7 @@ concurrency:
 jobs:
   pubblica:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
 
@@ -45,6 +42,15 @@ jobs:
           items = json.load(open("data/in_uscita.json")) if os.path.exists("data/in_uscita.json") else []
           now = datetime.now(timezone.utc)
           due = [i for i in items if datetime.fromisoformat(i["ora"]) - timedelta(minutes=6) <= now]
+          # Gio 19/12: in anticipo? se un video esce entro 45 minuti, aspetta qui fino a 4 minuti prima e poi pubblica
+          if on and not due:
+              import time
+              soon = sorted(datetime.fromisoformat(i["ora"]) for i in items if datetime.fromisoformat(i["ora"]) - now <= timedelta(minutes=45))
+              if soon:
+                  wait = (soon[0] - timedelta(minutes=4) - now).total_seconds()
+                  print(f"In anticipo: aspetto {int(wait)} s fino a {soon[0].isoformat()}", file=__import__("sys").stderr)
+                  time.sleep(max(0, wait))
+                  due = [soon[0]]
           print("go=" + ("true" if on and due else "false"))
           PY
           cat "$GITHUB_OUTPUT"
