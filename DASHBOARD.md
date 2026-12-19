@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 15:59_
+_Aggiornata: 19/12/2026 18:45_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 38 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 41 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 19/12 17:26 | Vero o falso: le cose che tutti credono sul mondo 🌍 | atlante mondo | 102.0 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
+| 19/12 16:22 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 95.5 s | in uscita 19/12 16:43 | 19/12 16:43 | — |
+| 19/12 15:57 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: immagini mancanti: bandiera del Mozambico, bandiera del Giappone | — | — |
 | 19/12 15:31 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 | 19/12 14:00 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 | 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
@@ -72,32 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
 | 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
-| 16/12 15:58 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 50.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
-| 16/12 03:24 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | in uscita 16/12 18:00 | 16/12 18:00 | — |
-| 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Vero o falso: le bandiere del mondo 🚩🌍**
+**Vero o falso: le cose che tutti credono sul mondo 🌍**
 
-- Argomento: Vero o falso: le bandiere del mondo
+- Argomento: Vero o falso: le cose che tutti credono sul mondo
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 21.7s, sottotitoli 45.5s, remotion 1223.2s, controllo qualità 9.7s
+- Tempi: copione 0.0s, voce 22.9s, sottotitoli 22.9s, remotion 1400.6s, controllo qualità 10.0s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 106.4s · 1.36 parole/s · Volume -17.0 LUFS
+- Voto copione: 8/10 · Durata 102.0s · 1.44 parole/s · Volume -16.9 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 106s fuori dall'obiettivo 40-60s
+- ⚠️ Durata 102s fuori dall'obiettivo 40-60s
 
-![Anteprima scene](data/anteprime/20261219-1431-vero-o-falso-le-bandiere-del-mondo.jpg)
+![Anteprima scene](data/anteprime/20261219-1626-vero-o-falso-le-cose-che-tutti-credono-sul-mondo.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. ⏱ Vero! Sono due triangoli. La bandiera più antica ancora in uso è quella inglese. ⏱ Falso! È quella della Danimarca, da più di sette secoli. La bandiera del Paraguay ha due facce diverse. ⏱ Vero! Davanti e dietro ha due stemmi. La bandiera della Svizzera è rettangolare come quasi tutte. ⏱ Falso! È quadrata, come quella del Vaticano. Il Mozambico ha un fucile sulla bandiera. ⏱ Vero! Un kalashnikov, simbolo dell'indipendenza. Le stelle della bandiera americana sono tredici. ⏱ Falso! Sono cinquanta, una per stato: tredici sono le strisce. La Libia ha avuto una bandiera tutta verde. ⏱ Vero! Dal 1977 al 2011. La bandiera del Giappone ha il sole con i raggi. ⏱ Falso! È solo un cerchio rosso. Il tricolore italiano è nato a Reggio Emilia. ⏱ Vero! Nel 1797. Quante ne hai indovinate? Scrivilo nei commenti!
+Vero o falso? In Australia ci sono più canguri che persone. ⏱ Vero! Quasi il doppio. La Grande Muraglia cinese si vede dallo spazio. ⏱ Falso! È lunga, ma stretta come una strada. In Islanda non ci sono zanzare. ⏱ Vero! È uno dei pochi paesi senza. La capitale dei Paesi Bassi è L'Aia. ⏱ Falso! È Amsterdam: all'Aia c'è il governo. La Russia ha undici fusi orari. ⏱ Vero! A ovest è sera, a est è già mattina. In Svizzera si parla lo svizzero. ⏱ Falso! Le lingue sono quattro: tedesco, francese, italiano e romancio. Il Sahara una volta era verde, con laghi e ippopotami. ⏱ Vero! Diecimila anni fa, in Ciad, c'era un lago enorme. In Spagna il rosso fa arrabbiare i tori. ⏱ Falso! Non vedono il rosso: caricano il drappo che si muove. L'Italia ha più patrimoni UNESCO di tutti. ⏱ Vero! Più di sessanta. Quante ne hai indovinate? Scrivilo nei commenti!
 
 </details>
 
@@ -117,10 +117,14 @@ Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. �
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Danimarca: Dannebrog in uso almeno dal XIV secolo ('più di sette secoli', la leggenda dice 1219)
-- Svizzera: bandiera nazionale quadrata (la bandiera dei battelli è rettangolare)
-- Giappone: Hinomaru; il sol levante con raggi è la bandiera della marina/Forze di autodifesa marittime
-- Libia: bandiera verde di Gheddafi 1977-2011
+- canguri: stime 2020-2023 tra 40 e 50 milioni contro circa 27 milioni di abitanti, 'quasi il doppio'
+- Paesi Bassi: Amsterdam capitale per la costituzione, all'Aia governo, parlamento e residenza del re
+- Svizzera: 'lingua svizzera non esiste', lo svizzero tedesco è un dialetto del tedesco
+- Sahara: periodo umido africano circa 11.000-5.000 anni fa, Mega-Ciad
+- tori: dicromatici, non vedono il rosso
+- UNESCO: Italia prima al mondo per numero di siti
+- Torre di Pisa evitata: era già nel vero o falso dei monumenti
+- prova 19/12: Paesi Bassi e Svizzera 7 s senza immagine prima del verdetto: aggiunto un adesivo sulla domanda; UNESCO con il Colosseo
 
 </details>
 
