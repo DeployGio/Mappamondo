@@ -38,7 +38,7 @@ video:
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"
-  orari_extra: ["2026-12-19 12:40"]   # orari una tantum in più (data ora, fuso sotto)
+  orari_extra: ["2026-12-19 12:40", "2026-12-19 12:50"]   # 12:40 marchio (extra), 12:50 castelli con le regioni (Gio 19/12 12:03 "posta regioni e castelli")
   fuso_orario: "Europe/Zurich"
   privacy: "public"            # public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia
