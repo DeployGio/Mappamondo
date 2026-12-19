@@ -101,6 +101,7 @@ montaggio:
   copertina_adesivi: 4          # Gio 18/12: in copertina 4 foto dei protagonisti del video, non solo la mappa (attrezzo del motore)
   regioni_delineate: true       # Gio 19/12: nei video per regioni la regione si vede delineata e colorata (attrezzo del motore)
   nota_dopo_verdetto: true      # Gio 19/12: nel vero o falso la nota gialla esce solo dopo la risposta (attrezzo del motore, dopo il merge)
+  atlante_centrato: true        # Gio 19/12: foto grandi al centro dello schermo, sempre intere, voli più calmi (attrezzo del motore)
 
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
