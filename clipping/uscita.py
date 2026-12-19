@@ -69,6 +69,35 @@ def hold(video: Path, item: dict, sc: dict, when: datetime) -> bool:
     return True
 
 
+def _norm(t: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9àèéìòù ]+", "", (t or "").lower()).strip()
+
+
+def _gia_usciti() -> tuple[set[str], set[str]]:
+    """Gio 19/12: lo stesso video non deve MAI uscire due volte. Titoli e argomenti già usciti: storico,
+    pubblicati a mano e (se si riesce) gli ultimi 50 video veri del canale su YouTube."""
+    titoli, argomenti = set(), set()
+    for nome in ("storico.json", "pubblicati_a_mano.json"):
+        f = DATA / nome
+        if f.exists():
+            for x in json.loads(f.read_text(encoding="utf-8")):
+                titoli.add(_norm(x.get("titolo")))
+                argomenti.add(_norm(x.get("argomento")))
+    try:
+        from googleapiclient.discovery import build
+        from .youtube import credentials
+        yt = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+        up = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        for v in yt.playlistItems().list(part="snippet", playlistId=up, maxResults=50).execute().get("items", []):
+            titoli.add(_norm(v["snippet"]["title"]))
+    except Exception as e:
+        print(f"Elenco video del canale non letto (controllo solo sullo storico): {e}")
+    titoli.discard("")
+    argomenti.discard("")
+    return titoli, argomenti
+
+
 def publish_due(cfg: dict) -> int:
     """Carica come PUBBLICI i video il cui orario è arrivato (o arriva entro ANTICIPO_MIN). Restituisce quanti."""
     from . import tiktok, topics, youtube
@@ -80,6 +109,14 @@ def publish_due(cfg: dict) -> int:
         return 0
     done = 0
     left = [it for it in items if it not in due]
+    titoli, argomenti = _gia_usciti()
+    doppi = [it for it in due if _norm((it.get("copione") or {}).get("titolo")) in titoli
+             or _norm((it.get("item") or {}).get("argomento")) in argomenti]
+    for it in doppi:  # già uscito: tolto dalla coda, mai ripubblicato
+        print(f"GIÀ USCITO, non lo ripubblico e lo tolgo dalla coda: {(it.get('copione') or {}).get('titolo')} ({it['file']})")
+        _gh("release", "delete-asset", TAG, it["file"], "-y")
+        _gh("release", "delete-asset", TAG, it["file"].replace(".mp4", ".jpg"), "-y")
+    due = [it for it in due if it not in doppi]
     with tempfile.TemporaryDirectory() as d:
         for it in due:
             late = (now - datetime.fromisoformat(it["ora"])).total_seconds() / 60
