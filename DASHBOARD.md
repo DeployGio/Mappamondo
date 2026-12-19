@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 11:52_
+_Aggiornata: 19/12/2026 13:48_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 33 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 36 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
+| 19/12 12:11 | Il castello più incredibile di ogni regione 🏰🇮🇹 | atlante paese | 40.3 s | in uscita 19/12 12:50 | 19/12 12:50 | — |
+| 19/12 11:55 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:40 | 19/12 12:40 | — |
 | 19/12 10:25 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 45.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
 | 19/12 03:16 | La bevanda di ogni paese 🍹🌍 | atlante mondo | 47.5 s | in uscita 19/12 03:45 | 19/12 03:45 | — |
 | 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
@@ -72,31 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 16/12 03:10 | Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍 | atlante mondo | 48.8 s | in uscita 16/12 13:00 | 16/12 13:00 | — |
 | 16/12 02:52 | Vero o falso: le maschere d'Italia 🎭🇮🇹 | atlante paese | 59.2 s | bloccato: durata 59s | — | — |
 | 16/12 00:30 | Gli animali più pericolosi di ogni paese 🐊🌍 | atlante mondo | 27.4 s | in uscita 16/12 11:30 | 16/12 11:30 | — |
-| 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
-| 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
-| 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il gatto di ogni paese 🐈🌍**
+**Il marchio famoso di ogni paese 🏷️🌍**
 
-- Argomento: Il gatto di ogni paese
+- Argomento: Il marchio famoso di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 11.2s, sottotitoli 9.3s, remotion 629.8s, controllo qualità 3.6s
+- Tempi: copione 0.0s, voce 17.1s, sottotitoli 14.4s, remotion 770.3s, controllo qualità 4.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 45.4s · 2.78 parole/s · Volume -15.4 LUFS
+- Voto copione: 8/10 · Durata 49.7s · 2.54 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261219-0925-il-gatto-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261219-1123-il-marchio-famoso-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-In Canada è nato lo sphynx, il gatto senza pelo: tutti lo credono egiziano. In Thailandia c'è il siamese: il nome viene dal Siam. Gli Stati Uniti hanno il Maine Coon, un gigante: supera il metro. La Turchia ha il van turco, il gatto che ama nuotare. La Russia ha il blu di Russia, grigio argento e occhi verdi. La Norvegia ha il gatto delle foreste: per la leggenda trainava il carro di Freya. Il Giappone ha il bobtail, con la coda a pon pon: è il gatto del maneki neko. L'Egitto ha il mau egiziano, l'unico gatto nato con le macchie. E qui in Italia abbiamo i gatti di Torre Argentina, a Roma, dove fu ucciso Giulio Cesare, e la festa del gatto a febbraio.
+Negli Stati Uniti la Coca-Cola, inventata da un farmacista e venduta come medicina. In Finlandia la Nokia, che prima dei telefoni faceva carta e stivali di gomma. In Danimarca il LEGO: il nome viene dal danese leg godt, cioè gioca bene. In Giappone la Toyota, che all'inizio costruiva telai per tessere. In Brasile le Havaianas, le infradito copiate dai sandali di paglia giapponesi. In Corea del Sud la Samsung, che nacque vendendo pesce secco e spaghetti. In Germania l'Adidas: il fondatore litigò col fratello, che aprì la Puma nella stessa città. In Thailandia la Krating Daeng, toro rosso: la bevanda che ha ispirato la Red Bull. E qui in Italia abbiamo la Ferrari, la Vespa, la Barilla e la Nutella, nata perché il cacao costava troppo.
 
 </details>
 
@@ -116,12 +116,10 @@ In Canada è nato lo sphynx, il gatto senza pelo: tutti lo credono egiziano. In 
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- sphynx: nato a Toronto nel 1966 (gattina Prune), non in Egitto
-- mau egiziano: 'unico gatto domestico maculato per natura', non 'il più veloce' (dato incerto)
-- Freya: detto come leggenda
-- Maine Coon: 'uno dei più grandi', record Guinness di lunghezza 123 cm (Stewie)
-- Italia alla fine con 3 cose (regola 19/12)
-- prova 19/12: blu di Russia mostrava un gatto senza pelo, bobtail una macchia bianca: ricerche più precise
+- Red Bull detta come ispirata alla Krating Daeng thailandese (l'azienda Red Bull è austriaca)
+- Samsung 1938: Samsung Sanghoe, commercio di pesce secco, verdure e spaghetti
+- Nokia: cartiera (1865) e poi fusione con la Finnish Rubber Works (stivali di gomma)
+- Italia alla fine (regola 19/12)
 
 </details>
 
@@ -170,7 +168,7 @@ In Canada è nato lo sphynx, il gatto senza pelo: tutti lo credono egiziano. In 
 - Giro corto in prova (18/12, taxi del 19/12): 5 paesi e ~25 s. Se tiene meglio dei classici da 7-8 tappe, i giri del mondo passano a 5-6 tappe.
 - **Durata e numero di tappe casuali (Gio 18/12, vale per i giri del mondo):** non sempre video rapidi da 20 s. A ogni copione scegli a caso una durata tra 20 e 40 secondi e metti le tappe che servono (da 6 fino a 14-15, non fermarti a 5): un giorno 7 tappe e 22 s, un altro 12 tappe e 35 s. Mai due giri di fila con la stessa durata.
 - **Il nome dopo il luogo (Gio 18/12, Serie A: "i pop-up non escono quando li dice"):** la frase parte dal luogo e il nome della cosa/persona arriva dopo ("A Parma è nato Thuram", non "Thuram è nato a Parma"), così l'adesivo esce quando la camera è già sul paese.
-- **Persone (Gio 18/12):** per ogni persona metti `"nel_titolo": "Nome Cognome"` (accetta solo foto col nome nel file: niente persone sbagliate) e, se conosci il file giusto, `"file": "File:...jpg"`. Prima di montare lancia "Monta i video" con `prova` + `solo_foto` e guarda `foto-<copione>.jpg` in anteprime; poi monta con `riprendi` (riusa le foto controllate). Per correggere 2-3 dettagli: `riprendi`, non da capo.
+- **Persone (Gio 18/12):** per ogni persona metti `"nel_titolo": "Nome Cognome"` (accetta solo foto col nome nel file: niente persone sbagliate) e, se conosci il file giusto, `"file": "File:...jpg"`. Prima di montare lancia "Monta i video" del motore con `prova` (= percorso del copione) e guarda i fotogrammi di `motore-prova-*.mp4` in anteprime (`solo_foto` e `riprendi` non esistono nel motore).
 - Vero o falso: la cosa falsa deve essere una credenza diffusa (Arlecchino veneziano, Balanzone medico), non un'invenzione a caso: chi sbaglia commenta.
 
 ## Format di casa (Gio 15/12: regolarità, si cambia piano piano)
