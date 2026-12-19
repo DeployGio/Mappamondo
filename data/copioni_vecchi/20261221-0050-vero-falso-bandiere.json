@@ -41,7 +41,7 @@
   },
   "scene": [
    {
-    "testo": "Vero o falso? Il Nepal ha l'unica bandiera che non è un rettangolo. ⏱ Vero! Sono due triangoli.",
+    "testo": "Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. ⏱ Vero! Sono due triangoli.",
     "cosa_si_vede": "Nepal: bandiera del Nepal",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -73,7 +73,7 @@
          "Nepal flag",
          "Flag of Nepal waving"
         ],
-        "nota": "NON È RETTANGOLARE",
+        "nota": "2 TRIANGOLI",
         "anim": "grande"
        }
       ]
@@ -159,7 +159,7 @@
     ]
    },
    {
-    "testo": "La bandiera della Svizzera è rettangolare. ⏱ Falso! È quadrata, come quella del Vaticano.",
+    "testo": "La bandiera della Svizzera è rettangolare come quasi tutte. ⏱ Falso! È quadrata, come quella del Vaticano.",
     "cosa_si_vede": "Svizzera: bandiera svizzera",
     "ricerca_video": "",
     "ricerche_alternative": [],
