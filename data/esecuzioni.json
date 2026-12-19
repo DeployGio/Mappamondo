@@ -2889,5 +2889,101 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T11:23:36.383254+00:00",
+  "argomento": "Il marchio famoso di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.1,
+   "sottotitoli": 14.4,
+   "remotion": 770.3,
+   "controllo qualità": 4.9
+  },
+  "esito": "in uscita 19/12 12:45",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il marchio famoso di ogni paese 🏷️🌍",
+  "descrizione": "La Coca-Cola era una medicina, la Nokia faceva stivali di gomma, la Samsung vendeva pesce secco, la Red Bull viene dalla Thailandia... e in Italia? Qual è il marchio del tuo paese? Scrivilo nei commenti!\n\n#shorts #marchi #mondo #mappa #curiosità #nutella #ferrari",
+  "tag": [
+   "marchi",
+   "marchi famosi",
+   "coca-cola",
+   "nokia",
+   "lego",
+   "samsung",
+   "red bull",
+   "nutella",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Negli Stati Uniti la Coca-Cola, inventata da un farmacista e venduta come medicina. In Finlandia la Nokia, che prima dei telefoni faceva carta e stivali di gomma. In Danimarca il LEGO: il nome viene dal danese leg godt, cioè gioca bene. In Giappone la Toyota, che all'inizio costruiva telai per tessere. In Brasile le Havaianas, le infradito copiate dai sandali di paglia giapponesi. In Corea del Sud la Samsung, che nacque vendendo pesce secco e spaghetti. In Germania l'Adidas: il fondatore litigò col fratello, che aprì la Puma nella stessa città. In Thailandia la Krating Daeng, toro rosso: la bevanda che ha ispirato la Red Bull. E qui in Italia abbiamo la Ferrari, la Vespa, la Barilla e la Nutella, nata perché il cacao costava troppo.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Red Bull detta come ispirata alla Krating Daeng thailandese (l'azienda Red Bull è austriaca)",
+   "Samsung 1938: Samsung Sanghoe, commercio di pesce secco, verdure e spaghetti",
+   "Nokia: cartiera (1865) e poi fusione con la Finnish Rubber Works (stivali di gomma)",
+   "Italia alla fine (regola 19/12)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 49.7,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261219-1123-il-marchio-famoso-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 49.7,
+   "parole_al_secondo": 2.54,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:15-09-26-RalfR-WLC-0098 - Coca-Cola glass bottle (Germany).jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Nokia 3310 grey front.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:2 duplo lego bricks.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Toyota Model AA.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:2023 Japonki Havaianas (1).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Samsung Galaxy (Onyx Black) - Back.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Adidas Superstar.JPG (CC0)",
+   "Immagine: Wikimedia Commons, File:Red Bull Energy Drink, Dongguan, China 1 May 2024.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Ferrari F40 GIMS 2024 1X7A2271.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Vespa a Todi.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Barilla Chifferi No. 41 2026-08-03 Pasta.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Nutella ak.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-19T12:45:00+01:00",
+  "durata_totale_s": 811.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
