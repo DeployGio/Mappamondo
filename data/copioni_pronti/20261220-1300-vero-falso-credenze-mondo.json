@@ -185,6 +185,14 @@
       "ora_a": "",
       "elementi": [
        {
+        "nome": "L'Aia",
+        "cerca": "Binnenhof The Hague",
+        "alternative": [
+         "Binnenhof",
+         "The Hague Binnenhof Hofvijver"
+        ]
+       },
+       {
         "nome": "Amsterdam",
         "cerca": "Amsterdam canals",
         "alternative": [
@@ -262,11 +270,19 @@
       "ora_a": "",
       "elementi": [
        {
-        "nome": "quattro lingue",
+        "nome": "svizzero",
         "cerca": "Flag of Switzerland",
         "alternative": [
          "Swiss flag",
-         "Switzerland flag waving"
+         "Flag of Switzerland waving"
+        ]
+       },
+       {
+        "nome": "quattro lingue",
+        "cerca": "Swiss passport",
+        "alternative": [
+         "Federal Palace of Switzerland",
+         "Bundeshaus Bern"
         ],
         "nota": "4 LINGUE"
        }
@@ -386,10 +402,10 @@
       "elementi": [
        {
         "nome": "patrimonio UNESCO",
-        "cerca": "Colosseum Rome",
+        "cerca": "Colosseum in Rome exterior",
         "alternative": [
-         "Colosseo",
-         "Colosseum exterior"
+         "Colosseo Roma",
+         "Colosseum Rome"
         ],
         "nota": "PIÙ DI 60"
        }
@@ -406,7 +422,8 @@
    "Sahara: periodo umido africano circa 11.000-5.000 anni fa, Mega-Ciad",
    "tori: dicromatici, non vedono il rosso",
    "UNESCO: Italia prima al mondo per numero di siti",
-   "Torre di Pisa evitata: era già nel vero o falso dei monumenti"
+   "Torre di Pisa evitata: era già nel vero o falso dei monumenti",
+   "prova 19/12: Paesi Bassi e Svizzera 7 s senza immagine prima del verdetto: aggiunto un adesivo sulla domanda; UNESCO con il Colosseo"
   ],
   "ricerca": {
    "storia_vera": "credenze diffuse sul mondo",

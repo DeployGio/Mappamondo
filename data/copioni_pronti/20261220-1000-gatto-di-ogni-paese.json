@@ -229,10 +229,11 @@
       "elementi": [
        {
         "nome": "blu di Russia",
-        "cerca": "Russian Blue cat",
+        "cerca": "Russian Blue cat portrait",
         "alternative": [
-         "Russian Blue",
-         "Russian Blue cat portrait"
+         "Russian Blue kitten",
+         "Russian Blue cat green eyes",
+         "Russian Blue"
         ]
        }
       ]
@@ -308,7 +309,8 @@
         "nome": "bobtail giapponese",
         "cerca": "Japanese Bobtail cat",
         "alternative": [
-         "Japanese Bobtail"
+         "Japanese Bobtail mi-ke",
+         "Japanese bobtail calico"
         ]
        },
        {
@@ -390,10 +392,10 @@
       "elementi": [
        {
         "nome": "gatti di Torre Argentina",
-        "cerca": "Cats Largo di Torre Argentina",
+        "cerca": "Cat sanctuary Largo di Torre Argentina",
         "alternative": [
-         "Largo di Torre Argentina cats",
-         "Torre Argentina cat sanctuary"
+         "Cats Largo di Torre Argentina",
+         "Largo di Torre Argentina"
         ]
        },
        {
@@ -424,7 +426,8 @@
    "mau egiziano: 'unico gatto domestico maculato per natura', non 'il più veloce' (dato incerto)",
    "Freya: detto come leggenda",
    "Maine Coon: 'uno dei più grandi', record Guinness di lunghezza 123 cm (Stewie)",
-   "Italia alla fine con 3 cose (regola 19/12)"
+   "Italia alla fine con 3 cose (regola 19/12)",
+   "prova 19/12: blu di Russia mostrava un gatto senza pelo, bobtail una macchia bianca: ricerche più precise"
   ],
   "ricerca": {
    "storia_vera": "razze di gatto per paese",
