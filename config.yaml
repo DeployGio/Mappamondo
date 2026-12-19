@@ -69,6 +69,7 @@ voce:
   # Gio 19/12 "non andare di fretta, abbassa un po' la velocità": niente accelerazioni per format.
   ritmo_format: {elenco: 0, classifica: 0, record: 0, sorpresa: 0, confronto: 0, quiz: 0, "vero o falso": 0}
   edge_tono: "+0Hz"
+  pausa_quiz: 3.0   # Gio 19/12: "dai il tempo di indovinare" nel vero o falso (era 1,6 s; serve il motore aggiornato)
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
     # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco).
     # Gio 14/12 "cambiare voce ogni tanto, più energico": si aggiungono le voci multilingue (più espressive, dicono bene
