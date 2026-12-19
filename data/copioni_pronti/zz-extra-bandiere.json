@@ -34,7 +34,7 @@
   "voce": "it-IT-DiegoNeural",
   "stile": "bolla",
   "ordine": "fisso",
-  "durata_max": 75,
+  "durata_max": 100,
   "pronuncia": {
    "Mozambico": "Mozambìco",
    "kalashnikov": "kalàscnikov"

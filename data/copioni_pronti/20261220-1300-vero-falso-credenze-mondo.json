@@ -34,7 +34,7 @@
   "voce": "it-IT-IsabellaNeural",
   "stile": "cerchio",
   "ordine": "fisso",
-  "durata_max": 75,
+  "durata_max": 100,
   "pronuncia": {
    "Ottawa": "Òttaua",
    "L'Aia": "L'Àia",
