@@ -26,14 +26,16 @@ canale:
 
 video:
   durata_secondi: [40, 60]     # durata target del parlato (min, max). Gio 19/12: il giro del mondo dura tra 40 e 60 s
-  video_al_giorno: 2   # Gio 19/12: da oggi 2 video al giorno, un giro del mondo e un vero o falso
+  video_al_giorno: 2   # Gio 20/12: 2 video al giorno, tutti e due giri del mondo (ricetta fissa)
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["10:00", "13:00"]   # Gio 19/12: giro del mondo alle 10, vero o falso alle 13
+  orari_pubblicazione: ["10:00", "13:00"]   # Gio 20/12: due giri del mondo, alle 10 e alle 13
   # Gio 17/12 (sostituisce lo schema del 16/12): il format principale è il giro del mondo classico, alle 9:00 e alle 18:00;
   # alle 13:00 un giorno indovina e un giorno vero o falso (lista = alternanza, il primo vale il giorno "alterna_dal").
   # Lo applica clipping/palinsesto.py; `python3 -m clipping.palinsesto` mostra quale copione va a quale orario.
   # Gio 19/12 (sostituisce lo schema del 17/12): 10:00 giro del mondo, 13:00 vero o falso tutti i giorni. Niente più indovina.
-  format_orari: {"10:00": classico, "13:00": "vero o falso"}
+  # Gio 20/12 00:04 (sostituisce lo schema del 19/12): niente più vero o falso, tutti e due i video sono giri del mondo
+  # nella ricetta fissa "stile Cartografo" (vedi docs/claude-qui.md, RICETTA FISSA).
+  format_orari: {"10:00": classico, "13:00": classico}
   alterna_dal: "2026-12-18"   # 18/12 indovina, 19/12 vero o falso, 20/12 indovina...
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
@@ -102,6 +104,7 @@ montaggio:
   regioni_delineate: true       # Gio 19/12: nei video per regioni la regione si vede delineata e colorata (attrezzo del motore)
   nota_dopo_verdetto: true      # Gio 19/12: nel vero o falso la nota gialla esce solo dopo la risposta (attrezzo del motore, dopo il merge)
   atlante_centrato: true        # Gio 19/12: foto grandi al centro dello schermo, sempre intere, voli più calmi (attrezzo del motore)
+  controlli: true               # Gio 20/12: controlli di qualità del motore (immagine mai prima della parola, niente foto tagliate)
 
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
