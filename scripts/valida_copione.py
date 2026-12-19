@@ -169,6 +169,24 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
     if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
         warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
+    if "atlante" in c and str(d.get("data", "")) >= "2026-12-20":
+        # Gio 20/12 00:04 RICETTA FISSA: escono solo giri del mondo "stile Cartografo" (docs/claude-qui.md)
+        voluti = {"formula": "B", "stile": "ritaglio", "cartografo": True, "una_alla_volta": True, "foto": "ai", "controlli": True}
+        for k_, v_ in voluti.items():
+            if d.get(k_) != v_:
+                err.append(f'ricetta fissa: al primo livello serve "{k_}": {json.dumps(v_)}')
+        if not d.get("stile_immagini"):
+            err.append('ricetta fissa: manca "stile_immagini" (stesso stile 3D per tutti i disegni)')
+        if d.get("presentazione") in {"quiz", "indovina", "vero o falso"}:
+            err.append("ricetta fissa: niente più quiz/indovina/vero o falso, solo giro del mondo (presentazione: elenco)")
+        anims = set()
+        for i_, s_ in enumerate(sc["scene"], 1):
+            for el in ((s_.get("visuals") or [{}])[0].get("elementi") or []):
+                if not el.get("disegno"):
+                    err.append(f'ricetta fissa: scena {i_}, "{el.get("nome")}" senza "disegno" (descrizione in inglese per l\'illustrazione)')
+                anims.add(el.get("anim") or "pop")
+        if len(anims) > 1:
+            err.append(f"ricetta fissa: una sola animazione d'entrata per tutto il video (ora: {sorted(anims)})")
     if "atlante" in c:
         # Gio 15/12: scala diversa a seconda del video e presentazione varia
         if d.get("scala") not in {"mondo", "continente", "paese"}:
