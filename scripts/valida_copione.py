@@ -187,6 +187,22 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 anims.add(el.get("anim") or "pop")
         if len(anims) > 1:
             err.append(f"ricetta fissa: una sola animazione d'entrata per tutto il video (ora: {sorted(anims)})")
+        dq_ = (d.get("domanda_finale") or "").strip()
+        if not dq_:
+            err.append('ricetta fissa: manca "domanda_finale" (domanda a tema alla fine, es. "Qual è la tua fiaba preferita?")')
+        elif dq_.lower() not in sc["scene"][-1].get("testo", "").lower():
+            err.append('ricetta fissa: la "domanda_finale" deve essere detta, uguale, nell\'ultima scena (dopo l\'Italia)')
+        # Gio 20/12 00:13: temi E CATEGORIE mai ripetuti. La categoria ("famiglia") è obbligatoria e non può essere
+        # la stessa di uno degli ultimi 6 video (usciti, in uscita o in coda prima di questo)
+        if not d.get("famiglia"):
+            err.append('ricetta fissa: manca "famiglia" al primo livello (la categoria: animali, cibo, trasporti, fiabe, sport, feste...)')
+        elif not d.get("rifacimento"):
+            fam = varieta.famiglie(d.get("argomento", ""), d.get("famiglia", ""))
+            for a in (varieta.recenti() + varieta.in_coda_prima(path))[-6:]:
+                comuni = fam & varieta.famiglie(a)
+                if comuni:
+                    err.append(f'ricetta fissa: categoria {sorted(comuni)} già usata da poco ("{a}"): scegli un\'altra categoria')
+                    break
     if "atlante" in c:
         # Gio 15/12: scala diversa a seconda del video e presentazione varia
         if d.get("scala") not in {"mondo", "continente", "paese"}:
