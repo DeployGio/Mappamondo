@@ -303,7 +303,7 @@
     ]
    },
    {
-    "testo": "In Italia, la tarantella: si diceva che guarisse dal morso della tarantola.",
+    "testo": "E qui in Italia abbiamo la tarantella: si diceva che guarisse dal morso della tarantola.",
     "cosa_si_vede": "Italia: tarantella",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -336,44 +336,6 @@
          "Tarantella"
         ],
         "nota": "TARANTOLA"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "E in Grecia? Il sirtaki, nato per un film.",
-    "cosa_si_vede": "Grecia: sirtaki",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo1": {
-       "nome": "Grecia",
-       "lon": 0,
-       "lat": 0
-      },
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "elementi": [
-       {
-        "nome": "sirtaki",
-        "cerca": "Syrtaki dancers",
-        "alternative": [
-         "Sirtaki dance",
-         "Greek folk dance"
-        ]
        }
       ]
      }

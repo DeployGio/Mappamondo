@@ -341,8 +341,8 @@
     ]
    },
    {
-    "testo": "E nei Paesi Bassi? Il tulipano, arrivato dalla Turchia.",
-    "cosa_si_vede": "Paesi Bassi: tulipano",
+    "testo": "E qui in Italia abbiamo il giglio rosso di Firenze, la zagara degli agrumi siciliani e la stella alpina.",
+    "cosa_si_vede": "Italia: giglio di Firenze, zagara, stella alpina",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -354,7 +354,7 @@
       "didascalia": "",
       "valore": 0,
       "luogo1": {
-       "nome": "Paesi Bassi",
+       "nome": "Italia",
        "lon": 0,
        "lat": 0
       },
@@ -367,11 +367,27 @@
       "ora_a": "",
       "elementi": [
        {
-        "nome": "tulipano",
-        "cerca": "Tulips Keukenhof",
+        "nome": "giglio di Firenze",
+        "cerca": "Florence red lily giglio",
         "alternative": [
-         "Tulip field Netherlands",
-         "Tulipa"
+         "Giglio di Firenze",
+         "Florentine lily emblem"
+        ]
+       },
+       {
+        "nome": "zagara",
+        "cerca": "Orange blossom flower",
+        "alternative": [
+         "Citrus blossom",
+         "Zagara"
+        ]
+       },
+       {
+        "nome": "stella alpina",
+        "cerca": "Edelweiss Leontopodium flower",
+        "alternative": [
+         "Edelweiss",
+         "Leontopodium nivale"
         ]
        }
       ]

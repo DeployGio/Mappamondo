@@ -264,8 +264,8 @@
     ]
    },
    {
-    "testo": "E nelle Filippine? Il jeepney, la jeep diventata autobus.",
-    "cosa_si_vede": "Filippine: jeepney",
+    "testo": "E qui in Italia abbiamo il taxi bianco, l'Ape Calessino della Costiera e la gondola di Venezia.",
+    "cosa_si_vede": "Italia: taxi bianco, Ape Calessino, gondola",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -277,7 +277,7 @@
       "didascalia": "",
       "valore": 0,
       "luogo1": {
-       "nome": "Filippine",
+       "nome": "Italia",
        "lon": 0,
        "lat": 0
       },
@@ -290,11 +290,27 @@
       "ora_a": "",
       "elementi": [
        {
-        "nome": "jeepney",
-        "cerca": "Jeepney Philippines",
+        "nome": "taxi bianco",
+        "cerca": "White taxi Rome Italy",
         "alternative": [
-         "Jeepney Manila",
-         "Jeepney"
+         "Taxi in Rome",
+         "Italian taxi white"
+        ]
+       },
+       {
+        "nome": "Ape Calessino",
+        "cerca": "Piaggio Ape Calessino",
+        "alternative": [
+         "Ape Calessino taxi",
+         "Piaggio Ape tourist"
+        ]
+       },
+       {
+        "nome": "gondola",
+        "cerca": "Gondola Venice",
+        "alternative": [
+         "Venetian gondola",
+         "Gondola Grand Canal"
         ]
        }
       ]
