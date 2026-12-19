@@ -198,45 +198,6 @@
     ]
    },
    {
-    "testo": "Il Mozambico ha un fucile sulla bandiera. ⏱ Vero! Un kalashnikov, simbolo dell'indipendenza.",
-    "cosa_si_vede": "Mozambico: bandiera del Mozambico",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo1": {
-       "nome": "Mozambico",
-       "lon": 0,
-       "lat": 0
-      },
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "elementi": [
-       {
-        "nome": "bandiera del Mozambico",
-        "cerca": "Flag of Mozambique waving",
-        "alternative": [
-         "Mozambique flag on pole",
-         "Flag of Mozambique"
-        ],
-        "nota": "FUCILE"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "testo": "Le stelle della bandiera americana sono tredici. ⏱ Falso! Sono cinquanta, una per stato: tredici sono le strisce.",
     "cosa_si_vede": "Stati Uniti: bandiera americana",
     "ricerca_video": "",
@@ -342,10 +303,10 @@
       "elementi": [
        {
         "nome": "bandiera del Giappone",
-        "cerca": "Flag of Japan",
+        "cerca": "Hinomaru flag",
         "alternative": [
-         "Japan flag",
-         "Flag of Japan waving"
+         "Japanese flag on flagpole",
+         "Flag of Japan at Imperial Palace"
         ]
        }
       ]
@@ -445,6 +406,5 @@
    "Immagine: Wikimedia Commons, File:Flag of Italy (2003—2006).png (CC BY-SA 4.0)"
   ]
  },
- "extra": "Gio 19/12 13:55: pubblicato subito, fuori palinsesto",
- "rifacimento": "bloccato dal controllo qualità: immagini mancanti: bandiera del Mozambico, bandiera del Giappone"
+ "extra": "Gio 19/12 13:55: pubblicato subito, fuori palinsesto"
 }
