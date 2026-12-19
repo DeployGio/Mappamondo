@@ -1,0 +1,461 @@
+{
+ "argomento": "Il marchio famoso di ogni paese",
+ "angolo": "il marchio simbolo di ogni paese con la storia curiosa di come è nato (Coca-Cola medicina, Nokia stivali di gomma, Samsung pesce secco, Red Bull thailandese); finale in Italia",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "famiglia": "marche",
+ "soggetto": "marchi",
+ "stile": "ritaglio",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "extra": "Gio 19/12 11:45: video extra pubblicato appena pronto, fuori dal palinsesto",
+ "copione": {
+  "filo_narrativo": "giro del mondo dei marchi famosi: uno per paese, riconoscibile al volo, con la storia curiosa di come è nato; si parte dalla Coca-Cola e si chiude in Italia",
+  "titolo": "Il marchio famoso di ogni paese 🏷️🌍",
+  "descrizione": "La Coca-Cola era una medicina, la Nokia faceva stivali di gomma, la Samsung vendeva pesce secco, la Red Bull viene dalla Thailandia... e in Italia? Qual è il marchio del tuo paese? Scrivilo nei commenti!\n\n#shorts #marchi #mondo #mappa #curiosità #nutella #ferrari",
+  "tag": [
+   "marchi",
+   "marchi famosi",
+   "coca-cola",
+   "nokia",
+   "lego",
+   "samsung",
+   "red bull",
+   "nutella",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-08",
+  "copertina": [
+   "IL MARCHIO",
+   "OGNI PAESE"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "ritaglio",
+  "ordine": "fisso",
+  "pronuncia": {
+   "leg godt": "lài gòt",
+   "Krating Daeng": "Cràting Dèng",
+   "Havaianas": "Avaiànas",
+   "Toyota": "Toiòta",
+   "Nokia": "Nòkia",
+   "Samsung": "Sàmsung",
+   "Nestlé": "Nestlè",
+   "Adidas": "Àdidas",
+   "Coca-Cola": "Còca-Còla"
+  },
+  "scene": [
+   {
+    "testo": "Negli Stati Uniti la Coca-Cola, inventata da un farmacista e venduta come medicina.",
+    "cosa_si_vede": "Stati Uniti: Coca-Cola",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Coca-Cola",
+        "cerca": "Coca-Cola glass bottle",
+        "alternative": [
+         "Coca-Cola contour bottle",
+         "Coca-Cola bottle"
+        ],
+        "nota": "FARMACISTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Finlandia la Nokia, che prima dei telefoni faceva carta e stivali di gomma.",
+    "cosa_si_vede": "Finlandia: Nokia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Finlandia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Nokia",
+        "cerca": "Nokia 3310",
+        "alternative": [
+         "Nokia 3310 blue",
+         "Nokia mobile phone"
+        ],
+        "nota": "CARTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Danimarca il LEGO: il nome viene dal danese leg godt, cioè gioca bene.",
+    "cosa_si_vede": "Danimarca: LEGO",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Danimarca",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "LEGO",
+        "cerca": "Lego bricks",
+        "alternative": [
+         "LEGO bricks colorful",
+         "Lego Duplo bricks"
+        ],
+        "nota": "GIOCA BENE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Giappone la Toyota, che all'inizio costruiva telai per tessere.",
+    "cosa_si_vede": "Giappone: Toyota",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Toyota",
+        "cerca": "Toyota AA",
+        "alternative": [
+         "Toyota AA replica",
+         "Toyota Corolla"
+        ],
+        "nota": "TELAI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Brasile le Havaianas, le infradito copiate dai sandali di paglia giapponesi.",
+    "cosa_si_vede": "Brasile: Havaianas",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Havaianas",
+        "cerca": "Havaianas flip flops",
+        "alternative": [
+         "Havaianas",
+         "Flip-flops Brazil"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Corea del Sud la Samsung, che nacque vendendo pesce secco e spaghetti.",
+    "cosa_si_vede": "Corea del Sud: Samsung",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Corea del Sud",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Samsung",
+        "cerca": "Samsung Galaxy smartphone",
+        "alternative": [
+         "Samsung Galaxy",
+         "Samsung logo"
+        ],
+        "nota": "PESCE SECCO",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Germania l'Adidas: il fondatore litigò col fratello, che aprì la Puma nella stessa città.",
+    "cosa_si_vede": "Germania: Adidas",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Germania",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Adidas",
+        "cerca": "Adidas Superstar shoes",
+        "alternative": [
+         "Adidas shoes",
+         "Adidas Samba"
+        ],
+        "nota": "FRATELLI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Thailandia la Krating Daeng, toro rosso: la bevanda che ha ispirato la Red Bull.",
+    "cosa_si_vede": "Thailandia: Red Bull",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Thailandia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Red Bull",
+        "cerca": "Red Bull energy drink can",
+        "alternative": [
+         "Red Bull can 250 ml",
+         "Red Bull Energy Drink"
+        ],
+        "nota": "TORO ROSSO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E qui in Italia abbiamo la Ferrari, la Vespa, la Barilla e la Nutella, nata perché il cacao costava troppo.",
+    "cosa_si_vede": "Italia: Ferrari, Vespa, Barilla, Nutella",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Ferrari",
+        "cerca": "Ferrari F40",
+        "alternative": [
+         "Ferrari Testarossa",
+         "Ferrari car red"
+        ]
+       },
+       {
+        "nome": "Vespa",
+        "cerca": "Vespa scooter",
+        "alternative": [
+         "Vespa 125 1950",
+         "Piaggio Vespa"
+        ]
+       },
+       {
+        "nome": "Barilla",
+        "cerca": "Barilla pasta box",
+        "alternative": [
+         "Barilla spaghetti",
+         "Barilla"
+        ]
+       },
+       {
+        "nome": "Nutella",
+        "cerca": "Nutella jar",
+        "alternative": [
+         "Nutella",
+         "Nutella glass jar"
+        ],
+        "nota": "CACAO"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Red Bull detta come ispirata alla Krating Daeng thailandese (l'azienda Red Bull è austriaca)",
+   "Samsung 1938: Samsung Sanghoe, commercio di pesce secco, verdure e spaghetti",
+   "Nokia: cartiera (1865) e poi fusione con la Finnish Rubber Works (stivali di gomma)",
+   "Italia alla fine (regola 19/12)"
+  ],
+  "ricerca": {
+   "storia_vera": "marchi famosi e come sono nati",
+   "fatti": [
+    "La Coca-Cola fu inventata nel 1886 dal farmacista John Pemberton e venduta come tonico/medicina nelle farmacie.",
+    "Nokia nacque nel 1865 come cartiera; nel 1967 si fuse con la Finnish Rubber Works (stivali di gomma) e la Finnish Cable Works.",
+    "LEGO viene dal danese 'leg godt', gioca bene (Ole Kirk Christiansen, 1934).",
+    "Toyota nasce dalla Toyoda Automatic Loom Works: Sakichi Toyoda costruiva telai automatici.",
+    "Le Havaianas (1962) sono ispirate ai sandali giapponesi zori, con suola che imita la paglia di riso.",
+    "Samsung fu fondata nel 1938 da Lee Byung-chul come azienda commerciale di pesce secco, verdure e noodles a Taegu.",
+    "Adi Dassler fondò Adidas e il fratello Rudolf la Puma, entrambe a Herzogenaurach, dopo una lite nel 1948.",
+    "Dietrich Mateschitz creò la Red Bull adattando la bevanda thailandese Krating Daeng (toro rosso) di Chaleo Yoovidhya.",
+    "La Nutella nasce dalla Pasta Gianduja di Pietro Ferrero (1946): nel dopoguerra il cacao era scarso e caro, si usavano le nocciole."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Coca-Cola",
+    "https://en.wikipedia.org/wiki/Nokia",
+    "https://en.wikipedia.org/wiki/Lego",
+    "https://en.wikipedia.org/wiki/Toyota_Industries",
+    "https://en.wikipedia.org/wiki/Havaianas",
+    "https://en.wikipedia.org/wiki/Samsung",
+    "https://en.wikipedia.org/wiki/Adidas",
+    "https://en.wikipedia.org/wiki/Red_Bull",
+    "https://en.wikipedia.org/wiki/Nutella"
+   ]
+  }
+ }
+}
