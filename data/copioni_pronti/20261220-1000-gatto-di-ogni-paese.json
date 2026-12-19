@@ -1,0 +1,458 @@
+{
+ "argomento": "Il gatto di ogni paese",
+ "angolo": "la razza di gatto di ogni paese con il dettaglio che non sai (lo sphynx è canadese, il van turco nuota); finale in Italia con i gatti di Torre Argentina e la festa del gatto",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "sorpresa",
+ "famiglia": "animali",
+ "soggetto": "animali",
+ "stile": "ritaglio",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "copione": {
+  "filo_narrativo": "giro del mondo dei gatti, come il video delle razze di cane: un gatto per paese che si riconosce al volo e mezza frase sul perché è curioso; si parte dallo sphynx che tutti credono egiziano e si chiude in Italia",
+  "titolo": "Il gatto di ogni paese 🐈🌍",
+  "descrizione": "Lo sphynx non è egiziano, il van turco ama nuotare, il Maine Coon supera il metro... e in Italia i gatti vivono dove fu ucciso Giulio Cesare. Qual è il gatto del tuo paese? Scrivilo nei commenti!\n\n#shorts #gatti #animali #mondo #mappa #curiosità",
+  "tag": [
+   "gatti",
+   "razze di gatti",
+   "sphynx",
+   "siamese",
+   "maine coon",
+   "animali",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-01",
+  "copertina": [
+   "NON È",
+   "EGIZIANO"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "ritaglio",
+  "ordine": "fisso",
+  "pronuncia": {
+   "sphynx": "sfìncs",
+   "Maine Coon": "mèin cùn",
+   "bobtail": "bòbteil",
+   "maneki neko": "manèchi nèco",
+   "Freya": "Fréia",
+   "mau": "màu",
+   "Arcangelo": "Arcàngelo"
+  },
+  "scene": [
+   {
+    "testo": "In Canada è nato lo sphynx, il gatto senza pelo: tutti lo credono egiziano.",
+    "cosa_si_vede": "Canada: sphynx",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Canada",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "sphynx",
+        "cerca": "Sphynx cat",
+        "alternative": [
+         "Sphynx cat portrait",
+         "Hairless cat Sphynx"
+        ],
+        "nota": "CANADA, 1966",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Thailandia c'è il siamese: il nome viene dal Siam.",
+    "cosa_si_vede": "Thailandia: siamese",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Thailandia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "siamese",
+        "cerca": "Siamese cat",
+        "alternative": [
+         "Siamese cat blue eyes",
+         "Seal point Siamese cat"
+        ],
+        "nota": "SIAM"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno il Maine Coon, un gigante: supera il metro.",
+    "cosa_si_vede": "Stati Uniti: Maine Coon",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Maine Coon",
+        "cerca": "Maine Coon cat",
+        "alternative": [
+         "Maine Coon",
+         "Maine Coon cat portrait"
+        ],
+        "nota": "OLTRE 1 METRO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Turchia ha il van turco, il gatto che ama nuotare.",
+    "cosa_si_vede": "Turchia: van turco",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Turchia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "van turco",
+        "cerca": "Turkish Van cat",
+        "alternative": [
+         "Turkish Van",
+         "Van cat"
+        ],
+        "nota": "NUOTA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Russia ha il blu di Russia, grigio argento e occhi verdi.",
+    "cosa_si_vede": "Russia: blu di Russia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "blu di Russia",
+        "cerca": "Russian Blue cat",
+        "alternative": [
+         "Russian Blue",
+         "Russian Blue cat portrait"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Norvegia ha il gatto delle foreste: per la leggenda trainava il carro di Freya.",
+    "cosa_si_vede": "Norvegia: gatto delle foreste norvegesi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Norvegia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "gatto delle foreste",
+        "cerca": "Norwegian Forest Cat",
+        "alternative": [
+         "Norwegian forest cat",
+         "Skogkatt"
+        ],
+        "nota": "LEGGENDA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Giappone ha il bobtail, con la coda a pon pon: è il gatto del maneki neko.",
+    "cosa_si_vede": "Giappone: bobtail giapponese, maneki neko",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bobtail giapponese",
+        "cerca": "Japanese Bobtail cat",
+        "alternative": [
+         "Japanese Bobtail"
+        ]
+       },
+       {
+        "nome": "maneki neko",
+        "cerca": "Maneki-neko",
+        "alternative": [
+         "Maneki neko figurine",
+         "Maneki-neko statue"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Egitto ha il mau egiziano, l'unico gatto nato con le macchie.",
+    "cosa_si_vede": "Egitto: mau egiziano",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "mau egiziano",
+        "cerca": "Egyptian Mau cat",
+        "alternative": [
+         "Egyptian Mau",
+         "Egyptian Mau spotted cat"
+        ],
+        "nota": "MACCHIE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E qui in Italia abbiamo i gatti di Torre Argentina, a Roma, dove fu ucciso Giulio Cesare, e la festa del gatto a febbraio.",
+    "cosa_si_vede": "Italia: gatti di Torre Argentina, Giulio Cesare, festa del gatto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "gatti di Torre Argentina",
+        "cerca": "Cats Largo di Torre Argentina",
+        "alternative": [
+         "Largo di Torre Argentina cats",
+         "Torre Argentina cat sanctuary"
+        ]
+       },
+       {
+        "nome": "Giulio Cesare",
+        "cerca": "Julius Caesar Tusculum bust",
+        "alternative": [
+         "Bust of Julius Caesar",
+         "Gaius Julius Caesar bust"
+        ]
+       },
+       {
+        "nome": "festa del gatto",
+        "cerca": "Tabby cat portrait",
+        "alternative": [
+         "Domestic tabby cat",
+         "Cat portrait"
+        ],
+        "nota": "17 FEBBRAIO"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "sphynx: nato a Toronto nel 1966 (gattina Prune), non in Egitto",
+   "mau egiziano: 'unico gatto domestico maculato per natura', non 'il più veloce' (dato incerto)",
+   "Freya: detto come leggenda",
+   "Maine Coon: 'uno dei più grandi', record Guinness di lunghezza 123 cm (Stewie)",
+   "Italia alla fine con 3 cose (regola 19/12)"
+  ],
+  "ricerca": {
+   "storia_vera": "razze di gatto per paese",
+   "fatti": [
+    "Lo sphynx nasce in Canada (Toronto) nel 1966 da una mutazione naturale.",
+    "Siamese: dal Siam, nome storico della Thailandia.",
+    "Maine Coon: tra le razze più grandi; il record di lunghezza (Stewie) era 123 cm.",
+    "Van turco: noto come 'gatto che nuota', dalla zona del lago di Van.",
+    "Blu di Russia: pelo grigio-blu argentato, occhi verdi, detto anche gatto di Arcangelo.",
+    "Nella mitologia norrena il carro di Freya è trainato da gatti.",
+    "Il maneki-neko è spesso raffigurato come un bobtail giapponese.",
+    "Mau egiziano: unica razza domestica maculata in modo naturale.",
+    "La colonia felina di Largo di Torre Argentina sta tra le rovine dove fu ucciso Cesare (Curia di Pompeo).",
+    "In Italia il 17 febbraio è la Festa nazionale del gatto (dal 1990)."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Sphynx_cat",
+    "https://cfa.org/sphynx/",
+    "https://en.wikipedia.org/wiki/Siamese_cat",
+    "https://en.wikipedia.org/wiki/Maine_Coon",
+    "https://en.wikipedia.org/wiki/Turkish_Van",
+    "https://en.wikipedia.org/wiki/Russian_Blue",
+    "https://en.wikipedia.org/wiki/Freyja",
+    "https://en.wikipedia.org/wiki/Japanese_Bobtail",
+    "https://en.wikipedia.org/wiki/Egyptian_Mau",
+    "https://en.wikipedia.org/wiki/Largo_di_Torre_Argentina",
+    "https://it.wikipedia.org/wiki/Festa_del_gatto"
+   ]
+  }
+ }
+}

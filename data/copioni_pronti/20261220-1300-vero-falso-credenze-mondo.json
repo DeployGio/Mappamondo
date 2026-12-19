@@ -1,0 +1,440 @@
+{
+ "argomento": "Vero o falso: le cose che tutti credono sul mondo",
+ "angolo": "credenze diffuse sul mondo (Muraglia dallo spazio, capitale dei Paesi Bassi, tori e rosso) alternate a verità incredibili (canguri, zanzare in Islanda, Sahara verde); finale in Italia",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "vero o falso",
+ "famiglia": "geografia",
+ "soggetto": "luoghi",
+ "stile": "cerchio",
+ "voce": "it-IT-IsabellaNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "copione": {
+  "filo_narrativo": "nove affermazioni sul mondo, metà vere e metà false; le false sono cose che quasi tutti credono vere; dopo ogni verdetto la spiegazione in una frase; si chiude in Italia",
+  "titolo": "Vero o falso: le cose che tutti credono sul mondo 🌍",
+  "descrizione": "La Muraglia cinese si vede dallo spazio? La capitale dei Paesi Bassi è L'Aia? Il rosso fa arrabbiare i tori? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #veroofalso #quiz #geografia #mondo #mappa #curiosità",
+  "tag": [
+   "vero o falso",
+   "quiz",
+   "geografia",
+   "miti",
+   "muraglia cinese",
+   "canguri",
+   "islanda",
+   "mondo",
+   "mappa",
+   "shorts"
+  ],
+  "musica": "Energica-07",
+  "copertina": [
+   "VERO",
+   "O FALSO?"
+  ],
+  "voce": "it-IT-IsabellaNeural",
+  "stile": "cerchio",
+  "ordine": "fisso",
+  "durata_max": 75,
+  "pronuncia": {
+   "Ottawa": "Òttaua",
+   "L'Aia": "L'Àia",
+   "Ciad": "Ciàd"
+  },
+  "scene": [
+   {
+    "testo": "Vero o falso? In Australia ci sono più canguri che persone. ⏱ Vero! Quasi il doppio.",
+    "cosa_si_vede": "Australia: canguri",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "canguri",
+        "cerca": "Kangaroo",
+        "alternative": [
+         "Red kangaroo",
+         "Eastern grey kangaroo"
+        ],
+        "nota": "PIÙ DI NOI",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Grande Muraglia cinese si vede dallo spazio. ⏱ Falso! È lunga, ma stretta come una strada.",
+    "cosa_si_vede": "Cina: Grande Muraglia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Grande Muraglia",
+        "cerca": "Great Wall of China",
+        "alternative": [
+         "Great Wall Mutianyu",
+         "Great Wall of China Jinshanling"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Islanda non ci sono zanzare. ⏱ Vero! È uno dei pochi paesi senza.",
+    "cosa_si_vede": "Islanda: zanzara",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Islanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "zanzara",
+        "cerca": "Mosquito",
+        "alternative": [
+         "Culex mosquito",
+         "Aedes mosquito"
+        ],
+        "nota": "ZERO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La capitale dei Paesi Bassi è L'Aia. ⏱ Falso! È Amsterdam: all'Aia c'è il governo.",
+    "cosa_si_vede": "Paesi Bassi: Amsterdam",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Paesi Bassi",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Amsterdam",
+        "cerca": "Amsterdam canals",
+        "alternative": [
+         "Amsterdam canal houses",
+         "Amsterdam Keizersgracht"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Russia ha undici fusi orari. ⏱ Vero! A ovest è sera, a est è già mattina.",
+    "cosa_si_vede": "Russia: fusi orari",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "undici fusi orari",
+        "cerca": "Moscow Kremlin clock Spasskaya tower",
+        "alternative": [
+         "Spasskaya Tower clock",
+         "Kremlin clock"
+        ],
+        "nota": "11 FUSI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Svizzera si parla lo svizzero. ⏱ Falso! Le lingue sono quattro: tedesco, francese, italiano e romancio.",
+    "cosa_si_vede": "Svizzera: quattro lingue",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Svizzera",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "quattro lingue",
+        "cerca": "Flag of Switzerland",
+        "alternative": [
+         "Swiss flag",
+         "Switzerland flag waving"
+        ],
+        "nota": "4 LINGUE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Sahara una volta era verde, con laghi e ippopotami. ⏱ Vero! Diecimila anni fa, in Ciad, c'era un lago enorme.",
+    "cosa_si_vede": "Ciad: Sahara, ippopotamo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Ciad",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "Sahara",
+        "cerca": "Sahara desert dunes",
+        "alternative": [
+         "Sahara Erg Chebbi",
+         "Sahara desert"
+        ]
+       },
+       {
+        "nome": "ippopotamo",
+        "cerca": "Hippopotamus",
+        "alternative": [
+         "Hippopotamus amphibius",
+         "Hippo"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "In Spagna il rosso fa arrabbiare i tori. ⏱ Falso! Non vedono il rosso: caricano il drappo che si muove.",
+    "cosa_si_vede": "Spagna: toro",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tori",
+        "cerca": "Spanish fighting bull",
+        "alternative": [
+         "Toro bravo",
+         "Fighting bull"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Italia ha più patrimoni UNESCO di tutti. ⏱ Vero! Più di sessanta. Quante ne hai indovinate? Scrivilo nei commenti!",
+    "cosa_si_vede": "Italia: patrimonio UNESCO",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "patrimonio UNESCO",
+        "cerca": "Colosseum Rome",
+        "alternative": [
+         "Colosseo",
+         "Colosseum exterior"
+        ],
+        "nota": "PIÙ DI 60"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "canguri: stime 2020-2023 tra 40 e 50 milioni contro circa 27 milioni di abitanti, 'quasi il doppio'",
+   "Paesi Bassi: Amsterdam capitale per la costituzione, all'Aia governo, parlamento e residenza del re",
+   "Svizzera: 'lingua svizzera non esiste', lo svizzero tedesco è un dialetto del tedesco",
+   "Sahara: periodo umido africano circa 11.000-5.000 anni fa, Mega-Ciad",
+   "tori: dicromatici, non vedono il rosso",
+   "UNESCO: Italia prima al mondo per numero di siti",
+   "Torre di Pisa evitata: era già nel vero o falso dei monumenti"
+  ],
+  "ricerca": {
+   "storia_vera": "credenze diffuse sul mondo",
+   "fatti": [
+    "In Australia si stimano 40-50 milioni di canguri, contro circa 27 milioni di persone.",
+    "La Grande Muraglia non è visibile a occhio nudo dall'orbita bassa (astronauti, NASA).",
+    "L'Islanda è uno dei pochi paesi senza zanzare.",
+    "La capitale dei Paesi Bassi è Amsterdam; il governo ha sede all'Aia.",
+    "La Russia ha 11 fusi orari.",
+    "La Svizzera ha 4 lingue nazionali: tedesco, francese, italiano, romancio.",
+    "Durante il periodo umido africano il Sahara era verde, con laghi (Mega-Ciad) e ippopotami.",
+    "I bovini sono dicromatici: il toro reagisce al movimento della muleta, non al colore.",
+    "L'Italia è il paese con più siti patrimonio dell'umanità UNESCO."
+   ],
+   "fonti": [
+    "https://www.abc.net.au/news/2023-06-26/kangaroo-population-numbers/102516584",
+    "https://en.wikipedia.org/wiki/Kangaroo",
+    "https://www.nasa.gov/image-article/great-wall/",
+    "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "https://en.wikipedia.org/wiki/Mosquito",
+    "https://www.bbc.com/travel/article/20230228-why-iceland-has-no-mosquitoes",
+    "https://en.wikipedia.org/wiki/Amsterdam",
+    "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "https://en.wikipedia.org/wiki/Languages_of_Switzerland",
+    "https://en.wikipedia.org/wiki/African_humid_period",
+    "https://en.wikipedia.org/wiki/Bull#Color_and_bullfighting",
+    "https://whc.unesco.org/en/list/stat"
+   ]
+  }
+ }
+}
