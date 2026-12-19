@@ -194,7 +194,9 @@
   "youtube": "oQJRkHxwFT4",
   "quando": "2026-12-19T11:41:51.292039+00:00",
   "tentativi": 5,
-  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261219160150CFDBA5DD7F7D47D24536'}"
+  "publish_id": "v_inbox_file~v2.7721059523704227862",
+  "inviato": "2026-12-19T16:55:59.753008+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261219-154641-20261219-1522-vero-o-falso-le-bandiere-del-mondo.mp4",
@@ -202,6 +204,7 @@
   "didascalia": "Vero o falso: le bandiere del mondo 🚩🌍 #veroofalso #quiz #bandiere #nepal #danimarca",
   "youtube": "rHbaL7J1QSM",
   "quando": "2026-12-19T15:46:45.600696+00:00",
-  "tentativi": 0
+  "tentativi": 1,
+  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612191656157EA30A3A387332CADDB6'}"
  }
 ]
