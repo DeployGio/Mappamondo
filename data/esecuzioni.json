@@ -2512,5 +2512,101 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T02:16:54.801612+00:00",
+  "argomento": "La bevanda nazionale di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 19.3,
+   "sottotitoli": 14.2,
+   "remotion": 737.8,
+   "controllo qualità": 4.9
+  },
+  "esito": "in uscita 19/12 03:45",
+  "fonte_copione": "claude_qui",
+  "titolo": "La bevanda di ogni paese 🍹🌍",
+  "descrizione": "Il mate si beve tutti dalla stessa cannuccia, il kvas è fatto col pane, la caipirinha è bevanda nazionale per legge... e in Italia? Qual è la bevanda del tuo paese? Scrivilo nei commenti!\n\n#shorts #bevande #mondo #mappa #curiosità #caffè",
+  "tag": [
+   "bevande",
+   "bevanda nazionale",
+   "mate",
+   "sake",
+   "pisco",
+   "caipirinha",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "In Argentina si beve il mate, tutti dalla stessa cannuccia di metallo. In Giappone il sake: si fa col riso, fermentato come la birra. In Perù il pisco, un'acquavite d'uva: anche il Cile giura che è suo. In Russia il kvas, una bevanda fatta col pane nero. In Kazakistan il kumis, latte di cavalla lasciato fermentare. In India il chai, tè bollito insieme al latte e alle spezie. In Corea del Sud il soju: il Jinro è il liquore più venduto al mondo. In Brasile la caipirinha: una legge la dichiara bevanda tipica del paese. In Etiopia il caffè: la leggenda dice che lo scoprì un pastore guardando le sue capre. E qui in Italia abbiamo l'espresso, lo spritz, il limoncello e il chinotto.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "soju: il primato è del marchio Jinro (liquore più venduto al mondo per volumi), detto così",
+   "caffè in Etiopia detto come leggenda (Kaldi)",
+   "caipirinha: decreto brasiliano 4.851/2003 la definisce bevanda tipica",
+   "Italia alla fine (regola 19/12)"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 47.5,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261219-0216-la-bevanda-nazionale-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.4,
+   "durata_s": 47.5,
+   "parole_al_secondo": 2.61,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Traditional mate set calabash gourd with La Merced yerba mate.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Tokkuri sake2.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Pisco sour 20100613b.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Kwas chlebowy (EKO-NATURA).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Shubat vs Kumis.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Masala chai.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Bottle soju.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Cocktail Caipirinha raw.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Coffee ceremony of Ethiopia and Eritrea 4.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Cup of espresso 02.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Aperol Spritz 2014a.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Limoncello fron Sorrento 02.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Museo Alpino Duca degli Abruzzi, Courmayeur 02.jpg (CC BY-SA 4.0)"
+  ],
+  "pubblicazione": "2026-12-19T03:45:00+01:00",
+  "durata_totale_s": 780.1,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
