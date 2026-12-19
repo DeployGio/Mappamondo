@@ -35,5 +35,47 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261219-0925-il-gatto-di-ogni-paese.mp4",
+    "ora": "2026-12-20T10:00:00+01:00",
+    "ora_locale": "2026-12-20 10:00",
+    "item": {
+      "argomento": "Il gatto di ogni paese",
+      "angolo": "la razza di gatto di ogni paese con il dettaglio che non sai (lo sphynx è canadese, il van turco nuota); finale in Italia con i gatti di Torre Argentina e la festa del gatto",
+      "formato": "atlante mondo"
+    },
+    "copione": {
+      "titolo": "Il gatto di ogni paese 🐈🌍",
+      "descrizione": "Lo sphynx non è egiziano, il van turco ama nuotare, il Maine Coon supera il metro... e in Italia i gatti vivono dove fu ucciso Giulio Cesare. Qual è il gatto del tuo paese? Scrivilo nei commenti!\n\n#shorts #storia #curiosità #gatti #razzedigatti #sphynx #siamese #mainecoon\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:1 adult cat Sphynx. img 047.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Siamese cat HD.jpg (CC0)\nImmagine: Wikimedia Commons, File:Maine Coon male NO Sigdalskauen Balder.jpg (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Turkish Van cat transparent.png (CC BY-SA 4.0)\nImmagine: Wikimedia Commons, File:Russian Blue Cat American type.jpg (CC BY 2.0)\nImmagine: Wikimedia Commons, File:Norwegian Forest Cat in snow.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Japanese bobtail prone.jpg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Maneki-neko-ja.jpg (CC BY-SA 3.0)\nImmagine: Wikimedia Commons, File:Egyptian Mau Bronze.jpg (CC BY 2.0)\nImmagine: Wikimedia Commons, File:The Largo di Torre Argentina is a historic square in Rome.jpg (CC0)\nImmagine: Wikimedia Commons, File:Retrato de Julio César (26724093101) (cropped).jpg (Public domain)\nImmagine: Wikimedia Commons, File:Cat November 2010-1a.jpg (CC BY-SA 3.0)",
+      "tag": [
+        "gatti",
+        "razze di gatti",
+        "sphynx",
+        "siamese",
+        "maine coon",
+        "animali",
+        "mondo",
+        "mappa",
+        "curiosità",
+        "shorts"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:1 adult cat Sphynx. img 047.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Siamese cat HD.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:Maine Coon male NO Sigdalskauen Balder.jpg (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Turkish Van cat transparent.png (CC BY-SA 4.0)",
+        "Immagine: Wikimedia Commons, File:Russian Blue Cat American type.jpg (CC BY 2.0)",
+        "Immagine: Wikimedia Commons, File:Norwegian Forest Cat in snow.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Japanese bobtail prone.jpg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Maneki-neko-ja.jpg (CC BY-SA 3.0)",
+        "Immagine: Wikimedia Commons, File:Egyptian Mau Bronze.jpg (CC BY 2.0)",
+        "Immagine: Wikimedia Commons, File:The Largo di Torre Argentina is a historic square in Rome.jpg (CC0)",
+        "Immagine: Wikimedia Commons, File:Retrato de Julio César (26724093101) (cropped).jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Cat November 2010-1a.jpg (CC BY-SA 3.0)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]
