@@ -1,0 +1,429 @@
+{
+ "argomento": "Vero o falso: le bandiere del mondo",
+ "angolo": "bandiere strane e credenze diffuse (stelle americane, sole giapponese, bandiera più antica); finale sul tricolore nato a Reggio Emilia",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "vero o falso",
+ "famiglia": "simboli",
+ "soggetto": "oggetti",
+ "stile": "bolla",
+ "voce": "it-IT-DiegoNeural",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "copione": {
+  "filo_narrativo": "nove affermazioni sulle bandiere, metà vere e metà false; le false sono cose che quasi tutti credono; spiegazione dopo ogni verdetto; finale sul tricolore",
+  "titolo": "Vero o falso: le bandiere del mondo 🚩🌍",
+  "descrizione": "La bandiera più antica è inglese? Le stelle americane sono 13? Il Giappone ha i raggi? Quante ne hai indovinate? Scrivilo nei commenti!\n\n#shorts #veroofalso #quiz #bandiere #mondo #mappa #curiosità",
+  "tag": [
+   "vero o falso",
+   "quiz",
+   "bandiere",
+   "nepal",
+   "danimarca",
+   "tricolore",
+   "geografia",
+   "mondo",
+   "mappa",
+   "shorts"
+  ],
+  "musica": "Energica-09",
+  "copertina": [
+   "VERO",
+   "O FALSO?"
+  ],
+  "voce": "it-IT-DiegoNeural",
+  "stile": "bolla",
+  "ordine": "fisso",
+  "durata_max": 75,
+  "pronuncia": {
+   "Mozambico": "Mozambìco",
+   "kalashnikov": "kalàscnikov"
+  },
+  "scene": [
+   {
+    "testo": "Vero o falso? Il Nepal ha l'unica bandiera nazionale che non ha quattro lati. ⏱ Vero! Sono due triangoli.",
+    "cosa_si_vede": "Nepal: bandiera del Nepal",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Nepal",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera del Nepal",
+        "cerca": "Flag of Nepal",
+        "alternative": [
+         "Nepal flag",
+         "Flag of Nepal waving"
+        ],
+        "nota": "2 TRIANGOLI",
+        "anim": "grande"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La bandiera più antica ancora in uso è quella inglese. ⏱ Falso! È quella della Danimarca, da più di sette secoli.",
+    "cosa_si_vede": "Danimarca: bandiera della Danimarca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Danimarca",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera della Danimarca",
+        "cerca": "Flag of Denmark",
+        "alternative": [
+         "Dannebrog",
+         "Denmark flag waving"
+        ],
+        "nota": "LA PIÙ ANTICA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La bandiera del Paraguay ha due facce diverse. ⏱ Vero! Davanti e dietro ha due stemmi.",
+    "cosa_si_vede": "Paraguay: bandiera del Paraguay",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Paraguay",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera del Paraguay",
+        "cerca": "Flag of Paraguay",
+        "alternative": [
+         "Paraguay flag",
+         "Flag of Paraguay waving"
+        ],
+        "nota": "2 FACCE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La bandiera della Svizzera è rettangolare come quasi tutte. ⏱ Falso! È quadrata, come quella del Vaticano.",
+    "cosa_si_vede": "Svizzera: bandiera svizzera",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Svizzera",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera svizzera",
+        "cerca": "Swiss flag waving",
+        "alternative": [
+         "Flag of Switzerland on pole",
+         "Swiss flag"
+        ],
+        "nota": "QUADRATA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Mozambico ha un fucile sulla bandiera. ⏱ Vero! Un kalashnikov, simbolo dell'indipendenza.",
+    "cosa_si_vede": "Mozambico: bandiera del Mozambico",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Mozambico",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera del Mozambico",
+        "cerca": "Flag of Mozambique waving",
+        "alternative": [
+         "Mozambique flag on pole",
+         "Flag of Mozambique"
+        ],
+        "nota": "FUCILE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Le stelle della bandiera americana sono tredici. ⏱ Falso! Sono cinquanta, una per stato: tredici sono le strisce.",
+    "cosa_si_vede": "Stati Uniti: bandiera americana",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera americana",
+        "cerca": "American flag waving",
+        "alternative": [
+         "Flag of the United States on pole",
+         "US flag"
+        ],
+        "nota": "50 STELLE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Libia ha avuto una bandiera tutta verde. ⏱ Vero! Dal 1977 al 2011.",
+    "cosa_si_vede": "Libia: bandiera verde",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Libia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera verde",
+        "cerca": "Flag of Libya 1977-2011",
+        "alternative": [
+         "Libyan Jamahiriya flag",
+         "Green flag of Libya"
+        ],
+        "nota": "1977-2011"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La bandiera del Giappone ha il sole con i raggi. ⏱ Falso! È solo un cerchio rosso.",
+    "cosa_si_vede": "Giappone: bandiera del Giappone",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "bandiera del Giappone",
+        "cerca": "Flag of Japan",
+        "alternative": [
+         "Japan flag",
+         "Flag of Japan waving"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il tricolore italiano è nato a Reggio Emilia. ⏱ Vero! Nel 1797. Quante ne hai indovinate? Scrivilo nei commenti!",
+    "cosa_si_vede": "Italia: tricolore",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "elementi": [
+       {
+        "nome": "tricolore",
+        "cerca": "Flag of Italy",
+        "alternative": [
+         "Italian flag waving",
+         "Tricolore italiano"
+        ],
+        "nota": "1797"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Danimarca: Dannebrog in uso almeno dal XIV secolo ('più di sette secoli', la leggenda dice 1219)",
+   "Svizzera: bandiera nazionale quadrata (la bandiera dei battelli è rettangolare)",
+   "Giappone: Hinomaru; il sol levante con raggi è la bandiera della marina/Forze di autodifesa marittime",
+   "Libia: bandiera verde di Gheddafi 1977-2011"
+  ],
+  "ricerca": {
+   "storia_vera": "bandiere del mondo",
+   "fatti": [
+    "Il Nepal ha l'unica bandiera nazionale non rettangolare (due pennoni triangolari).",
+    "Il Dannebrog danese è la più antica bandiera nazionale in uso continuo.",
+    "Il Paraguay ha stemmi diversi su fronte e retro.",
+    "Svizzera e Vaticano hanno bandiere quadrate.",
+    "La bandiera del Mozambico raffigura un AK-47.",
+    "La bandiera USA ha 50 stelle (stati) e 13 strisce (colonie).",
+    "La Libia ebbe una bandiera interamente verde dal 1977 al 2011.",
+    "La bandiera del Giappone è un disco rosso; quella con raggi è della marina.",
+    "Il tricolore fu adottato dalla Repubblica Cispadana a Reggio Emilia il 7 gennaio 1797."
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+    "https://en.wikipedia.org/wiki/Flag_of_Denmark",
+    "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+    "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+    "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+    "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+    "https://en.wikipedia.org/wiki/Flag_of_Libya",
+    "https://en.wikipedia.org/wiki/Flag_of_Japan",
+    "https://it.wikipedia.org/wiki/Bandiera_d%27Italia"
+   ]
+  }
+ },
+ "extra": "Gio 19/12 13:55: pubblicato subito, fuori palinsesto"
+}
