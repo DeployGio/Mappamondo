@@ -19,18 +19,19 @@ canale:
   nicchia: "giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "curiosi 13-40 anni"
-  tono: "veloce e giocoso, una frase cortissima per paese, sempre un fatto vero e sorprendente"
+  tono: "calmo e chiaro, senza fretta: per ogni paese la cosa e in mezza frase il perché è curiosa (spiegare, non solo elencare). Gio 19/12"
   cta_finale: ""   # niente CTA a voce: il finale fa ripartire il video in loop
 
 video:
-  durata_secondi: [20, 40]     # durata target del parlato (min, max). Gio 18/12: tra 20 e 40 s, scelta a caso per ogni giro
-  video_al_giorno: 3   # Gio 15/12 sera: "non più 6 video ma 3 fatti bene"
+  durata_secondi: [40, 60]     # durata target del parlato (min, max). Gio 19/12: il giro del mondo dura tra 40 e 60 s
+  video_al_giorno: 2   # Gio 19/12: da oggi 2 video al giorno, un giro del mondo e un vero o falso
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["09:00", "13:00", "18:00"]   # li lancia anche il task "Mappamondo orari 9-13-18"
+  orari_pubblicazione: ["10:00", "13:00"]   # Gio 19/12: giro del mondo alle 10, vero o falso alle 13
   # Gio 17/12 (sostituisce lo schema del 16/12): il format principale è il giro del mondo classico, alle 9:00 e alle 18:00;
   # alle 13:00 un giorno indovina e un giorno vero o falso (lista = alternanza, il primo vale il giorno "alterna_dal").
   # Lo applica clipping/palinsesto.py; `python3 -m clipping.palinsesto` mostra quale copione va a quale orario.
-  format_orari: {"09:00": classico, "13:00": [indovina, "vero o falso"], "18:00": classico}
+  # Gio 19/12 (sostituisce lo schema del 17/12): 10:00 giro del mondo, 13:00 vero o falso tutti i giorni. Niente più indovina.
+  format_orari: {"10:00": classico, "13:00": "vero o falso"}
   alterna_dal: "2026-12-18"   # 18/12 indovina, 19/12 vero o falso, 20/12 indovina...
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
@@ -62,18 +63,20 @@ copione:
 voce:
   motore: "edge"               # voci neurali Edge, gratis
   edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
-  edge_velocita: "+5%"
+  edge_velocita: "+0%"
   # Gio 16/12: tempi giusti per ogni format (punti % in più sulla velocità della voce). Quiz e vero o falso
   # restano al ritmo normale: lì contano le pause con l'orologio (⏱).
-  ritmo_format: {elenco: 6, classifica: 4, record: 6, sorpresa: 4, confronto: 3, quiz: 0, "vero o falso": 0}
+  # Gio 19/12 "non andare di fretta, abbassa un po' la velocità": niente accelerazioni per format.
+  ritmo_format: {elenco: 0, classifica: 0, record: 0, sorpresa: 0, confronto: 0, quiz: 0, "vero o falso": 0}
   edge_tono: "+0Hz"
   rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
     # 14/12: Edge oggi offre in italiano solo Diego e Isabella (Elsa e Giuseppe non sono più nell'elenco).
     # Gio 14/12 "cambiare voce ogni tanto, più energico": si aggiungono le voci multilingue (più espressive, dicono bene
     # i nomi stranieri); la pronuncia "all'italiana" di data/pronuncia.json vale solo per le voci it-IT.
     # Gio 15/12 sera: si resta su Edge, ma solo voci italiane (le americane avevano l'accento)
-    - {voce: "it-IT-IsabellaNeural", velocita: "+15%", tono: "+2Hz"}
-    - {voce: "it-IT-DiegoNeural", velocita: "+18%", tono: "+2Hz"}
+    # Gio 19/12: più lente (erano +15% e +18%)
+    - {voce: "it-IT-IsabellaNeural", velocita: "+6%", tono: "+2Hz"}
+    - {voce: "it-IT-DiegoNeural", velocita: "+8%", tono: "+2Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
