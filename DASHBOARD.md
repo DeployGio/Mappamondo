@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 02:00_
+_Aggiornata: 19/12/2026 11:52_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 31 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 33 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 19/12 10:25 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 45.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
+| 19/12 03:16 | La bevanda di ogni paese 🍹🌍 | atlante mondo | 47.5 s | in uscita 19/12 03:45 | 19/12 03:45 | — |
 | 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
 | 18/12 13:25 | Vero o falso: cosa è nato in Italia? ☕🇮🇹 | atlante paese | 60.3 s | bloccato: durata 60s | — | — |
 | 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
@@ -73,31 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 23:41 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 36.1 s | generato (non caricato) | — | — |
 | 15/12 23:05 | I dolci di Natale di ogni paese 🎄🍰🌍 | atlante mondo | 35.9 s | da caricare | — | — |
 | 15/12 13:09 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.3 s | generato (non caricato) | — | — |
-| 15/12 12:42 | Il dolce di Natale di ogni regione 🎄🇮🇹 | atlante paese | 39.0 s | generato (non caricato) | — | — |
-| 15/12 08:07 | Il portafortuna di ogni paese 🍀🌍 | atlante mondo | 42.0 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Vero o falso: i monumenti d'Europa 🗼🌍**
+**Il gatto di ogni paese 🐈🌍**
 
-- Argomento: Vero o falso: i monumenti più famosi d'Europa
+- Argomento: Il gatto di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 10.3s, sottotitoli 6.8s, remotion 451.1s, controllo qualità 3.5s
+- Tempi: copione 0.0s, voce 11.2s, sottotitoli 9.3s, remotion 629.8s, controllo qualità 3.6s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 51.2s · 1.68 parole/s · Volume -16.7 LUFS
+- Voto copione: 8/10 · Durata 45.4s · 2.78 parole/s · Volume -15.4 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 51s fuori dall'obiettivo 25-45s
 
-![Anteprima scene](data/anteprime/20261218-1234-vero-o-falso-i-monumenti-pi-famosi-d-europa.jpg)
+![Anteprima scene](data/anteprime/20261219-0925-il-gatto-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La salvò la radio. In Germania, Neuschwanstein ha ispirato il castello di Disney. ⏱ Vero! In Danimarca, la Sirenetta è alta più di dieci metri. ⏱ Falso! Poco più di un metro. In Italia, la Torre di Pisa è storta apposta. ⏱ Falso! Colpa del terreno. In Belgio, il Manneken Pis ha più di mille vestiti. ⏱ Vero! A Londra, Big Ben è il nome della torre. ⏱ Falso! È la campana. E in Francia? La Torre Eiffel.
+In Canada è nato lo sphynx, il gatto senza pelo: tutti lo credono egiziano. In Thailandia c'è il siamese: il nome viene dal Siam. Gli Stati Uniti hanno il Maine Coon, un gigante: supera il metro. La Turchia ha il van turco, il gatto che ama nuotare. La Russia ha il blu di Russia, grigio argento e occhi verdi. La Norvegia ha il gatto delle foreste: per la leggenda trainava il carro di Freya. Il Giappone ha il bobtail, con la coda a pon pon: è il gatto del maneki neko. L'Egitto ha il mau egiziano, l'unico gatto nato con le macchie. E qui in Italia abbiamo i gatti di Torre Argentina, a Roma, dove fu ucciso Giulio Cesare, e la festa del gatto a febbraio.
 
 </details>
 
@@ -110,16 +109,19 @@ Vero o falso? La Torre Eiffel doveva essere smontata dopo 20 anni. ⏱ Vero! La 
 5. 
 6. 
 7. 
+8. 
+9. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Eiffel: permesso di 20 anni, salvata perché utile come antenna radio (sito ufficiale della torre)
-- Pisa: falso che sia storta apposta, pende per il terreno molle
-- Manneken Pis: 'più di mille vestiti' (il millesimo è del 2018, oggi oltre 1.100)
-- Sirenetta: 1,25 m
-- credenze false scelte tra quelle diffuse (Big Ben = torre, Pisa apposta), non inventate
+- sphynx: nato a Toronto nel 1966 (gattina Prune), non in Egitto
+- mau egiziano: 'unico gatto domestico maculato per natura', non 'il più veloce' (dato incerto)
+- Freya: detto come leggenda
+- Maine Coon: 'uno dei più grandi', record Guinness di lunghezza 123 cm (Stewie)
+- Italia alla fine con 3 cose (regola 19/12)
+- prova 19/12: blu di Russia mostrava un gatto senza pelo, bobtail una macchia bianca: ricerche più precise
 
 </details>
 
