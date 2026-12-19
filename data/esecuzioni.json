@@ -2800,5 +2800,94 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T11:11:05.128363+00:00",
+  "argomento": "Il castello più incredibile di ogni regione d'Italia",
+  "formato": "atlante paese",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 10.4,
+   "sottotitoli": 6.5,
+   "remotion": 422.7,
+   "controllo qualità": 2.3
+  },
+  "esito": "in uscita 19/12 12:50",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il castello più incredibile di ogni regione 🏰🇮🇹",
+  "descrizione": "Castel del Monte è sulla moneta da un centesimo, Rocca Calascio a 1.460 metri, Castel Sant'Angelo era una tomba... Qual è il castello della tua regione? Scrivilo nei commenti!\n\n#shorts #castelli #italia #regioni #mappa #storia",
+  "tag": [
+   "castelli",
+   "italia",
+   "regioni",
+   "castel del monte",
+   "rocca calascio",
+   "gradara",
+   "storia",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "In Puglia, Castel del Monte: ce l'hai in tasca, è sul centesimo. In Friuli, Miramare, costruito sul mare per un arciduca. In Abruzzo, Rocca Calascio, a 1.460 metri: set di Ladyhawke. Nelle Marche, Gradara, il castello di Paolo e Francesca. Nel Lazio, Castel Sant'Angelo: prima era la tomba di un imperatore. In Lombardia, il Castello Sforzesco: dentro c'è una sala dipinta da Leonardo. In Valle d'Aosta, Fénis, tutto torri e merli. E in Puglia? Castel del Monte, quello sulla moneta da un centesimo.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Rocca Calascio: 1.460 metri (Wikipedia, italia.it), 'tra i più alti' invece di 'il più alto d'Italia'",
+   "Castel Sant'Angelo: 'prima era la tomba di un imperatore' (mausoleo di Adriano)",
+   "Sforzesco: la Sala delle Asse è dipinta da Leonardo (restaurata), detto senza date",
+   "nomi delle regioni brevi per la scritta in alto (Friuli, non Friuli-Venezia Giulia)"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 40.3,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261219-1111-il-castello-pi-incredibile-di-ogni-regione-d-itali.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 40.3,
+   "parole_al_secondo": 2.06,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Castel del Monte, Andria.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Miramare Castle (Trieste, Italy).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Rocca Calascio -Castello- 2015 by-RaBoe 075.jpg (CC BY-SA 3.0 de)",
+   "Immagine: Wikimedia Commons, File:Gradara green.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Castel Sant'Angelo at dusk, Rome, Italy.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Castello Sforzesco (Milan) - main entrance.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Castello di Fenis-16.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Castel del Monte BW 2016-10-14 13-15-58.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-19T12:50:00+01:00",
+  "durata_totale_s": 445.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
