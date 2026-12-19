@@ -423,7 +423,29 @@
     "https://en.wikipedia.org/wiki/Flag_of_Japan",
     "https://it.wikipedia.org/wiki/Bandiera_d%27Italia"
    ]
-  }
+  },
+  "affermazioni": [
+   "Il Nepal ha l'unica bandiera nazionale non rettangolare (due pennoni triangolari).",
+   "Il Dannebrog danese è la più antica bandiera nazionale in uso continuo.",
+   "Il Paraguay ha stemmi diversi su fronte e retro.",
+   "Svizzera e Vaticano hanno bandiere quadrate.",
+   "La bandiera del Mozambico raffigura un AK-47.",
+   "La bandiera USA ha 50 stelle (stati) e 13 strisce (colonie).",
+   "La Libia ebbe una bandiera interamente verde dal 1977 al 2011.",
+   "La bandiera del Giappone è un disco rosso; quella con raggi è della marina.",
+   "Il tricolore fu adottato dalla Repubblica Cispadana a Reggio Emilia il 7 gennaio 1797."
+  ],
+  "credits": [
+   "Immagine: Wikimedia Commons, File:Nilgiri Peak viewed from Jomsom airfield.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Dannebrog on a lapel pin.png (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Bandera de Paraguay (1954-1988).png (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Swiss Flag.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:TT CMZ-AF-GT E 2-1 6 19 - Beira near Club.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Waving Californian and American flag at Old Sacramento.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Libyan Element - Occupy Ottawa 2011.jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Italian flag in Vittoriano.jpg (CC0)"
+  ]
  },
- "extra": "Gio 19/12 13:55: pubblicato subito, fuori palinsesto"
+ "extra": "Gio 19/12 13:55: pubblicato subito, fuori palinsesto",
+ "rifacimento": "bloccato dal controllo qualità: durata 106s"
 }
