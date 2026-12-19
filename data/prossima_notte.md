@@ -1,3 +1,7 @@
+# Notte del 20/12
+- 19/12 notte: scritti gatti (20/12 10:00) e vero o falso credenze del mondo (20/12 13:00). Per il 21/12 e il 22/12 mancano i vero o falso (palinsesto: castelli e fiori sono classici, finirebbero alle 13). Taxi (21/12 10:00) è sotto i 40 s: allungarlo o rifarlo (regola 19/12). Primo giro fatto il 19/12, prossimo il 22/12 (rapporto: data/rapporti/giro-2026-12-19.md).
+- Lo step `solo_foto` citato in claude-qui.md non esiste nel workflow "Monta i video" del motore: si usa `prova` con il copione intero.
+
 # PRIMA DI TUTTO (notte del 19/12)
 - Gio 17/12 sera (via di mezzo): nel giro del mondo classico di base niente intro, la prima frase è già la prima tappa
   ("In Belgio ci sono i bretzel."). Frase breve solo se serve a capire l'argomento (raviolo, pasta). Vedi claude-qui.md.
