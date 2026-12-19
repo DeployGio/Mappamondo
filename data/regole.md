@@ -1,6 +1,15 @@
 # Regole di stile del canale Il Mappamondo
 (Aggiornate dalla sessione notturna in base alle statistiche e ai commenti di Gio.)
 
+## Gio 19/12: vale sopra le regole qui sotto quando sono in contrasto
+- 2 video al giorno: 10:00 giro del mondo (40-60 s), 13:00 vero o falso. Niente indovina, niente 18:00.
+- Più lento: 7-10 tappe da 4-6 s nel giro del mondo (non 1,5-2,5 s).
+- Vero o falso: minimo 90 s, 8-10 affermazioni, pausa lunga per indovinare, dopo ogni verdetto la spiegazione in una frase, false = credenze diffuse, difficoltà che sale, `"durata_max": 75` nel copione.
+- Spiegare, non solo elencare: per ogni tappa la cosa + mezza frase sul perché è curiosa. Modello: animali pericolosi (22.800 views) e razze di cane (6.700).
+- Pronuncia perfetta: ogni nome straniero in data/pronuncia.json, controllo Whisper dopo il montaggio.
+- Temi liberi e tutto vario. Immagine sempre centrata, intera e chiara. Zero errori: fatti su 2 fonti, prova foto prima di ogni montaggio.
+- Non valgono più: "durata 20-40 s", "1,5-2,5 secondi per tappa", "indovina alle 13:00 a giorni alterni", "giro corto 5 tappe", "vero o falso: 6 tappe al massimo".
+
 - Un video = una categoria vista sulla mappa (tutto il mondo, un continente o un solo paese diviso in regioni).
 - Una scena = una tappa: "In <paese>, <cosa>." Frasi cortissime, 1,5-2,5 secondi per tappa.
 - La prima frase dice subito la categoria ("Il dolce simbolo di ogni paese").
