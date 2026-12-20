@@ -109,7 +109,7 @@ montaggio:
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
   nuovi_per_volta: 20
-regia_testo: "fisso"   # Gio 18/12: il motore tiene il modo di raccontare di casa (data/regia/canale.md), niente cambia
+regia_testo: ""   # Gio 20/12: spento, il modo di raccontare è nella skill video-mappamondo (vecchio data/regia in archivio/)
 
 # TikTok via Buffer (Gio 20/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
 tiktok_buffer_canale: "il.mappamondo0"   # id Buffer 6b284cda01be4a856c8f1679
