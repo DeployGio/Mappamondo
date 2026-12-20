@@ -2,7 +2,7 @@
 
 La mattina i video vengono montati e messi da parte nella release privata "in-uscita" del repo, ognuno con il suo
 orario (data/in_uscita.json). All'orario, il workflow "Pubblica all'orario" li carica su YouTube già PUBBLICI.
-Così nessuno vede il video prima dell'uscita, e su YouTube esce davvero a quell'ora (utile per TikTok in parallelo).
+Così nessuno vede il video prima dell'uscita, e su YouTube esce davvero a quell'ora.
 """
 from __future__ import annotations
 
@@ -100,7 +100,7 @@ def _gia_usciti() -> tuple[set[str], set[str]]:
 
 def publish_due(cfg: dict) -> int:
     """Carica come PUBBLICI i video il cui orario è arrivato (o arriva entro ANTICIPO_MIN). Restituisce quanti."""
-    from . import tiktok, topics, youtube
+    from . import topics, youtube
     items = load()
     now = datetime.now(timezone.utc)
     due = [it for it in items if datetime.fromisoformat(it["ora"]) - timedelta(minutes=ANTICIPO_MIN) <= now]
@@ -137,7 +137,6 @@ def publish_due(cfg: dict) -> int:
                 left.append(it)
                 continue
             topics.record(it["item"], it["copione"], vid, it["ora"])
-            tiktok.accoda(path, it["copione"], vid)  # Gio 16/12: anche nelle bozze TikTok (se collegato)
             _gh("release", "delete-asset", TAG, it["file"], "-y")
             _gh("release", "delete-asset", TAG, cov.name, "-y")
             done += 1
