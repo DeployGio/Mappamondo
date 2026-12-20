@@ -207,7 +207,7 @@
   "tentativi": 1,
   "publish_id": "v_inbox_file~v2.7721075469889734658",
   "inviato": "2026-12-19T17:57:54.708101+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261219-223927-motore-prova-20261219-2207-la-fiaba-di-ogni-paese.mp4",
@@ -215,7 +215,8 @@
   "didascalia": "La fiaba di ogni paese 📚🌍 #fiabe #favole #Pinocchio #mondo #mappa",
   "youtube": "52s0hJXFL8E",
   "quando": "2026-12-19T22:39:31.707063+00:00",
-  "tentativi": 0
+  "tentativi": 1,
+  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261220011057A921F114DC66E769CC12'}"
  },
  {
   "file": "tt-20261219-230756-motore-prova-20261219-2230-la-fiaba-di-ogni-paese.mp4",
