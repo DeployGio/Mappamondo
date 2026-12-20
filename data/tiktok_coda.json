@@ -228,5 +228,13 @@
   "quando": "2026-12-19T23:07:59.359660+00:00",
   "tentativi": 1,
   "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261220063404EFD406F1B4586A6218EF'}"
+ },
+ {
+  "file": "tt-20261220-085758-20261220-0044-il-gatto-di-ogni-paese.mp4",
+  "titolo": "Il gatto di ogni paese 🐈🌍",
+  "didascalia": "Il gatto di ogni paese 🐈🌍 #gatti #razzedigatti #sphynx #siamese #mainecoon",
+  "youtube": "jw1fDd8bkl8",
+  "quando": "2026-12-20T08:58:01.908253+00:00",
+  "tentativi": 0
  }
 ]
