@@ -3825,5 +3825,86 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-20T20:19:26.158257+00:00",
+  "argomento": "Il cibo di strada di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.8,
+   "sottotitoli": 12.5,
+   "remotion": 1889.6,
+   "controllo qualità": 4.0
+  },
+  "esito": "in uscita 21/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il cibo di strada di ogni paese 🌮🌍",
+  "descrizione": "Il cibo di strada di ogni paese: i tacos al pastor, il takoyaki, il bunny chow, il tanghulu... e in Italia l'arancino! O arancina? Scrivilo nei commenti!\n\n#shorts #cibo #streetfood #mondo #mappa #curiosità",
+  "tag": [
+   "cibo di strada",
+   "street food",
+   "arancino",
+   "tacos",
+   "takoyaki",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il cibo di strada nel mondo. Il Messico ha i tacos al pastor, cotti allo spiedo. Il Giappone ha il takoyaki, palline con dentro il polpo. Il Belgio ha le patatine fritte nel cono, con la maionese. La Turchia ha il kebab, che gira sullo spiedo. La Thailandia ha il pad thai, cotto nel wok per strada. Gli Stati Uniti hanno l'hot dog di New York. Il Sudafrica ha il bunny chow, il curry dentro una pagnotta. Il Vietnam ha il bánh mì, il panino nato dalla baguette francese. L'India ha il samosa, il triangolo fritto e speziato. L'Argentina ha l'empanada, il fagottino ripieno di carne. La Nigeria ha il suya, lo spiedino piccante alla brace. La Cina ha il tanghulu, la frutta caramellata sullo stecco. E l'Italia ha l'arancino e la pizza al taglio. Arancino o arancina: tu come lo chiami? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 59.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261220-2019-il-cibo-di-strada-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 59.4,
+   "parole_al_secondo": 2.44,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Illustrazione AI (Pollinations)"
+  ],
+  "pubblicazione": "2026-12-21T13:00:00+01:00",
+  "durata_totale_s": 1927.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
