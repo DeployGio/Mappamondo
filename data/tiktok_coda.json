@@ -227,7 +227,9 @@
   "youtube": "FAw6jvvRkR4",
   "quando": "2026-12-19T23:07:59.359660+00:00",
   "tentativi": 2,
-  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612200858475BF0F7982A85D865C953'}"
+  "publish_id": "v_inbox_file~v2.7721361154337392662",
+  "inviato": "2026-12-20T12:26:16.591389+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261220-085758-20261220-0044-il-gatto-di-ogni-paese.mp4",
@@ -235,7 +237,10 @@
   "didascalia": "Il gatto di ogni paese 🐈🌍 #gatti #razzedigatti #sphynx #siamese #mainecoon",
   "youtube": "jw1fDd8bkl8",
   "quando": "2026-12-20T08:58:01.908253+00:00",
-  "tentativi": 0
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7721361299485526038",
+  "inviato": "2026-12-20T12:26:59.866199+00:00",
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261220-122518-20261220-1155-il-mezzo-di-trasporto-di-ogni-paese.mp4",
@@ -243,6 +248,7 @@
   "didascalia": "Il mezzo di trasporto di ogni paese 🛺🌍 #trasporti #mezziditrasporto #tuktuk #gondola #vespa",
   "youtube": "D5gbHV9iWKY",
   "quando": "2026-12-20T12:25:21.228405+00:00",
-  "tentativi": 0
+  "tentativi": 1,
+  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261220122712D3BC00BEE09B98A0D550'}"
  }
 ]
