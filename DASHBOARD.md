@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 20/12/2026 01:51_
+_Aggiornata: 20/12/2026 11:55_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 41 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 43 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 20/12 02:06 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.3 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
+| 20/12 01:44 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 51.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
 | 19/12 17:26 | Vero o falso: le cose che tutti credono sul mondo 🌍 | atlante mondo | 102.0 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
 | 19/12 16:22 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 95.5 s | in uscita 19/12 16:43 | 19/12 16:43 | — |
 | 19/12 15:57 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: immagini mancanti: bandiera del Mozambico, bandiera del Giappone | — | — |
@@ -73,31 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 | 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
-| 16/12 18:41 | Il raviolo ha mille nomi 🥟🌍 | atlante mondo | 42.4 s | in uscita 17/12 18:00 | 17/12 18:00 | — |
-| 16/12 17:05 | Le feste più pazze d'Europa 🍅🧀🎉 | atlante continente | 35.8 s | in uscita 17/12 13:00 | 17/12 13:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Vero o falso: le cose che tutti credono sul mondo 🌍**
+**Il mezzo di trasporto di ogni paese 🛺🌍**
 
-- Argomento: Vero o falso: le cose che tutti credono sul mondo
+- Argomento: Il mezzo di trasporto di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 22.9s, sottotitoli 22.9s, remotion 1400.6s, controllo qualità 10.0s
+- Tempi: copione 0.0s, voce 10.1s, sottotitoli 8.9s, remotion 1636.0s, controllo qualità 3.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 102.0s · 1.44 parole/s · Volume -16.9 LUFS
+- Voto copione: None/10 · Durata 51.3s · 2.49 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 102s fuori dall'obiettivo 40-60s
 
-![Anteprima scene](data/anteprime/20261219-1626-vero-o-falso-le-cose-che-tutti-credono-sul-mondo.jpg)
+![Anteprima scene](data/anteprime/20261220-0106-il-mezzo-di-trasporto-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Vero o falso? In Australia ci sono più canguri che persone. ⏱ Vero! Quasi il doppio. La Grande Muraglia cinese si vede dallo spazio. ⏱ Falso! È lunga, ma stretta come una strada. In Islanda non ci sono zanzare. ⏱ Vero! È uno dei pochi paesi senza. La capitale dei Paesi Bassi è L'Aia. ⏱ Falso! È Amsterdam: all'Aia c'è il governo. La Russia ha undici fusi orari. ⏱ Vero! A ovest è sera, a est è già mattina. In Svizzera si parla lo svizzero. ⏱ Falso! Le lingue sono quattro: tedesco, francese, italiano e romancio. Il Sahara una volta era verde, con laghi e ippopotami. ⏱ Vero! Diecimila anni fa, in Ciad, c'era un lago enorme. In Spagna il rosso fa arrabbiare i tori. ⏱ Falso! Non vedono il rosso: caricano il drappo che si muove. L'Italia ha più patrimoni UNESCO di tutti. ⏱ Vero! Più di sessanta. Quante ne hai indovinate? Scrivilo nei commenti!
+I trasporti di ogni paese. La Thailandia ha il tuk-tuk. Le Filippine hanno il jeepney, il bus più colorato del mondo. I Paesi Bassi hanno la bicicletta: ce ne sono più che abitanti. La Finlandia ha la slitta con le renne. Il Perù ha la barca di giunco del lago Titicaca. L'Egitto ha la feluca, la barca a vela del Nilo. Il Giappone ha lo Shinkansen, il treno proiettile. Il Regno Unito ha il bus rosso a due piani. Cuba ha le auto americane degli anni Cinquanta. Il Canada ha la motoslitta. Il Bangladesh ha il risciò: solo a Dacca ce ne sono centinaia di migliaia. La Mongolia ha il cavallo, ancora oggi. E l'Italia ha la gondola e la Vespa. Su quale saliresti tu? Scrivilo nei commenti.
 
 </details>
 
@@ -112,19 +111,10 @@ Vero o falso? In Australia ci sono più canguri che persone. ⏱ Vero! Quasi il 
 7. 
 8. 
 9. 
-
-</details>
-
-<details><summary>🔎 Correzioni del controllo fatti</summary>
-
-- canguri: stime 2020-2023 tra 40 e 50 milioni contro circa 27 milioni di abitanti, 'quasi il doppio'
-- Paesi Bassi: Amsterdam capitale per la costituzione, all'Aia governo, parlamento e residenza del re
-- Svizzera: 'lingua svizzera non esiste', lo svizzero tedesco è un dialetto del tedesco
-- Sahara: periodo umido africano circa 11.000-5.000 anni fa, Mega-Ciad
-- tori: dicromatici, non vedono il rosso
-- UNESCO: Italia prima al mondo per numero di siti
-- Torre di Pisa evitata: era già nel vero o falso dei monumenti
-- prova 19/12: Paesi Bassi e Svizzera 7 s senza immagine prima del verdetto: aggiunto un adesivo sulla domanda; UNESCO con il Colosseo
+10. 
+11. 
+12. 
+13. 
 
 </details>
 
