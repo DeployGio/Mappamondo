@@ -53,8 +53,15 @@ def canale_scelto() -> str:
 
 
 def didascalia(script: dict) -> str:
+    """Testo del post TikTok (Gio 20/12: titolo, descrizione e tag come su YouTube, tutto insieme)."""
+    import re
+    descr = (script.get("descrizione") or "").split("Crediti")[0]
+    descr = re.sub(r"#shorts\b\s*", "", descr).strip()
     tag = " ".join("#" + t.replace(" ", "").replace("#", "") for t in (script.get("tag") or [])[:5])
-    return f"{script.get('titolo', '')} {tag}".strip()[:2200]
+    testo = f"{script.get('titolo', '')}\n\n{descr}" if descr else script.get("titolo", "")
+    if "#" not in descr:
+        testo = f"{testo}\n\n{tag}"
+    return testo.strip()[:2200]
 
 
 def accoda(video: Path, script: dict, youtube_id: str | None = None) -> bool:

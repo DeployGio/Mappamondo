@@ -3,7 +3,7 @@
 **Gio 20/12 23:06:** questo repo serve per pubblicare e contiene le skill per fare il video del canale.
 Ogni giorno esce **un solo video, alle 12:00** (Zurigo): un giro del mondo "stile Cartografo".
 Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, scorte) sono in
-`docs/archivio/` e NON valgono più. `data/regole.md` è storia vecchia: non seguirlo.
+`archivio/` e NON valgono più.
 
 ## Ogni notte (in quest'ordine)
 1. `git pull`. Leggi solo la prima sezione di `data/prossima_notte.md`.
@@ -30,5 +30,5 @@ Prima del copione lancia una volta lo studio dei canali simili
 - Qui non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
   Le capacità nuove di montaggio vanno nel motore (DeployGio/motore) con le sue regole (`docs/regole-motore.md`):
   il motore resta senza regole di canale.
-- Mai usare copioni o video vecchi (`data/copioni_vecchi/`). Mai toccare gli orari o la coda senza che Gio lo chieda.
+- Mai usare copioni o video vecchi (`archivio/`). Mai toccare gli orari o la coda senza che Gio lo chieda.
 - I cambi "per oggi" chiesti da Gio valgono un giorno solo: il giorno dopo tutto torna all'uscita delle 12.
