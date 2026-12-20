@@ -100,7 +100,7 @@ def _gia_usciti() -> tuple[set[str], set[str]]:
 
 def publish_due(cfg: dict) -> int:
     """Carica come PUBBLICI i video il cui orario è arrivato (o arriva entro ANTICIPO_MIN). Restituisce quanti."""
-    from . import topics, youtube
+    from . import tiktok, topics, youtube
     items = load()
     now = datetime.now(timezone.utc)
     due = [it for it in items if datetime.fromisoformat(it["ora"]) - timedelta(minutes=ANTICIPO_MIN) <= now]
@@ -137,6 +137,7 @@ def publish_due(cfg: dict) -> int:
                 left.append(it)
                 continue
             topics.record(it["item"], it["copione"], vid, it["ora"])
+            tiktok.accoda(path, it["copione"], vid)  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
             _gh("release", "delete-asset", TAG, it["file"], "-y")
             _gh("release", "delete-asset", TAG, cov.name, "-y")
             done += 1
