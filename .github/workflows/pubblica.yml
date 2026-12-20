@@ -6,16 +6,15 @@ name: Pubblica all'orario
 # Ogni orario ha una partenza principale (3 minuti prima: GitHub di solito parte con qualche minuto di ritardo)
 # e una di riserva 15 minuti dopo, nel caso GitHub salti la prima. Se non c'è niente da pubblicare finisce subito.
 on:
-  # Gio 19/12: pubblica da solo agli orari del config (10:00 e 13:00 Zurigo), senza task di Claude.
+  # Gio 19/12: pubblica da solo agli orari del config (12:00 Zurigo dal 21/12), senza task di Claude.
   # GitHub fa partire gli orari in ritardo (anche 40-60 minuti): per questo partenze ogni 15 minuti da 25 minuti prima;
   # una corsa che arriva in anticipo ASPETTA l'orario esatto (vedi "C'è un video da pubblicare?"), le altre escono subito.
   # Orari in UTC = Zurigo d'inverno meno 1 (con l'ora legale, da fine marzo, togliere 1 ora). Se cambiano gli orari nel
   # config (video.orari_pubblicazione), cambiare anche qui.
   schedule:
-    - cron: "35,50 8 * * *"    # 10:00 Zurigo
-    - cron: "5,20,40 9 * * *"  # 10:00 riserve (se GitHub è in ritardo pubblica appena parte)
-    - cron: "35,50 11 * * *"   # 13:00 Zurigo
-    - cron: "5,20,40 12 * * *" # 13:00 riserve
+    # Gio 20/12 23:06: un solo video al giorno alle 12:00 Zurigo.
+    - cron: "35,50 10 * * *"   # 12:00 Zurigo
+    - cron: "5,20,40 11 * * *" # 12:00 riserve (se GitHub è in ritardo pubblica appena parte)
   workflow_dispatch:
 
 permissions:

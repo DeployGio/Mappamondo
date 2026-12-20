@@ -1,3 +1,6 @@
+# Notte del 22/12
+- Gio 20/12 23:06: da ora UN video al giorno alle 12:00. Scrivi 1 copione per il 22/12 (file 20261222-1200-...). Segui docs/claude-qui.md (nuovo) e la skill video-mappamondo. Evita natale, cibo, trasporti, animali. "Il cibo di strada di ogni paese" è montato ma tenuto da parte (data/in_attesa.json): non riscriverlo.
+
 # Notte del 21/12
 - 20/12 notte (notte senza giro, prossimo giro 22/12): scritti per il 21/12 "Le decorazioni di Natale di ogni paese" (10:00, famiglia natale) e "Il cibo di strada di ogni paese" (13:00, famiglia cibo). Per il 22/12 evitare natale, cibo, trasporti, animali. Attenzione: due prove di monta.yml lanciate da thread diversi si annullano (concurrency: la nuova in coda sostituisce quella in coda), controllare che la propria non sia 'cancelled'.
 - PROVA 20/12 NON VISTA: la prova dei 2 copioni del 21/12 (run motore 50565876953) ha montato tutto (disegni AI tutti 'ok', qualità 100) ma è durata 65 min e il caricamento in anteprime è fallito con HTTP 401 (il token della GitHub App dura 1 ora). Fotogrammi da guardare sul video vero del 21/12. Per il motore: rigenerare il token prima di 'Anteprime' e 'Salva storico' in monta.yml (con le regole del motore, card a Gio). Le risposte 402 del servizio dei disegni (2 attese per disegno) allungano molto il montaggio.

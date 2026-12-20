@@ -1,0 +1,33 @@
+[
+  {
+    "file": "20261220-2019-il-cibo-di-strada-di-ogni-paese.mp4",
+    "ora": "2026-12-21T13:00:00+01:00",
+    "ora_locale": "2026-12-21 13:00",
+    "item": {
+      "argomento": "Il cibo di strada di ogni paese",
+      "angolo": "street food tipico di ogni paese, formula Cartografo con disegni AI, finale Italia arancino e pizza al taglio con la domanda arancino o arancina",
+      "formato": "atlante mondo"
+    },
+    "copione": {
+      "titolo": "Il cibo di strada di ogni paese 🌮🌍",
+      "descrizione": "Il cibo di strada di ogni paese: i tacos al pastor, il takoyaki, il bunny chow, il tanghulu... e in Italia l'arancino! O arancina? Scrivilo nei commenti!\n\n#shorts #storia #curiosità #cibodistrada #streetfood #arancino #tacos #takoyaki\n\nCrediti immagini:\nIllustrazione AI (Pollinations)",
+      "tag": [
+        "cibo di strada",
+        "street food",
+        "arancino",
+        "tacos",
+        "takoyaki",
+        "mondo",
+        "mappa",
+        "curiosità",
+        "shorts"
+      ],
+      "credits": [
+        "Illustrazione AI (Pollinations)"
+      ],
+      "formato": null,
+      "voto_revisione": null
+    },
+    "nota": "Gio 20/12: tenuto da parte, NON esce finché Gio non lo chiede. Il file resta nella release in-uscita. Per pubblicarlo: rimettere questa voce in data/in_uscita.json con l'ora voluta."
+  }
+]
