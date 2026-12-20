@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 20/12/2026 16:14_
+_Aggiornata: 20/12/2026 18:54_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 20/12/2026 16:14_
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
 | Video al giorno | 2 — orari: 10:00, 13:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
-| Argomenti in coda | 11 |
+| Argomenti in coda | 12 |
 
 ## Connessioni
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 44 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 46 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 20/12 17:58 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 58.8 s | errore | — | — |
+| 20/12 17:26 | Le decorazioni di Natale di ogni paese 🎄🌍 | atlante mondo | 54.5 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
 | 20/12 12:55 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.6 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
 | 20/12 02:06 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.3 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
 | 20/12 01:44 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 51.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
@@ -73,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
 | 17/12 19:38 | Il mostro delle leggende di ogni paese 🐉🌍 | atlante mondo | 35.3 s | in uscita 18/12 18:00 | 18/12 18:00 | — |
 | 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
-| 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
-| 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il mezzo di trasporto di ogni paese 🛺🌍**
+**Il cibo di strada di ogni paese 🌮🌍**
 
-- Argomento: Il mezzo di trasporto di ogni paese
+- Argomento: Il cibo di strada di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 12.7s, sottotitoli 9.1s, remotion 1568.3s, controllo qualità 3.4s
+- Tempi: copione 0.0s, voce 25.8s, sottotitoli 20.4s, remotion 2241.2s, controllo qualità 5.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 51.6s · 2.48 parole/s · Volume -15.7 LUFS
+- Voto copione: None/10 · Durata 58.8s · 2.47 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261220-1155-il-mezzo-di-trasporto-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261220-1658-il-cibo-di-strada-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-I trasporti di ogni paese. La Thailandia ha il tuk-tuk. Le Filippine hanno il jeepney, il bus più colorato del mondo. I Paesi Bassi hanno la bicicletta: ce ne sono più che abitanti. La Finlandia ha la slitta con le renne. Il Perù ha la barca di giunco del lago Titicaca. L'Egitto ha la feluca, la barca a vela del Nilo. Il Giappone ha lo Shinkansen, il treno proiettile. Il Regno Unito ha il bus rosso a due piani. Cuba ha le auto americane degli anni Cinquanta. Il Canada ha la motoslitta. Il Bangladesh ha il risciò: solo a Dacca ce ne sono centinaia di migliaia. La Mongolia ha il cavallo, ancora oggi. E l'Italia ha la gondola e la Vespa. Su quale saliresti tu? Scrivilo nei commenti.
+Il cibo di strada nel mondo. Il Messico ha i tacos al pastor, cotti allo spiedo. Il Giappone ha il takoyaki, palline con dentro il polpo. Il Belgio ha le patatine fritte nel cono, con la maionese. La Turchia ha il kebab, che gira sullo spiedo. La Thailandia ha il pad thai, cotto nel wok per strada. Gli Stati Uniti hanno l'hot dog di New York. Il Sudafrica ha il bunny chow, il curry dentro una pagnotta. Il Vietnam ha il bánh mì, il panino nato dalla baguette francese. L'India ha il samosa, il triangolo fritto e speziato. L'Argentina ha l'empanada, il fagottino ripieno di carne. La Nigeria ha il suya, lo spiedino piccante alla brace. La Cina ha il tanghulu, la frutta caramellata sullo stecco. E l'Italia ha l'arancino e la pizza al taglio. Arancino o arancina: tu come lo chiami? Scrivilo nei commenti.
 
 </details>
 
@@ -117,6 +117,8 @@ I trasporti di ogni paese. La Thailandia ha il tuk-tuk. Le Filippine hanno il je
 13. 
 
 </details>
+
+> ⚠️ Errore: `RuntimeError: video non messo da parte per l'orario`
 
 ## 🧠 Cosa pensa Claude
 
@@ -191,16 +193,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
-2. La razza di cane di ogni paese _( atlante mondo )_
-3. Il panino di strada di ogni regione d'Italia _( atlante paese )_
-4. La festa più pazza di ogni paese _( atlante mondo )_
-5. Il costume tradizionale di ogni paese _( atlante mondo )_
-6. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
-7. L'animale più pericoloso di ogni paese _( atlante mondo )_
-8. Il portafortuna di ogni paese _( atlante mondo )_
-9. Il dolce simbolo di ogni paese _( atlante mondo )_
-10. Lo sport nazionale di ogni paese _( atlante mondo )_
+1. Il cibo di strada di ogni paese _( atlante mondo )_
+2. Il mostro delle leggende di ogni regione d'Italia _( atlante paese )_
+3. La razza di cane di ogni paese _( atlante mondo )_
+4. Il panino di strada di ogni regione d'Italia _( atlante paese )_
+5. La festa più pazza di ogni paese _( atlante mondo )_
+6. Il costume tradizionale di ogni paese _( atlante mondo )_
+7. Il dolce di Natale di ogni regione d'Italia _( atlante paese )_
+8. L'animale più pericoloso di ogni paese _( atlante mondo )_
+9. Il portafortuna di ogni paese _( atlante mondo )_
+10. Il dolce simbolo di ogni paese _( atlante mondo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
