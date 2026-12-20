@@ -1,3 +1,6 @@
+# Notte del 21/12
+- 20/12 notte (notte senza giro, prossimo giro 22/12): scritti per il 21/12 "Le decorazioni di Natale di ogni paese" (10:00, famiglia natale) e "Il cibo di strada di ogni paese" (13:00, famiglia cibo). Per il 22/12 evitare natale, cibo, trasporti, animali. Attenzione: due prove di monta.yml lanciate da thread diversi si annullano (concurrency: la nuova in coda sostituisce quella in coda), controllare che la propria non sia 'cancelled'.
+
 # Notte del 20/12
 - 19/12 notte: scritti gatti (20/12 10:00) e vero o falso credenze del mondo (20/12 13:00). Per il 21/12 e il 22/12 mancano i vero o falso (palinsesto: castelli e fiori sono classici, finirebbero alle 13). Taxi (21/12 10:00) è sotto i 40 s: allungarlo o rifarlo (regola 19/12). Primo giro fatto il 19/12, prossimo il 22/12 (rapporto: data/rapporti/giro-2026-12-19.md).
 - Lo step `solo_foto` citato in claude-qui.md non esiste nel workflow "Monta i video" del motore: si usa `prova` con il copione intero.
