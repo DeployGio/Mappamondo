@@ -112,4 +112,4 @@ coda_argomenti:
 regia_testo: "fisso"   # Gio 18/12: il motore tiene il modo di raccontare di casa (data/regia/canale.md), niente cambia
 
 # TikTok via Buffer (Gio 20/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
-tiktok_buffer_canale: ""
+tiktok_buffer_canale: "il.mappamondo0"   # id Buffer 6b284cda01be4a856c8f1679
