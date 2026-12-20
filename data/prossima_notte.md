@@ -1,5 +1,6 @@
 # Notte del 21/12
 - 20/12 notte (notte senza giro, prossimo giro 22/12): scritti per il 21/12 "Le decorazioni di Natale di ogni paese" (10:00, famiglia natale) e "Il cibo di strada di ogni paese" (13:00, famiglia cibo). Per il 22/12 evitare natale, cibo, trasporti, animali. Attenzione: due prove di monta.yml lanciate da thread diversi si annullano (concurrency: la nuova in coda sostituisce quella in coda), controllare che la propria non sia 'cancelled'.
+- PROVA 20/12 NON VISTA: la prova dei 2 copioni del 21/12 (run motore 50565876953) ha montato tutto (disegni AI tutti 'ok', qualità 100) ma è durata 65 min e il caricamento in anteprime è fallito con HTTP 401 (il token della GitHub App dura 1 ora). Fotogrammi da guardare sul video vero del 21/12. Per il motore: rigenerare il token prima di 'Anteprime' e 'Salva storico' in monta.yml (con le regole del motore, card a Gio). Le risposte 402 del servizio dei disegni (2 attese per disegno) allungano molto il montaggio.
 
 # Notte del 20/12
 - 19/12 notte: scritti gatti (20/12 10:00) e vero o falso credenze del mondo (20/12 13:00). Per il 21/12 e il 22/12 mancano i vero o falso (palinsesto: castelli e fiori sono classici, finirebbero alle 13). Taxi (21/12 10:00) è sotto i 40 s: allungarlo o rifarlo (regola 19/12). Primo giro fatto il 19/12, prossimo il 22/12 (rapporto: data/rapporti/giro-2026-12-19.md).
