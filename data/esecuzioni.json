@@ -3421,5 +3421,166 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-20T00:44:00.773859+00:00",
+  "argomento": "Il gatto di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 9.5,
+   "sottotitoli": 7.8,
+   "remotion": 1301.2,
+   "controllo qualità": 3.5
+  },
+  "esito": "in uscita 20/12 10:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il gatto di ogni paese 🐈🌍",
+  "descrizione": "Il gatto di ogni paese: lo sphynx è canadese, il van turco ama nuotare, il Maine Coon supera il metro... e in Italia i gatti vivono dove fu ucciso Giulio Cesare! E il tuo gatto? Scrivilo nei commenti!\n\n#shorts #gatti #razzedigatti #mondo #mappa #curiosità",
+  "tag": [
+   "gatti",
+   "razze di gatti",
+   "sphynx",
+   "siamese",
+   "maine coon",
+   "animali",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il gatto di ogni paese. Il Canada ha lo sphynx, il gatto senza pelo. La Thailandia ha il siamese, con gli occhi azzurri. Gli Stati Uniti hanno il Maine Coon, un gigante che supera il metro. La Turchia ha il van turco, il gatto che ama nuotare. L'Iran ha il persiano, il gatto col muso schiacciato. La Russia ha il blu di Russia, grigio argento con gli occhi verdi. La Norvegia ha il gatto delle foreste, fatto per la neve. Il Regno Unito ha il British, il gatto che sorride. Il Giappone ha il bobtail, con la coda a pon pon. L'Egitto ha il mau egiziano, l'unico gatto nato con le macchie. E l'Italia ha i gatti di Roma, che vivono dove fu ucciso Giulio Cesare. Qual è il gatto più bello? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 51.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261220-0044-il-gatto-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 51.4,
+   "parole_al_secondo": 2.63,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Illustrazione AI (Pollinations)"
+  ],
+  "pubblicazione": "2026-12-20T10:00:00+01:00",
+  "durata_totale_s": 1325.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-20T01:06:06.485358+00:00",
+  "argomento": "Il mezzo di trasporto di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 10.1,
+   "sottotitoli": 8.9,
+   "remotion": 1636.0,
+   "controllo qualità": 3.4
+  },
+  "esito": "in uscita 20/12 13:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il mezzo di trasporto di ogni paese 🛺🌍",
+  "descrizione": "Il mezzo di trasporto di ogni paese: il tuk-tuk, il jeepney, la slitta con le renne, lo Shinkansen... e in Italia la gondola e la Vespa! E nel tuo paese? Scrivilo nei commenti!\n\n#shorts #viaggi #mondo #mappa #curiosità",
+  "tag": [
+   "trasporti",
+   "mezzi di trasporto",
+   "tuk tuk",
+   "gondola",
+   "vespa",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "I trasporti di ogni paese. La Thailandia ha il tuk-tuk. Le Filippine hanno il jeepney, il bus più colorato del mondo. I Paesi Bassi hanno la bicicletta: ce ne sono più che abitanti. La Finlandia ha la slitta con le renne. Il Perù ha la barca di giunco del lago Titicaca. L'Egitto ha la feluca, la barca a vela del Nilo. Il Giappone ha lo Shinkansen, il treno proiettile. Il Regno Unito ha il bus rosso a due piani. Cuba ha le auto americane degli anni Cinquanta. Il Canada ha la motoslitta. Il Bangladesh ha il risciò: solo a Dacca ce ne sono centinaia di migliaia. La Mongolia ha il cavallo, ancora oggi. E l'Italia ha la gondola e la Vespa. Su quale saliresti tu? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 51.3,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261220-0106-il-mezzo-di-trasporto-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 51.3,
+   "parole_al_secondo": 2.49,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Illustrazione AI (Pollinations)"
+  ],
+  "pubblicazione": "2026-12-20T13:00:00+01:00",
+  "durata_totale_s": 1661.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
