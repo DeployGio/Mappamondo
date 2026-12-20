@@ -249,6 +249,8 @@
   "youtube": "D5gbHV9iWKY",
   "quando": "2026-12-20T12:25:21.228405+00:00",
   "tentativi": 6,
-  "errore": "TikTok init: {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612201618130DA6445DA01DC0D9CD01'}"
+  "publish_id": "v_inbox_file~v2.7721434912833734678",
+  "inviato": "2026-12-20T17:11:43.369755+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
