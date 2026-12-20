@@ -10,8 +10,8 @@ I video delle fiabe, del gatto e dei trasporti sono il **minimo di qualità**: o
 è fatto così, o meglio. Niente vero o falso, niente quiz, niente indovina.
 
 Il video lo monta il motore (repo pubblico DeployGio/motore), che non ha regole di canale.
-Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (`data/regole.md` e
-`docs/archivio/` sono storia vecchia: non seguirli).
+Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (i lavori vecchi in `archivio/`
+non valgono più: non seguirli).
 
 Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 `animazioni-giro-del-mondo` (se un video ha bisogno di un'animazione in più nel motore).
