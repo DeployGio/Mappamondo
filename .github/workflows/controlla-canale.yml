@@ -16,10 +16,8 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          HAS_ANTHROPIC: ${{ secrets.ANTHROPIC_API_KEY != '' }}
           HAS_PIXABAY: ${{ secrets.PIXABAY_API_KEY != '' }}
         run: |
-          echo "ANTHROPIC_API_KEY presente: $HAS_ANTHROPIC"
           echo "PIXABAY_API_KEY presente: $HAS_PIXABAY"
           python - <<'PY'
           from googleapiclient.discovery import build

@@ -43,4 +43,4 @@ se Remotion non funziona, monta il vecchio motore Python (`clipping/animate.py` 
 
 ## Secrets (Settings → Secrets and variables → Actions)
 
-`ANTHROPIC_API_KEY` (solo riserva), `PIXABAY_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`.
+`PIXABAY_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`.

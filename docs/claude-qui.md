@@ -177,7 +177,7 @@ ma il CONTENUTO è diverso, e dove questa sezione contraddice il resto vince que
 
 Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
 "intelligente" della pipeline, così GitHub Actions deve solo montare e caricare.
-L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa non viene fatto.
+Non c'è più nessuna chiave API Anthropic (tolta il 20/12): niente riserva a pagamento.
 
 ## Regole fisse
 - Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.

@@ -64,7 +64,6 @@ def build() -> str:
     # ------------------------------------------------------------ connessioni
     L += ["## Connessioni", "",
           "| Servizio | A cosa serve | Stato |", "|---|---|---|",
-          f"| Claude (Anthropic) | copioni, controllo fatti, analisi | {_ok(has('ANTHROPIC_API_KEY'))} |",
           f"| {fonte.capitalize()} | clip video gratuite | {_ok(has(fonte.upper() + '_API_KEY'))} |",
           "| Voce Edge | narrazione (gratis) | ✅ |",
           f"| YouTube | upload + statistiche | {_ok(yt and has('YT_CLIENT_SECRET'))} |",

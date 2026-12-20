@@ -16,7 +16,6 @@ _Aggiornata: 20/12/2026 18:54_
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
 | Pixabay | clip video gratuite | ✅ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
