@@ -6,7 +6,7 @@ Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, sc
 `archivio/` e NON valgono più.
 
 ## Ogni notte (in quest'ordine)
-1. `git pull`. Leggi solo la prima sezione di `data/prossima_notte.md`.
+1. `git pull`.
 2. Scrivi **1 copione** per il giorno dopo (uscita 12:00) seguendo **alla lettera** la skill
    `.claude/skills/video-mappamondo/SKILL.md` (tema, testo, copione, validazione).
    Per scegliere il tema usa anche `.claude/skills/idee-giro-del-mondo/SKILL.md`.
@@ -16,14 +16,9 @@ Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, sc
    push delle correzioni.
 5. Avvia il workflow dei video: `gh api -X POST repos/DeployGio/mappamondo/actions/workflows/giornaliero.yml/dispatches -f ref=main`
    (riempie solo l'orario delle 12 se è libero, quindi è sicuro).
-6. Una riga in cima a `data/prossima_notte.md`: titolo scritto, categoria, cosa evitare domani, lezioni nuove
-   (le lezioni vanno anche nella skill, punto 6).
-
-## Giro di miglioramento (ogni 3 giorni)
-È notte di giro se in `giro.json` del motore `ultimo_giro` è null o sono passati almeno `ogni_giorni` giorni.
-Prima del copione lancia una volta lo studio dei canali simili
-(`gh api -X POST repos/DeployGio/motore/actions/workflows/studia.yml/dispatches -f ref=main`) e segui
-`docs/giro-miglioramento.md` del motore.
+Niente miglioramenti automatici, niente rapporti, niente studio dei concorrenti (Gio 20/12): la notte fa solo
+il video del giorno, fatto bene e su un tema sempre diverso. I miglioramenti si fanno a mano, quando Gio ne parla
+nella discussione Mappamondo.
 
 ## Regole fisse
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.

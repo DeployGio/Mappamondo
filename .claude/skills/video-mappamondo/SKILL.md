@@ -85,9 +85,10 @@ Lancia la prova del motore:
 - Video extra chiesti da Gio "adesso": dopo il montaggio, metti la sua voce in `data/in_uscita.json` con
   l'ora di adesso e lancia `pubblica.yml`. Un extra non deve MAI togliere il posto al video delle 12.
 
-## 6. Lezioni (si aggiornano a ogni miglioramento)
-Gio 20/12: "ogni volta che migliori il video migliora il repo". Ogni lezione nuova da una prova va qui,
-in una riga, così il video dopo parte già migliore.
+## 6. Lezioni
+I miglioramenti si fanno a mano, quando Gio ne parla nella discussione Mappamondo (sue idee, video che manda,
+prove). Ogni miglioramento deciso lì si scrive qui in una riga, così ogni video dopo parte già migliore.
+La notte non aggiunge lezioni da sola.
 - Cose che in un disegno 3D si riconoscono al volo; se un disegno esce sbagliato, rendi il `disegno` più concreto o cambia cosa/paese.
 - Il controllo usa `cerca` in inglese: scrivilo preciso (le ricerche generiche danno foto sbagliate).
 - Paesi meno zoomati e intro con titolo animato + globo che gira sono già nel motore: non servono campi.
