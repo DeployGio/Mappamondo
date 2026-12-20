@@ -137,7 +137,7 @@ def publish_due(cfg: dict) -> int:
                 left.append(it)
                 continue
             topics.record(it["item"], it["copione"], vid, it["ora"])
-            tiktok.accoda(path, it["copione"], vid)  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
+            tiktok.accoda(path, it["copione"], vid, cov if cov.exists() else None)  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
             _gh("release", "delete-asset", TAG, it["file"], "-y")
             _gh("release", "delete-asset", TAG, cov.name, "-y")
             done += 1

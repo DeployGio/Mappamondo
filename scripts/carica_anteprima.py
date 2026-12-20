@@ -22,7 +22,7 @@ vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta[
 print(f"Caricato ({cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
 if not meta.get("privato"):  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
     from clipping import tiktok
-    tiktok.accoda(video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, vid)
+    tiktok.accoda(video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, vid, cover if cover.exists() else None)
 log = DATA / "pubblicati_a_mano.json"
 items = json.loads(log.read_text()) if log.exists() else []
 items.append({"video_id": vid, "titolo": meta["titolo"], "asset": meta["asset"], "quando": datetime.now(timezone.utc).isoformat()})

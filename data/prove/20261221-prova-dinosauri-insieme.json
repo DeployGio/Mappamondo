@@ -1,0 +1,524 @@
+{
+  "argomento": "Il dinosauro di ogni paese (prova più elementi insieme)",
+  "angolo": "il dinosauro famoso trovato in ogni paese con il dettaglio che stupisce, stile Cartografo con disegni AI, finale Italia con Ciro di Pietraroja",
+  "formato": "atlante mondo",
+  "scala": "mondo",
+  "presentazione": "elenco",
+  "ordine": "fisso",
+  "formula": "B",
+  "stile": "ritaglio",
+  "famiglia": "dinosauri",
+  "soggetto": "animali",
+  "cartografo": true,
+  "una_alla_volta": false,
+  "foto": "ai",
+  "stile_immagini": "colorful 3D cartoon illustration, full body, centered, soft studio lighting, plain white background, no text",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-20",
+  "voce": "",
+  "copione": {
+    "filo_narrativo": "giro del mondo dei dinosauri trovati in ogni paese, finale Italia con Ciro",
+    "titolo": "Il dinosauro di ogni paese 🦖🌍",
+    "descrizione": "Il dinosauro di ogni paese: il T-rex, l'Argentinosauro, il Velociraptor con le piume, lo Spinosauro... e in Italia Ciro, il cucciolo di Pietraroja! Qual è il tuo dinosauro preferito? Scrivilo nei commenti!\n\n#shorts #dinosauri #trex #mondo #mappa #curiosità",
+    "tag": [
+      "dinosauri",
+      "t-rex",
+      "velociraptor",
+      "spinosauro",
+      "ciro",
+      "mondo",
+      "mappa",
+      "curiosità",
+      "shorts"
+    ],
+    "copertina": [
+      "I DINOSAURI",
+      "DEL MONDO"
+    ],
+    "durata_max": 70,
+    "pronuncia": {
+      "T-rex": "ti rex",
+      "Velociraptor": "velociràptor",
+      "Mamenchisauro": "mamenchisàuro",
+      "Albertosauro": "albertosàuro",
+      "Giraffatitan": "giraffatìtan",
+      "Archaeopteryx": "archeòpterix",
+      "Iguanodonte": "iguanodònte",
+      "Argentinosauro": "argentinosàuro",
+      "Megalosauro": "megalosàuro",
+      "Triceratopo": "triceràtopo",
+      "Stegosauro": "stegosàuro",
+      "Giganotosauro": "giganotosàuro",
+      "Microraptor": "micro-ràptor",
+      "Saltriovenator": "saltriovènator"
+    },
+    "scene": [
+      {
+        "testo": "I dinosauri di ogni paese. Gli Stati Uniti hanno il T-rex, il Triceratopo e lo Stegosauro: il T-rex aveva denti grandi come banane.",
+        "cosa_si_vede": "Stati Uniti d'America",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Stati Uniti d'America",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il T-rex",
+                "disegno": "a friendly green Tyrannosaurus rex walking, big head and tiny arms",
+                "cerca": "Tyrannosaurus rex",
+                "alternative": [
+                  "T-rex"
+                ],
+                "anim": "corre"
+              },
+              {
+                "nome": "il Triceratopo",
+                "disegno": "a Triceratops dinosaur with three horns and a big bony frill",
+                "cerca": "Triceratops",
+                "alternative": [
+                  "Triceratops skeleton"
+                ],
+                "anim": "corre"
+              },
+              {
+                "nome": "lo Stegosauro",
+                "disegno": "a Stegosaurus dinosaur with big plates on its back and a spiked tail",
+                "cerca": "Stegosaurus",
+                "alternative": [
+                  "Stegosaurus skeleton"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "L'Argentina ha l'Argentinosauro e il Giganotosauro: il primo era lungo più di trenta metri.",
+        "cosa_si_vede": "Argentina",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Argentina",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "l'Argentinosauro",
+                "disegno": "a gigantic long-necked Argentinosaurus sauropod dinosaur walking",
+                "cerca": "Argentinosaurus",
+                "alternative": [
+                  "sauropod"
+                ],
+                "anim": "corre"
+              },
+              {
+                "nome": "il Giganotosauro",
+                "disegno": "a huge grey Giganotosaurus predatory dinosaur with big jaws, walking on two legs",
+                "cerca": "Giganotosaurus",
+                "alternative": [
+                  "Giganotosaurus skeleton"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La Mongolia ha il Velociraptor: grande come un tacchino, e con le piume.",
+        "cosa_si_vede": "Mongolia",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Mongolia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il Velociraptor",
+                "disegno": "a small feathered Velociraptor dinosaur the size of a turkey, running",
+                "cerca": "Velociraptor feathered",
+                "alternative": [
+                  "Velociraptor"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La Cina ha il Mamenchisauro e il Microraptor, che planava con quattro ali.",
+        "cosa_si_vede": "Cina",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Cina",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il Mamenchisauro",
+                "disegno": "a Mamenchisaurus dinosaur with an extremely long neck",
+                "cerca": "Mamenchisaurus",
+                "alternative": [
+                  "Mamenchisaurus skeleton"
+                ],
+                "anim": "corre"
+              },
+              {
+                "nome": "il Microraptor",
+                "disegno": "a small black feathered Microraptor dinosaur gliding with four feathered wings",
+                "cerca": "Microraptor",
+                "alternative": [
+                  "Microraptor fossil"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Marocco ha lo Spinosauro, che cacciava i pesci nei fiumi.",
+        "cosa_si_vede": "Marocco",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Marocco",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "lo Spinosauro",
+                "disegno": "a Spinosaurus dinosaur with a long crocodile-like snout and a huge tall red sail on its back, standing in a river",
+                "cerca": "Spinosaurus",
+                "alternative": [
+                  "Spinosaurus skeleton"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La Tanzania ha il Giraffatitan, alto come un palazzo di quattro piani.",
+        "cosa_si_vede": "Tanzania",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Tanzania",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il Giraffatitan",
+                "disegno": "a huge grey-green brachiosaurid sauropod dinosaur with a very long neck pointing straight up, front legs longer than back legs, small head",
+                "cerca": "Brachiosaurus",
+                "alternative": [
+                  "Brachiosaurus"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Regno Unito ha il Megalosauro, il primo dinosauro ad avere un nome.",
+        "cosa_si_vede": "Regno Unito",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Regno Unito",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il Megalosauro",
+                "disegno": "a large brown Megalosaurus predatory dinosaur walking on two legs, big jaws",
+                "cerca": "Megalosaurus",
+                "alternative": [
+                  "Megalosaurus skeleton"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La Germania ha l'Archaeopteryx, metà dinosauro e metà uccello.",
+        "cosa_si_vede": "Germania",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Germania",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "l'Archaeopteryx",
+                "disegno": "a small feathered dinosaur with toothed jaws, clawed fingers on its wings and a long bony tail with feathers, brown and black feathers, standing on the ground",
+                "cerca": "Archaeopteryx",
+                "alternative": [
+                  "Archaeopteryx fossil"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Belgio ha l'Iguanodonte: in una miniera ne hanno trovati più di trenta.",
+        "cosa_si_vede": "Belgio",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Belgio",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "l'Iguanodonte",
+                "disegno": "an Iguanodon dinosaur standing with its thumb spike raised",
+                "cerca": "Iguanodon",
+                "alternative": [
+                  "Iguanodon Bernissart"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "E l'Italia ha Ciro e il Saltriovenator: Ciro è un cucciolo con gli organi ancora conservati. Qual è il tuo dinosauro preferito? Scrivilo nei commenti.",
+        "cosa_si_vede": "Italia",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Italia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "Ciro",
+                "disegno": "a cute baby Scipionyx dinosaur hatchling with big eyes",
+                "cerca": "Scipionyx samniticus",
+                "alternative": [
+                  "Scipionyx"
+                ],
+                "anim": "corre"
+              },
+              {
+                "nome": "il Saltriovenator",
+                "disegno": "a big orange predatory Saltriovenator dinosaur with a crest on its head",
+                "cerca": "Saltriovenator",
+                "alternative": [
+                  "theropod dinosaur"
+                ],
+                "anim": "corre"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ricerca": {
+      "fatti": [
+        "Argentinosaurus: stima 30-35 m di lunghezza",
+        "Velociraptor (Mongolia) grande come un tacchino, con piume",
+        "Mamenchisaurus (Cina) ha uno dei colli più lunghi tra i dinosauri",
+        "Albertosaurus è un tirannosauride più piccolo del T-rex (Alberta)",
+        "Spinosaurus del Kem Kem in Marocco, predatore semiacquatico di pesci",
+        "Giraffatitan da Tendaguru (Tanzania), circa 12-13 m di altezza",
+        "Megalosaurus: primo dinosauro descritto con un nome (Buckland 1824)",
+        "Archaeopteryx di Solnhofen (Germania), forma tra dinosauri e uccelli",
+        "Bernissart (Belgio) 1878: oltre 30 scheletri di Iguanodon in una miniera di carbone",
+        "Scipionyx samniticus 'Ciro' (Pietraroja, Campania): cucciolo con organi interni fossilizzati",
+        "Denti del T-rex lunghi fino a 30 cm (radice compresa), spesso paragonati a banane",
+        "Giganotosaurus (Argentina) tra i più grandi predatori",
+        "Microraptor (Cina) aveva penne su braccia e gambe: quattro ali",
+        "Saltriovenator (Lombardia) il più grande dinosauro predatore trovato in Italia"
+      ],
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Argentinosaurus",
+        "https://en.wikipedia.org/wiki/Velociraptor",
+        "https://en.wikipedia.org/wiki/Mamenchisaurus",
+        "https://en.wikipedia.org/wiki/Spinosaurus",
+        "https://en.wikipedia.org/wiki/Giraffatitan",
+        "https://en.wikipedia.org/wiki/Megalosaurus",
+        "https://en.wikipedia.org/wiki/Iguanodon",
+        "https://en.wikipedia.org/wiki/Scipionyx"
+      ]
+    },
+    "musica": "Energica-08"
+  },
+  "controlli": true,
+  "domanda_finale": "Qual è il tuo dinosauro preferito?"
+}

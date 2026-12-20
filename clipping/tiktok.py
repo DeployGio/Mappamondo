@@ -64,7 +64,33 @@ def didascalia(script: dict) -> str:
     return testo.strip()[:2200]
 
 
-def accoda(video: Path, script: dict, youtube_id: str | None = None) -> bool:
+def con_copertina(video: Path, cover: Path | None, out: Path) -> int | None:
+    """Gio 21/12: Buffer non accetta un'immagine come copertina, solo un fotogramma (thumbnailOffset).
+    Aggiunge la copertina in fondo al video per 0,6 s e restituisce il millisecondo da usare come copertina."""
+    try:
+        if not cover or not cover.exists():
+            return None
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                                   capture_output=True, text=True, timeout=60).stdout.strip())
+        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate",
+                             "-of", "csv=p=0", str(video)], capture_output=True, text=True, timeout=60).stdout.strip().split(",")
+        w, h, fr = wh[0], wh[1], wh[2]
+        f = (f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={fr},format=yuv420p[c];"
+             f"[0:v]setsar=1,format=yuv420p[v];[v][0:a][c][2:a]concat=n=2:v=1:a=1[ov][oa]")
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-t", "0.6", "-i", str(cover),
+                            "-f", "lavfi", "-t", "0.6", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex", f,
+                            "-map", "[ov]", "-map", "[oa]", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-c:a", "aac",
+                            "-ar", "48000", "-movflags", "+faststart", str(out)], capture_output=True, text=True, timeout=900)
+        if r.returncode != 0 or not out.exists():
+            print(f"TikTok: copertina non aggiunta ({r.stderr[-200:]})")
+            return None
+        return int(dur * 1000) + 250
+    except Exception as e:  # noqa: BLE001
+        print(f"TikTok: copertina non aggiunta ({e})")
+        return None
+
+
+def accoda(video: Path, script: dict, youtube_id: str | None = None, cover: Path | None = None) -> bool:
     """Mette un video appena uscito in coda per TikTok. Non solleva mai errori (YouTube viene prima)."""
     try:
         if not canale_scelto():
@@ -73,14 +99,17 @@ def accoda(video: Path, script: dict, youtube_id: str | None = None) -> bool:
         nome = f"tt-{datetime.now(timezone.utc):%Y%m%d-%H%M%S}-{video.name}"
         with tempfile.TemporaryDirectory() as d:
             copia = Path(d) / nome
-            copia.write_bytes(video.read_bytes())
+            ms = con_copertina(video, cover, copia)
+            if ms is None:
+                copia.write_bytes(video.read_bytes())
             r = _gh("release", "upload", TAG, str(copia), "--clobber")
         if r.returncode != 0:
             print(f"TikTok: video non messo in coda ({r.stderr[-200:]})")
             return False
         items = _load()
         items.append({"file": nome, "titolo": script.get("titolo", ""), "didascalia": didascalia(script),
-                      "youtube": youtube_id, "quando": datetime.now(timezone.utc).isoformat(), "tentativi": 0})
+                      "youtube": youtube_id, "quando": datetime.now(timezone.utc).isoformat(), "tentativi": 0,
+                      "copertina_ms": ms or 1500})
         _save(items)
         print(f"TikTok: {nome} in coda")
         return True
@@ -149,10 +178,10 @@ def carica_video(org: str, video: Path) -> str:
     return asset
 
 
-def pubblica(canale: str, asset: str, testo: str) -> str:
+def pubblica(canale: str, asset: str, testo: str, copertina_ms: int = 1500) -> str:
     m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, "
-         "assets: [{video: {id: %s, metadata: {thumbnailOffset: 1500}}}]}) { ... on PostActionSuccess { post { id } } "
-         "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), json.dumps(asset))
+         "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
+         "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), json.dumps(asset), int(copertina_ms))
     d = _gql(m)["createPost"]
     if d.get("message"):
         raise RuntimeError(f"Buffer createPost: {d['message']}")
@@ -188,7 +217,7 @@ def invia_coda() -> int:
                 it["errore"] = "file non trovato nella release"
                 continue
             try:
-                it["buffer_post"] = pubblica(canale, carica_video(org, path), it.get("didascalia") or it["titolo"])
+                it["buffer_post"] = pubblica(canale, carica_video(org, path), it.get("didascalia") or it["titolo"], it.get("copertina_ms", 1500))
             except Exception as e:  # noqa: BLE001
                 it["tentativi"] = it.get("tentativi", 0) + 1
                 it["errore"] = str(e)[:300]
