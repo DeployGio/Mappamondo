@@ -271,7 +271,7 @@
             "elementi": [
               {
                 "nome": "lo Spinosauro",
-                "disegno": "a Spinosaurus dinosaur with a tall sail on its back, holding a fish in its jaws",
+                "disegno": "a Spinosaurus dinosaur with a long crocodile-like snout and a huge tall red sail on its back, standing in a river",
                 "cerca": "Spinosaurus",
                 "alternative": [
                   "Spinosaurus skeleton"
@@ -310,8 +310,8 @@
             "elementi": [
               {
                 "nome": "il Giraffatitan",
-                "disegno": "a very tall Giraffatitan brachiosaurid dinosaur with its neck raised high",
-                "cerca": "Giraffatitan",
+                "disegno": "a huge grey-green brachiosaurid sauropod dinosaur with a very long neck pointing straight up, front legs longer than back legs, small head",
+                "cerca": "Brachiosaurus",
                 "alternative": [
                   "Brachiosaurus"
                 ],
@@ -349,7 +349,7 @@
             "elementi": [
               {
                 "nome": "il Megalosauro",
-                "disegno": "a Megalosaurus predatory dinosaur with a name tag around its neck",
+                "disegno": "a large brown Megalosaurus predatory dinosaur walking on two legs, big jaws",
                 "cerca": "Megalosaurus",
                 "alternative": [
                   "Megalosaurus skeleton"
@@ -388,7 +388,7 @@
             "elementi": [
               {
                 "nome": "l'Archaeopteryx",
-                "disegno": "a colorful feathered Archaeopteryx with wings, teeth and a long tail",
+                "disegno": "a small feathered dinosaur with toothed jaws, clawed fingers on its wings and a long bony tail with feathers, brown and black feathers, standing on the ground",
                 "cerca": "Archaeopteryx",
                 "alternative": [
                   "Archaeopteryx fossil"

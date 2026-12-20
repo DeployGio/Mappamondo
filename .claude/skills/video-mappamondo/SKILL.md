@@ -93,3 +93,4 @@ La notte non aggiunge lezioni da sola.
 - Il controllo usa `cerca` in inglese: scrivilo preciso (le ricerche generiche danno foto sbagliate).
 - Paesi meno zoomati e intro con titolo animato + globo che gira sono già nel motore: non servono campi.
 - Il disegno AI a volte risponde "402": il montaggio si allunga (30-60 min). Lanciare la prova subito.
+- Nel `disegno` mai nomi che contengono parole comuni: "Giraffatitan" ha dato una giraffa. Descrivi la forma (collo, zampe, colore) invece del nome. Per animali-uccello (Archaeopteryx) scrivi i dettagli che lo distinguono (denti, artigli, coda ossea), altrimenti esce un uccello qualsiasi.
