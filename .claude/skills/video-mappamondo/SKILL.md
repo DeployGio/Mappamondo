@@ -28,8 +28,14 @@ Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 
 ## 2. Il testo
 - Titolo breve come intro (max 6 parole: "Le fiabe di ogni paese.") e subito il primo paese.
-- Una frase a paese: "<Paese> ha <cosa>" + al massimo mezza frase che la spiega
+- Una frase a tappa: "<Paese> ha <cosa>" + al massimo mezza frase che la spiega
   ("Il Giappone ha Momotaro, il bambino nato da una pesca."). Il nome della cosa arriva subito dopo il paese.
+- **Più elementi per tappa (Gio 21/12):** una tappa può avere da 1 a 5 elementi. La voce li nomina tutti, ma il fatto
+  si dice su UNO solo, scelto tra quelli ("Gli Stati Uniti hanno il T-rex, il Triceratopo e lo Stegosauro: il T-rex
+  aveva denti grandi come banane."). Ogni tappa ha almeno un elemento. In questo caso metti `"una_alla_volta": false`:
+  il motore li mostra tutti insieme, più piccoli e interi, e la camera si allontana se serve.
+- **Tappe di ogni scala:** paese per paese, regione per regione, continente per continente: la tappa è l'unità scelta
+  per quel video (`"scala"`: mondo, continente, paese).
 - 11-13 paesi in ordine sparso, almeno 3 continenti, ogni paese una volta sola (niente loop).
 - **Italia sempre ultima** ("E l'Italia ha..." 1-2 cose).
 - **Domanda finale a tema** dopo l'Italia ("Qual è la tua fiaba preferita?") + "Scrivilo nei commenti.".
@@ -48,7 +54,7 @@ youtube.com/shorts/FAw6jvvRkR4). Campi obbligatori al primo livello:
 "stile_immagini": "colorful 3D cartoon illustration, full body, centered, soft studio lighting, plain white background, no text"
 ```
 
-Ogni elemento (1 per paese, 2 solo per l'Italia):
+Ogni elemento (1-5 per tappa):
 - `"nome"` in italiano, come lo dice la voce;
 - `"disegno"` in inglese, preciso e simpatico (colore, posa, dettaglio tipico): "a white Turkish Van cat swimming happily in water";
 - `"cerca"` in inglese preciso + 1 alternativa (foto di riserva se il disegno non viene);
