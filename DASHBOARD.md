@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 20/12/2026 11:55_
+_Aggiornata: 20/12/2026 13:54_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 43 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 44 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 20/12 12:55 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.6 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
 | 20/12 02:06 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.3 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
 | 20/12 01:44 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 51.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
 | 19/12 17:26 | Vero o falso: le cose che tutti credono sul mondo 🌍 | atlante mondo | 102.0 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
@@ -74,7 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 17/12 14:54 | Indovina la casa di ogni paese 🏠🌍 | atlante mondo | 36.3 s | in uscita 18/12 13:00 | 18/12 13:00 | — |
 | 17/12 12:48 | Il cappello di ogni paese d'Europa 🎩🌍 | atlante continente | 33.7 s | in uscita 18/12 09:00 | 18/12 09:00 | — |
 | 17/12 10:18 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
-| 17/12 09:47 | La razza di cane di ogni paese 🐕🌍 | atlante mondo | 30.4 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,17 +82,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Il mezzo di trasporto di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 10.1s, sottotitoli 8.9s, remotion 1636.0s, controllo qualità 3.4s
+- Tempi: copione 0.0s, voce 12.7s, sottotitoli 9.1s, remotion 1568.3s, controllo qualità 3.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 51.3s · 2.49 parole/s · Volume -15.5 LUFS
+- Voto copione: None/10 · Durata 51.6s · 2.48 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261220-0106-il-mezzo-di-trasporto-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261220-1155-il-mezzo-di-trasporto-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
