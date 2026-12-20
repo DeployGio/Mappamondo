@@ -3582,5 +3582,86 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-20T11:55:10.466457+00:00",
+  "argomento": "Il mezzo di trasporto di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.7,
+   "sottotitoli": 9.1,
+   "remotion": 1568.3,
+   "controllo qualità": 3.4
+  },
+  "esito": "in uscita 21/12 10:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il mezzo di trasporto di ogni paese 🛺🌍",
+  "descrizione": "Il mezzo di trasporto di ogni paese: il tuk-tuk, il jeepney, la slitta con le renne, lo Shinkansen... e in Italia la gondola e la Vespa! E nel tuo paese? Scrivilo nei commenti!\n\n#shorts #viaggi #mondo #mappa #curiosità",
+  "tag": [
+   "trasporti",
+   "mezzi di trasporto",
+   "tuk tuk",
+   "gondola",
+   "vespa",
+   "mondo",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "I trasporti di ogni paese. La Thailandia ha il tuk-tuk. Le Filippine hanno il jeepney, il bus più colorato del mondo. I Paesi Bassi hanno la bicicletta: ce ne sono più che abitanti. La Finlandia ha la slitta con le renne. Il Perù ha la barca di giunco del lago Titicaca. L'Egitto ha la feluca, la barca a vela del Nilo. Il Giappone ha lo Shinkansen, il treno proiettile. Il Regno Unito ha il bus rosso a due piani. Cuba ha le auto americane degli anni Cinquanta. Il Canada ha la motoslitta. Il Bangladesh ha il risciò: solo a Dacca ce ne sono centinaia di migliaia. La Mongolia ha il cavallo, ancora oggi. E l'Italia ha la gondola e la Vespa. Su quale saliresti tu? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 51.6,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261220-1155-il-mezzo-di-trasporto-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 51.6,
+   "parole_al_secondo": 2.48,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Illustrazione AI (Pollinations)"
+  ],
+  "pubblicazione": "2026-12-21T10:00:00+01:00",
+  "durata_totale_s": 1598.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
