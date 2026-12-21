@@ -9,6 +9,9 @@ Serve il secret BUFFER_API_KEY. Se qualcosa va storto YouTube non ne risente: il
 """
 from __future__ import annotations
 
+import sys
+import shutil
+import re
 import base64
 import json
 import os
@@ -64,20 +67,35 @@ def didascalia(script: dict) -> str:
     return testo.strip()[:2200]
 
 
+def _ffmpeg() -> str:
+    """ffmpeg di sistema; se il runner non lo ha (21/12: Pubblica all'orario) usa imageio-ffmpeg."""
+    if shutil.which("ffmpeg"):
+        return "ffmpeg"
+    try:
+        import imageio_ffmpeg  # type: ignore
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True, timeout=300)
+        import imageio_ffmpeg  # type: ignore
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
 def con_copertina(video: Path, cover: Path | None, out: Path) -> int | None:
     """Gio 21/12: Buffer non accetta un'immagine come copertina, solo un fotogramma (thumbnailOffset).
     Aggiunge la copertina in fondo al video per 0,6 s e restituisce il millisecondo da usare come copertina."""
     try:
         if not cover or not cover.exists():
             return None
-        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
-                                   capture_output=True, text=True, timeout=60).stdout.strip())
-        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate",
-                             "-of", "csv=p=0", str(video)], capture_output=True, text=True, timeout=60).stdout.strip().split(",")
-        w, h, fr = wh[0], wh[1], wh[2]
+        ff = _ffmpeg()
+        info = subprocess.run([ff, "-hide_banner", "-i", str(video)], capture_output=True, text=True, timeout=60).stderr
+        hh, mm, ss = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info).groups()
+        dur = int(hh) * 3600 + int(mm) * 60 + float(ss)
+        mv = re.search(r"Video:.*?, (\d{2,5})x(\d{2,5})", info)
+        w, h = mv.group(1), mv.group(2)
+        mf = re.search(r"([\d.]+) fps", info)
+        fr = mf.group(1) if mf else "30"
         f = (f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={fr},format=yuv420p[c];"
              f"[0:v]setsar=1,format=yuv420p[v];[v][0:a][c][2:a]concat=n=2:v=1:a=1[ov][oa]")
-        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-t", "0.6", "-i", str(cover),
+        r = subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-t", "0.6", "-i", str(cover),
                             "-f", "lavfi", "-t", "0.6", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex", f,
                             "-map", "[ov]", "-map", "[oa]", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-c:a", "aac",
                             "-ar", "48000", "-movflags", "+faststart", str(out)], capture_output=True, text=True, timeout=900)
