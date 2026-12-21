@@ -17,7 +17,12 @@ non valgono più: non seguirli).
 Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 `animazioni-giro-del-mondo` (se un video ha bisogno di un'animazione in più nel motore).
 
+**Modello (Gio 21/12 "escono perfetti così"): la prova "Il posto abbandonato di ogni paese" (`data/prove/20261221-prova-posti-abbandonati.json`).**
+Ogni video come quello: niente intro, camera fluida, 1-3 cose per paese, cornice scelta per il tema, tutte le foto giuste. Cambia solo il tema.
+
 ## 1. Il tema
+- **Prima di scrivere: 10 idee diverse** (temi mai fatti), scegli la più interessante, quella che fa dire "davvero?"
+  (misteri, record, cose strane, luoghi incredibili battono gli elenchi banali). Scrivi le 10 e la scelta nel campo `"angolo"`.
 - Un tema semplice che tutti riconoscono e che si disegna bene (fiabe, mezzi di trasporto,
   animali, piatti, sport, feste, mestieri, giochi, vestiti...). Emozione forte e "wow" a ogni tappa.
 - **Mai ripetuto**: controlla `data/storico.json`, `data/in_uscita.json` e `data/in_attesa.json`.
@@ -28,11 +33,11 @@ Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
   paese" 6.700. Con l'Italia alla fine ~8.300 di media, senza ~1.500. Elenchi telegrafici 1.000-1.400.
 
 ## 2. Il testo
-- Titolo breve come intro (max 6 parole: "Le fiabe di ogni paese.") e subito il primo paese.
+- **NIENTE intro né titolo** (Gio 21/12): la prima frase è già il primo paese ("Il Giappone ha Hashima, ...").
 - Una frase a tappa, veloce: "<Paese> ha <cosa>" (Gio 21/12: nessun obbligo di spiegare, ritmo veloce come
   "La razza di cane di ogni paese"). Mezza frase in più solo quando c'è un fatto davvero sorprendente
   ("Il Giappone ha Momotaro, il bambino nato da una pesca."). Il nome della cosa arriva subito dopo il paese.
-- **Più elementi per tappa (Gio 21/12):** una tappa può avere da 1 a 5 elementi. La voce li nomina tutti; se c'è un fatto,
+- **Più elementi per tappa (Gio 21/12):** da 1 a 3 elementi, VARIATI nello stesso video (alcuni paesi 1, altri 2 o 3). La voce li nomina tutti; se c'è un fatto,
   si dice su UNO solo, scelto tra quelli ("Gli Stati Uniti hanno il T-rex, il Triceratopo e lo Stegosauro: il T-rex
   aveva denti grandi come banane."). Ogni tappa ha almeno un elemento. In questo caso metti `"una_alla_volta": false`:
   il motore li mostra tutti insieme, più piccoli e interi, e la camera si allontana se serve.
@@ -51,8 +56,9 @@ Campi obbligatori al primo livello:
 
 ```
 "formula": "B", "stile": "<cornice>", "controlli": true, "presentazione": "elenco", "scala": "mondo",
-"famiglia": "...", "domanda_finale": "..."
+"famiglia": "...", "domanda_finale": "...", "camera_fluida": true, "una_alla_volta": false
 ```
+`camera_fluida`: voli morbidi e camera ferma sul paese mentre escono le foto (Gio 21/12, sempre).
 **Cornice delle foto (`"stile"`), da scegliere per ogni idea secondo il tema (Gio 21/12, varia i video senza cambiare il format):**
 `"cartolina"` (polaroid con bordo bianco: luoghi, città, monumenti, paesaggi), `"quadrato"` (riquadro con angoli arrotondati e bordo
 bianco: oggetti, cibi, marchi), `"cerchio"` (bollo rotondo: animali, persone, facce), `"ritaglio"` (senza cornice, scontornato: animali
@@ -88,6 +94,9 @@ Lancia la prova del motore:
   un paese più famoso al posto di uno che non si riconosce.
 - **Una sola prova in più** per confermare. Se una tappa è ancora sbagliata, togli la tappa.
   Mai far uscire un video con un errore visto.
+- **Foto mancanti (Gio 21/12, errore da non ripetere MAI):** cerca nel log della prova
+  `gh api repos/DeployGio/motore/actions/runs/<id>/logs` (zip) le righe `CONTROLLO FOTO MANCANTE`. Per ognuna CAMBIA
+  PAESE (o cosa) con uno che ha foto sicure su Commons e rifai la prova. Mai un riquadro colorato col nome al posto della foto.
 
 ## 5. Uscita
 - Uscita fissa: **un video al giorno alle 12:00** (Zurigo). Il copione su main + workflow `giornaliero.yml`:
@@ -101,5 +110,7 @@ I miglioramenti si fanno a mano, quando Gio ne parla nella discussione Mappamond
 prove). Ogni miglioramento deciso lì si scrive qui in una riga, così ogni video dopo parte già migliore.
 La notte non aggiunge lezioni da sola.
 - Il controllo usa `cerca` in inglese: scrivilo preciso (le ricerche generiche danno foto sbagliate).
-- Paesi meno zoomati e intro con titolo animato + globo che gira sono già nel motore: non servono campi.
+- Globo che gira all'inizio è già nel motore: non servono campi. Il titolo animato esce solo se la prima frase non è un paese: non metterlo.
+- Note gialle corte (max ~14 lettere, "VUOTA DAL 1974"): quelle lunghe escono tagliate sul bordo.
+- Luoghi: foto in cartolina; evita posti poco fotografati (Houtouwan in Cina non aveva foto): scegli posti famosi.
 - Foto Commons: per vestiti e oggetti indossati cerca la PERSONA che li indossa ("man wearing kilt Scotland"), non l'oggetto da solo; cappelli e copricapi da soli (bombetta, non la) escono sbagliati: meglio evitarli.
