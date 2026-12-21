@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 21/12/2026 17:14_
+_Aggiornata: 21/12/2026 19:53_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 48 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 49 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 21/12 17:48 | Il posto abbandonato di ogni paese 🏚️🌍 | atlante mondo | 49.1 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 | 21/12 09:34 | Il vestito tradizionale di ogni paese 👘🌍 | atlante mondo | 41.7 s | in uscita 21/12 12:00 | 21/12 12:00 | — |
 | 20/12 21:19 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 59.4 s | in uscita 21/12 13:00 | 21/12 13:00 | — |
 | 20/12 17:58 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 58.8 s | errore | — | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 19/12 03:16 | La bevanda di ogni paese 🍹🌍 | atlante mondo | 47.5 s | in uscita 19/12 03:45 | 19/12 03:45 | — |
 | 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
 | 18/12 13:25 | Vero o falso: cosa è nato in Italia? ☕🇮🇹 | atlante paese | 60.3 s | bloccato: durata 60s | — | — |
-| 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il vestito tradizionale di ogni paese 👘🌍**
+**Il posto abbandonato di ogni paese 🏚️🌍**
 
-- Argomento: Il vestito tradizionale di ogni paese
+- Argomento: Il posto abbandonato di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 16.5s, sottotitoli 12.3s, remotion 697.6s, controllo qualità 3.9s
+- Tempi: copione 0.0s, voce 12.6s, sottotitoli 10.1s, remotion 479.4s, controllo qualità 3.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 41.7s · 2.59 parole/s · Volume -15.7 LUFS
+- Voto copione: None/10 · Durata 49.1s · 2.18 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261221-0834-il-vestito-tradizionale-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261221-1648-il-posto-abbandonato-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il vestito tradizionale di ogni paese. Il Regno Unito ha il kilt scozzese, la gonna degli uomini. L'India ha il sari, un solo telo lungo fino a nove metri. Il Ghana ha il kente, il tessuto che un tempo era solo dei re. Il Giappone ha il kimono: chiuso al contrario, è solo per i morti. La Norvegia ha il bunad, per il giorno della festa nazionale. Il Messico ha il vestito da mariachi con il sombrero. L'Austria ha i pantaloni di cuoio. I Paesi Bassi hanno gli zoccoli di legno. E l'Italia ha la toga degli antichi Romani. Qual è il vestito più bello? Scrivilo nei commenti.
+Il Giappone ha Hashima, un'isola-città abbandonata in mezzo al mare. L'India ha Kuldhara, il villaggio che secondo la leggenda si svuotò in una notte. L'Ucraina ha Pripyat, con la ruota panoramica mai inaugurata. La Germania ha l'ospedale di Beelitz e Spreepark, un luna park abbandonato. Cipro ha Varosha, una città di hotel vuota dal 1974. La Namibia ha Kolmanskop, le case piene di sabbia. Il Brasile ha Fordlândia, la città di Henry Ford nella giungla. Gli Stati Uniti hanno Bodie e Centralia, che brucia sottoterra dal 1962. E l'Italia ha Craco, il paese sulla collina, e Consonno, la Las Vegas della Brianza. Quale visiteresti? Scrivilo nei commenti.
 
 </details>
 
