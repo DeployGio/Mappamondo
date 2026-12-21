@@ -97,6 +97,8 @@ montaggio:
   colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
   colore_evidenziato: "&H0000E5FF"  # giallo
   volume_musica: 0.15          # volume della musica quando la voce tace (si abbassa da sola sotto la voce). Gio 18/12: a 0.24 nelle pause dei quiz la musica saliva di colpo e dava fastidio
+  musica_presente: true        # Gio 21/12: la musica si sente anche sotto la voce, senza salti nelle pause (attrezzo del motore)
+  effetti_sonori: "libreria"   # Gio 21/12: 320 effetti del motore, a tempo con voli e foto; suoni a tema con "suono" nel copione
   zoom_lento: true
   inquadratura: "volto"        # Gio 18/12: adesivi centrati sulla faccia, mai teste tagliate (attrezzo del motore)
   popup_dopo_volo: true        # Gio 18/12: l'adesivo esce quando la camera è arrivata sul paese, non durante il volo

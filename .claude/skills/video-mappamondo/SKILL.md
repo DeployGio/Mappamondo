@@ -72,6 +72,17 @@ Ogni elemento (1-5 per tappa, compaiono sopra il paese quando la voce li nomina)
 - `"nota"` facoltativa: 1-3 parole in giallo accanto alla foto ("NON ABBAIA", "IL PIÙ PICCOLO");
 - `"anim": "pop"`;
 - `"verso"` facoltativo: solo suoni chiari e famosi ("cat meow", "horse neigh"). Nel dubbio niente verso.
+- `"suono"`: effetto a tema dalla libreria del motore, **da 3 a 7 elementi per video**, dove la cosa ha un suo suono
+  (soldi `money-coins-pour`, acqua `props-splash`, ingranaggi `mechanical-ratchet-heavy`, mistero `bass-sub-drop-medium`).
+  Voli, arrivi e pop li mette già il motore. Si cercano con `python3 ../motore/suoni/suoni.py cerca <parola inglese>`;
+  come sceglierli: skill `suoni-video` del motore (`../motore/.claude/skills/suoni-video/SKILL.md`), da leggere ogni volta.
+
+**La canzone (`"musica"` in `copione`, mai vuota, mai uguale agli ultimi 2 video):** si sceglie per il tema.
+- curiosità, cibo, animali, sport, feste: `Energica-02`, `Energica-04`, `Energica-08`, `Energica-10`
+- luoghi, viaggi, record, trasporti: `Energica-06`, `Energica-07`, `Space Walk`
+- mistero, leggende, posti strani: `Mountain-King` (cresce piano fino al finale), `Gnossienne`
+- natura, paesaggi, cose dolci: `Gymnopedie`, `Morning-Mood`
+Gio può cambiare questo elenco: si aggiorna qui.
 
 Validazione (dalla cartella del repo Mappamondo, con il motore clonato accanto):
 `CANALE_DIR=$PWD python3 ../motore/scripts/valida_atlante.py data/copioni_pronti/<file>.json`
