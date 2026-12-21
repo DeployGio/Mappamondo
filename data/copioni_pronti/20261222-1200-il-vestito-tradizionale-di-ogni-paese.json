@@ -17,7 +17,7 @@
   "copione": {
     "filo_narrativo": "giro del mondo dei vestiti tradizionali, finale Italia con la toga romana",
     "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
-    "descrizione": "Il vestito tradizionale di ogni paese: la bombetta delle cholitas in Bolivia, il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#shorts #vestiti #tradizioni #mondo #mappa #curiosità",
+    "descrizione": "Il vestito tradizionale di ogni paese: il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#shorts #vestiti #tradizioni #mondo #mappa #curiosità",
     "tag": [
       "vestiti tradizionali",
       "costumi tradizionali",
@@ -79,46 +79,7 @@
     },
     "scene": [
       {
-        "testo": "Il vestito tradizionale di ogni paese. La Bolivia ha la bombetta delle cholitas, arrivata dagli inglesi cento anni fa.",
-        "cosa_si_vede": "Bolivia",
-        "ricerca_video": "",
-        "ricerche_alternative": [],
-        "visuals": [
-          {
-            "tipo": "atlante",
-            "righe": [],
-            "sotto": "",
-            "cerca": "",
-            "didascalia": "",
-            "valore": 0,
-            "luogo2": {
-              "nome": "",
-              "lon": 0,
-              "lat": 0
-            },
-            "ora_da": "",
-            "ora_a": "",
-            "luogo1": {
-              "nome": "Bolivia",
-              "lon": 0,
-              "lat": 0
-            },
-            "elementi": [
-              {
-                "nome": "la bombetta delle cholitas",
-                "cerca": "cholita woman wearing bowler hat La Paz",
-                "alternative": [
-                  "Bolivian cholita bowler hat",
-                  "cholita"
-                ],
-                "anim": "pop"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "testo": "Il Regno Unito ha il kilt scozzese, la gonna degli uomini.",
+        "testo": "Il vestito tradizionale di ogni paese. Il Regno Unito ha il kilt scozzese, la gonna degli uomini.",
         "cosa_si_vede": "Regno Unito",
         "ricerca_video": "",
         "ricerche_alternative": [],
@@ -346,44 +307,6 @@
         ]
       },
       {
-        "testo": "Il Kenya ha lo shuka rosso dei Masai.",
-        "cosa_si_vede": "Kenya",
-        "ricerca_video": "",
-        "ricerche_alternative": [],
-        "visuals": [
-          {
-            "tipo": "atlante",
-            "righe": [],
-            "sotto": "",
-            "cerca": "",
-            "didascalia": "",
-            "valore": 0,
-            "luogo2": {
-              "nome": "",
-              "lon": 0,
-              "lat": 0
-            },
-            "ora_da": "",
-            "ora_a": "",
-            "luogo1": {
-              "nome": "Kenya",
-              "lon": 0,
-              "lat": 0
-            },
-            "elementi": [
-              {
-                "nome": "lo shuka dei Masai",
-                "cerca": "Maasai men red shuka Kenya",
-                "alternative": [
-                  "Maasai people"
-                ],
-                "anim": "pop"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "testo": "L'Austria ha i pantaloni di cuoio.",
         "cosa_si_vede": "Austria",
         "ricerca_video": "",
@@ -414,45 +337,6 @@
                 "cerca": "lederhosen",
                 "alternative": [
                   "Austrian lederhosen"
-                ],
-                "anim": "pop"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "testo": "Il Vietnam ha il cappello di paglia a cono.",
-        "cosa_si_vede": "Vietnam",
-        "ricerca_video": "",
-        "ricerche_alternative": [],
-        "visuals": [
-          {
-            "tipo": "atlante",
-            "righe": [],
-            "sotto": "",
-            "cerca": "",
-            "didascalia": "",
-            "valore": 0,
-            "luogo2": {
-              "nome": "",
-              "lon": 0,
-              "lat": 0
-            },
-            "ora_da": "",
-            "ora_a": "",
-            "luogo1": {
-              "nome": "Vietnam",
-              "lon": 0,
-              "lat": 0
-            },
-            "elementi": [
-              {
-                "nome": "il cappello a cono",
-                "cerca": "Vietnamese woman wearing non la conical hat",
-                "alternative": [
-                  "non la conical hat",
-                  "Vietnamese conical hat"
                 ],
                 "anim": "pop"
               }
