@@ -377,7 +377,7 @@
     ]
    },
    {
-    "testo": "L'Australia ha un lago tutto rosa e l'Uluru.",
+    "testo": "L'Australia ha l'Uluru e un lago tutto rosa, come una caramella.",
     "cosa_si_vede": "Australia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -403,6 +403,18 @@
       },
       "elementi": [
        {
+        "nome": "Uluru",
+        "cerca": "Uluru Ayers Rock",
+        "alternative": [
+         "Uluru sunset"
+        ],
+        "anim": "pop",
+        "dove": [
+         131.04,
+         -25.34
+        ]
+       },
+       {
         "nome": "lago",
         "cerca": "Lake Hillier pink lake aerial",
         "alternative": [
@@ -413,18 +425,6 @@
         "dove": [
          123.2,
          -34.09
-        ]
-       },
-       {
-        "nome": "Uluru",
-        "cerca": "Uluru Ayers Rock",
-        "alternative": [
-         "Uluru sunset"
-        ],
-        "anim": "pop",
-        "dove": [
-         131.04,
-         -25.34
         ]
        }
       ]
