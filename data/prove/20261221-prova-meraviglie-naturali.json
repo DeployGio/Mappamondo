@@ -1,0 +1,532 @@
+{
+ "argomento": "La meraviglia naturale di ogni paese",
+ "angolo": "10 idee valutate (meraviglie naturali, cose vietate, record, cibi proibiti, posti segreti, isole strane, città sotto terra, leggende vere, strade pericolose, piante strane): scelta meraviglie naturali, foto spettacolari e posti veri sulla mappa (camera da un elemento all'altro); senza intro, Italia Etna e Stromboli",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "quadrato",
+ "famiglia": "natura",
+ "soggetto": "luoghi",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-21",
+ "voce": "",
+ "controlli": true,
+ "domanda_finale": "Quale vorresti vedere?",
+ "copione": {
+  "filo_narrativo": "meraviglie naturali di ogni paese, finale Italia vulcani",
+  "titolo": "La meraviglia naturale di ogni paese 🌋🌍",
+  "descrizione": "La meraviglia naturale di ogni paese: la Porta dell'Inferno, le montagne di Avatar, il Salar de Uyuni, i fulmini del Catatumbo, il lago rosa... e in Italia l'Etna e lo Stromboli! Quale vorresti vedere? Scrivilo nei commenti!\n\n#shorts #natura #meraviglie #viaggi #mondo #curiosità",
+  "tag": [
+   "meraviglie naturali",
+   "natura",
+   "Salar de Uyuni",
+   "Porta dell'Inferno",
+   "Pamukkale",
+   "Etna",
+   "Stromboli",
+   "viaggi",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-06",
+  "copertina": [
+   "MERAVIGLIE",
+   "DEL MONDO"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Uyuni": "uiùni",
+   "Zhangjiajie": "giang-gia-giè",
+   "Catatumbo": "catatùmbo",
+   "Pamukkale": "pamùkkale",
+   "Uluru": "ulurù",
+   "Dallol": "dallòl",
+   "Antelope": "àntilop",
+   "Prismatic": "prismàtic",
+   "Turkmenistan": "turkmenistàn",
+   "Stromboli": "stròmboli"
+  },
+  "ricerca": {
+   "fatti": [
+    "Darvaza (Porta dell'Inferno): cratere di gas in fiamme dal 1971",
+    "Zhangye Danxia (montagne arcobaleno) e Zhangjiajie (ispirò i monti di Avatar)",
+    "Salar de Uyuni: la più grande distesa salata del mondo, specchio nella stagione delle piogge",
+    "Fulmine del Catatumbo: temporali fino a 260 notti l'anno sul lago di Maracaibo",
+    "Grand Prismatic Spring (Yellowstone) e Antelope Canyon (Arizona)",
+    "Strokkur: geyser islandese che erutta ogni 5-10 minuti",
+    "Pamukkale: terrazze di travertino bianco",
+    "Lake Hillier: lago rosa; Uluru: monolito sacro",
+    "Dallol: campo idrotermale coloratissimo nella depressione della Dancalia",
+    "Stromboli: eruzioni stromboliane ogni pochi minuti; Etna: vulcano attivo più alto d'Europa"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+    "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park",
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+    "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+    "https://en.wikipedia.org/wiki/Grand_Prismatic_Spring",
+    "https://en.wikipedia.org/wiki/Strokkur",
+    "https://en.wikipedia.org/wiki/Pamukkale",
+    "https://en.wikipedia.org/wiki/Lake_Hillier",
+    "https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)",
+    "https://en.wikipedia.org/wiki/Stromboli"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Il Turkmenistan ha la Porta dell'Inferno, un cratere che brucia da più di cinquant'anni.",
+    "cosa_si_vede": "Turkmenistan",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Turkmenistan",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Porta dell'Inferno",
+        "cerca": "Darvaza gas crater night",
+        "alternative": [
+         "Door to Hell Turkmenistan"
+        ],
+        "anim": "pop",
+        "nota": "BRUCIA DAL 1971"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Cina ha le montagne arcobaleno e Zhangjiajie, le montagne di Avatar.",
+    "cosa_si_vede": "Cina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "montagne arcobaleno",
+        "cerca": "Zhangye Danxia landform",
+        "alternative": [
+         "Zhangye Danxia rainbow mountains"
+        ],
+        "anim": "pop",
+        "dove": [
+         100.0,
+         38.92
+        ]
+       },
+       {
+        "nome": "Zhangjiajie",
+        "cerca": "Zhangjiajie National Forest Park pillars",
+        "alternative": [
+         "Zhangjiajie sandstone pillars"
+        ],
+        "anim": "pop",
+        "dove": [
+         110.43,
+         29.32
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Bolivia ha il Salar de Uyuni, lo specchio più grande del mondo.",
+    "cosa_si_vede": "Bolivia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Bolivia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Salar de Uyuni",
+        "cerca": "Salar de Uyuni reflection",
+        "alternative": [
+         "Salar de Uyuni rainy season mirror"
+        ],
+        "anim": "pop",
+        "nota": "SPECCHIO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Venezuela ha il Catatumbo, dove cadono fulmini quasi ogni notte.",
+    "cosa_si_vede": "Venezuela",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Venezuela",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Catatumbo",
+        "cerca": "Catatumbo lightning",
+        "alternative": [
+         "Relámpago del Catatumbo"
+        ],
+        "anim": "pop",
+        "nota": "FULMINI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno la Grand Prismatic, una sorgente arcobaleno, e l'Antelope Canyon.",
+    "cosa_si_vede": "Stati Uniti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Grand Prismatic",
+        "cerca": "Grand Prismatic Spring aerial",
+        "alternative": [
+         "Grand Prismatic Spring Yellowstone"
+        ],
+        "anim": "pop",
+        "dove": [
+         -110.84,
+         44.525
+        ]
+       },
+       {
+        "nome": "Antelope Canyon",
+        "cerca": "Upper Antelope Canyon light",
+        "alternative": [
+         "Antelope Canyon Arizona"
+        ],
+        "anim": "pop",
+        "dove": [
+         -111.37,
+         36.86
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Islanda ha i geyser che sparano acqua bollente.",
+    "cosa_si_vede": "Islanda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Islanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "geyser",
+        "cerca": "Strokkur geyser eruption",
+        "alternative": [
+         "Strokkur Iceland"
+        ],
+        "anim": "pop"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Turchia ha Pamukkale, piscine bianche come la neve.",
+    "cosa_si_vede": "Turchia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Turchia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Pamukkale",
+        "cerca": "Pamukkale travertine terraces",
+        "alternative": [
+         "Pamukkale terraces Turkey"
+        ],
+        "anim": "pop"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Australia ha un lago tutto rosa e l'Uluru.",
+    "cosa_si_vede": "Australia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "lago",
+        "cerca": "Lake Hillier pink lake aerial",
+        "alternative": [
+         "Lake Hillier Middle Island"
+        ],
+        "anim": "pop",
+        "nota": "ROSA!",
+        "dove": [
+         123.2,
+         -34.09
+        ]
+       },
+       {
+        "nome": "Uluru",
+        "cerca": "Uluru Ayers Rock",
+        "alternative": [
+         "Uluru sunset"
+        ],
+        "anim": "pop",
+        "dove": [
+         131.04,
+         -25.34
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Etiopia ha Dallol, colorato come un altro pianeta.",
+    "cosa_si_vede": "Etiopia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Etiopia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Dallol",
+        "cerca": "Dallol hydrothermal field",
+        "alternative": [
+         "Dallol Ethiopia colors"
+        ],
+        "anim": "pop"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha l'Etna e lo Stromboli, che erutta ogni pochi minuti. Quale vorresti vedere? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Etna",
+        "cerca": "Mount Etna eruption",
+        "alternative": [
+         "Etna volcano"
+        ],
+        "anim": "pop",
+        "dove": [
+         14.99,
+         37.75
+        ]
+       },
+       {
+        "nome": "Stromboli",
+        "cerca": "Stromboli eruption night",
+        "alternative": [
+         "Stromboli volcano"
+        ],
+        "anim": "pop",
+        "nota": "ERUTTA SEMPRE",
+        "dove": [
+         15.21,
+         38.79
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "camera_fluida": true,
+ "una_alla_volta": false
+}
