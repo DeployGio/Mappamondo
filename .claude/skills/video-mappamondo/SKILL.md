@@ -98,3 +98,4 @@ prove). Ogni miglioramento deciso lì si scrive qui in una riga, così ogni vide
 La notte non aggiunge lezioni da sola.
 - Il controllo usa `cerca` in inglese: scrivilo preciso (le ricerche generiche danno foto sbagliate).
 - Paesi meno zoomati e intro con titolo animato + globo che gira sono già nel motore: non servono campi.
+- Foto Commons: per vestiti e oggetti indossati cerca la PERSONA che li indossa ("man wearing kilt Scotland"), non l'oggetto da solo; cappelli e copricapi da soli (bombetta, non la) escono sbagliati: meglio evitarli.
