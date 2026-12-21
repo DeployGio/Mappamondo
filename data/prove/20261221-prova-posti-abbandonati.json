@@ -38,7 +38,6 @@
   "durata_max": 70,
   "pronuncia": {
    "Hashima": "hascìma",
-   "Houtouwan": "hou-tou-uàn",
    "Kuldhara": "kuldàra",
    "Pripyat": "prìpiat",
    "Beelitz": "bèelitz",
@@ -113,45 +112,7 @@
          "Gunkanjima abandoned buildings"
         ],
         "anim": "pop",
-        "nota": "ABBANDONATA NEL 1974"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "La Cina ha Houtouwan, il villaggio mangiato dalle piante.",
-    "cosa_si_vede": "Cina",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Cina",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "Houtouwan",
-        "cerca": "Houtouwan abandoned village ivy",
-        "alternative": [
-         "Houtouwan Shengsi village"
-        ],
-        "anim": "pop"
+        "nota": "VUOTA DAL 1974"
        }
       ]
      }
@@ -197,7 +158,7 @@
     ]
    },
    {
-    "testo": "L'Ucraina ha Pripyat e la sua ruota panoramica, mai inaugurata.",
+    "testo": "L'Ucraina ha Pripyat, con la ruota panoramica mai inaugurata.",
     "cosa_si_vede": "Ucraina",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -223,18 +184,10 @@
       },
       "elementi": [
        {
-        "nome": "Pripyat",
-        "cerca": "Pripyat abandoned city buildings",
-        "alternative": [
-         "Pripyat apartment blocks"
-        ],
-        "anim": "pop"
-       },
-       {
         "nome": "ruota panoramica",
         "cerca": "Pripyat Ferris wheel",
         "alternative": [
-         "Pripyat amusement park Ferris wheel"
+         "Pripyats Ferris Wheel"
         ],
         "anim": "pop",
         "nota": "MAI USATA"
@@ -487,9 +440,10 @@
        },
        {
         "nome": "Consonno",
-        "cerca": "Consonno minaret ghost town",
+        "cerca": "Consonno minareto",
         "alternative": [
-         "Consonno Olginate abandoned"
+         "Consonno minaret",
+         "Consonno Brianza"
         ],
         "anim": "pop"
        }
