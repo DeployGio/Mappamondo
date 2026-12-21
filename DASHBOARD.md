@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 21/12/2026 03:11_
+_Aggiornata: 21/12/2026 14:05_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 47 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 48 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 21/12 09:34 | Il vestito tradizionale di ogni paese 👘🌍 | atlante mondo | 41.7 s | in uscita 21/12 12:00 | 21/12 12:00 | — |
 | 20/12 21:19 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 59.4 s | in uscita 21/12 13:00 | 21/12 13:00 | — |
 | 20/12 17:58 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 58.8 s | errore | — | — |
 | 20/12 17:26 | Le decorazioni di Natale di ogni paese 🎄🌍 | atlante mondo | 54.5 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
 | 18/12 13:25 | Vero o falso: cosa è nato in Italia? ☕🇮🇹 | atlante paese | 60.3 s | bloccato: durata 60s | — | — |
 | 18/12 10:25 | La pasta di ogni regione d'Italia 🍝🇮🇹 | atlante paese | 42.3 s | in uscita 19/12 09:00 | 19/12 09:00 | — |
-| 17/12 19:38 | Il mostro delle leggende di ogni paese 🐉🌍 | atlante mondo | 35.3 s | in uscita 18/12 18:00 | 18/12 18:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il cibo di strada di ogni paese 🌮🌍**
+**Il vestito tradizionale di ogni paese 👘🌍**
 
-- Argomento: Il cibo di strada di ogni paese
+- Argomento: Il vestito tradizionale di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 15.8s, sottotitoli 12.5s, remotion 1889.6s, controllo qualità 4.0s
+- Tempi: copione 0.0s, voce 16.5s, sottotitoli 12.3s, remotion 697.6s, controllo qualità 3.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 59.4s · 2.44 parole/s · Volume -15.6 LUFS
+- Voto copione: None/10 · Durata 41.7s · 2.59 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261220-2019-il-cibo-di-strada-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261221-0834-il-vestito-tradizionale-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il cibo di strada nel mondo. Il Messico ha i tacos al pastor, cotti allo spiedo. Il Giappone ha il takoyaki, palline con dentro il polpo. Il Belgio ha le patatine fritte nel cono, con la maionese. La Turchia ha il kebab, che gira sullo spiedo. La Thailandia ha il pad thai, cotto nel wok per strada. Gli Stati Uniti hanno l'hot dog di New York. Il Sudafrica ha il bunny chow, il curry dentro una pagnotta. Il Vietnam ha il bánh mì, il panino nato dalla baguette francese. L'India ha il samosa, il triangolo fritto e speziato. L'Argentina ha l'empanada, il fagottino ripieno di carne. La Nigeria ha il suya, lo spiedino piccante alla brace. La Cina ha il tanghulu, la frutta caramellata sullo stecco. E l'Italia ha l'arancino e la pizza al taglio. Arancino o arancina: tu come lo chiami? Scrivilo nei commenti.
+Il vestito tradizionale di ogni paese. Il Regno Unito ha il kilt scozzese, la gonna degli uomini. L'India ha il sari, un solo telo lungo fino a nove metri. Il Ghana ha il kente, il tessuto che un tempo era solo dei re. Il Giappone ha il kimono: chiuso al contrario, è solo per i morti. La Norvegia ha il bunad, per il giorno della festa nazionale. Il Messico ha il vestito da mariachi con il sombrero. L'Austria ha i pantaloni di cuoio. I Paesi Bassi hanno gli zoccoli di legno. E l'Italia ha la toga degli antichi Romani. Qual è il vestito più bello? Scrivilo nei commenti.
 
 </details>
 
@@ -111,10 +111,6 @@ Il cibo di strada nel mondo. Il Messico ha i tacos al pastor, cotti allo spiedo.
 7. 
 8. 
 9. 
-10. 
-11. 
-12. 
-13. 
 
 </details>
 
