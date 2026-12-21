@@ -50,9 +50,13 @@ Salva in `data/copioni_pronti/AAAAMMGG-1200-slug.json` (data del giorno di uscit
 Campi obbligatori al primo livello:
 
 ```
-"formula": "B", "stile": "ritaglio", "controlli": true, "presentazione": "elenco", "scala": "mondo",
+"formula": "B", "stile": "<cornice>", "controlli": true, "presentazione": "elenco", "scala": "mondo",
 "famiglia": "...", "domanda_finale": "..."
 ```
+**Cornice delle foto (`"stile"`), da scegliere per ogni idea secondo il tema (Gio 21/12, varia i video senza cambiare il format):**
+`"cartolina"` (polaroid con bordo bianco: luoghi, città, monumenti, paesaggi), `"quadrato"` (riquadro con angoli arrotondati e bordo
+bianco: oggetti, cibi, marchi), `"cerchio"` (bollo rotondo: animali, persone, facce), `"ritaglio"` (senza cornice, scontornato: animali
+e oggetti con contorno netto, come le razze di cane). Scegli quella che sta meglio al tema e non usare la stessa di ieri se un'altra va bene uguale.
 NON mettere `cartografo`, `una_alla_volta`, `foto: "ai"`, `stile_immagini` (sono lo stile vecchio con l'immagine al centro).
 In `config.yaml` `atlante_centrato: false`.
 
