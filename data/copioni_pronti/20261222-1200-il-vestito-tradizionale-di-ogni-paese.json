@@ -1,555 +1,539 @@
 {
- "argomento": "Il vestito tradizionale di ogni paese",
- "angolo": "vestito tradizionale di ogni paese, formula Cartografo con disegni AI, finale Italia con la toga degli antichi Romani",
- "formato": "atlante mondo",
- "scala": "mondo",
- "presentazione": "elenco",
- "ordine": "fisso",
- "formula": "B",
- "stile": "ritaglio",
- "famiglia": "vestiti",
- "soggetto": "oggetti",
- "cartografo": true,
- "una_alla_volta": true,
- "foto": "ai",
- "stile_immagini": "colorful 3D cartoon illustration, full body, centered, soft studio lighting, plain white background, no text",
- "scritto_da": "claude_qui",
- "data": "2026-12-21",
- "voce": "",
- "controlli": true,
- "domanda_finale": "Qual è il vestito più bello?",
- "copione": {
-  "filo_narrativo": "giro del mondo dei vestiti tradizionali, finale Italia con la toga romana",
-  "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
-  "descrizione": "Il vestito tradizionale di ogni paese: la bombetta delle cholitas in Bolivia, il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#shorts #vestiti #tradizioni #mondo #mappa #curiosità",
-  "tag": [
-   "vestiti tradizionali",
-   "costumi tradizionali",
-   "kimono",
-   "kilt",
-   "sari",
-   "toga",
-   "mondo",
-   "mappa",
-   "curiosità",
-   "shorts"
-  ],
-  "musica": "Energica-06",
-  "copertina": [
-   "I VESTITI",
-   "DEL MONDO"
-  ],
-  "durata_max": 70,
-  "pronuncia": {
-   "cholitas": "ciolìtas",
-   "kilt": "kìlt",
-   "sari": "sàri",
-   "kente": "kènte",
-   "kimono": "kimòno",
-   "bunad": "bùnad",
-   "mariachi": "mariàci",
-   "shuka": "sciùka",
-   "Masai": "masài"
-  },
-  "ricerca": {
-   "fatti": [
-    "Le cholitas boliviane portano la bombetta (bowler hat) dagli anni 1920, introdotta da lavoratori britannici delle ferrovie",
-    "Il kilt è il gonnellino tradizionale degli uomini scozzesi",
-    "Il sari è un unico telo lungo da 4,5 a 9 metri",
-    "Il kente era il tessuto dei re Ashanti del Ghana",
-    "Il kimono si chiude con il lembo sinistro sopra il destro; destro sopra sinistro solo per vestire i defunti",
-    "Il bunad norvegese si indossa soprattutto il 17 maggio, festa nazionale",
-    "Il traje de charro con sombrero è il vestito dei mariachi messicani",
-    "Lo shuka rosso è il telo tradizionale dei Masai del Kenya",
-    "Le Lederhosen sono pantaloni di cuoio tradizionali di Austria e Baviera",
-    "Il non la è il cappello conico di paglia vietnamita, portato con l'ao dai",
-    "Gli zoccoli di legno (klompen) sono la calzatura tradizionale olandese",
-    "La toga di lana bianca era il vestito dei cittadini romani; quella con bordo porpora (praetexta) dei magistrati"
-   ],
-   "fonti": [
-    "https://en.wikipedia.org/wiki/Cholita",
-    "https://en.wikipedia.org/wiki/Kilt",
-    "https://en.wikipedia.org/wiki/Sari",
-    "https://en.wikipedia.org/wiki/Kente_cloth",
-    "https://en.wikipedia.org/wiki/Kimono",
-    "https://en.wikipedia.org/wiki/Bunad",
-    "https://en.wikipedia.org/wiki/Charro",
-    "https://en.wikipedia.org/wiki/Shuka_(garment)",
-    "https://en.wikipedia.org/wiki/Lederhosen",
-    "https://en.wikipedia.org/wiki/N%C3%B3n_l%C3%A1",
-    "https://en.wikipedia.org/wiki/Clog",
-    "https://en.wikipedia.org/wiki/Toga"
-   ]
-  },
-  "scene": [
-   {
-    "testo": "Il vestito tradizionale di ogni paese. La Bolivia ha la bombetta delle cholitas, arrivata dagli inglesi cento anni fa.",
-    "cosa_si_vede": "Bolivia",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Bolivia",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "la bombetta delle cholitas",
-        "disegno": "a smiling Bolivian cholita woman wearing a small brown bowler hat, long black braids, a colorful shawl and a wide layered pink skirt",
-        "cerca": "Bolivian cholita bowler hat",
-        "alternative": [
-         "cholita La Paz"
-        ],
-        "anim": "pop"
-       }
+  "argomento": "Il vestito tradizionale di ogni paese",
+  "angolo": "vestito tradizionale di ogni paese, formula Cartografo con disegni AI, finale Italia con la toga degli antichi Romani",
+  "formato": "atlante mondo",
+  "scala": "mondo",
+  "presentazione": "elenco",
+  "ordine": "fisso",
+  "formula": "B",
+  "stile": "ritaglio",
+  "famiglia": "vestiti",
+  "soggetto": "oggetti",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-21",
+  "voce": "",
+  "controlli": true,
+  "domanda_finale": "Qual è il vestito più bello?",
+  "copione": {
+    "filo_narrativo": "giro del mondo dei vestiti tradizionali, finale Italia con la toga romana",
+    "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
+    "descrizione": "Il vestito tradizionale di ogni paese: la bombetta delle cholitas in Bolivia, il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#shorts #vestiti #tradizioni #mondo #mappa #curiosità",
+    "tag": [
+      "vestiti tradizionali",
+      "costumi tradizionali",
+      "kimono",
+      "kilt",
+      "sari",
+      "toga",
+      "mondo",
+      "mappa",
+      "curiosità",
+      "shorts"
+    ],
+    "musica": "Energica-06",
+    "copertina": [
+      "I VESTITI",
+      "DEL MONDO"
+    ],
+    "durata_max": 70,
+    "pronuncia": {
+      "cholitas": "ciolìtas",
+      "kilt": "kìlt",
+      "sari": "sàri",
+      "kente": "kènte",
+      "kimono": "kimòno",
+      "bunad": "bùnad",
+      "mariachi": "mariàci",
+      "shuka": "sciùka",
+      "Masai": "masài"
+    },
+    "ricerca": {
+      "fatti": [
+        "Le cholitas boliviane portano la bombetta (bowler hat) dagli anni 1920, introdotta da lavoratori britannici delle ferrovie",
+        "Il kilt è il gonnellino tradizionale degli uomini scozzesi",
+        "Il sari è un unico telo lungo da 4,5 a 9 metri",
+        "Il kente era il tessuto dei re Ashanti del Ghana",
+        "Il kimono si chiude con il lembo sinistro sopra il destro; destro sopra sinistro solo per vestire i defunti",
+        "Il bunad norvegese si indossa soprattutto il 17 maggio, festa nazionale",
+        "Il traje de charro con sombrero è il vestito dei mariachi messicani",
+        "Lo shuka rosso è il telo tradizionale dei Masai del Kenya",
+        "Le Lederhosen sono pantaloni di cuoio tradizionali di Austria e Baviera",
+        "Il non la è il cappello conico di paglia vietnamita, portato con l'ao dai",
+        "Gli zoccoli di legno (klompen) sono la calzatura tradizionale olandese",
+        "La toga di lana bianca era il vestito dei cittadini romani; quella con bordo porpora (praetexta) dei magistrati"
+      ],
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Cholita",
+        "https://en.wikipedia.org/wiki/Kilt",
+        "https://en.wikipedia.org/wiki/Sari",
+        "https://en.wikipedia.org/wiki/Kente_cloth",
+        "https://en.wikipedia.org/wiki/Kimono",
+        "https://en.wikipedia.org/wiki/Bunad",
+        "https://en.wikipedia.org/wiki/Charro",
+        "https://en.wikipedia.org/wiki/Shuka_(garment)",
+        "https://en.wikipedia.org/wiki/Lederhosen",
+        "https://en.wikipedia.org/wiki/N%C3%B3n_l%C3%A1",
+        "https://en.wikipedia.org/wiki/Clog",
+        "https://en.wikipedia.org/wiki/Toga"
       ]
-     }
+    },
+    "scene": [
+      {
+        "testo": "Il vestito tradizionale di ogni paese. La Bolivia ha la bombetta delle cholitas, arrivata dagli inglesi cento anni fa.",
+        "cosa_si_vede": "Bolivia",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Bolivia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "la bombetta delle cholitas",
+                "cerca": "Bolivian cholita bowler hat",
+                "alternative": [
+                  "cholita La Paz"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Regno Unito ha il kilt scozzese, la gonna degli uomini.",
+        "cosa_si_vede": "Regno Unito",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Regno Unito",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il kilt",
+                "cerca": "Scottish kilt tartan",
+                "alternative": [
+                  "man wearing kilt"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "L'India ha il sari, un solo telo lungo fino a nove metri.",
+        "cosa_si_vede": "India",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "India",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il sari",
+                "cerca": "Indian sari",
+                "alternative": [
+                  "woman wearing saree"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Ghana ha il kente, il tessuto che un tempo era solo dei re.",
+        "cosa_si_vede": "Ghana",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Ghana",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il kente",
+                "cerca": "kente cloth Ghana",
+                "alternative": [
+                  "kente cloth"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Giappone ha il kimono: chiuso al contrario, è solo per i morti.",
+        "cosa_si_vede": "Giappone",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Giappone",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il kimono",
+                "cerca": "Japanese kimono woman",
+                "alternative": [
+                  "kimono"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "La Norvegia ha il bunad, per il giorno della festa nazionale.",
+        "cosa_si_vede": "Norvegia",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Norvegia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il bunad",
+                "cerca": "Norwegian bunad",
+                "alternative": [
+                  "bunad costume"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Messico ha il vestito da mariachi con il sombrero.",
+        "cosa_si_vede": "Messico",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Messico",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il vestito da mariachi",
+                "cerca": "mariachi charro suit",
+                "alternative": [
+                  "mariachi"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Kenya ha lo shuka rosso dei Masai.",
+        "cosa_si_vede": "Kenya",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Kenya",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "lo shuka dei Masai",
+                "cerca": "Maasai shuka red",
+                "alternative": [
+                  "Maasai warrior"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "L'Austria ha i pantaloni di cuoio.",
+        "cosa_si_vede": "Austria",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Austria",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "i pantaloni di cuoio",
+                "cerca": "lederhosen",
+                "alternative": [
+                  "Austrian lederhosen"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "Il Vietnam ha il cappello di paglia a cono.",
+        "cosa_si_vede": "Vietnam",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Vietnam",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "il cappello a cono",
+                "cerca": "Vietnamese conical hat non la",
+                "alternative": [
+                  "ao dai conical hat"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "I Paesi Bassi hanno gli zoccoli di legno.",
+        "cosa_si_vede": "Paesi Bassi",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Paesi Bassi",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "gli zoccoli di legno",
+                "cerca": "Dutch wooden clogs",
+                "alternative": [
+                  "klompen"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "testo": "E l'Italia ha la toga degli antichi Romani. Qual è il vestito più bello? Scrivilo nei commenti.",
+        "cosa_si_vede": "Italia",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "atlante",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": "",
+            "luogo1": {
+              "nome": "Italia",
+              "lon": 0,
+              "lat": 0
+            },
+            "elementi": [
+              {
+                "nome": "la toga",
+                "cerca": "Roman toga senator",
+                "alternative": [
+                  "ancient Roman toga"
+                ],
+                "anim": "pop"
+              }
+            ]
+          }
+        ]
+      }
     ]
-   },
-   {
-    "testo": "Il Regno Unito ha il kilt scozzese, la gonna degli uomini.",
-    "cosa_si_vede": "Regno Unito",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Regno Unito",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il kilt",
-        "disegno": "a cheerful Scottish man with a red beard wearing a red tartan kilt, white shirt, knee socks and a sporran",
-        "cerca": "Scottish kilt tartan",
-        "alternative": [
-         "man wearing kilt"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "L'India ha il sari, un solo telo lungo fino a nove metri.",
-    "cosa_si_vede": "India",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "India",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il sari",
-        "disegno": "a smiling Indian woman wearing a bright orange and gold silk sari draped over one shoulder",
-        "cerca": "Indian sari",
-        "alternative": [
-         "woman wearing saree"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Il Ghana ha il kente, il tessuto che un tempo era solo dei re.",
-    "cosa_si_vede": "Ghana",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Ghana",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il kente",
-        "disegno": "a proud Ghanaian king wearing a colorful yellow green and red kente cloth draped like a toga, with gold jewelry",
-        "cerca": "kente cloth Ghana",
-        "alternative": [
-         "kente cloth"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Il Giappone ha il kimono: chiuso al contrario, è solo per i morti.",
-    "cosa_si_vede": "Giappone",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Giappone",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il kimono",
-        "disegno": "a Japanese woman in a pink kimono with cherry blossom pattern and a wide red obi belt, left side crossed over right",
-        "cerca": "Japanese kimono woman",
-        "alternative": [
-         "kimono"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "La Norvegia ha il bunad, per il giorno della festa nazionale.",
-    "cosa_si_vede": "Norvegia",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Norvegia",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il bunad",
-        "disegno": "a smiling Norwegian girl wearing a bunad, a dark blue embroidered dress with a white blouse and silver brooch, holding a small Norwegian flag",
-        "cerca": "Norwegian bunad",
-        "alternative": [
-         "bunad costume"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Il Messico ha il vestito da mariachi con il sombrero.",
-    "cosa_si_vede": "Messico",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Messico",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il vestito da mariachi",
-        "disegno": "a Mexican mariachi man in a black charro suit with silver buttons and a huge wide sombrero",
-        "cerca": "mariachi charro suit",
-        "alternative": [
-         "mariachi"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Il Kenya ha lo shuka rosso dei Masai.",
-    "cosa_si_vede": "Kenya",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Kenya",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "lo shuka dei Masai",
-        "disegno": "a tall Maasai warrior wearing a red checkered shuka blanket and colorful beaded necklaces, holding a wooden stick",
-        "cerca": "Maasai shuka red",
-        "alternative": [
-         "Maasai warrior"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "L'Austria ha i pantaloni di cuoio.",
-    "cosa_si_vede": "Austria",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Austria",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "i pantaloni di cuoio",
-        "disegno": "a happy Austrian man in brown leather lederhosen shorts with suspenders, a checkered shirt and a green alpine hat with a feather",
-        "cerca": "lederhosen",
-        "alternative": [
-         "Austrian lederhosen"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "Il Vietnam ha il cappello di paglia a cono.",
-    "cosa_si_vede": "Vietnam",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Vietnam",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "il cappello a cono",
-        "disegno": "a Vietnamese woman in a white ao dai long dress wearing a conical straw non la hat",
-        "cerca": "Vietnamese conical hat non la",
-        "alternative": [
-         "ao dai conical hat"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "I Paesi Bassi hanno gli zoccoli di legno.",
-    "cosa_si_vede": "Paesi Bassi",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Paesi Bassi",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "gli zoccoli di legno",
-        "disegno": "a pair of yellow Dutch wooden clogs painted with red tulips",
-        "cerca": "Dutch wooden clogs",
-        "alternative": [
-         "klompen"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "E l'Italia ha la toga degli antichi Romani. Qual è il vestito più bello? Scrivilo nei commenti.",
-    "cosa_si_vede": "Italia",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Italia",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "la toga",
-        "disegno": "an ancient Roman senator wearing a white wool toga with a purple border and sandals, laurel wreath on his head",
-        "cerca": "Roman toga senator",
-        "alternative": [
-         "ancient Roman toga"
-        ],
-        "anim": "pop"
-       }
-      ]
-     }
-    ]
-   }
-  ]
- }
+  }
 }

@@ -5,9 +5,10 @@ description: Crea un video Mappamondo che funziona (giro del mondo "stile Cartog
 
 # Fare un video Mappamondo
 
-Il canale fa **un solo tipo di video: il giro del mondo "stile Cartografo"** (Gio 20/12).
-I video delle fiabe, del gatto e dei trasporti sono il **minimo di qualità**: ogni video nuovo
-è fatto così, o meglio. Niente vero o falso, niente quiz, niente indovina.
+Il canale fa **un solo tipo di video: il giro del mondo come "La razza di cane di ogni paese" e "Gli animali più
+pericolosi di ogni paese"** (Gio 21/12, i video con più views): foto vere ritagliate che compaiono con il pop SOPRA il
+loro paese (o regione), più cose per paese, globo che gira veloce all'inizio, camera che zooma sul paese e vola
+veloce e fluida al paese dopo. NIENTE immagine grande al centro, niente disegni AI "cartografo". Niente vero o falso, niente quiz, niente indovina.
 
 Il video lo monta il motore (repo pubblico DeployGio/motore), che non ha regole di canale.
 Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (i lavori vecchi in `archivio/`
@@ -46,22 +47,21 @@ Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 
 ## 3. Il copione (file)
 Salva in `data/copioni_pronti/AAAAMMGG-1200-slug.json` (data del giorno di uscita).
-Copia la forma da `esempi/` qui accanto (`gatto.json`, `trasporti.json`, `fiabe.json` = pubblicato,
-youtube.com/shorts/FAw6jvvRkR4). Campi obbligatori al primo livello:
+Campi obbligatori al primo livello:
 
 ```
-"formula": "B", "stile": "ritaglio", "cartografo": true, "una_alla_volta": true, "foto": "ai",
-"controlli": true, "presentazione": "elenco", "scala": "mondo", "famiglia": "...", "domanda_finale": "...",
-"stile_immagini": "colorful 3D cartoon illustration, full body, centered, soft studio lighting, plain white background, no text"
+"formula": "B", "stile": "ritaglio", "controlli": true, "presentazione": "elenco", "scala": "mondo",
+"famiglia": "...", "domanda_finale": "..."
 ```
+NON mettere `cartografo`, `una_alla_volta`, `foto: "ai"`, `stile_immagini` (sono lo stile vecchio con l'immagine al centro).
+In `config.yaml` `atlante_centrato: false`.
 
-Ogni elemento (1-5 per tappa):
+Ogni elemento (1-5 per tappa, compaiono sopra il paese quando la voce li nomina):
 - `"nome"` in italiano, come lo dice la voce;
-- `"disegno"` in inglese, preciso e simpatico (colore, posa, dettaglio tipico): "a white Turkish Van cat swimming happily in water";
-- `"cerca"` in inglese preciso + 1 alternativa (foto di riserva se il disegno non viene);
-- `"anim"` UNA SOLA per tutto il video: `corre` per animali e mezzi, `costruisci` per edifici, `pop` per il resto;
-- `"verso"` facoltativo: solo suoni chiari e famosi con nomi semplici ("bicycle bell", "sleigh bells",
-  "horse neigh", "cat meow", "klaxon horn"). Niente "car horn", "bus horn", "train horn": nel dubbio niente verso.
+- `"cerca"` in inglese preciso (foto vera da Wikimedia Commons) + 1-2 `"alternative"`;
+- `"nota"` facoltativa: 1-3 parole in giallo accanto alla foto ("NON ABBAIA", "IL PIÙ PICCOLO");
+- `"anim": "pop"`;
+- `"verso"` facoltativo: solo suoni chiari e famosi ("cat meow", "horse neigh"). Nel dubbio niente verso.
 
 Validazione (dalla cartella del repo Mappamondo, con il motore clonato accanto):
 `CANALE_DIR=$PWD python3 ../motore/scripts/valida_atlante.py data/copioni_pronti/<file>.json`
@@ -69,17 +69,17 @@ Correggi tutti gli errori e quasi tutti gli avvisi.
 
 ## 4. La prova (obbligatoria)
 Lancia la prova del motore:
-`gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json" -f "inputs[centrato]=1" -f "inputs[regioni]=1"`
+`gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json" -f "inputs[regioni]=1"`
 (il copione deve essere già su main del repo Mappamondo; 15-30 min).
 - Se un'altra prova parte dopo la tua, la tua viene annullata: controlla che non sia `cancelled` e rilanciala.
 - Scarica `motore-prova-*.mp4` dalla release `anteprime` del repo Mappamondo, estrai un fotogramma
   ogni 2 s (ffmpeg) e GUARDALI tutti:
-  1. ogni disegno è la cosa giusta e nello stesso stile 3D (nel log ogni riga "AI '...'" finisce con "ok");
+  1. ogni foto è la cosa giusta, intera, ben ritagliata (se una foto non si trova, cambia paese o togli la tappa);
   2. niente immagini tagliate, piccole o coperte, tutto centrato;
   3. il paese si colora e l'immagine esce SOLO quando la voce li nomina;
   4. nomi pronunciati bene;
   5. nessun paese ripetuto, Italia ultima, il video non sta mai fermo.
-- La prova serve a renderlo **migliore**, non solo a togliere errori: disegni più precisi e simpatici,
+- La prova serve a renderlo **migliore**, non solo a togliere errori: foto più chiare,
   una cosa più sorprendente al posto di una banale, una spiegazione più curiosa, un suono vero dove manca,
   un paese più famoso al posto di uno che non si riconosce.
 - **Una sola prova in più** per confermare. Se una tappa è ancora sbagliata, togli la tappa.
