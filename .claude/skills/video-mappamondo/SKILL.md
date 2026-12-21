@@ -63,7 +63,7 @@ Campi obbligatori al primo livello:
 `"cartolina"` (polaroid con bordo bianco: luoghi, città, monumenti, paesaggi), `"quadrato"` (riquadro con angoli arrotondati e bordo
 bianco: oggetti, cibi, marchi), `"cerchio"` (bollo rotondo: animali, persone, facce), `"ritaglio"` (senza cornice, scontornato: animali
 e oggetti con contorno netto, come le razze di cane). Scegli quella che sta meglio al tema e non usare la stessa di ieri se un'altra va bene uguale.
-NON mettere `cartografo`, `una_alla_volta`, `foto: "ai"`, `stile_immagini` (sono lo stile vecchio con l'immagine al centro).
+NON mettere `cartografo`, `una_alla_volta: true`, `foto: "ai"`, `stile_immagini` (sono lo stile vecchio con l'immagine al centro).
 In `config.yaml` `atlante_centrato: false`.
 
 Ogni elemento (1-5 per tappa, compaiono sopra il paese quando la voce li nomina):
