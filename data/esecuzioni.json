@@ -3992,5 +3992,94 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-21T16:48:46.225972+00:00",
+  "argomento": "Il posto abbandonato di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.6,
+   "sottotitoli": 10.1,
+   "remotion": 479.4,
+   "controllo qualità": 3.1
+  },
+  "esito": "in uscita 22/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il posto abbandonato di ogni paese 🏚️🌍",
+  "descrizione": "Il posto abbandonato di ogni paese: l'isola di Hashima, Pripyat, Kolmanskop piena di sabbia, Centralia che brucia sottoterra... e in Italia Craco e Consonno! Quale visiteresti? Scrivilo nei commenti!\n\n#shorts #luoghiabbandonati #cittafantasma #mistero #mondo #curiosità",
+  "tag": [
+   "luoghi abbandonati",
+   "città fantasma",
+   "Hashima",
+   "Pripyat",
+   "Craco",
+   "Consonno",
+   "mistero",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il Giappone ha Hashima, un'isola-città abbandonata in mezzo al mare. L'India ha Kuldhara, il villaggio che secondo la leggenda si svuotò in una notte. L'Ucraina ha Pripyat, con la ruota panoramica mai inaugurata. La Germania ha l'ospedale di Beelitz e Spreepark, un luna park abbandonato. Cipro ha Varosha, una città di hotel vuota dal 1974. La Namibia ha Kolmanskop, le case piene di sabbia. Il Brasile ha Fordlândia, la città di Henry Ford nella giungla. Gli Stati Uniti hanno Bodie e Centralia, che brucia sottoterra dal 1962. E l'Italia ha Craco, il paese sulla collina, e Consonno, la Las Vegas della Brianza. Quale visiteresti? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 49.1,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261221-1648-il-posto-abbandonato-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 49.1,
+   "parole_al_secondo": 2.18,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Hashima, Nagasaki, Japan, 20240814 1421 3380.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Kuldhara, an abandoned village at Jaiselamer, Rajasthan 06.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Pripyat ferris wheel side.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Abandoned in Berlin, Hallway in the former Beelitz-Heilstätten tuberculosis sanatorium - on Explore ^178 on July 25, 2013 - Flickr - o palsson.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Spreepark wheel.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Varosha (Famagusta) Salaminia Tower Hotel 1.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Kolmanskop Namibia Ghost Town (144277927).jpeg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Aerial View of Fordlandia, Brazil, 1934.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Bodie ghost town.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Subsurface coal fire (near Centralia, Pennsylvania, USA) (8280893769).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Craco0006.jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Consonno - Ruderi e minareto 4 con il Resegone.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-22T12:00:00+01:00",
+  "durata_totale_s": 518.6,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
