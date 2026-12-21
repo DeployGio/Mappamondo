@@ -106,9 +106,10 @@
             "elementi": [
               {
                 "nome": "la bombetta delle cholitas",
-                "cerca": "Bolivian cholita bowler hat",
+                "cerca": "cholita woman wearing bowler hat La Paz",
                 "alternative": [
-                  "cholita La Paz"
+                  "Bolivian cholita bowler hat",
+                  "cholita"
                 ],
                 "anim": "pop"
               }
@@ -144,9 +145,9 @@
             "elementi": [
               {
                 "nome": "il kilt",
-                "cerca": "Scottish kilt tartan",
+                "cerca": "man wearing kilt Scotland",
                 "alternative": [
-                  "man wearing kilt"
+                  "Scottish piper kilt"
                 ],
                 "anim": "pop"
               }
@@ -372,9 +373,9 @@
             "elementi": [
               {
                 "nome": "lo shuka dei Masai",
-                "cerca": "Maasai shuka red",
+                "cerca": "Maasai men red shuka Kenya",
                 "alternative": [
-                  "Maasai warrior"
+                  "Maasai people"
                 ],
                 "anim": "pop"
               }
@@ -448,9 +449,10 @@
             "elementi": [
               {
                 "nome": "il cappello a cono",
-                "cerca": "Vietnamese conical hat non la",
+                "cerca": "Vietnamese woman wearing non la conical hat",
                 "alternative": [
-                  "ao dai conical hat"
+                  "non la conical hat",
+                  "Vietnamese conical hat"
                 ],
                 "anim": "pop"
               }
