@@ -1,6 +1,6 @@
 name: Pubblica all'orario
 
-# Gio 14/12: niente programmazione su YouTube. I video montati la mattina aspettano nella release privata 
+# Gio 14/12: niente programmazione su YouTube. I video montati la mattina aspettano nella release privata  
 # "in-uscita" (data/in_uscita.json) e questo workflow li carica GIÀ PUBBLICI all'orario esatto.
 # Orari in UTC = ora di Zurigo d'inverno meno 1 (ogni 4 ore dalle 03:30, Gio 14/12). Con l'ora legale (fine marzo) togliere 1 ora.
 # Ogni orario ha una partenza principale (3 minuti prima: GitHub di solito parte con qualche minuto di ritardo)
