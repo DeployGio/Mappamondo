@@ -1,6 +1,6 @@
 # Il Mappamondo
 
-> **19/12:** i video li monta DeployGio/motore. Qui restano regole, copioni, dati, musiche e pubblicazione (YouTube, statistiche). Le parti di questo file sul montaggio descrivono il codice che ora sta nel motore.
+> **19/12:** i video li monta DeployGio/Motore-2D. Qui restano regole, copioni, dati, musiche e pubblicazione (YouTube, statistiche). Le parti di questo file sul montaggio descrivono il codice che ora sta nel motore.
 
 Canale YouTube Shorts automatico: il mondo per categoria. Una sola camera vola sul mappamondo di paese in paese
 (o di regione in regione) e su ogni posto salta fuori la cosa che lo caratterizza (animazione "atlante").

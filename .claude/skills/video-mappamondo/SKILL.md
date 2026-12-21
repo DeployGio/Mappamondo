@@ -10,7 +10,7 @@ pericolosi di ogni paese"** (Gio 21/12, i video con più views): foto vere ritag
 loro paese (o regione), più cose per paese, globo che gira veloce all'inizio, camera che zooma sul paese e vola
 veloce e fluida al paese dopo. NIENTE immagine grande al centro, niente disegni AI "cartografo". Niente vero o falso, niente quiz, niente indovina.
 
-Il video lo monta il motore (repo pubblico DeployGio/motore), che non ha regole di canale.
+Il video lo monta il motore (repo pubblico DeployGio/Motore-2D), che non ha regole di canale.
 Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (i lavori vecchi in `archivio/`
 non valgono più: non seguirli).
 
@@ -79,7 +79,7 @@ Correggi tutti gli errori e quasi tutti gli avvisi.
 
 ## 4. La prova (obbligatoria)
 Lancia la prova del motore:
-`gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json" -f "inputs[regioni]=1"`
+`gh api -X POST repos/DeployGio/Motore-2D/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json" -f "inputs[regioni]=1"`
 (il copione deve essere già su main del repo Mappamondo; 15-30 min).
 - Se un'altra prova parte dopo la tua, la tua viene annullata: controlla che non sia `cancelled` e rilanciala.
 - Scarica `motore-prova-*.mp4` dalla release `anteprime` del repo Mappamondo, estrai un fotogramma
@@ -95,7 +95,7 @@ Lancia la prova del motore:
 - **Una sola prova in più** per confermare. Se una tappa è ancora sbagliata, togli la tappa.
   Mai far uscire un video con un errore visto.
 - **Foto mancanti (Gio 21/12, errore da non ripetere MAI):** cerca nel log della prova
-  `gh api repos/DeployGio/motore/actions/runs/<id>/logs` (zip) le righe `CONTROLLO FOTO MANCANTE`. Per ognuna CAMBIA
+  `gh api repos/DeployGio/Motore-2D/actions/runs/<id>/logs` (zip) le righe `CONTROLLO FOTO MANCANTE`. Per ognuna CAMBIA
   PAESE (o cosa) con uno che ha foto sicure su Commons e rifai la prova. Mai un riquadro colorato col nome al posto della foto.
 
 ## 5. Uscita
