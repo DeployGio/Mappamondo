@@ -23,7 +23,7 @@ nella discussione Mappamondo.
 ## Regole fisse
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.
 - Qui non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
-  Le capacità nuove di montaggio vanno nel motore (DeployGio/motore) con le sue regole (`docs/regole-motore.md`):
+  Le capacità nuove di montaggio vanno nel motore (DeployGio/Motore-2D) con le sue regole (`docs/regole-motore.md`):
   il motore resta senza regole di canale.
 - Mai usare copioni o video vecchi (`archivio/`). Mai toccare gli orari o la coda senza che Gio lo chieda.
 - I cambi "per oggi" chiesti da Gio valgono un giorno solo: il giorno dopo tutto torna all'uscita delle 12.
