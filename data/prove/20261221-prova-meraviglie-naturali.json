@@ -43,7 +43,6 @@
    "Catatumbo": "catatùmbo",
    "Pamukkale": "pamùkkale",
    "Uluru": "ulurù",
-   "Dallol": "dallòl",
    "Antelope": "àntilop",
    "Prismatic": "prismàtic",
    "Turkmenistan": "turkmenistàn",
@@ -59,7 +58,7 @@
     "Strokkur: geyser islandese che erutta ogni 5-10 minuti",
     "Pamukkale: terrazze di travertino bianco",
     "Lake Hillier: lago rosa; Uluru: monolito sacro",
-    "Dallol: campo idrotermale coloratissimo nella depressione della Dancalia",
+    "Aurora boreale visibile nel nord della Norvegia (Tromsø) da settembre ad aprile",
     "Stromboli: eruzioni stromboliane ogni pochi minuti; Etna: vulcano attivo più alto d'Europa"
    ],
    "fonti": [
@@ -71,7 +70,7 @@
     "https://en.wikipedia.org/wiki/Strokkur",
     "https://en.wikipedia.org/wiki/Pamukkale",
     "https://en.wikipedia.org/wiki/Lake_Hillier",
-    "https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)",
+    "https://en.wikipedia.org/wiki/Aurora",
     "https://en.wikipedia.org/wiki/Stromboli"
    ]
   },
@@ -433,8 +432,8 @@
     ]
    },
    {
-    "testo": "L'Etiopia ha Dallol, colorato come un altro pianeta.",
-    "cosa_si_vede": "Etiopia",
+    "testo": "La Norvegia ha l'aurora boreale, il cielo che diventa verde.",
+    "cosa_si_vede": "Norvegia",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -453,16 +452,16 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Etiopia",
+       "nome": "Norvegia",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "Dallol",
-        "cerca": "Dallol hydrothermal field",
+        "nome": "aurora boreale",
+        "cerca": "Aurora borealis Tromsø Norway",
         "alternative": [
-         "Dallol Ethiopia colors"
+         "Northern lights Norway"
         ],
         "anim": "pop"
        }
