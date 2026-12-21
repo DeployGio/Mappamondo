@@ -7,10 +7,10 @@ Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, sc
 
 ## Ogni notte (in quest'ordine)
 1. `git pull`.
-2. Scrivi **1 copione** per il giorno dopo (uscita 12:00) seguendo **alla lettera** la skill
+2. Scrivi **1 copione** per OGGI, il giorno che inizia con questa notte (Gio 21/12: il video fatto di notte esce la mattina stessa alle 12:00; file `AAAAMMGG-1200-slug.json` con la data di oggi) seguendo **alla lettera** la skill
    `.claude/skills/video-mappamondo/SKILL.md` (tema, testo, copione, validazione).
    Per scegliere il tema usa anche `.claude/skills/idee-giro-del-mondo/SKILL.md`.
-   Niente copioni di riserva o in anticipo: solo quello del giorno dopo.
+   Niente copioni di riserva o in anticipo: solo quello di oggi.
 3. Commit e push su `main` (se rifiutato: `git pull --rebase` e riprova).
 4. Lancia la prova del motore e controlla i fotogrammi (skill, punto 4). Correggi, al massimo una prova in più,
    push delle correzioni.

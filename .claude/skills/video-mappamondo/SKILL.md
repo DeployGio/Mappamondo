@@ -46,7 +46,7 @@ Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 - Pronuncia: ogni nome straniero o difficile in `data/pronuncia.json` (scritto come si legge in italiano).
 
 ## 3. Il copione (file)
-Salva in `data/copioni_pronti/AAAAMMGG-1200-slug.json` (data del giorno di uscita).
+Salva in `data/copioni_pronti/AAAAMMGG-1200-slug.json` (data del giorno di uscita: la notte scrive per lo stesso giorno, esce alle 12).
 Campi obbligatori al primo livello:
 
 ```
