@@ -19,7 +19,7 @@ Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 
 **Modello (Gio 22/12 "perfetto, da domani tutti così"): la prova "La meraviglia naturale di ogni paese" (`data/prove/20261221-prova-meraviglie-naturali.json`).**
 Ogni video come quello: niente intro, camera fluida, 1-3 cose per paese, cornice scelta per il tema, tutte le foto giuste,
-e nei paesi grandi la camera che va da un elemento all'altro sul posto vero (campo `"dove"`). Cambia solo il tema.
+(oggi sempre ritagliate, senza cornice) e nei paesi grandi la camera che va da un elemento all'altro sul posto vero (campo `"dove"`). Cambia solo il tema.
 
 ## 1. Il tema
 - **Prima di scrivere: 10 idee diverse** (temi mai fatti), scegli la più interessante, quella che fa dire "davvero?"
@@ -56,14 +56,14 @@ Salva in `data/copioni_pronti/AAAAMMGG-1200-slug.json` (data del giorno di uscit
 Campi obbligatori al primo livello:
 
 ```
-"formula": "B", "stile": "<cornice>", "controlli": true, "presentazione": "elenco", "scala": "mondo",
+"formula": "B", "stile": "ritaglio", "controlli": true, "presentazione": "elenco", "scala": "mondo",
 "famiglia": "...", "domanda_finale": "...", "camera_fluida": true, "una_alla_volta": false
 ```
 `camera_fluida`: voli morbidi e camera ferma sul paese mentre escono le foto (Gio 21/12, sempre).
-**Cornice delle foto (`"stile"`), da scegliere per ogni idea secondo il tema (Gio 21/12, varia i video senza cambiare il format):**
-`"cartolina"` (polaroid con bordo bianco: luoghi, città, monumenti, paesaggi), `"quadrato"` (riquadro con angoli arrotondati e bordo
-bianco: oggetti, cibi, marchi), `"cerchio"` (bollo rotondo: animali, persone, facce), `"ritaglio"` (senza cornice, scontornato: animali
-e oggetti con contorno netto, come le razze di cane). Scegli quella che sta meglio al tema e non usare la stessa di ieri se un'altra va bene uguale.
+**Foto sempre senza sfondo (Gio 22/12): `"stile": "ritaglio"` in ogni video**, in HD (il motore lo fa da solo con
+`foto_hd` e `foto_trasparenti` in `config.yaml`). Niente più cornici (cartolina, quadrato, cerchio).
+Scegli cose che si ritagliano bene: un oggetto solo, intero, ben staccato dallo sfondo. Per luoghi e paesaggi cerca il
+monumento o l'edificio, non il panorama. `"bordo": false` in un elemento accetta una foto col soggetto che tocca il bordo.
 NON mettere `cartografo`, `una_alla_volta: true`, `foto: "ai"`, `stile_immagini` (sono lo stile vecchio con l'immagine al centro).
 In `config.yaml` `atlante_centrato: false`.
 
@@ -129,3 +129,6 @@ La notte non aggiunge lezioni da sola.
 - Note gialle corte (max ~14 lettere, "VUOTA DAL 1974"): quelle lunghe escono tagliate sul bordo.
 - Luoghi: foto in cartolina; evita posti poco fotografati (Houtouwan in Cina non aveva foto): scegli posti famosi.
 - Foto Commons: per vestiti e oggetti indossati cerca la PERSONA che li indossa ("man wearing kilt Scotland"), non l'oggetto da solo; cappelli e copricapi da soli (bombetta, non la) escono sbagliati: meglio evitarli.
+- Suoni (Gio 22/12): il globo che scorre a ogni volo e un solo pop, sempre uguale, li mette il motore (`suono_globo`, `suono_popup` in `config.yaml`). Video a 60 fps.
+- Ritagli: nella prova leggi nel log le righe `Ritaglio` e `CONTROLLO SENZA RITAGLIO` e guarda ogni foto da vicino: piatti bianchi, vetro e pesce crudo si ritagliano male (per il fugu meglio il pesce intero), e attenzione alle persone dietro l'oggetto.
+- Due cose nella stessa frase: quella con la spiegazione va per ultima, se no la seconda foto resta meno di un secondo.
