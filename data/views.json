@@ -1,259 +1,259 @@
 {
- "letto_il": "2026-12-22T16:41+00:00",
+ "letto_il": "2026-12-22T20:00+00:00",
  "fonte": "YouTube Data API videos.list (contatore pubblico, aggiornato)",
- "totale_views": 60202,
+ "totale_views": 60658,
  "video": [
   {
    "id": "cY0IsMh5DM0",
-   "views": 1075,
+   "views": 1123,
    "like": 22,
    "commenti": 3,
    "durata_s": 58,
    "titolo": "Il cibo più strano di ogni paese 🤢🌍",
    "uscito": "2026-12-22T11:04:07Z",
    "privacy": "public",
-   "ore_online": 5.6,
-   "views_ora": 191.3
+   "ore_online": 8.9,
+   "views_ora": 125.6
   },
   {
    "id": "inQUn3HVSdE",
-   "views": 1202,
-   "like": 47,
+   "views": 1230,
+   "like": 48,
    "commenti": 0,
    "durata_s": 50,
    "titolo": "Il posto abbandonato di ogni paese 🏚️🌍",
    "uscito": "2026-12-21T17:01:42Z",
    "privacy": "public",
-   "ore_online": 23.7,
-   "views_ora": 50.8
+   "ore_online": 27.0,
+   "views_ora": 45.6
   },
   {
    "id": "MJIcXEIjzxc",
-   "views": 1537,
+   "views": 1576,
    "like": 42,
    "commenti": 0,
    "durata_s": 42,
    "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
    "uscito": "2026-12-21T10:56:50Z",
    "privacy": "public",
-   "ore_online": 29.7,
-   "views_ora": 51.7
+   "ore_online": 33.1,
+   "views_ora": 47.7
   },
   {
    "id": "D5gbHV9iWKY",
-   "views": 1005,
+   "views": 1017,
    "like": 10,
    "commenti": 0,
    "durata_s": 52,
    "titolo": "Il mezzo di trasporto di ogni paese 🛺🌍",
    "uscito": "2026-12-20T12:23:54Z",
    "privacy": "public",
-   "ore_online": 52.3,
-   "views_ora": 19.2
+   "ore_online": 55.6,
+   "views_ora": 18.3
   },
   {
    "id": "jw1fDd8bkl8",
-   "views": 1432,
-   "like": 17,
+   "views": 1496,
+   "like": 19,
    "commenti": 1,
    "durata_s": 52,
    "titolo": "Il gatto di ogni paese 🐈🌍",
    "uscito": "2026-12-20T08:56:37Z",
    "privacy": "public",
-   "ore_online": 55.7,
-   "views_ora": 25.7
+   "ore_online": 59.1,
+   "views_ora": 25.3
   },
   {
    "id": "rHbaL7J1QSM",
-   "views": 2826,
+   "views": 2829,
    "like": 11,
    "commenti": 1,
    "durata_s": 96,
    "titolo": "Vero o falso: le bandiere del mondo 🚩🌍",
    "uscito": "2026-12-19T15:45:23Z",
    "privacy": "public",
-   "ore_online": 72.9,
-   "views_ora": 38.7
+   "ore_online": 76.3,
+   "views_ora": 37.1
   },
   {
    "id": "oQJRkHxwFT4",
-   "views": 1305,
+   "views": 1312,
    "like": 21,
    "commenti": 0,
    "durata_s": 50,
    "titolo": "Il marchio famoso di ogni paese 🏷️🌍",
    "uscito": "2026-12-19T11:40:30Z",
    "privacy": "public",
-   "ore_online": 77.0,
-   "views_ora": 16.9
+   "ore_online": 80.3,
+   "views_ora": 16.3
   },
   {
    "id": "8cqES66UADM",
-   "views": 1172,
+   "views": 1195,
    "like": 14,
    "commenti": 0,
    "durata_s": 48,
    "titolo": "La bevanda di ogni paese 🍹🌍",
    "uscito": "2026-12-19T08:59:26Z",
    "privacy": "public",
-   "ore_online": 79.7,
-   "views_ora": 14.7
+   "ore_online": 83.0,
+   "views_ora": 14.4
   },
   {
    "id": "lLZ29UdKWqA",
-   "views": 2178,
+   "views": 2198,
    "like": 25,
    "commenti": 1,
    "durata_s": 43,
    "titolo": "La pasta di ogni regione d'Italia 🍝🇮🇹",
    "uscito": "2026-12-19T02:22:51Z",
    "privacy": "public",
-   "ore_online": 86.3,
-   "views_ora": 25.2
+   "ore_online": 89.6,
+   "views_ora": 24.5
   },
   {
    "id": "S2f8493i5F4",
-   "views": 3972,
+   "views": 4006,
    "like": 34,
    "commenti": 0,
    "durata_s": 36,
    "titolo": "Il mostro delle leggende di ogni paese 🐉🌍",
    "uscito": "2026-12-18T16:58:34Z",
    "privacy": "public",
-   "ore_online": 95.7,
-   "views_ora": 41.5
+   "ore_online": 99.0,
+   "views_ora": 40.5
   },
   {
    "id": "Bg2L0WsWREM",
-   "views": 1365,
+   "views": 1366,
    "like": 18,
    "commenti": 0,
    "durata_s": 37,
    "titolo": "Indovina la casa di ogni paese 🏠🌍",
    "uscito": "2026-12-18T11:54:49Z",
    "privacy": "public",
-   "ore_online": 100.8,
-   "views_ora": 13.5
+   "ore_online": 104.1,
+   "views_ora": 13.1
   },
   {
    "id": "Ssh_8OeTj3Y",
-   "views": 2184,
+   "views": 2186,
    "like": 22,
    "commenti": 3,
    "durata_s": 34,
    "titolo": "Il cappello di ogni paese d'Europa 🎩🌍",
    "uscito": "2026-12-18T07:58:50Z",
    "privacy": "public",
-   "ore_online": 104.7,
-   "views_ora": 20.9
+   "ore_online": 108.0,
+   "views_ora": 20.2
   },
   {
    "id": "tlOdTAVsz0g",
-   "views": 1546,
+   "views": 1550,
    "like": 13,
    "commenti": 0,
    "durata_s": 43,
    "titolo": "Il raviolo ha mille nomi 🥟🌍",
    "uscito": "2026-12-17T16:55:15Z",
    "privacy": "public",
-   "ore_online": 119.8,
-   "views_ora": 12.9
+   "ore_online": 123.1,
+   "views_ora": 12.6
   },
   {
    "id": "ML12ZJIgaQc",
-   "views": 1490,
+   "views": 1492,
    "like": 16,
    "commenti": 0,
    "durata_s": 36,
    "titolo": "Le feste più pazze d'Europa 🍅🧀🎉",
    "uscito": "2026-12-17T11:58:49Z",
    "privacy": "public",
-   "ore_online": 124.7,
-   "views_ora": 11.9
+   "ore_online": 128.0,
+   "views_ora": 11.7
   },
   {
    "id": "f7llAUHJb4I",
-   "views": 1776,
+   "views": 1779,
    "like": 18,
    "commenti": 0,
    "durata_s": 51,
    "titolo": "Vero o falso: le maschere d'Italia 🎭🇮🇹",
    "uscito": "2026-12-16T16:58:38Z",
    "privacy": "public",
-   "ore_online": 143.7,
-   "views_ora": 12.4
+   "ore_online": 147.0,
+   "views_ora": 12.1
   },
   {
    "id": "trekyPaPocI",
-   "views": 1033,
+   "views": 1036,
    "like": 21,
    "commenti": 0,
    "durata_s": 49,
    "titolo": "Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍",
    "uscito": "2026-12-16T11:58:52Z",
    "privacy": "public",
-   "ore_online": 148.7,
-   "views_ora": 6.9
+   "ore_online": 152.0,
+   "views_ora": 6.8
   },
   {
    "id": "7mw4BEZi5Ak",
-   "views": 26027,
+   "views": 26161,
    "like": 174,
    "commenti": 8,
    "durata_s": 28,
    "titolo": "Gli animali più pericolosi di ogni paese 🐊🌍",
    "uscito": "2026-12-16T07:58:25Z",
    "privacy": "public",
-   "ore_online": 152.7,
-   "views_ora": 170.4
+   "ore_online": 156.0,
+   "views_ora": 167.7
   },
   {
    "id": "Y5rv8FixBhI",
-   "views": 995,
+   "views": 997,
    "like": 22,
    "commenti": 0,
    "durata_s": 47,
    "titolo": "Vero o falso: la cena di Natale nel mondo 🎄🌍",
    "uscito": "2026-12-15T18:37:48Z",
    "privacy": "public",
-   "ore_online": 166.1,
-   "views_ora": 6.0
+   "ore_online": 169.4,
+   "views_ora": 5.9
   },
   {
    "id": "-nzdip5-Deg",
-   "views": 1155,
+   "views": 1157,
    "like": 7,
    "commenti": 0,
    "durata_s": 40,
    "titolo": "Indovina il frutto più strano dell'Asia 🍈🌏",
    "uscito": "2026-12-15T14:34:45Z",
    "privacy": "public",
-   "ore_online": 170.1,
-   "views_ora": 6.8
+   "ore_online": 173.4,
+   "views_ora": 6.7
   },
   {
    "id": "2Wg752SoakA",
-   "views": 3181,
+   "views": 3183,
    "like": 41,
    "commenti": 3,
    "durata_s": 39,
    "titolo": "Cosa si mangia a colazione nel mondo? ☕🌍",
    "uscito": "2026-12-15T06:35:10Z",
    "privacy": "public",
-   "ore_online": 178.1,
-   "views_ora": 17.9
+   "ore_online": 181.4,
+   "views_ora": 17.5
   },
   {
    "id": "CndpQLLcRQ8",
-   "views": 1746,
+   "views": 1769,
    "like": 33,
    "commenti": 1,
    "durata_s": 38,
    "titolo": "Chi porta i regali in Europa? 🎁🌍",
    "uscito": "2026-12-15T06:33:14Z",
    "privacy": "public",
-   "ore_online": 178.1,
-   "views_ora": 9.8
+   "ore_online": 181.5,
+   "views_ora": 9.7
   }
  ],
  "storico": [
@@ -757,6 +757,32 @@
     "-nzdip5-Deg": 1155,
     "2Wg752SoakA": 3181,
     "CndpQLLcRQ8": 1746
+   }
+  },
+  {
+   "il": "2026-12-22T20:00+00:00",
+   "views": {
+    "cY0IsMh5DM0": 1123,
+    "inQUn3HVSdE": 1230,
+    "MJIcXEIjzxc": 1576,
+    "D5gbHV9iWKY": 1017,
+    "jw1fDd8bkl8": 1496,
+    "rHbaL7J1QSM": 2829,
+    "oQJRkHxwFT4": 1312,
+    "8cqES66UADM": 1195,
+    "lLZ29UdKWqA": 2198,
+    "S2f8493i5F4": 4006,
+    "Bg2L0WsWREM": 1366,
+    "Ssh_8OeTj3Y": 2186,
+    "tlOdTAVsz0g": 1550,
+    "ML12ZJIgaQc": 1492,
+    "f7llAUHJb4I": 1779,
+    "trekyPaPocI": 1036,
+    "7mw4BEZi5Ak": 26161,
+    "Y5rv8FixBhI": 997,
+    "-nzdip5-Deg": 1157,
+    "2Wg752SoakA": 3183,
+    "CndpQLLcRQ8": 1769
    }
   }
  ]
