@@ -17,8 +17,9 @@ non valgono più: non seguirli).
 Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 `animazioni-giro-del-mondo` (se un video ha bisogno di un'animazione in più nel motore).
 
-**Modello (Gio 21/12 "escono perfetti così"): la prova "Il posto abbandonato di ogni paese" (`data/prove/20261221-prova-posti-abbandonati.json`).**
-Ogni video come quello: niente intro, camera fluida, 1-3 cose per paese, cornice scelta per il tema, tutte le foto giuste. Cambia solo il tema.
+**Modello (Gio 22/12 "perfetto, da domani tutti così"): la prova "La meraviglia naturale di ogni paese" (`data/prove/20261221-prova-meraviglie-naturali.json`).**
+Ogni video come quello: niente intro, camera fluida, 1-3 cose per paese, cornice scelta per il tema, tutte le foto giuste,
+e nei paesi grandi la camera che va da un elemento all'altro sul posto vero (campo `"dove"`). Cambia solo il tema.
 
 ## 1. Il tema
 - **Prima di scrivere: 10 idee diverse** (temi mai fatti), scegli la più interessante, quella che fa dire "davvero?"
@@ -71,6 +72,9 @@ Ogni elemento (1-5 per tappa, compaiono sopra il paese quando la voce li nomina)
 - `"cerca"` in inglese preciso (foto vera da Wikimedia Commons) + 1-2 `"alternative"`;
 - `"nota"` facoltativa: 1-3 parole in giallo accanto alla foto ("NON ABBAIA", "IL PIÙ PICCOLO");
 - `"anim": "pop"`;
+- `"dove": [lon, lat]` (Gio 22/12, regia): il punto vero dove si trova la cosa. Mettilo a TUTTI gli elementi delle tappe con
+  2-3 elementi in paesi grandi (Cina, USA, Australia, Italia, Brasile, Russia...): la camera va da uno all'altro e la foto sta
+  sopra il suo punto con uno spillo. Punti lontani almeno ~1° tra loro. Nelle tappe con 1 elemento non serve.
 - `"verso"` facoltativo: solo suoni chiari e famosi ("cat meow", "horse neigh"). Nel dubbio niente verso.
 - `"suono"`: effetto a tema dalla libreria del motore, **da 3 a 7 elementi per video**, dove la cosa ha un suo suono
   (soldi `money-coins-pour`, acqua `props-splash`, ingranaggi `mechanical-ratchet-heavy`, mistero `bass-sub-drop-medium`).
