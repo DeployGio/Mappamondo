@@ -41,10 +41,10 @@ jobs:
           items = json.load(open("data/in_uscita.json")) if os.path.exists("data/in_uscita.json") else []
           now = datetime.now(timezone.utc)
           due = [i for i in items if datetime.fromisoformat(i["ora"]) - timedelta(minutes=6) <= now]
-          # Gio 19/12: in anticipo? se un video esce entro 45 minuti, aspetta qui fino a 4 minuti prima e poi pubblica
+          # Gio 19/12 (22/12: 62 min): in anticipo? se un video esce entro 62 minuti, aspetta qui fino a 4 minuti prima e poi pubblica
           if on and not due:
               import time
-              soon = sorted(datetime.fromisoformat(i["ora"]) for i in items if datetime.fromisoformat(i["ora"]) - now <= timedelta(minutes=45))
+              soon = sorted(datetime.fromisoformat(i["ora"]) for i in items if datetime.fromisoformat(i["ora"]) - now <= timedelta(minutes=62))
               if soon:
                   wait = (soon[0] - timedelta(minutes=4) - now).total_seconds()
                   print(f"In anticipo: aspetto {int(wait)} s fino a {soon[0].isoformat()}", file=__import__("sys").stderr)

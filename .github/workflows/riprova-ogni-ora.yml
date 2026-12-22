@@ -33,7 +33,9 @@ jobs:
           from datetime import datetime, timedelta, timezone
           ld = lambda p: json.load(open(p)) if os.path.exists(p) else []
           now = datetime.now(timezone.utc)
-          late = [i for i in ld("data/in_uscita.json") if datetime.fromisoformat(i["ora"]) + timedelta(minutes=10) <= now]
+          # Gio 22/12: la partenza programmata di "Pubblica all'orario" a volte GitHub non la fa (21 e 22/12), questa invece gira
+          # ogni ora: se un video esce entro 60 minuti lancia subito "Pubblica all'orario", che aspetta da solo l'orario esatto.
+          late = [i for i in ld("data/in_uscita.json") if datetime.fromisoformat(i["ora"]) - timedelta(minutes=60) <= now]
           print("late=%d" % len(late))
           print("covers=%d" % len(ld("data/copertine_da_rifare.json")))
           print("pending=%d" % len(ld("data/da_caricare.json")))
@@ -45,7 +47,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           busy=$(gh api "repos/${{ github.repository }}/actions/workflows/pubblica.yml/runs?status=in_progress" --jq '.total_count')
-          [ "$busy" -gt 0 ] && { echo "Pubblica già in corso"; exit 0; }
+          coda=$(gh api "repos/${{ github.repository }}/actions/workflows/pubblica.yml/runs?status=queued" --jq '.total_count')
+          [ "$busy" -gt 0 ] || [ "$coda" -gt 0 ] && { echo "Pubblica già in corso o in coda"; exit 0; }
           gh api -X POST "repos/${{ github.repository }}/actions/workflows/pubblica.yml/dispatches" -f ref=main
           echo "Rilanciato Pubblica all'orario"
       - name: Video montati non caricati -> Video giornaliero
