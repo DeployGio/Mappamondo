@@ -104,13 +104,14 @@
       "elementi": [
        {
         "nome": "tarantole fritte",
-        "cerca": "fried spiders Skuon Cambodia",
+        "cerca": "fried spiders market Skuon Spiderville",
         "alternative": [
          "fried tarantula Cambodia",
-         "edible spider Cambodia"
+         "fried spiders Skuon Cambodia"
         ],
         "anim": "pop",
-        "nota": "CROCCANTI"
+        "nota": "CROCCANTI",
+        "bordo": false
        }
       ]
      }
@@ -327,8 +328,8 @@
         "nome": "fugu",
         "cerca": "Fugu sashimi",
         "alternative": [
-         "tessa fugu dish",
-         "fugu pufferfish"
+         "fugu dish Japan",
+         "takifugu pufferfish"
         ],
         "anim": "pop",
         "nota": "VELENOSO",
@@ -456,12 +457,14 @@
        },
        {
         "nome": "uovo centenario",
-        "cerca": "Century egg",
+        "cerca": "century egg pickled ginger",
         "alternative": [
-         "pidan century egg sliced"
+         "Century egg sliced",
+         "Century egg"
         ],
         "anim": "pop",
         "nota": "NERO!",
+        "bordo": false,
         "dove": [
          112.9,
          28.2
