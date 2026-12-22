@@ -90,7 +90,7 @@ montaggio:
   motore: "remotion"           # remotion = animazioni React fluide (gratis, video/) · python = vecchio montaggio ffmpeg
   larghezza: 1080
   altezza: 1920
-  fps: 30
+  fps: 60                      # Gio 22/12: movimenti più fluidi (30 o 60)
   font: "Montserrat ExtraBold"
   dimensione_font: 92
   parole_per_riga: 3
@@ -99,6 +99,10 @@ montaggio:
   volume_musica: 0.15          # volume della musica quando la voce tace (si abbassa da sola sotto la voce). Gio 18/12: a 0.24 nelle pause dei quiz la musica saliva di colpo e dava fastidio
   musica_presente: true        # Gio 21/12: la musica si sente anche sotto la voce, senza salti nelle pause (attrezzo del motore)
   effetti_sonori: "libreria"   # Gio 21/12: 320 effetti del motore, a tempo con voli e foto; suoni a tema con "suono" nel copione
+  suono_globo: "move-spin"       # Gio 22/12: il globo che scorre, a ogni volo e nel giro iniziale
+  suono_popup: "pop-medium-bubble"  # Gio 22/12: lo stesso pop, sempre uguale, per ogni foto
+  foto_hd: true                 # Gio 22/12: foto grandi e nitide
+  foto_trasparenti: true        # Gio 22/12: foto sempre scontornate, senza sfondo (copione con "stile": "ritaglio")
   zoom_lento: true
   inquadratura: "volto"        # Gio 18/12: adesivi centrati sulla faccia, mai teste tagliate (attrezzo del motore)
   popup_dopo_volo: true        # Gio 18/12: l'adesivo esce quando la camera è arrivata sul paese, non durante il volo
