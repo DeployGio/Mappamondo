@@ -4081,5 +4081,100 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-22T02:49:17.910081+00:00",
+  "argomento": "Il cibo più strano di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 25.4,
+   "sottotitoli": 13.3,
+   "remotion": 979.1,
+   "controllo qualità": 5.6
+  },
+  "esito": "in uscita 22/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il cibo più strano di ogni paese 🤢🌍",
+  "descrizione": "Il cibo più strano di ogni paese: le tarantole fritte, lo squalo fermentato, l'uovo centenario, il fugu velenoso... e in Italia il formaggio con i vermi vivi! Quale assaggeresti? Scrivilo nei commenti!\n\n#shorts #cibo #cibostrano #curiosità #mondo #casumarzu",
+  "tag": [
+   "cibo strano",
+   "cibi strani",
+   "casu marzu",
+   "fugu",
+   "surströmming",
+   "balut",
+   "uovo centenario",
+   "tarantole fritte",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La Cambogia ha le tarantole fritte, da mangiare intere. La Svezia ha il surströmming, un'aringa così puzzolente che è vietata su alcuni aerei. Il Messico ha le cavallette fritte e gli escamoles, larve di formica. L'Islanda ha la testa di pecora e lo squalo fermentato per mesi. Il Perù ha il porcellino d'India arrosto. Il Giappone ha il fugu, un pesce velenoso: per cucinarlo serve la licenza. Le Filippine hanno il balut, un uovo con l'anatroccolo già dentro. Lo Zimbabwe ha i bruchi mopane, mangiati come snack. La Cina ha il tofu puzzolente e l'uovo centenario, tutto nero. Il Regno Unito ha l'haggis, cuore e polmoni cotti nello stomaco di una pecora. E l'Italia ha il sanguinaccio, cioccolato e sangue di maiale, e il casu marzu, il formaggio con i vermi vivi: venderlo è vietato. Quale assaggeresti? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 57.4,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261222-0249-il-cibo-pi-strano-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 57.4,
+   "parole_al_secondo": 2.44,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Fried spiders for sale at market in Skuon (aka Spiderville) Cambodia.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Serving Surströmming.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Chapulines 2.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Escamoles - panoramio.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Svið.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Hákarl - Norðanfiskur.jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Roast Guinea Pig.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Fugu sashimi (32738795990).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:The Balut.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Mopane worms.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Changsha-style Stinky Tofu at Huogongdian (20180222183104).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:2019 02 Khao Yiao Ma.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Haggis with a CC license.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Preparation gateau roule4.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Casu Marzu cheese.jpg (CC BY-SA 2.5)"
+  ],
+  "pubblicazione": "2026-12-22T12:00:00+01:00",
+  "durata_totale_s": 1030.5,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
