@@ -55,16 +55,30 @@ def canale_scelto() -> str:
         return ""
 
 
-def didascalia(script: dict) -> str:
-    """Testo del post TikTok (Gio 20/12: titolo, descrizione e tag come su YouTube, tutto insieme)."""
+MAX_HASHTAG = 5  # Gio 23/12: su TikTok al massimo 5 hashtag per video
+
+
+def limita_hashtag(testo: str, extra: list[str] | None = None, n: int = MAX_HASHTAG) -> str:
+    """Toglie tutti gli hashtag dal testo e ne rimette al massimo n in fondo (prima quelli del testo, poi extra), senza doppioni."""
     import re
-    descr = (script.get("descrizione") or "").split("Crediti")[0]
-    descr = re.sub(r"#shorts\b\s*", "", descr).strip()
-    tag = " ".join("#" + t.replace(" ", "").replace("#", "") for t in (script.get("tag") or [])[:5])
+    trovati = re.findall(r"#[^\s#]+", testo or "") + ["#" + t.replace(" ", "").replace("#", "") for t in (extra or []) if t]
+    visti, scelti = set(), []
+    for h in trovati:
+        k = h.lower()
+        if k in ("#shorts",) or k in visti or len(h) < 2:
+            continue
+        visti.add(k)
+        scelti.append(h)
+    corpo = re.sub(r"[ \t]*#[^\s#]+", "", testo or "")
+    corpo = re.sub(r"\n{3,}", "\n\n", corpo).strip()
+    return (f"{corpo}\n\n{' '.join(scelti[:n])}" if scelti else corpo).strip()
+
+
+def didascalia(script: dict) -> str:
+    """Testo del post TikTok (Gio 20/12: titolo, descrizione e tag come su YouTube; Gio 23/12: max 5 hashtag)."""
+    descr = (script.get("descrizione") or "").split("Crediti")[0].strip()
     testo = f"{script.get('titolo', '')}\n\n{descr}" if descr else script.get("titolo", "")
-    if "#" not in descr:
-        testo = f"{testo}\n\n{tag}"
-    return testo.strip()[:2200]
+    return limita_hashtag(testo, script.get("tag") or [])[:2200]
 
 
 def _ffmpeg() -> str:
@@ -241,7 +255,7 @@ def invia_coda() -> int:
                 it["errore"] = "file non trovato nella release"
                 continue
             try:
-                it["buffer_post"] = pubblica(canale, carica_video(org, path), it.get("didascalia") or it["titolo"], it.get("copertina_ms", 1500), it.get("esce"))
+                it["buffer_post"] = pubblica(canale, carica_video(org, path), limita_hashtag(it.get("didascalia") or it["titolo"]), it.get("copertina_ms", 1500), it.get("esce"))
             except Exception as e:  # noqa: BLE001
                 it["tentativi"] = it.get("tentativi", 0) + 1
                 it["errore"] = str(e)[:300]
