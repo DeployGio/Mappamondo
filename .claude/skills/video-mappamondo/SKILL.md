@@ -114,7 +114,7 @@ Lancia la prova del motore:
   PAESE (o cosa) con uno che ha foto sicure su Commons e rifai la prova. Mai un riquadro colorato col nome al posto della foto.
 
 ## 5. Uscita
-- Uscita fissa: **un video al giorno alle 12:00** (Zurigo). Il copione su main + workflow `giornaliero.yml`:
+- Uscita fissa: **due video al giorno, alle 12:00 e alle 16:00** (Zurigo, Gio 23/12; temi e categorie diversi tra loro). Il copione su main + workflow `giornaliero.yml`:
   il motore lo monta e lo mette in `data/in_uscita.json`, e "Pubblica all'orario" lo carica alle 12
   (YouTube e TikTok via Buffer).
 - Video extra chiesti da Gio "adesso": dopo il montaggio, metti la sua voce in `data/in_uscita.json` con
