@@ -4176,5 +4176,96 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-23T01:56:30.485826+00:00",
+  "argomento": "Il tesoro più prezioso di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.5,
+   "sottotitoli": 12.9,
+   "remotion": 933.3,
+   "controllo qualità": 5.1
+  },
+  "esito": "in uscita 23/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
+  "descrizione": "Il tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#shorts #tesori #storia #curiosità #mondo #bronzidiriace",
+  "tag": [
+   "tesori",
+   "tesoro",
+   "Tutankhamon",
+   "El Dorado",
+   "diamante Hope",
+   "Bronzi di Riace",
+   "storia",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "L'Egitto ha la maschera di Tutankhamon, dieci chili d'oro. La Colombia ha la zattera d'oro di El Dorado. La Germania ha il disco di Nebra, la mappa del cielo più antica. La Cina ha l'esercito di terracotta e un vestito tutto di giada. Gli Stati Uniti hanno il diamante Hope, che porterebbe sfortuna. La Danimarca ha il carro del Sole, di tremila anni fa. Il Messico ha una maschera di giada e la Pietra del Sole, pesante venti tonnellate. La Nigeria ha la testa di bronzo di un antico re. La Grecia ha la maschera di Agamennone e un computer di duemila anni fa. E l'Italia ha i Bronzi di Riace, trovati per caso da un sub in fondo al mare. Quale porteresti a casa? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 47.3,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261223-0156-il-tesoro-pi-prezioso-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 47.3,
+   "parole_al_secondo": 2.71,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Tutankhamon Gold Mask (9797284135).jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Muisca raft BOG 04 2012 Museo de Oro 1251.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Nebra disc 1.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Kneeling archer of the Terracotta Army.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Western Han Jade Burial Suit of Liu Sheng - b.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Hope Diamond closeup.jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Solvognen DO-6865 2000.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Jade Mask of Pakal - National Museum of Antropology - Mexico 2024.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Monolito de la Piedra del Sol.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Arte yoruba, nigeria, testa da ife, 12-15mo secolo.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:MaskeAgamemnon.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Antikythera Mechanism - National Archaeological Museum, Athens by Joy of Museum.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Bronzi Di Riace Statua A.jpg (CC BY-SA 2.5)"
+  ],
+  "pubblicazione": "2026-12-23T12:00:00+01:00",
+  "durata_totale_s": 973.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
