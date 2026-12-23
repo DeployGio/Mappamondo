@@ -19,7 +19,7 @@
  "copione": {
   "filo_narrativo": "i tesori più preziosi del mondo, finale Italia Bronzi di Riace",
   "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
-  "descrizione": "Il tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia la Corona Ferrea e i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#shorts #tesori #storia #curiosità #mondo #bronzidiriace",
+  "descrizione": "Il tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#shorts #tesori #storia #curiosità #mondo #bronzidiriace",
   "tag": [
    "tesori",
    "tesoro",
@@ -27,7 +27,6 @@
    "El Dorado",
    "diamante Hope",
    "Bronzi di Riace",
-   "Corona Ferrea",
    "storia",
    "mondo",
    "curiosità",
@@ -40,7 +39,6 @@
   ],
   "durata_max": 70,
   "pronuncia": {
-   "Sutton Hoo": "sàton hù",
    "Nebra": "nèbra",
    "Hope": "òup",
    "Riace": "riàce",
@@ -59,7 +57,6 @@
     "Pietra del Sole: oltre 20 tonnellate; maschera di giada di Pakal da Palenque",
     "Testa di Ife: XIV-XV secolo, ritratto di un sovrano",
     "Macchina di Anticitera: circa 2000 anni, il più antico calcolatore analogico conosciuto",
-    "Elmo di Sutton Hoo: inizio VII secolo, trovato nel 1939 in una nave sepolta",
     "Bronzi di Riace: trovati il 16 agosto 1972 dal sub Stefano Mariottini a 8 metri di profondità"
    ],
    "fonti": [
@@ -71,9 +68,7 @@
     "https://www.livescience.com/archaeology/sun-chariot-an-ornate-bronze-age-treasure-that-may-have-featured-in-an-ancient-nordic-religious-ceremony",
     "https://www.amnh.org/exhibitions/permanent/mexico-central-america/aztec-stone-of-the-sun",
     "https://www.guinnessworldrecords.com/world-records/oldest-analog-computer-",
-    "https://en.wikipedia.org/wiki/Sutton_Hoo_helmet",
-    "https://www.worldhistory.org/Riace_Bronzes/",
-    "https://www.museoduomomonza.it/en/iron-crown"
+    "https://www.worldhistory.org/Riace_Bronzes/"
    ]
   },
   "scene": [
@@ -494,47 +489,7 @@
     ]
    },
    {
-    "testo": "Il Regno Unito ha l'elmo di Sutton Hoo, sepolto dentro una nave.",
-    "cosa_si_vede": "Regno Unito",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Regno Unito",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "elmo",
-        "cerca": "Sutton Hoo helmet",
-        "alternative": [
-         "Sutton Hoo helmet British Museum",
-         "Sutton Hoo helmet replica"
-        ],
-        "anim": "pop",
-        "nota": "1400 ANNI"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "E l'Italia ha la Corona Ferrea e i Bronzi di Riace, trovati da un sub in mare. Quale porteresti a casa? Scrivilo nei commenti.",
+    "testo": "E l'Italia ha i Bronzi di Riace, trovati per caso da un sub in fondo al mare. Quale porteresti a casa? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -560,20 +515,6 @@
       },
       "elementi": [
        {
-        "nome": "Corona Ferrea",
-        "cerca": "Corona ferrea Monza Tesoro del Duomo",
-        "alternative": [
-         "Couronne de Fer des rois lombards",
-         "Iron Crown of Lombardy"
-        ],
-        "anim": "pop",
-        "dove": [
-         9.275,
-         45.584
-        ],
-        "bordo": false
-       },
-       {
         "nome": "Bronzi di Riace",
         "cerca": "Bronzi di Riace Statua B",
         "alternative": [
@@ -582,10 +523,6 @@
         ],
         "anim": "pop",
         "nota": "NEL MARE",
-        "dove": [
-         16.5,
-         38.4
-        ],
         "suono": "props-splash",
         "bordo": false
        }
