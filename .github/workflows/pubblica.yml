@@ -11,10 +11,8 @@ on:
   # una corsa che arriva in anticipo ASPETTA l'orario esatto (vedi "C'è un video da pubblicare?"), le altre escono subito.
   # Orari in UTC = Zurigo d'inverno meno 1 (con l'ora legale, da fine marzo, togliere 1 ora). Se cambiano gli orari nel
   # config (video.orari_pubblicazione), cambiare anche qui.
-  schedule:
-    # Gio 20/12 23:06: un solo video al giorno alle 12:00 Zurigo.
-    - cron: "35,50 10 * * *"   # 12:00 Zurigo
-    - cron: "5,20,40 11 * * *" # 12:00 riserve (se GitHub è in ritardo pubblica appena parte)
+  # Gio 23/12: niente più partenze a orario (GitHub le saltava). Parte quando il motore mette un video in coda (push qui
+  # sotto) e lo carica subito già programmato; a mano con workflow_dispatch; "Riprova ogni ora" lo rilancia se un video è in ritardo.
   workflow_dispatch:
   # Gio 23/12: appena il motore mette un video in coda (data/in_uscita.json), con video.programma_youtube il video si carica
   # subito già programmato per il suo orario (YouTube lo pubblica da solo, Buffer manda a TikTok alla stessa ora).
