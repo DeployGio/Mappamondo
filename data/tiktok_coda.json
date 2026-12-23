@@ -52,5 +52,15 @@
   "copertina_ms": 47550,
   "buffer_post": "6b2bad2cb205fc5c2e3cdd8e",
   "inviato": "2026-12-23T11:15:03.853416+00:00"
+ },
+ {
+  "file": "stato.mp4",
+  "release": "anteprime",
+  "titolo": "stato",
+  "didascalia": "stato",
+  "youtube": null,
+  "quando": "2026-12-23T16:22:15.412641+00:00",
+  "tentativi": 1,
+  "errore": "file non trovato nella release"
  }
 ]
