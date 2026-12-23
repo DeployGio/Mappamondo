@@ -1,0 +1,594 @@
+{
+ "argomento": "Il tesoro più prezioso di ogni paese",
+ "angolo": "10 idee valutate (tesoro più prezioso, superstizione, gesto che è un insulto, invenzione, record mondiale, moneta più strana, sport più assurdo, statua più grande, giocattolo, mistero irrisolto): scelto il tesoro, oggetti unici che si ritagliano bene, oro e leggende a ogni tappa, finale Italia con i Bronzi di Riace trovati in mare; categoria mai fatta",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "tesori",
+ "soggetto": "oggetti",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-23",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Quale porteresti a casa?",
+ "copione": {
+  "filo_narrativo": "i tesori più preziosi del mondo, finale Italia Bronzi di Riace",
+  "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
+  "descrizione": "Il tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia la Corona Ferrea e i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#shorts #tesori #storia #curiosità #mondo #bronzidiriace",
+  "tag": [
+   "tesori",
+   "tesoro",
+   "Tutankhamon",
+   "El Dorado",
+   "diamante Hope",
+   "Bronzi di Riace",
+   "Corona Ferrea",
+   "storia",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-07",
+  "copertina": [
+   "IL TESORO",
+   "PIÙ PREZIOSO"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Nebra": "nèbra",
+   "Hope": "òup",
+   "Riace": "riàce",
+   "El Dorado": "eldoràdo",
+   "Agamennone": "agamennòne",
+   "Tutankhamon": "Tutankàmon"
+  },
+  "ricerca": {
+   "fatti": [
+    "Maschera di Tutankhamon: 10,23 kg, quasi tutta oro",
+    "Zattera Muisca: oro (con argento e rame), trovata nel 1969 in una grotta a Pasca, legata alla leggenda di El Dorado",
+    "Disco di Nebra: circa 1600 a.C., più antica rappresentazione concreta del cielo conosciuta",
+    "Vestito di giada di Liu Sheng: 2.498 pezzi cuciti con filo d'oro, trovato nel 1968 in Hebei",
+    "Diamante Hope: leggenda della maledizione, Smithsonian di Washington",
+    "Carro del Sole di Trundholm: circa 1400 a.C.",
+    "Pietra del Sole: oltre 20 tonnellate; maschera di giada di Pakal da Palenque",
+    "Testa di Ife: XIV-XV secolo, ritratto di un sovrano",
+    "Macchina di Anticitera: circa 2000 anni, il più antico calcolatore analogico conosciuto",
+    "Corona di Silla: montanti a forma di albero, oro e giada",
+    "Bronzi di Riace: trovati il 16 agosto 1972 dal sub Stefano Mariottini a 8 metri di profondità"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun",
+    "https://en.wikipedia.org/wiki/Muisca_raft",
+    "https://www.esa.int/ESA_Multimedia/Images/2022/03/The_Nebra_Sky_Disc",
+    "https://www.livescience.com/archaeology/jade-burial-suit-2000-year-old-immortality-armor-worn-by-chinese-royalty",
+    "https://www.livescience.com/archaeology/the-hope-diamond-the-cursed-blue-gemstone-coveted-by-royalty",
+    "https://www.livescience.com/archaeology/sun-chariot-an-ornate-bronze-age-treasure-that-may-have-featured-in-an-ancient-nordic-religious-ceremony",
+    "https://www.amnh.org/exhibitions/permanent/mexico-central-america/aztec-stone-of-the-sun",
+    "https://www.guinnessworldrecords.com/world-records/oldest-analog-computer-",
+    "https://smarthistory.org/gold-and-jade-crown-silla-kingdom",
+    "https://www.worldhistory.org/Riace_Bronzes/",
+    "https://www.museoduomomonza.it/en/iron-crown"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "L'Egitto ha la maschera di Tutankhamon, dieci chili d'oro.",
+    "cosa_si_vede": "Egitto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "maschera di Tutankhamon",
+        "cerca": "Tutankhamun gold mask Egyptian Museum",
+        "alternative": [
+         "Mask of Tutankhamun",
+         "Tutankhamun mask front"
+        ],
+        "anim": "pop",
+        "nota": "10 CHILI D'ORO",
+        "suono": "shimmer-medium-bright"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Colombia ha la zattera d'oro di El Dorado.",
+    "cosa_si_vede": "Colombia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Colombia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "zattera d'oro",
+        "cerca": "Muisca raft Museo del Oro",
+        "alternative": [
+         "Muisca raft Legend of El Dorado",
+         "Balsa Muisca"
+        ],
+        "anim": "pop",
+        "nota": "EL DORADO",
+        "suono": "money-coins-pour"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Germania ha il disco di Nebra, la mappa del cielo più antica.",
+    "cosa_si_vede": "Germania",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Germania",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "disco di Nebra",
+        "cerca": "Nebra sky disc",
+        "alternative": [
+         "Himmelsscheibe von Nebra",
+         "Nebra Sky Disk Halle"
+        ],
+        "anim": "pop",
+        "nota": "3600 ANNI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Cina ha l'esercito di terracotta e un vestito tutto di giada.",
+    "cosa_si_vede": "Cina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "esercito di terracotta",
+        "cerca": "Terracotta warrior statue standing",
+        "alternative": [
+         "Terracotta Army soldier",
+         "Terracotta warrior Xi'an museum"
+        ],
+        "anim": "pop",
+        "dove": [
+         109.27,
+         34.38
+        ]
+       },
+       {
+        "nome": "vestito",
+        "cerca": "Jade burial suit Liu Sheng",
+        "alternative": [
+         "Jade burial suit",
+         "Han dynasty jade burial suit museum"
+        ],
+        "anim": "pop",
+        "nota": "TUTTO DI GIADA",
+        "dove": [
+         114.5,
+         38.04
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno il diamante Hope, che porterebbe sfortuna.",
+    "cosa_si_vede": "Stati Uniti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "diamante Hope",
+        "cerca": "Hope Diamond Smithsonian",
+        "alternative": [
+         "Hope Diamond necklace",
+         "Hope Diamond"
+        ],
+        "anim": "pop",
+        "nota": "MALEDETTO?",
+        "suono": "bass-sub-drop-medium"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Danimarca ha il carro del Sole, di tremila anni fa.",
+    "cosa_si_vede": "Danimarca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Danimarca",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "carro del Sole",
+        "cerca": "Trundholm sun chariot",
+        "alternative": [
+         "Solvognen Nationalmuseet",
+         "Trundholm sun chariot National Museum Denmark"
+        ],
+        "anim": "pop",
+        "nota": "3400 ANNI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Messico ha una maschera di giada e la Pietra del Sole, pesante venti tonnellate.",
+    "cosa_si_vede": "Messico",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "maschera di giada",
+        "cerca": "Jade mask of Pakal",
+        "alternative": [
+         "Pakal death mask jade Palenque",
+         "Máscara de Pakal"
+        ],
+        "anim": "pop",
+        "dove": [
+         -92.05,
+         17.48
+        ]
+       },
+       {
+        "nome": "Pietra del Sole",
+        "cerca": "Piedra del Sol Aztec sun stone",
+        "alternative": [
+         "Aztec sun stone museum",
+         "Aztec calendar stone"
+        ],
+        "anim": "pop",
+        "nota": "20 TONNELLATE",
+        "dove": [
+         -99.19,
+         19.43
+        ],
+        "suono": "impact-heavy-hard"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Nigeria ha la testa di bronzo di un antico re.",
+    "cosa_si_vede": "Nigeria",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Nigeria",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "testa di bronzo",
+        "cerca": "Bronze Head from Ife British Museum",
+        "alternative": [
+         "Ife head bronze",
+         "Ife bronze head king"
+        ],
+        "anim": "pop"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Grecia ha la maschera di Agamennone e un computer di duemila anni fa.",
+    "cosa_si_vede": "Grecia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Grecia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "maschera di Agamennone",
+        "cerca": "Mask of Agamemnon",
+        "alternative": [
+         "Mask of Agamemnon Athens museum",
+         "Mycenae gold mask"
+        ],
+        "anim": "pop",
+        "dove": [
+         22.76,
+         37.73
+        ]
+       },
+       {
+        "nome": "computer",
+        "cerca": "Antikythera mechanism fragment A",
+        "alternative": [
+         "Antikythera mechanism",
+         "Antikythera mechanism Athens museum"
+        ],
+        "anim": "pop",
+        "nota": "2000 ANNI",
+        "dove": [
+         23.31,
+         35.88
+        ],
+        "suono": "mechanical-ratchet-heavy"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Corea del Sud ha una corona d'oro a forma di albero.",
+    "cosa_si_vede": "Corea del Sud",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Corea del Sud",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "corona d'oro",
+        "cerca": "Gold crown of Silla",
+        "alternative": [
+         "Silla gold crown Gyeongju National Museum",
+         "Silla crown Cheonmachong"
+        ],
+        "anim": "pop",
+        "nota": "ORO E GIADA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha la Corona Ferrea e i Bronzi di Riace, trovati da un sub in mare. Quale porteresti a casa? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Corona Ferrea",
+        "cerca": "Iron Crown of Lombardy Monza",
+        "alternative": [
+         "Corona Ferrea",
+         "Iron Crown Monza cathedral"
+        ],
+        "anim": "pop",
+        "dove": [
+         9.275,
+         45.584
+        ]
+       },
+       {
+        "nome": "Bronzi di Riace",
+        "cerca": "Riace bronzes",
+        "alternative": [
+         "Bronzi di Riace museo Reggio Calabria",
+         "Riace bronze warrior statue"
+        ],
+        "anim": "pop",
+        "nota": "NEL MARE",
+        "dove": [
+         16.5,
+         38.4
+        ],
+        "suono": "props-splash"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
