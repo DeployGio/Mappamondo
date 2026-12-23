@@ -40,6 +40,7 @@ video:
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"
+  programma_youtube: true      # Gio 23/12: il video si carica appena montato, già programmato per il suo orario (YouTube + TikTok via Buffer): non dipende più dalle partenze di GitHub
   orari_extra: []   # orari una tantum in più (data ora, fuso sotto)
   fuso_orario: "Europe/Zurich"
   privacy: "public"            # public / unlisted / private

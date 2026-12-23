@@ -18,7 +18,7 @@ import os
 import subprocess
 import tempfile
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -108,7 +108,7 @@ def con_copertina(video: Path, cover: Path | None, out: Path) -> int | None:
         return None
 
 
-def accoda(video: Path, script: dict, youtube_id: str | None = None, cover: Path | None = None) -> bool:
+def accoda(video: Path, script: dict, youtube_id: str | None = None, cover: Path | None = None, esce: datetime | None = None) -> bool:
     """Mette un video appena uscito in coda per TikTok. Non solleva mai errori (YouTube viene prima)."""
     try:
         if not canale_scelto():
@@ -127,7 +127,7 @@ def accoda(video: Path, script: dict, youtube_id: str | None = None, cover: Path
         items = _load()
         items.append({"file": nome, "titolo": script.get("titolo", ""), "didascalia": didascalia(script),
                       "youtube": youtube_id, "quando": datetime.now(timezone.utc).isoformat(), "tentativi": 0,
-                      "copertina_ms": ms or 1500})
+                      "copertina_ms": ms or 1500, **({"esce": esce.astimezone(timezone.utc).isoformat()} if esce else {})})
         _save(items)
         print(f"TikTok: {nome} in coda")
         return True
@@ -196,8 +196,14 @@ def carica_video(org: str, video: Path) -> str:
     return asset
 
 
-def pubblica(canale: str, asset: str, testo: str, copertina_ms: int = 1500) -> str:
-    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, "
+def pubblica(canale: str, asset: str, testo: str, copertina_ms: int = 1500, esce: str | None = None) -> str:
+    # Gio 23/12: con "esce" (ora futura) Buffer lo programma (customScheduled) e lo manda a TikTok all'ora giusta
+    quando = datetime.fromisoformat(esce) if esce else None
+    if quando and quando - datetime.now(timezone.utc) > timedelta(minutes=5):
+        modo = 'mode: customScheduled, dueAt: %s' % json.dumps(quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
+    else:
+        modo = "mode: shareNow"
+    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, " + modo + ", "
          "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
          "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), json.dumps(asset), int(copertina_ms))
     d = _gql(m)["createPost"]
@@ -235,7 +241,7 @@ def invia_coda() -> int:
                 it["errore"] = "file non trovato nella release"
                 continue
             try:
-                it["buffer_post"] = pubblica(canale, carica_video(org, path), it.get("didascalia") or it["titolo"], it.get("copertina_ms", 1500))
+                it["buffer_post"] = pubblica(canale, carica_video(org, path), it.get("didascalia") or it["titolo"], it.get("copertina_ms", 1500), it.get("esce"))
             except Exception as e:  # noqa: BLE001
                 it["tentativi"] = it.get("tentativi", 0) + 1
                 it["errore"] = str(e)[:300]

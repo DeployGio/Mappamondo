@@ -16,6 +16,11 @@ on:
     - cron: "35,50 10 * * *"   # 12:00 Zurigo
     - cron: "5,20,40 11 * * *" # 12:00 riserve (se GitHub è in ritardo pubblica appena parte)
   workflow_dispatch:
+  # Gio 23/12: appena il motore mette un video in coda (data/in_uscita.json), con video.programma_youtube il video si carica
+  # subito già programmato per il suo orario (YouTube lo pubblica da solo, Buffer manda a TikTok alla stessa ora).
+  push:
+    branches: [main]
+    paths: ["data/in_uscita.json"]
 
 permissions:
   contents: write
@@ -41,6 +46,9 @@ jobs:
           items = json.load(open("data/in_uscita.json")) if os.path.exists("data/in_uscita.json") else []
           now = datetime.now(timezone.utc)
           due = [i for i in items if datetime.fromisoformat(i["ora"]) - timedelta(minutes=6) <= now]
+          prog = re.search(r'^\s*programma_youtube:\s*true', open("config.yaml").read(), re.M)
+          if on and prog and not due:  # Gio 23/12: video futuri -> si caricano subito già programmati
+              due = [i for i in items if datetime.fromisoformat(i["ora"]) - now >= timedelta(minutes=20)]
           # Gio 19/12 (22/12: 62 min): in anticipo? se un video esce entro 62 minuti, aspetta qui fino a 4 minuti prima e poi pubblica
           if on and not due:
               import time

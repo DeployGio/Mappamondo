@@ -104,6 +104,11 @@ def publish_due(cfg: dict) -> int:
     items = load()
     now = datetime.now(timezone.utc)
     due = [it for it in items if datetime.fromisoformat(it["ora"]) - timedelta(minutes=ANTICIPO_MIN) <= now]
+    # Gio 23/12: GitHub salta spesso le partenze programmate -> con video.programma_youtube il video si carica SUBITO
+    # (appena montato) già programmato: YouTube lo rende pubblico da solo all'orario, Buffer lo manda a TikTok alla stessa ora.
+    prog = bool(cfg["video"].get("programma_youtube")) and cfg["video"].get("privacy") == "public"
+    if prog:
+        due += [it for it in items if it not in due and datetime.fromisoformat(it["ora"]) - now >= timedelta(minutes=20)]
     if not due:
         print("Nessun video da pubblicare adesso. Prossimi: " + ", ".join(it["ora_locale"] for it in items) if items else "Nessun video in attesa.")
         return 0
@@ -131,17 +136,19 @@ def publish_due(cfg: dict) -> int:
             cov = Path(d) / it["file"].replace(".mp4", ".jpg")
             _gh("release", "download", TAG, "-p", cov.name, "-D", d, "--clobber")
             try:
-                vid = youtube.upload(cfg, path, it["copione"], None, cov if cov.exists() else None)
+                ora = datetime.fromisoformat(it["ora"])
+                futuro = prog and ora - datetime.now(timezone.utc) >= timedelta(minutes=15)
+                vid = youtube.upload(cfg, path, it["copione"], ora if futuro else None, cov if cov.exists() else None)
             except Exception as e:
                 print(f"Pubblicazione non riuscita ({it['file']}): {e}")
                 left.append(it)
                 continue
             topics.record(it["item"], it["copione"], vid, it["ora"])
-            tiktok.accoda(path, it["copione"], vid, cov if cov.exists() else None)  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
+            tiktok.accoda(path, it["copione"], vid, cov if cov.exists() else None, esce=ora if futuro else None)  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
             _gh("release", "delete-asset", TAG, it["file"], "-y")
             _gh("release", "delete-asset", TAG, cov.name, "-y")
             done += 1
-            print(f"Pubblicato adesso: https://youtube.com/shorts/{vid} (orario {it['ora_locale']})")
+            print(f"{'Programmato su YouTube' if futuro else 'Pubblicato adesso'}: https://youtube.com/shorts/{vid} (orario {it['ora_locale']})")
     left.sort(key=lambda x: x["ora"])
     _save(left)
     return done
