@@ -287,11 +287,27 @@ def prova(nome: str) -> None:
     print(f"TikTok: prova con {nome}")
 
 
-if __name__ == "__main__":  # python -m clipping.tiktok [controlla | video-di-prova] (workflow "Bozze TikTok")
+def stato(n: int = 8) -> None:
+    """Solo lettura (Gio 23/12): com'è andata su Buffer/TikTok per gli ultimi post mandati (uscito, errore, link)."""
+    for it in [x for x in _load() if x.get("buffer_post")][-n:]:
+        q = ('query { post(input: {id: %s}) { id status dueAt sentAt externalLink text error { message rawError } } }'
+             % json.dumps(it["buffer_post"]))
+        try:
+            p = _gql(q)["post"]
+            n_hash = (p.get("text") or "").count("#")
+            print(f"{it.get('titolo')}: stato={p.get('status')} uscito={p.get('sentAt')} hashtag={n_hash} "
+                  f"link={p.get('externalLink')} errore={(p.get('error') or {}).get('message')} {((p.get('error') or {}).get('rawError') or '')[:200]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"{it.get('titolo')}: non letto ({str(e)[:300]})")
+
+
+if __name__ == "__main__":  # python -m clipping.tiktok [controlla | stato | video-di-prova] (workflow "Bozze TikTok")
     import sys
     arg = sys.argv[1].strip() if len(sys.argv) > 1 else ""
     if arg == "controlla":
         controlla()
+    elif arg == "stato":
+        stato()
     else:
         if arg:
             prova(arg)

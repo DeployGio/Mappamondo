@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       prova:
-        description: "controlla = elenca i canali Buffer; ultimo / nome video anteprime = pubblica quello. Vuoto = solo la coda"
+        description: "controlla = elenca i canali Buffer; stato = com'è andato ogni post (solo lettura); ultimo / nome video anteprime = pubblica quello. Vuoto = solo la coda"
         required: false
         default: ""
 
