@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 23/12/2026 02:51_
+_Aggiornata: 23/12/2026 13:25_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 23/12/2026 02:51_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 1 — orari: 12:00 |
+| Video al giorno | 2 — orari: 12:00, 16:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
 | Argomenti in coda | 11 |
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 50 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 51 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
 | 22/12 04:13 | Il cibo più strano di ogni paese 🤢🌍 | atlante mondo | 57.4 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 | 21/12 17:48 | Il posto abbandonato di ogni paese 🏚️🌍 | atlante mondo | 49.1 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 | 21/12 09:34 | Il vestito tradizionale di ogni paese 👘🌍 | atlante mondo | 41.7 s | in uscita 21/12 12:00 | 21/12 12:00 | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 19/12 11:55 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:40 | 19/12 12:40 | — |
 | 19/12 10:25 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 45.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
 | 19/12 03:16 | La bevanda di ogni paese 🍹🌍 | atlante mondo | 47.5 s | in uscita 19/12 03:45 | 19/12 03:45 | — |
-| 18/12 13:34 | Vero o falso: i monumenti d'Europa 🗼🌍 | atlante continente | 51.2 s | in uscita 19/12 13:00 | 19/12 13:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il cibo più strano di ogni paese 🤢🌍**
+**Il tesoro più prezioso di ogni paese 👑🌍**
 
-- Argomento: Il cibo più strano di ogni paese
+- Argomento: Il tesoro più prezioso di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 15.5s, sottotitoli 13.3s, remotion 911.1s, controllo qualità 5.6s
+- Tempi: copione 0.0s, voce 17.5s, sottotitoli 12.9s, remotion 933.3s, controllo qualità 5.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 57.4s · 2.44 parole/s · Volume -15.5 LUFS
+- Voto copione: None/10 · Durata 47.3s · 2.71 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261222-0313-il-cibo-pi-strano-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261223-0156-il-tesoro-pi-prezioso-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La Cambogia ha le tarantole fritte, da mangiare intere. La Svezia ha il surströmming, un'aringa così puzzolente che è vietata su alcuni aerei. Il Messico ha le cavallette fritte e gli escamoles, larve di formica. L'Islanda ha la testa di pecora e lo squalo fermentato per mesi. Il Perù ha il porcellino d'India arrosto. Il Giappone ha il fugu, un pesce velenoso: per cucinarlo serve la licenza. Le Filippine hanno il balut, un uovo con l'anatroccolo già dentro. Lo Zimbabwe ha i bruchi mopane, mangiati come snack. La Cina ha il tofu puzzolente e l'uovo centenario, tutto nero. Il Regno Unito ha l'haggis, cuore e polmoni cotti nello stomaco di una pecora. E l'Italia ha il sanguinaccio, cioccolato e sangue di maiale, e il casu marzu, il formaggio con i vermi vivi: venderlo è vietato. Quale assaggeresti? Scrivilo nei commenti.
+L'Egitto ha la maschera di Tutankhamon, dieci chili d'oro. La Colombia ha la zattera d'oro di El Dorado. La Germania ha il disco di Nebra, la mappa del cielo più antica. La Cina ha l'esercito di terracotta e un vestito tutto di giada. Gli Stati Uniti hanno il diamante Hope, che porterebbe sfortuna. La Danimarca ha il carro del Sole, di tremila anni fa. Il Messico ha una maschera di giada e la Pietra del Sole, pesante venti tonnellate. La Nigeria ha la testa di bronzo di un antico re. La Grecia ha la maschera di Agamennone e un computer di duemila anni fa. E l'Italia ha i Bronzi di Riace, trovati per caso da un sub in fondo al mare. Quale porteresti a casa? Scrivilo nei commenti.
 
 </details>
 
@@ -112,7 +112,6 @@ La Cambogia ha le tarantole fritte, da mangiare intere. La Svezia ha il surströ
 8. 
 9. 
 10. 
-11. 
 
 </details>
 
