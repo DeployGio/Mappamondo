@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 22/12/2026 22:46_
+_Aggiornata: 23/12/2026 02:51_
 
 ## Stato
 
@@ -31,7 +31,7 @@ _Aggiornata: 22/12/2026 22:46_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 0.64 $ ✅ dentro il budget |
+| Previsione a fine mese | 0.57 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
