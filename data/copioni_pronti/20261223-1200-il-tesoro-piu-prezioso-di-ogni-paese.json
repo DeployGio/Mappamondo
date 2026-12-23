@@ -40,6 +40,7 @@
   ],
   "durata_max": 70,
   "pronuncia": {
+   "Sutton Hoo": "sàton hù",
    "Nebra": "nèbra",
    "Hope": "òup",
    "Riace": "riàce",
@@ -58,7 +59,7 @@
     "Pietra del Sole: oltre 20 tonnellate; maschera di giada di Pakal da Palenque",
     "Testa di Ife: XIV-XV secolo, ritratto di un sovrano",
     "Macchina di Anticitera: circa 2000 anni, il più antico calcolatore analogico conosciuto",
-    "Corona di Silla: montanti a forma di albero, oro e giada",
+    "Elmo di Sutton Hoo: inizio VII secolo, trovato nel 1939 in una nave sepolta",
     "Bronzi di Riace: trovati il 16 agosto 1972 dal sub Stefano Mariottini a 8 metri di profondità"
    ],
    "fonti": [
@@ -70,7 +71,7 @@
     "https://www.livescience.com/archaeology/sun-chariot-an-ornate-bronze-age-treasure-that-may-have-featured-in-an-ancient-nordic-religious-ceremony",
     "https://www.amnh.org/exhibitions/permanent/mexico-central-america/aztec-stone-of-the-sun",
     "https://www.guinnessworldrecords.com/world-records/oldest-analog-computer-",
-    "https://smarthistory.org/gold-and-jade-crown-silla-kingdom",
+    "https://en.wikipedia.org/wiki/Sutton_Hoo_helmet",
     "https://www.worldhistory.org/Riace_Bronzes/",
     "https://www.museoduomomonza.it/en/iron-crown"
    ]
@@ -226,10 +227,10 @@
       "elementi": [
        {
         "nome": "esercito di terracotta",
-        "cerca": "Terracotta warrior statue standing",
+        "cerca": "Terracotta Army kneeling archer",
         "alternative": [
-         "Terracotta Army soldier",
-         "Terracotta warrior Xi'an museum"
+         "Terracotta warrior general Xi'an",
+         "Terra Cotta Warriors Guardians of China's First Emperor"
         ],
         "anim": "pop",
         "dove": [
@@ -283,14 +284,15 @@
       "elementi": [
        {
         "nome": "diamante Hope",
-        "cerca": "Hope Diamond Smithsonian",
+        "cerca": "Hope Diamond Closeup",
         "alternative": [
-         "Hope Diamond necklace",
-         "Hope Diamond"
+         "The Hope Diamond SIA",
+         "Hope Diamond necklace"
         ],
         "anim": "pop",
         "nota": "MALEDETTO?",
-        "suono": "bass-sub-drop-medium"
+        "suono": "bass-sub-drop-medium",
+        "bordo": false
        }
       ]
      }
@@ -492,8 +494,8 @@
     ]
    },
    {
-    "testo": "La Corea del Sud ha una corona d'oro a forma di albero.",
-    "cosa_si_vede": "Corea del Sud",
+    "testo": "Il Regno Unito ha l'elmo di Sutton Hoo, sepolto dentro una nave.",
+    "cosa_si_vede": "Regno Unito",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -512,20 +514,20 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Corea del Sud",
+       "nome": "Regno Unito",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "corona d'oro",
-        "cerca": "Gold crown of Silla",
+        "nome": "elmo",
+        "cerca": "Sutton Hoo helmet",
         "alternative": [
-         "Silla gold crown Gyeongju National Museum",
-         "Silla crown Cheonmachong"
+         "Sutton Hoo helmet British Museum",
+         "Sutton Hoo helmet replica"
         ],
         "anim": "pop",
-        "nota": "ORO E GIADA"
+        "nota": "1400 ANNI"
        }
       ]
      }
@@ -559,23 +561,24 @@
       "elementi": [
        {
         "nome": "Corona Ferrea",
-        "cerca": "Iron Crown of Lombardy Monza",
+        "cerca": "Corona ferrea Monza Tesoro del Duomo",
         "alternative": [
-         "Corona Ferrea",
-         "Iron Crown Monza cathedral"
+         "Couronne de Fer des rois lombards",
+         "Iron Crown of Lombardy"
         ],
         "anim": "pop",
         "dove": [
          9.275,
          45.584
-        ]
+        ],
+        "bordo": false
        },
        {
         "nome": "Bronzi di Riace",
-        "cerca": "Riace bronzes",
+        "cerca": "Bronzi di Riace Statua B",
         "alternative": [
-         "Bronzi di Riace museo Reggio Calabria",
-         "Riace bronze warrior statue"
+         "Riace Warrior A",
+         "Reggio calabria museo nazionale bronzi di riace"
         ],
         "anim": "pop",
         "nota": "NEL MARE",
@@ -583,7 +586,8 @@
          16.5,
          38.4
         ],
-        "suono": "props-splash"
+        "suono": "props-splash",
+        "bordo": false
        }
       ]
      }
