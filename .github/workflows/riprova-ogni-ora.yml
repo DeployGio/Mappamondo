@@ -79,7 +79,7 @@ jobs:
           p = Path("data/copertine_da_rifare.json")
           left = []
           for it in json.loads(p.read_text()):
-              r = subprocess.run(["gh", "release", "download", "anteprime", "-p", it["asset"] + ".jpg", "-D", "/tmp", "--clobber"])
+              r = subprocess.run(["gh", "release", "download", "anteprime-nascoste", "-p", it["asset"] + ".jpg", "-D", "/tmp", "--clobber"])
               f = Path("/tmp") / (it["asset"] + ".jpg")
               if r.returncode != 0 or not f.exists():
                   print("copertina non trovata", it); left.append(it); continue

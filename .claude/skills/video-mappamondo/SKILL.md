@@ -97,7 +97,10 @@ Lancia la prova del motore:
 `gh api -X POST repos/DeployGio/Motore-2D/actions/workflows/monta.yml/dispatches -f ref=main -f "inputs[canale]=mappamondo" -f "inputs[prova]=data/copioni_pronti/<file>.json" -f "inputs[regioni]=1"`
 (il copione deve essere già su main del repo Mappamondo; 15-30 min).
 - Se un'altra prova parte dopo la tua, la tua viene annullata: controlla che non sia `cancelled` e rilanciala.
-- Scarica `motore-prova-*.mp4` dalla release `anteprime` del repo Mappamondo, estrai un fotogramma
+- Scarica `motore-prova-*.mp4` dalla release in bozza `anteprime-nascoste` del repo Mappamondo (Gio 24/12: è nascosta,
+  `releases/tags/...` NON la trova, si cerca nell'elenco:
+  `gh api "repos/DeployGio/Mappamondo/releases?per_page=100" --jq '.[]|select(.tag_name=="anteprime-nascoste")|.assets[]|[.id,.name]|@tsv'`,
+  poi `gh api -H "Accept: application/octet-stream" repos/DeployGio/Mappamondo/releases/assets/<id> > prova.mp4`), estrai un fotogramma
   ogni 2 s (ffmpeg) e GUARDALI tutti:
   1. ogni foto è la cosa giusta, intera, ben ritagliata (se una foto non si trova, cambia paese o togli la tappa);
   2. niente immagini tagliate, piccole o coperte, tutto centrato;

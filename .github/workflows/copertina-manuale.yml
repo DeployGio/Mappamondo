@@ -8,8 +8,11 @@ on:
         description: "ID del video YouTube (es. IQ05Xu4TDJE)"
         required: true
       asset:
-        description: "Nome della copertina nella release anteprime, senza .jpg"
+        description: "Nome della copertina nella release anteprime-nascoste, senza .jpg"
         required: true
+
+permissions:
+  contents: write  # le release in bozza si leggono solo con il permesso di scrittura
 
 jobs:
   copertina:
@@ -27,7 +30,7 @@ jobs:
           VID: ${{ inputs.video_id }}
           ASSET: ${{ inputs.asset }}
         run: |
-          gh release download anteprime -p "$ASSET.jpg" -D /tmp --clobber
+          gh release download anteprime-nascoste -p "$ASSET.jpg" -D /tmp --clobber
           python -c "
           import os, sys; from pathlib import Path
           sys.path.insert(0, '.')

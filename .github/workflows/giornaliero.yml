@@ -163,7 +163,7 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-      - name: Anteprime guardabili (release "anteprime")
+      - name: Anteprime guardabili (release in bozza "anteprime-nascoste")
         if: always() && steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -175,7 +175,7 @@ jobs:
             c="$(dirname "$v")/copertina.jpg"; [ -f "$c" ] && { cp "$c" "/tmp/$d.jpg"; files+=("/tmp/$d.jpg"); }
           done
           [ ${#files[@]} -eq 0 ] && exit 0
-          gh release view anteprime >/dev/null 2>&1 || gh release create anteprime --title "Anteprime video" --notes "Video montati dalla pipeline (anche quelli non caricati). Si guardano dal telefono." --prerelease
-          gh release upload anteprime "${files[@]}" --clobber
+          gh release view anteprime-nascoste >/dev/null 2>&1 || gh release create anteprime-nascoste --title "Anteprime video" --notes "Video montati dalla pipeline (anche quelli non caricati). Si guardano dal telefono." --draft
+          gh release upload anteprime-nascoste "${files[@]}" --clobber
           # tiene solo le ultime 30 anteprime
-          gh release view anteprime --json assets --jq '.assets | sort_by(.createdAt) | reverse | .[60:] | .[].name' | while read -r n; do gh release delete-asset anteprime "$n" -y; done
+          gh release view anteprime-nascoste --json assets --jq '.assets | sort_by(.createdAt) | reverse | .[60:] | .[].name' | while read -r n; do gh release delete-asset anteprime-nascoste "$n" -y; done
