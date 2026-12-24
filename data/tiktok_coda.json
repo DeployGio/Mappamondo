@@ -1,56 +1,76 @@
 [
-  {
-    "file": "tt-20261220-230511-motore-prova-20261220-2223-il-dinosauro-di-ogni-paese.mp4",
-    "titolo": "Il dinosauro di ogni paese 🦖🌍",
-    "didascalia": "Il dinosauro di ogni paese 🦖🌍\n\nIl dinosauro di ogni paese: il T-rex, l'Argentinosauro, il Velociraptor con le piume, lo Spinosauro... e in Italia Ciro, il cucciolo di Pietraroja! Qual è il tuo dinosauro preferito? Scrivilo nei commenti!\n\n#dinosauri #trex #mondo #mappa #curiosità",
-    "youtube": "l-3JomTsxNs",
-    "quando": "2026-12-20T23:05:15.116607+00:00",
-    "tentativi": 0,
-    "buffer_post": "6b285f431ade8fa540cd5849",
-    "inviato": "2026-12-20T23:05:50.137539+00:00"
-  },
-  {
-    "file": "tt-20261221-105759-20261221-0834-il-vestito-tradizionale-di-ogni-paese.mp4",
-    "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
-    "didascalia": "Il vestito tradizionale di ogni paese 👘🌍\n\nIl vestito tradizionale di ogni paese: il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#storia #curiosità #vestititradizionali #costumitradizionali #kimono #kilt #sari",
-    "youtube": "MJIcXEIjzxc",
-    "quando": "2026-12-21T10:58:02.187016+00:00",
-    "tentativi": 0,
-    "copertina_ms": 1500,
-    "buffer_post": "6b29065621e861b85b254bb5",
-    "inviato": "2026-12-21T10:58:41.116289+00:00"
-  },
-  {
-    "file": "tt-20261221-170256-20261221-1648-il-posto-abbandonato-di-ogni-paese.mp4",
-    "titolo": "Il posto abbandonato di ogni paese 🏚️🌍",
-    "didascalia": "Il posto abbandonato di ogni paese 🏚️🌍\n\nIl posto abbandonato di ogni paese: l'isola di Hashima, Pripyat, Kolmanskop piena di sabbia, Centralia che brucia sottoterra... e in Italia Craco e Consonno! Quale visiteresti? Scrivilo nei commenti!\n\n#storia #curiosità #luoghiabbandonati #cittàfantasma #Hashima #Pripyat #Craco",
-    "youtube": "inQUn3HVSdE",
-    "quando": "2026-12-21T17:03:43.541295+00:00",
-    "tentativi": 0,
-    "copertina_ms": 49320,
-    "buffer_post": "6b295c1485150c57a8fd838d",
-    "inviato": "2026-12-21T17:04:31.250287+00:00"
-  },
-  {
-    "file": "tt-20261222-110519-20261222-0313-il-cibo-pi-strano-di-ogni-paese.mp4",
-    "titolo": "Il cibo più strano di ogni paese 🤢🌍",
-    "didascalia": "Il cibo più strano di ogni paese 🤢🌍\n\nIl cibo più strano di ogni paese: le tarantole fritte, lo squalo fermentato, l'uovo centenario, il fugu velenoso... e in Italia il formaggio con i vermi vivi! Quale assaggeresti? Scrivilo nei commenti!\n\n#storia #curiosità #cibostrano #cibistrani #casumarzu #fugu #surströmming",
-    "youtube": "cY0IsMh5DM0",
-    "quando": "2026-12-22T11:06:28.059239+00:00",
-    "tentativi": 0,
-    "copertina_ms": 57680,
-    "buffer_post": "6b2a59e44922e6db9380d5f1",
-    "inviato": "2026-12-22T11:07:26.545057+00:00"
-  },
-  {
-    "file": "tt-20261223-111317-20261223-0156-il-tesoro-pi-prezioso-di-ogni-paese.mp4",
-    "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
-    "didascalia": "Il tesoro più prezioso di ogni paese 👑🌍\n\nIl tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#storia #curiosità #tesori #tesoro #Tutankhamon #ElDorado #diamanteHope",
-    "youtube": "_DawSIfITEk",
-    "quando": "2026-12-23T11:14:20.252171+00:00",
-    "tentativi": 0,
-    "copertina_ms": 47550,
-    "buffer_post": "6b2bad2cb205fc5c2e3cdd8e",
-    "inviato": "2026-12-23T11:15:03.853416+00:00"
-  }
+ {
+  "file": "tt-20261220-230511-motore-prova-20261220-2223-il-dinosauro-di-ogni-paese.mp4",
+  "titolo": "Il dinosauro di ogni paese 🦖🌍",
+  "didascalia": "Il dinosauro di ogni paese 🦖🌍\n\nIl dinosauro di ogni paese: il T-rex, l'Argentinosauro, il Velociraptor con le piume, lo Spinosauro... e in Italia Ciro, il cucciolo di Pietraroja! Qual è il tuo dinosauro preferito? Scrivilo nei commenti!\n\n#dinosauri #trex #mondo #mappa #curiosità",
+  "youtube": "l-3JomTsxNs",
+  "quando": "2026-12-20T23:05:15.116607+00:00",
+  "tentativi": 0,
+  "buffer_post": "6b285f431ade8fa540cd5849",
+  "inviato": "2026-12-20T23:05:50.137539+00:00"
+ },
+ {
+  "file": "tt-20261221-105759-20261221-0834-il-vestito-tradizionale-di-ogni-paese.mp4",
+  "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
+  "didascalia": "Il vestito tradizionale di ogni paese 👘🌍\n\nIl vestito tradizionale di ogni paese: il kilt scozzese, il sari, il kente del Ghana, il kimono... e in Italia la toga degli antichi Romani! Qual è il vestito più bello? Scrivilo nei commenti!\n\n#storia #curiosità #vestititradizionali #costumitradizionali #kimono #kilt #sari",
+  "youtube": "MJIcXEIjzxc",
+  "quando": "2026-12-21T10:58:02.187016+00:00",
+  "tentativi": 0,
+  "copertina_ms": 1500,
+  "buffer_post": "6b29065621e861b85b254bb5",
+  "inviato": "2026-12-21T10:58:41.116289+00:00"
+ },
+ {
+  "file": "tt-20261221-170256-20261221-1648-il-posto-abbandonato-di-ogni-paese.mp4",
+  "titolo": "Il posto abbandonato di ogni paese 🏚️🌍",
+  "didascalia": "Il posto abbandonato di ogni paese 🏚️🌍\n\nIl posto abbandonato di ogni paese: l'isola di Hashima, Pripyat, Kolmanskop piena di sabbia, Centralia che brucia sottoterra... e in Italia Craco e Consonno! Quale visiteresti? Scrivilo nei commenti!\n\n#storia #curiosità #luoghiabbandonati #cittàfantasma #Hashima #Pripyat #Craco",
+  "youtube": "inQUn3HVSdE",
+  "quando": "2026-12-21T17:03:43.541295+00:00",
+  "tentativi": 0,
+  "copertina_ms": 49320,
+  "buffer_post": "6b295c1485150c57a8fd838d",
+  "inviato": "2026-12-21T17:04:31.250287+00:00"
+ },
+ {
+  "file": "tt-20261222-110519-20261222-0313-il-cibo-pi-strano-di-ogni-paese.mp4",
+  "titolo": "Il cibo più strano di ogni paese 🤢🌍",
+  "didascalia": "Il cibo più strano di ogni paese 🤢🌍\n\nIl cibo più strano di ogni paese: le tarantole fritte, lo squalo fermentato, l'uovo centenario, il fugu velenoso... e in Italia il formaggio con i vermi vivi! Quale assaggeresti? Scrivilo nei commenti!\n\n#storia #curiosità #cibostrano #cibistrani #casumarzu #fugu #surströmming",
+  "youtube": "cY0IsMh5DM0",
+  "quando": "2026-12-22T11:06:28.059239+00:00",
+  "tentativi": 0,
+  "copertina_ms": 57680,
+  "buffer_post": "6b2a59e44922e6db9380d5f1",
+  "inviato": "2026-12-22T11:07:26.545057+00:00"
+ },
+ {
+  "file": "tt-20261223-111317-20261223-0156-il-tesoro-pi-prezioso-di-ogni-paese.mp4",
+  "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
+  "didascalia": "Il tesoro più prezioso di ogni paese 👑🌍\n\nIl tesoro più prezioso di ogni paese: la maschera di Tutankhamon, la zattera di El Dorado, il diamante Hope, un computer di duemila anni fa... e in Italia i Bronzi di Riace! Quale porteresti a casa? Scrivilo nei commenti!\n\n#storia #curiosità #tesori #tesoro #Tutankhamon #ElDorado #diamanteHope",
+  "youtube": "_DawSIfITEk",
+  "quando": "2026-12-23T11:14:20.252171+00:00",
+  "tentativi": 0,
+  "copertina_ms": 47550,
+  "buffer_post": "6b2bad2cb205fc5c2e3cdd8e",
+  "inviato": "2026-12-23T11:15:03.853416+00:00"
+ },
+ {
+  "file": "tt-20261224-031025-20261224-0239-la-tradizione-di-natale-pi-strana-di-ogni-paese.mp4",
+  "titolo": "La tradizione di Natale più strana di ogni paese 🎄🌍",
+  "didascalia": "La tradizione di Natale più strana di ogni paese 🎄🌍\n\nLa tradizione di Natale più strana di ogni paese: la statuina che fa la cacca nel presepe, il gatto gigante che mangia le persone, la messa sui pattini... e in Italia la Befana! Qual è la più strana? Scrivilo nei commenti!\n\n#storia #curiosità #natale #tradizionidinatale #vigilia",
+  "youtube": "XOEg2amNBZg",
+  "quando": "2026-12-24T03:11:14.614248+00:00",
+  "tentativi": 0,
+  "copertina_ms": 50470,
+  "esce": "2026-12-24T11:00:00+00:00"
+ },
+ {
+  "file": "tt-20261224-031307-20261224-0254-la-statua-pi-incredibile-di-ogni-paese.mp4",
+  "titolo": "La statua più incredibile di ogni paese 🗿🌍",
+  "didascalia": "La statua più incredibile di ogni paese 🗿🌍\n\nLa statua più incredibile di ogni paese: la più alta del mondo, Gengis Khan d'acciaio, la testa di Kafka che si scompone... e in Italia un gigante da cui guardi dagli occhi! Qual è la più incredibile? Scrivilo nei commenti!\n\n#storia #curiosità #statue #statuapiùaltadelmondo #GengisKhan",
+  "youtube": "1A0WOsQKNTE",
+  "quando": "2026-12-24T03:13:52.437151+00:00",
+  "tentativi": 0,
+  "copertina_ms": 50170,
+  "esce": "2026-12-24T15:00:00+00:00"
+ }
 ]
