@@ -1,6 +1,6 @@
 name: Carica anteprima approvata
 
-# Gio 14/12: un video della release "anteprime" che Gio ha approvato si pubblica subito (pubblico).
+# Gio 14/12: un video della release in bozza "anteprime-nascoste" che Gio ha approvato si pubblica subito (pubblico).
 on:
   workflow_dispatch:
     inputs:

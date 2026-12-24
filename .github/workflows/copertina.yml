@@ -1,6 +1,6 @@
 name: Rimetti copertina
 
-# Rimette su YouTube la copertina di un video già caricato, presa dalla release "anteprime".
+# Rimette su YouTube la copertina di un video già caricato, presa dalla release "anteprime-nascoste".
 on:
   workflow_dispatch:
     inputs:
@@ -8,11 +8,11 @@ on:
         description: "ID del video YouTube (es. aH4WYyYJhaI)"
         required: true
       asset:
-        description: "Nome del file .jpg nella release anteprime"
+        description: "Nome del file .jpg nella release anteprime-nascoste"
         required: true
 
 permissions:
-  contents: read
+  contents: write  # le release in bozza si leggono solo con il permesso di scrittura
 
 jobs:
   copertina:
@@ -28,7 +28,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ASSET: ${{ inputs.asset }}
-        run: gh release download anteprime -R "${{ github.repository }}" -p "$ASSET" -O cover.jpg
+        run: gh release download anteprime-nascoste -R "${{ github.repository }}" -p "$ASSET" -O cover.jpg
       - name: Imposta copertina
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

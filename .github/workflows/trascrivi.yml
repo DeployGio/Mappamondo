@@ -1,7 +1,7 @@
 name: Trascrivi video (Whisper)
 
 # 16/12: la sessione notturna non può scaricare Whisper (huggingface.co bloccato).
-# Questo workflow trascrive gli ultimi video della release "anteprime" e salva il confronto con il copione
+# Questo workflow trascrive gli ultimi video della release in bozza "anteprime-nascoste" e salva il confronto con il copione
 # in data/trascrizioni/, così la notte dopo si correggono i nomi stranieri in data/pronuncia.json.
 # Solo a mano o lanciato dalla sessione notturna (niente schedule: vedi docs/claude-qui.md).
 on:

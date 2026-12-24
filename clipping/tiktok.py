@@ -1,7 +1,7 @@
 """TikTok via Buffer (Gio 18/12): ogni video pubblicato su YouTube esce anche su TikTok, in automatico.
 
 TikTok non approva app "per uso personale", quindi si passa da Buffer (piano gratis: 3 canali, API inclusa).
-- quando un video esce su YouTube, `accoda()` lo copia nella release privata "tiktok" e lo segna in data/tiktok_coda.json;
+- quando un video esce su YouTube, `accoda()` lo copia nella release in bozza "tiktok-nascosti" e lo segna in data/tiktok_coda.json;
 - il workflow "Bozze TikTok" (parte dopo "Pubblica all'orario") chiama `python -m clipping.tiktok`, che carica il video
   su Buffer e crea il post sul canale TikTok scritto in config.yaml (`tiktok_buffer_canale`): Buffer lo pubblica subito;
 - `python -m clipping.tiktok controlla` scrive in data/buffer_canali.json i canali collegati a Buffer.
@@ -29,7 +29,7 @@ API = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads"
 CODA = DATA / "tiktok_coda.json"
 CANALI = DATA / "buffer_canali.json"
-TAG = "tiktok"
+TAG = "tiktok-nascosti"  # release in BOZZA (Gio 24/12): la vede solo chi può scrivere nel repo
 MAX_TENTATIVI = 12
 
 
@@ -127,7 +127,8 @@ def accoda(video: Path, script: dict, youtube_id: str | None = None, cover: Path
     try:
         if not canale_scelto():
             return False
-        _gh("release", "create", TAG, "--title", "Video per TikTok", "--notes", "Coda TikTok", "--prerelease")
+        if _gh("release", "view", TAG).returncode != 0:  # con le bozze "create" ne farebbe una doppia ogni volta
+            _gh("release", "create", TAG, "--title", "Video per TikTok", "--notes", "Coda TikTok", "--draft")
         nome = f"tt-{datetime.now(timezone.utc):%Y%m%d-%H%M%S}-{video.name}"
         with tempfile.TemporaryDirectory() as d:
             copia = Path(d) / nome
@@ -272,16 +273,16 @@ def invia_coda() -> int:
 
 
 def prova(nome: str) -> None:
-    """Manda su TikTok un video già montato della release "anteprime" (nome del file, oppure "ultimo")."""
+    """Manda su TikTok un video già montato della release "anteprime-nascoste" (nome del file, oppure "ultimo")."""
     if nome == "ultimo":
-        r = _gh("release", "view", "anteprime", "--json", "assets", "-q",
+        r = _gh("release", "view", "anteprime-nascoste", "--json", "assets", "-q",
                 "[.assets[]|select(.name|endswith(\".mp4\"))]|sort_by(.createdAt)|.[-1].name")
         nome = r.stdout.strip()
     if not nome.endswith(".mp4"):
         nome += ".mp4"
     items = _load()
     titolo = " ".join(nome[:-4].split("-")[2:]).capitalize() if nome[:8].isdigit() else nome[:-4]
-    items.append({"file": nome, "release": "anteprime", "titolo": titolo, "didascalia": titolo, "youtube": None,
+    items.append({"file": nome, "release": "anteprime-nascoste", "titolo": titolo, "didascalia": titolo, "youtube": None,
                   "quando": datetime.now(timezone.utc).isoformat(), "tentativi": 0})
     _save(items)
     print(f"TikTok: prova con {nome}")

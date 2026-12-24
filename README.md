@@ -15,11 +15,11 @@ Nato come copia di Clipping (stessa pipeline). 3 video al giorno (11:30, 17:30, 
    (`data/argomenti.json`) e fa partire il workflow.
 2. **GitHub Actions ("Video giornaliero")** per ogni orario libero: prende un copione pronto, genera la voce
    (Edge, 3 voci a rotazione), i tempi delle parole (Whisper), cerca le immagini d'epoca su Wikimedia Commons,
-   monta con Remotion (`video/`), crea la copertina, lo mette da parte nella release privata `in-uscita`; il workflow
+   monta con Remotion (`video/`), crea la copertina, lo mette da parte nella release in bozza `in-uscita-nascosti`; il workflow
    "Pubblica all'orario" (`clipping/uscita.py`) lo carica su YouTube già pubblico all'orario esatto
    (niente programmazione su YouTube, così nessuno lo vede prima: Gio 14/12; `video.pubblicazione` nel config).
 3. Se YouTube rifiuta (limite di caricamenti) il video resta da parte (release `da-caricare`) e parte al primo
-   orario libero. Tutti i video montati si possono guardare nella release `anteprime`.
+   orario libero. Tutti i video montati si possono guardare nella release in bozza `anteprime-nascoste`.
 
 Riserve: se manca un copione pronto lo scrive l'API di Claude (~1 $, tetto mensile in `config.yaml`);
 se Remotion non funziona, monta il vecchio motore Python (`clipping/animate.py` + `render.py`).
