@@ -48,7 +48,7 @@
     "Caracas: si va alla messa dell'alba sui pattini a rotelle",
     "Capra di Gävle: 43 su 60 distrutte o danneggiate, 30 bruciate",
     "Mari Lwyd: teschio di cavallo portato di casa in casa in Galles",
-    "Quema del Diablo: il 7 dicembre in Guatemala si brucia il diavolo",
+    "Krampus: creatura cornuta che a dicembre spaventa i bambini cattivi in Austria",
     "Christmas pickle: chi trova il cetriolo nell'albero riceve un regalo in più",
     "Norvegia: la vigilia si nascondono le scope alle streghe",
     "Filippine: il periodo di Natale comincia a settembre, lanterne giganti di San Fernando",
@@ -64,7 +64,7 @@
     "https://en.wikipedia.org/wiki/Befana",
     "https://en.wikipedia.org/wiki/Giant_Lantern_Festival",
     "https://www.atlasobscura.com/articles/las-patinatas-christmas-venezuela",
-    "https://www.nationalgeographic.com/travel/article/burning-the-devil-in-guatemala",
+    "https://en.wikipedia.org/wiki/Krampus",
     "https://time.com/7202959/unique-christmas-holiday-celebrations-us-world-traditions",
     "https://www.arabnews.com/node/2582150/world"
    ]
@@ -233,8 +233,8 @@
     ]
    },
    {
-    "testo": "Il Guatemala ha il diavolo di cartapesta, da bruciare in strada.",
-    "cosa_si_vede": "Guatemala",
+    "testo": "L'Austria ha il Krampus, un diavolo peloso che spaventa i bambini cattivi.",
+    "cosa_si_vede": "Austria",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -253,21 +253,22 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Guatemala",
+       "nome": "Austria",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "diavolo di cartapesta",
-        "cerca": "Quema del diablo Guatemala",
+        "nome": "Krampus",
+        "cerca": "Krampus costume",
         "alternative": [
-         "Tradicional quema del diablo",
-         "devil piñata Guatemala"
+         "Krampuslauf Austria",
+         "Krampus mask Salzburg"
         ],
         "anim": "pop",
-        "nota": "VA A FUOCO",
-        "suono": "appear-burst"
+        "nota": "CHE PAURA!",
+        "suono": "bass-sub-drop-medium",
+        "persona": true
        }
       ]
      }
@@ -343,10 +344,10 @@
       "elementi": [
        {
         "nome": "cetriolo",
-        "cerca": "Christmas pickle ornament",
+        "cerca": "Weihnachtsgurke",
         "alternative": [
-         "Weihnachtsgurke",
-         "Glass Christmas Pickle"
+         "Weihnachts Gurke",
+         "Pickle ornament doubly excellent"
         ],
         "anim": "pop",
         "nota": "TROVALO!",
@@ -384,10 +385,10 @@
       "elementi": [
        {
         "nome": "scope",
-        "cerca": "besom broom",
+        "cerca": "20140418 broom",
         "alternative": [
-         "witch broom besom",
-         "Reisigbesen"
+         "straw broom",
+         "Shaker broom"
         ],
         "anim": "pop",
         "nota": "NASCOSTE"
@@ -505,10 +506,10 @@
       "elementi": [
        {
         "nome": "zampognari",
-        "cerca": "Zampognari Natale",
+        "cerca": "Avezzano zampognari",
         "alternative": [
-         "zampognaro",
-         "zampogna player Italy"
+         "Ciaramella alla molisana",
+         "zampogna Molise"
         ],
         "anim": "pop",
         "dove": [
