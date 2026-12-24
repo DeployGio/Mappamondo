@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 24/12/2026 03:37_
+_Aggiornata: 24/12/2026 13:33_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 51 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 53 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 24/12 03:54 | La statua più incredibile di ogni paese 🗿🌍 | atlante mondo | 49.9 s | in uscita 24/12 16:00 | 24/12 16:00 | — |
+| 24/12 03:39 | La tradizione di Natale più strana di ogni paese 🎄🌍 | atlante mondo | 50.2 s | in uscita 24/12 12:00 | 24/12 12:00 | — |
 | 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
 | 22/12 04:13 | Il cibo più strano di ogni paese 🤢🌍 | atlante mondo | 57.4 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 | 21/12 17:48 | Il posto abbandonato di ogni paese 🏚️🌍 | atlante mondo | 49.1 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
@@ -73,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
 | 19/12 12:11 | Il castello più incredibile di ogni regione 🏰🇮🇹 | atlante paese | 40.3 s | in uscita 19/12 12:50 | 19/12 12:50 | — |
 | 19/12 11:55 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:40 | 19/12 12:40 | — |
-| 19/12 10:25 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 45.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
-| 19/12 03:16 | La bevanda di ogni paese 🍹🌍 | atlante mondo | 47.5 s | in uscita 19/12 03:45 | 19/12 03:45 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il tesoro più prezioso di ogni paese 👑🌍**
+**La statua più incredibile di ogni paese 🗿🌍**
 
-- Argomento: Il tesoro più prezioso di ogni paese
+- Argomento: La statua più incredibile di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 17.5s, sottotitoli 12.9s, remotion 933.3s, controllo qualità 5.1s
+- Tempi: copione 0.0s, voce 15.9s, sottotitoli 7.6s, remotion 790.8s, controllo qualità 4.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 47.3s · 2.71 parole/s · Volume -15.5 LUFS
+- Voto copione: None/10 · Durata 49.9s · 2.58 parole/s · Volume -15.6 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261223-0156-il-tesoro-pi-prezioso-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261224-0254-la-statua-pi-incredibile-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-L'Egitto ha la maschera di Tutankhamon, dieci chili d'oro. La Colombia ha la zattera d'oro di El Dorado. La Germania ha il disco di Nebra, la mappa del cielo più antica. La Cina ha l'esercito di terracotta e un vestito tutto di giada. Gli Stati Uniti hanno il diamante Hope, che porterebbe sfortuna. La Danimarca ha il carro del Sole, di tremila anni fa. Il Messico ha una maschera di giada e la Pietra del Sole, pesante venti tonnellate. La Nigeria ha la testa di bronzo di un antico re. La Grecia ha la maschera di Agamennone e un computer di duemila anni fa. E l'Italia ha i Bronzi di Riace, trovati per caso da un sub in fondo al mare. Quale porteresti a casa? Scrivilo nei commenti.
+L'India ha la statua più alta del mondo: centottantadue metri. L'Egitto ha la Sfinge, un leone gigante con la testa di un re. La Mongolia ha Gengis Khan d'acciaio, alto quaranta metri. La Repubblica Ceca ha la testa di Kafka, che gira e si scompone. Il Senegal ha un gigante di bronzo, più alto della Statua della Libertà. La Cina ha il Buddha della Primavera, alto come quaranta piani. Il Belgio ha Manneken Pis, un bambino che fa pipì, con mille vestiti. Il Cile ha i moai dell'Isola di Pasqua: sotto terra hanno il corpo. Il Brasile ha il Cristo Redentore, colpito dai fulmini ogni anno. E l'Italia ha il San Carlone: ci sali dentro e guardi fuori dai suoi occhi. Qual è la più incredibile? Scrivilo nei commenti.
 
 </details>
 
