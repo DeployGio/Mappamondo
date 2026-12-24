@@ -38,7 +38,11 @@ Ogni video come quello: niente intro, camera fluida, 1-3 cose per paese, cornice
 - Una frase a tappa, veloce: "<Paese> ha <cosa>" (Gio 21/12: nessun obbligo di spiegare, ritmo veloce come
   "La razza di cane di ogni paese"). Mezza frase in più solo quando c'è un fatto davvero sorprendente
   ("Il Giappone ha Momotaro, il bambino nato da una pesca."). Il nome della cosa arriva subito dopo il paese.
-- **Più elementi per tappa (Gio 21/12):** da 1 a 3 elementi, VARIATI nello stesso video (alcuni paesi 1, altri 2 o 3). La voce li nomina tutti; se c'è un fatto,
+- **Più elementi per tappa (Gio 21/12):** da 1 a 3 elementi, VARIATI nello stesso video (alcuni paesi 1, altri 2 o 3).
+- **Video delle 16:00 = "elenco lungo" (Gio 24/12, dal 25/12):** il video delle 12 resta come sopra (1-3); quello delle 16
+  elenca PIÙ cose per paese, con numeri a caso da 1 a 5 che cambiano sempre (es. 2, 3, 1, 1, 5, 1, 2...), e l'**Italia sempre
+  con 3-5 cose**. La voce le nomina tutte di fila, veloce; al massimo un fatto breve su una sola. Tieni ~55-60 s: con più cose
+  per paese servono meno paesi (8-10). Con 4-5 cose metti `"dove"` solo se i punti sono lontani tra loro, se no niente `dove`. La voce li nomina tutti; se c'è un fatto,
   si dice su UNO solo, scelto tra quelli ("Gli Stati Uniti hanno il T-rex, il Triceratopo e lo Stegosauro: il T-rex
   aveva denti grandi come banane."). Ogni tappa ha almeno un elemento. In questo caso metti `"una_alla_volta": false`:
   il motore li mostra tutti insieme, più piccoli e interi, e la camera si allontana se serve.

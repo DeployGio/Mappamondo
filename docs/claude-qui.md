@@ -9,6 +9,7 @@ Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, sc
 1. `git pull`.
 2. Scrivi **2 copioni** per OGGI, il giorno che inizia con questa notte (escono lo stesso giorno: file `AAAAMMGG-1200-slug.json`
    e `AAAAMMGG-1600-slug.json` con la data di oggi), su due temi diversi e di categoria (`famiglia`) diversa, seguendo **alla lettera** la skill
+   (dal 25/12: quello delle 12 come il modello, quello delle 16 "elenco lungo" con 1-5 cose a caso per paese e l'Italia con 3-5, vedi skill)
    `.claude/skills/video-mappamondo/SKILL.md` (tema, testo, copione, validazione).
    Per scegliere il tema usa anche `.claude/skills/idee-giro-del-mondo/SKILL.md`.
    Niente copioni di riserva o in anticipo: solo i due di oggi.
