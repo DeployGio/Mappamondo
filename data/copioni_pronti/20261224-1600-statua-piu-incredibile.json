@@ -17,7 +17,7 @@
  "una_alla_volta": false,
  "domanda_finale": "Qual è la più incredibile?",
  "copione": {
-  "filo_narrativo": "le statue più incredibili del mondo, finale Italia Mosè e San Carlone",
+  "filo_narrativo": "le statue più incredibili del mondo, finale Italia San Carlone",
   "titolo": "La statua più incredibile di ogni paese 🗿🌍",
   "descrizione": "La statua più incredibile di ogni paese: la più alta del mondo, Gengis Khan d'acciaio, la testa di Kafka che si scompone... e in Italia un gigante da cui guardi dagli occhi! Qual è la più incredibile? Scrivilo nei commenti!\n\n#shorts #statue #curiosità #mondo #viaggi",
   "tag": [
@@ -54,10 +54,8 @@
     "Buddha della Primavera: statua di 128 m",
     "Moai: hanno il corpo sotto terra",
     "Manneken Pis: oltre 1000 costumi",
-    "Statua della Libertà: di rame, è diventata verde con gli anni",
     "Cristo Redentore: colpito dai fulmini in media più volte l'anno",
-    "San Carlone: si sale fino alla testa e si guarda dagli occhi",
-    "Mosè di Michelangelo: San Pietro in Vincoli, Roma"
+    "San Carlone: si sale fino alla testa e si guarda dagli occhi"
    ],
    "fonti": [
     "https://en.wikipedia.org/wiki/List_of_tallest_statues",
@@ -67,7 +65,6 @@
     "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
     "https://en.wikipedia.org/wiki/Head_of_Franz_Kafka",
     "https://www.brussels.be/manneken-pis",
-    "https://en.wikipedia.org/wiki/Statue_of_Liberty",
     "https://en.wikipedia.org/wiki/Spring_Temple_Buddha",
     "https://www.smithsonianmag.com/smart-news/rios-giant-christ-statue-damaged-by-lightning-180949413/",
     "https://www.statuasancarlo.it/the-statue/"
@@ -399,47 +396,6 @@
     ]
    },
    {
-    "testo": "Gli Stati Uniti hanno la Statua della Libertà: all'inizio era color rame.",
-    "cosa_si_vede": "Stati Uniti",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Stati Uniti",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "Statua della Libertà",
-        "cerca": "Statue of Liberty",
-        "alternative": [
-         "Statue of Liberty New York",
-         "Statue of Liberty Liberty Island"
-        ],
-        "anim": "pop",
-        "nota": "ERA COLOR RAME",
-        "suono": "shimmer-medium-bright"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "testo": "Il Brasile ha il Cristo Redentore, colpito dai fulmini ogni anno.",
     "cosa_si_vede": "Brasile",
     "ricerca_video": "",
@@ -482,7 +438,7 @@
     ]
    },
    {
-    "testo": "E l'Italia ha il Mosè di Michelangelo e il San Carlone: ci sali dentro e guardi dai suoi occhi. Qual è la più incredibile? Scrivilo nei commenti.",
+    "testo": "E l'Italia ha il San Carlone: ci sali dentro e guardi fuori dai suoi occhi. Qual è la più incredibile? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -508,31 +464,15 @@
       },
       "elementi": [
        {
-        "nome": "Mosè",
-        "cerca": "Michelangelo Moses San Pietro in Vincoli",
-        "alternative": [
-         "Moses Michelangelo statue",
-         "Mosè di Michelangelo"
-        ],
-        "anim": "pop",
-        "dove": [
-         12.49,
-         41.89
-        ]
-       },
-       {
         "nome": "San Carlone",
-        "cerca": "Arona Sancarlone",
+        "cerca": "Colosso di San Carlo Borromeo Arona",
         "alternative": [
-         "Colosso di San Carlo Borromeo Arona",
-         "Sancarlone Arona"
+         "Sancarlone Arona",
+         "Statua San Carlo Borromeo Arona"
         ],
         "anim": "pop",
         "nota": "CI SALI DENTRO",
-        "dove": [
-         8.55,
-         45.77
-        ]
+        "suono": "notification-success-sparkle"
        }
       ]
      }
