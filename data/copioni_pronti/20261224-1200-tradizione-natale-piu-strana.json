@@ -1,0 +1,541 @@
+{
+ "argomento": "La tradizione di Natale più strana di ogni paese",
+ "angolo": "10 idee valutate (tradizione di Natale più strana, statua più incredibile, pianta più strana, superstizione, gesto che è un insulto, sport più assurdo, invenzione, record mondiale, giocattolo, moneta più strana): scelta la tradizione di Natale, esce il giorno della vigilia e ogni tappa fa dire 'davvero?'; niente dolci, piatti o chi porta i regali (già fatti)",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "natale",
+ "soggetto": "oggetti",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-24",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Qual è la più strana?",
+ "copione": {
+  "filo_narrativo": "le tradizioni di Natale più strane, finale Italia zampognari e Befana",
+  "titolo": "La tradizione di Natale più strana di ogni paese 🎄🌍",
+  "descrizione": "La tradizione di Natale più strana di ogni paese: la statuina che fa la cacca nel presepe, il gatto gigante che mangia le persone, la messa sui pattini... e in Italia la Befana! Qual è la più strana? Scrivilo nei commenti!\n\n#shorts #natale #tradizioni #curiosità #befana",
+  "tag": [
+   "natale",
+   "tradizioni di natale",
+   "vigilia",
+   "Befana",
+   "caganer",
+   "Mari Lwyd",
+   "gatto di Natale",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-04",
+  "copertina": [
+   "IL NATALE",
+   "PIÙ STRANO"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Caganer": "caganér"
+  },
+  "ricerca": {
+   "fatti": [
+    "Caganer: statuina che fa la cacca nel presepe catalano",
+    "Gatto di Natale islandese: mangia chi non riceve vestiti nuovi prima della vigilia",
+    "Caracas: si va alla messa dell'alba sui pattini a rotelle",
+    "Capra di Gävle: 43 su 60 distrutte o danneggiate, 30 bruciate",
+    "Mari Lwyd: teschio di cavallo portato di casa in casa in Galles",
+    "Quema del Diablo: il 7 dicembre in Guatemala si brucia il diavolo",
+    "Christmas pickle: chi trova il cetriolo nell'albero riceve un regalo in più",
+    "Norvegia: la vigilia si nascondono le scope alle streghe",
+    "Filippine: il periodo di Natale comincia a settembre, lanterne giganti di San Fernando",
+    "Etiopia: Natale il 7 gennaio",
+    "Befana: porta il carbone ai bambini cattivi"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Caganer",
+    "https://en.wikipedia.org/wiki/Yule_cat",
+    "https://en.wikipedia.org/wiki/G%C3%A4vle_goat",
+    "https://en.wikipedia.org/wiki/Mari_Lwyd",
+    "https://en.wikipedia.org/wiki/Christmas_pickle",
+    "https://en.wikipedia.org/wiki/Befana",
+    "https://en.wikipedia.org/wiki/Giant_Lantern_Festival",
+    "https://www.atlasobscura.com/articles/las-patinatas-christmas-venezuela",
+    "https://www.nationalgeographic.com/travel/article/burning-the-devil-in-guatemala",
+    "https://time.com/7202959/unique-christmas-holiday-celebrations-us-world-traditions",
+    "https://www.arabnews.com/node/2582150/world"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "La Spagna ha il Caganer, una statuina che fa la cacca nel presepe.",
+    "cosa_si_vede": "Spagna",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Caganer",
+        "cerca": "Caganer figurine",
+        "alternative": [
+         "Caganer del betlem de Xàtiva",
+         "Caganer al pessebre"
+        ],
+        "anim": "pop",
+        "nota": "NEL PRESEPE",
+        "suono": "notification-failure-wobble"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Islanda ha il gatto di Natale: mangia chi non ha vestiti nuovi.",
+    "cosa_si_vede": "Islanda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Islanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "gatto di Natale",
+        "cerca": "Gato de Yule em Reykjavík",
+        "alternative": [
+         "Yule cat illustration",
+         "Yule cat"
+        ],
+        "anim": "pop",
+        "nota": "TI MANGIA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Venezuela ha i pattini a rotelle: a Caracas ci vanno a messa.",
+    "cosa_si_vede": "Venezuela",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Venezuela",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "pattini a rotelle",
+        "cerca": "quad roller skates",
+        "alternative": [
+         "pair of roller skates",
+         "roller skates vintage"
+        ],
+        "anim": "pop",
+        "nota": "PER LA MESSA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Svezia ha una capra di paglia gigante, già bruciata trenta volte.",
+    "cosa_si_vede": "Svezia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Svezia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "capra di paglia",
+        "cerca": "Gavle goat",
+        "alternative": [
+         "Gävle goat straw",
+         "Gavle christmas goat"
+        ],
+        "anim": "pop",
+        "nota": "A FUOCO",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Guatemala ha il diavolo di cartapesta, da bruciare in strada.",
+    "cosa_si_vede": "Guatemala",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Guatemala",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "diavolo di cartapesta",
+        "cerca": "Quema del diablo Guatemala",
+        "alternative": [
+         "Tradicional quema del diablo",
+         "devil piñata Guatemala"
+        ],
+        "anim": "pop",
+        "nota": "VA A FUOCO",
+        "suono": "appear-burst"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Regno Unito ha un teschio di cavallo, che in Galles bussa alle porte.",
+    "cosa_si_vede": "Regno Unito",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "teschio di cavallo",
+        "cerca": "Mari Lwyd",
+        "alternative": [
+         "Mari Lwyd horse skull",
+         "Mari Lwyd in Caerphilly"
+        ],
+        "anim": "pop",
+        "nota": "TOC TOC",
+        "suono": "notification-failure-knock",
+        "persona": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno un cetriolo nascosto nell'albero: chi lo trova vince un regalo.",
+    "cosa_si_vede": "Stati Uniti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "cetriolo",
+        "cerca": "Christmas pickle ornament",
+        "alternative": [
+         "Weihnachtsgurke",
+         "Glass Christmas Pickle"
+        ],
+        "anim": "pop",
+        "nota": "TROVALO!",
+        "suono": "notification-success-sparkle"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Norvegia ha le scope nascoste, per paura delle streghe.",
+    "cosa_si_vede": "Norvegia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Norvegia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "scope",
+        "cerca": "besom broom",
+        "alternative": [
+         "witch broom besom",
+         "Reisigbesen"
+        ],
+        "anim": "pop",
+        "nota": "NASCOSTE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Le Filippine hanno stelle di luce, e il Natale da settembre.",
+    "cosa_si_vede": "Filippine",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Filippine",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "stelle di luce",
+        "cerca": "Philippine parol Christmas lantern",
+        "alternative": [
+         "parol star lantern",
+         "Paról Philippines Christmas"
+        ],
+        "anim": "pop",
+        "nota": "DA SETTEMBRE",
+        "suono": "shimmer-medium-bright"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Etiopia ha le chiese scavate nella roccia, e Natale il sette gennaio.",
+    "cosa_si_vede": "Etiopia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Etiopia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "chiese scavate",
+        "cerca": "Church of Saint George Lalibela",
+        "alternative": [
+         "Bete Giyorgis Lalibela",
+         "Lalibela rock-hewn church"
+        ],
+        "anim": "pop",
+        "nota": "IL 7 GENNAIO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha gli zampognari e la Befana, la strega che porta il carbone. Qual è la più strana? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "zampognari",
+        "cerca": "Zampognari Natale",
+        "alternative": [
+         "zampognaro",
+         "zampogna player Italy"
+        ],
+        "anim": "pop",
+        "dove": [
+         14.23,
+         41.6
+        ],
+        "persona": true
+       },
+       {
+        "nome": "Befana",
+        "cerca": "Befana doll",
+        "alternative": [
+         "Befana puppet broom",
+         "La Befana"
+        ],
+        "anim": "pop",
+        "nota": "PORTA CARBONE",
+        "dove": [
+         12.52,
+         43.67
+        ],
+        "persona": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

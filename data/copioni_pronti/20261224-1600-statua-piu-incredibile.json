@@ -1,0 +1,561 @@
+{
+ "argomento": "La statua più incredibile di ogni paese",
+ "angolo": "10 idee valutate (statua più incredibile, pianta più strana, superstizione, gesto che è un insulto, sport più assurdo, invenzione, record mondiale, giocattolo, moneta più strana, tradizione di Natale): scelta la statua, giganti con numeri enormi e fatti da 'davvero?', si riconoscono e si ritagliano bene; finale Italia con il gigante mezzo uomo e mezzo montagna",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "statue",
+ "soggetto": "luoghi",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-24",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Qual è la più incredibile?",
+ "copione": {
+  "filo_narrativo": "le statue più incredibili del mondo, finale Italia San Carlone e Gigante dell'Appennino",
+  "titolo": "La statua più incredibile di ogni paese 🗿🌍",
+  "descrizione": "La statua più incredibile di ogni paese: la più alta del mondo, Gengis Khan d'acciaio, la testa di Kafka che si scompone... e in Italia un gigante mezzo uomo e mezzo montagna! Qual è la più incredibile? Scrivilo nei commenti!\n\n#shorts #statue #curiosità #mondo #viaggi",
+  "tag": [
+   "statue",
+   "statua più alta del mondo",
+   "Gengis Khan",
+   "moai",
+   "Cristo Redentore",
+   "Gigante dell'Appennino",
+   "San Carlone",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-06",
+  "copertina": [
+   "LA STATUA",
+   "INCREDIBILE"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Gengis Khan": "Gèngis Kan",
+   "moai": "moài",
+   "Manneken Pis": "Mànneken Pis",
+   "Leshan": "Lescian",
+   "Kafka": "Kàfka"
+  },
+  "ricerca": {
+   "fatti": [
+    "Statua dell'Unità: 182 m, la più alta del mondo",
+    "Gengis Khan a Tsonjin Boldog: 40 m, si sale alla testa del cavallo",
+    "Sirenetta: testa tagliata nel 1964 e nel 1998",
+    "Monumento al Rinascimento africano: 49 m, più alto della Statua della Libertà (46 m)",
+    "Testa di Kafka: 42 strati che ruotano",
+    "Buddha di Leshan: 71 m, scavato nella roccia",
+    "Moai: hanno il corpo sotto terra",
+    "Manneken Pis: oltre 1000 costumi",
+    "Madre Patria: spada di 33 m",
+    "Cristo Redentore: colpito dai fulmini in media più volte l'anno",
+    "San Carlone: si sale fino alla testa e si guarda dagli occhi",
+    "Gigante dell'Appennino: Giambologna, circa 1580, stanze all'interno"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_statues",
+    "https://www.guinnessworldrecords.com/world-records/70181-tallest-statue",
+    "https://www.guinnessworldrecords.com/world-records/118997-largest-equestrian-statue",
+    "https://en.wikipedia.org/wiki/The_Little_Mermaid_(statue)",
+    "https://en.wikipedia.org/wiki/African_Renaissance_Monument",
+    "https://en.wikipedia.org/wiki/Head_of_Franz_Kafka",
+    "https://www.brussels.be/manneken-pis",
+    "https://www.atlasobscura.com/places/the-motherland-calls",
+    "https://www.smithsonianmag.com/smart-news/rios-giant-christ-statue-damaged-by-lightning-180949413/",
+    "https://www.statuasancarlo.it/the-statue/",
+    "https://en.wikipedia.org/wiki/Apennine_Colossus"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "L'India ha la statua più alta del mondo: centottantadue metri.",
+    "cosa_si_vede": "India",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "India",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "statua più alta",
+        "cerca": "Statue of Unity",
+        "alternative": [
+         "Statue of Unity Gujarat",
+         "Statue of Unity Sardar Patel"
+        ],
+        "anim": "pop",
+        "nota": "182 METRI",
+        "suono": "impact-heavy-hard"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Danimarca ha la Sirenetta, decapitata due volte.",
+    "cosa_si_vede": "Danimarca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Danimarca",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Sirenetta",
+        "cerca": "The Little Mermaid statue Copenhagen",
+        "alternative": [
+         "Den lille Havfrue",
+         "Little Mermaid Copenhagen"
+        ],
+        "anim": "pop",
+        "nota": "SENZA TESTA",
+        "suono": "props-splash"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Mongolia ha Gengis Khan d'acciaio, alto quaranta metri.",
+    "cosa_si_vede": "Mongolia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Mongolia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Gengis Khan",
+        "cerca": "Genghis Khan Equestrian Statue",
+        "alternative": [
+         "Genghis Khan statue Tsonjin Boldog",
+         "Chinggis Khaan statue complex Mongolia"
+        ],
+        "anim": "pop",
+        "nota": "SI SALE SOPRA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Repubblica Ceca ha la testa di Kafka, che gira e si scompone.",
+    "cosa_si_vede": "Repubblica Ceca",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Repubblica Ceca",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "testa di Kafka",
+        "cerca": "Head of Franz Kafka Prague Černý",
+        "alternative": [
+         "Franz Kafka head Prague",
+         "Hlava Franze Kafky"
+        ],
+        "anim": "pop",
+        "nota": "GIRA DAVVERO",
+        "suono": "mechanical-ratchet-heavy"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Senegal ha un gigante di bronzo, più alto della Statua della Libertà.",
+    "cosa_si_vede": "Senegal",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Senegal",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "gigante di bronzo",
+        "cerca": "African Renaissance Monument",
+        "alternative": [
+         "Monument de la renaissance africaine",
+         "Monument de la Renaissance africaine Dakar"
+        ],
+        "anim": "pop",
+        "nota": "49 METRI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Cina ha il Buddha della Primavera e quello di Leshan, scavato nella montagna.",
+    "cosa_si_vede": "Cina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Buddha della Primavera",
+        "cerca": "Spring Temple Buddha",
+        "alternative": [
+         "Spring Temple Buddha Lushan",
+         "Zhongyuan Buddha"
+        ],
+        "anim": "pop",
+        "dove": [
+         112.45,
+         33.77
+        ]
+       },
+       {
+        "nome": "Leshan",
+        "cerca": "Leshan Giant Buddha",
+        "alternative": [
+         "Giant Buddha of Leshan",
+         "Leshan Buddha"
+        ],
+        "anim": "pop",
+        "nota": "NELLA ROCCIA",
+        "dove": [
+         103.77,
+         29.54
+        ],
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Belgio ha Manneken Pis, un bambino che fa pipì, con mille vestiti.",
+    "cosa_si_vede": "Belgio",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Belgio",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Manneken Pis",
+        "cerca": "Manneken Pis",
+        "alternative": [
+         "Manneken Pis Brussels",
+         "Manneken-Pis statue"
+        ],
+        "anim": "pop",
+        "nota": "1000 VESTITI",
+        "suono": "props-drip"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Cile ha i moai dell'Isola di Pasqua: sotto terra hanno il corpo.",
+    "cosa_si_vede": "Cile",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cile",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "moai",
+        "cerca": "Moai Rano Raraku",
+        "alternative": [
+         "Moai Easter Island",
+         "moai statue Rapa Nui"
+        ],
+        "anim": "pop",
+        "nota": "HANNO IL CORPO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Russia ha la Madre Patria, con una spada di trentatré metri.",
+    "cosa_si_vede": "Russia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Madre Patria",
+        "cerca": "The Motherland Calls Volgograd",
+        "alternative": [
+         "Motherland Calls Mamayev Kurgan",
+         "Родина-мать зовёт"
+        ],
+        "anim": "pop",
+        "nota": "SPADA DI 33 M"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Brasile ha il Cristo Redentore, colpito dai fulmini ogni anno.",
+    "cosa_si_vede": "Brasile",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Cristo Redentore",
+        "cerca": "Christ the Redeemer statue Rio de Janeiro",
+        "alternative": [
+         "Cristo Redentor",
+         "Christ the Redeemer Corcovado"
+        ],
+        "anim": "pop",
+        "nota": "PRENDE FULMINI",
+        "suono": "cinematic-thunder-big",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha il San Carlone, con le scale dentro, e il Gigante dell'Appennino, mezzo uomo e mezzo montagna. Qual è la più incredibile? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "San Carlone",
+        "cerca": "Colosso di San Carlo Borromeo Arona",
+        "alternative": [
+         "Sancarlone Arona",
+         "Statua San Carlo Borromeo Arona"
+        ],
+        "anim": "pop",
+        "dove": [
+         8.55,
+         45.77
+        ]
+       },
+       {
+        "nome": "Gigante dell'Appennino",
+        "cerca": "Colosso dell'Appennino Pratolino",
+        "alternative": [
+         "Appennino Giambologna Pratolino",
+         "Apennine Colossus"
+        ],
+        "anim": "pop",
+        "nota": "MEZZO MONTAGNA",
+        "dove": [
+         11.3,
+         43.86
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
