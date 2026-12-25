@@ -174,9 +174,9 @@
        },
        {
         "nome": "quokka",
-        "cerca": "Quokka sonriendo",
+        "cerca": "Curious Quokka",
         "alternative": [
-         "Curious Quokka",
+         "Quokka sonriendo",
          "Quokka Happy Local"
         ],
         "anim": "pop",
@@ -364,7 +364,7 @@
        },
        {
         "nome": "sifaka",
-        "cerca": "Verreaux's sifaka Propithecus verreauxi",
+        "cerca": "Verreaux's sifaka Propithecus verreauxi Peyrieras",
         "alternative": [
          "Propithecus verreauxi",
          "Coquerel's sifaka"
@@ -462,7 +462,7 @@
        },
        {
         "nome": "kakapo",
-        "cerca": "Strigops habroptila Sirocco",
+        "cerca": "Kakapo Sirocco 1",
         "alternative": [
          "Sirocco full length portrait",
          "Kakapo Sirocco"
@@ -502,7 +502,7 @@
       "elementi": [
        {
         "nome": "orso marsicano",
-        "cerca": "Orso bruno marsicano Ursus arctos marsicanus",
+        "cerca": "Orso bruno marsicano",
         "alternative": [
          "Ursus arctos marsicanus",
          "Marsican brown bear"
