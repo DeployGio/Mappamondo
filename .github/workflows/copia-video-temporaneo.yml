@@ -1,0 +1,25 @@
+name: Copia un video in uscita (temporaneo)
+# Solo su questo ramo: copia la versione corretta delle invenzioni tra i video in uscita. Non va su main.
+on:
+  push:
+    branches: ["claude/project-thread-1gvkgi"]
+    paths: [".github/workflows/copia-video-temporaneo.yml"]
+permissions:
+  contents: write
+jobs:
+  copia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          set -e
+          S=motore-prova-20261225-0416-l-invenzione-pi-geniale-di-ogni-paese
+          N=20261225-0416-l-invenzione-pi-geniale-di-ogni-paese
+          gh release download anteprime-nascoste -p "$S.mp4" -p "$S.jpg"
+          mv "$S.mp4" "$N.mp4"; mv "$S.jpg" "$N.jpg"; ls -l
+          gh release view in-uscita-nascosti >/dev/null 2>&1 || gh release create in-uscita-nascosti --title "Video in uscita" --draft --notes "Video montati che aspettano il loro orario."
+          gh release upload in-uscita-nascosti "$N.mp4" "$N.jpg" --clobber
+          gh release view in-uscita-nascosti --json assets -q '.assets[]|[.name,.size]|@tsv'
