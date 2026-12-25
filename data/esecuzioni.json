@@ -4444,5 +4444,198 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-25T03:08:43.470870+00:00",
+  "argomento": "L'invenzione più geniale di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 24.0,
+   "sottotitoli": 21.9,
+   "remotion": 1605.7,
+   "controllo qualità": 8.3
+  },
+  "esito": "in uscita 25/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "L'invenzione più geniale di ogni paese 💡🌍",
+  "descrizione": "L'invenzione più geniale di ogni paese: la mongolfiera, la scatola nera, il cubo di Rubik, il microonde... e in Italia la pila! Qual è la più geniale? Scrivilo nei commenti!\n\n#shorts #invenzioni #curiosità #mondo #geografia",
+  "tag": [
+   "invenzioni",
+   "invenzione",
+   "cubo di Rubik",
+   "mongolfiera",
+   "scatola nera",
+   "microonde",
+   "Walkman",
+   "Alessandro Volta",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La Francia ha inventato la mongolfiera: i primi passeggeri furono una pecora, un'anatra e un gallo. L'Australia ha inventato la scatola nera degli aerei, che però è arancione. L'Ungheria ha inventato il cubo di Rubik: il suo creatore ci mise un mese a risolverlo. Gli Stati Uniti hanno inventato il forno a microonde, per colpa di un dolce sciolto in tasca. La Cina ha inventato la bussola e la carta igienica, usata dagli imperatori. Il Canada ha inventato la motoslitta: la prima la fece un quindicenne. Il Giappone ha inventato il Walkman e i noodles istantanei, nati in giardino. La Germania ha inventato l'automobile e gli orsetti gommosi. La Repubblica Ceca ha inventato la zolletta di zucchero. I Paesi Bassi hanno inventato la musicassetta. E l'Italia ha gli occhiali, il pianoforte e la pila, nonna delle nostre batterie. Qual è la più geniale? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 58.1,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261225-0308-l-invenzione-pi-geniale-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 58.1,
+   "parole_al_secondo": 2.51,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Hot air balloon IMGP0344a.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Boeing 747 interior (42310015010).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Rubiks cube by keqs.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Red Emerson Microwave.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Museum of the Middle Urals - Chinese luopan.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Toilet paper roll.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Snowmobile Ski-Doo MXZ 800.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Walkman TPS-L2.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Nissin Cup Noodle Curry (2814016517).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:1886 Benz Patent-Motorwagen Replica (4).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Gummy Bears (52766386012).jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Würfelzucker -- 2018 -- 3561.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:2023 Kaseta magnetofonowa i minikaseta (1).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Reading glasses .jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Steinway Vienna 002.JPG (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Pila di Volta presso il Tempio Voltiano a Como.jpg (CC BY-SA 4.0)"
+  ],
+  "pubblicazione": "2026-12-25T12:00:00+01:00",
+  "durata_totale_s": 1667.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-25T03:36:30.765726+00:00",
+  "argomento": "Gli animali che vivono solo in un paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 22.8,
+   "sottotitoli": 19.5,
+   "remotion": 1161.0,
+   "controllo qualità": 7.1
+  },
+  "esito": "in uscita 25/12 16:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Animali che vivono solo in un paese 🐨🌍",
+  "descrizione": "Gli animali che in natura vivono solo in un paese: axolotl, koala, panda, drago di Komodo... e tre li trovi solo in Italia! Quale vorresti incontrare? Scrivilo nei commenti!\n\n#shorts #animali #natura #curiosità #mondo",
+  "tag": [
+   "animali",
+   "animali rari",
+   "axolotl",
+   "koala",
+   "panda",
+   "drago di Komodo",
+   "lemure",
+   "orso marsicano",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Solo in Messico vive libero l'axolotl, che si fa ricrescere le zampe. Solo in Australia vivono il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere. Solo in Ecuador vivono la tartaruga gigante delle Galápagos e l'iguana marina, che nuota come un pesce. Solo in Indonesia vive il drago di Komodo, la lucertola più grande del mondo. Solo in Cina vivono liberi il panda gigante e la scimmia dorata, con la faccia blu. Solo in Madagascar vivono il lemure catta, il sifaka e il fossa. Solo in Giappone vive la scimmia delle nevi, che fa il bagno alle terme. Solo in Nuova Zelanda vivono il kiwi e il kakapo, il pappagallo che non sa volare. E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo e il cavallino della Giara, in Sardegna. Quale vorresti incontrare? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 55.2,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261225-0336-gli-animali-che-vivono-solo-in-un-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 55.2,
+   "parole_al_secondo": 2.53,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Axolotl ganz.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Koala in Zoo Duisburg.jpg (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Common wombat (Vombatus ursinus tasmaniensis) Maria Island 2.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Curious Quokka.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:20180809-Galápagos giant tortoise eating leaves (9960).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Marine iguana, Plaza island, July 13, 2025.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2749.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Panda géant (Ailuropoda melanoleuca) (1).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Face of a golden snub-nosed monkey.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Ring-tailed lemur (Lemur catta).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Verreaux's sifaka (Propithecus verreauxi) Peyrieras.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Cryptoprocta ferox 61721530.jpg (CC BY 4.0)",
+   "Immagine: Wikimedia Commons, File:Juveniler Japanmakak (Macaca fuscata) im Jigokudani Yaen Kōen.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Apteryx mantelli -Rotorua, North Island, New Zealand-8a.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Kakapo Sirocco 1.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Passeggiando semplicemente.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Rupicapra pyrenaica ornata 94813649.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Cavallini della Giara.jpg (CC BY-SA 4.0)"
+  ],
+  "pubblicazione": "2026-12-25T16:00:00+01:00",
+  "durata_totale_s": 1217.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
