@@ -1,6 +1,6 @@
 {
  "argomento": "Gli animali che vivono solo in un paese",
- "angolo": "10 idee valutate (animali che vivono solo in un paese, superstizione, pianta più strana, gesto che è un insulto, sport più assurdo, record mondiale, giocattolo, moneta più strana, mestiere, prigione): scelti gli animali esclusivi, animali è il tema con più views del canale e perfetto per l'elenco lungo; finale Italia con 4 animali che quasi nessuno sa che sono solo nostri",
+ "angolo": "10 idee valutate (animali che vivono solo in un paese, superstizione, pianta più strana, gesto che è un insulto, sport più assurdo, record mondiale, giocattolo, moneta più strana, mestiere, prigione): scelti gli animali esclusivi, animali è il tema con più views del canale e perfetto per l'elenco lungo; finale Italia con 3 animali che quasi nessuno sa che sono solo nostri",
  "formato": "atlante mondo",
  "scala": "mondo",
  "presentazione": "elenco",
@@ -17,9 +17,9 @@
  "una_alla_volta": false,
  "domanda_finale": "Quale vorresti incontrare?",
  "copione": {
-  "filo_narrativo": "animali che in natura esistono in un solo paese, finale Italia con 4",
+  "filo_narrativo": "animali che in natura esistono in un solo paese, finale Italia con 3",
   "titolo": "Animali che vivono solo in un paese 🐨🌍",
-  "descrizione": "Gli animali che in natura vivono solo in un paese: axolotl, koala, panda, drago di Komodo... e quattro li trovi solo in Italia! Quale vorresti incontrare? Scrivilo nei commenti!\n\n#shorts #animali #natura #curiosità #mondo",
+  "descrizione": "Gli animali che in natura vivono solo in un paese: axolotl, koala, panda, drago di Komodo... e tre li trovi solo in Italia! Quale vorresti incontrare? Scrivilo nei commenti!\n\n#shorts #animali #natura #curiosità #mondo",
   "tag": [
    "animali",
    "animali rari",
@@ -53,7 +53,7 @@
   "ricerca": {
    "fatti": [
     "Axolotl: selvatico solo nei canali di Xochimilco, Messico; rigenera gli arti",
-    "Canguro rosso, koala, vombato, quokka e ornitorinco: endemici dell'Australia",
+    "Koala, vombato, quokka e ornitorinco: endemici dell'Australia",
     "Iguana marina e tartaruga gigante delle Galápagos: solo Ecuador",
     "Panda gigante e rinopiteco dorato: selvatici solo in Cina",
     "Drago di Komodo: solo Indonesia, la lucertola più grande del mondo",
@@ -61,7 +61,7 @@
     "Macaco giapponese: solo Giappone, fa il bagno nelle sorgenti calde",
     "Gelada e lupo etiope: solo Etiopia",
     "Kiwi e kakapo: solo Nuova Zelanda; il kakapo è l'unico pappagallo che non vola",
-    "Orso marsicano, camoscio d'Abruzzo, asinello bianco dell'Asinara, cavallino della Giara: solo Italia"
+    "Orso marsicano, camoscio d'Abruzzo, cavallino della Giara: solo Italia"
    ],
    "fonti": [
     "https://en.wikipedia.org/wiki/Axolotl",
@@ -120,7 +120,7 @@
     ]
    },
    {
-    "testo": "Solo in Australia vivono il canguro rosso, il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere.",
+    "testo": "Solo in Australia vivono il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere.",
     "cosa_si_vede": "Australia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -145,16 +145,6 @@
        "lat": 0
       },
       "elementi": [
-       {
-        "nome": "canguro rosso",
-        "cerca": "Red kangaroo Macropus rufus",
-        "alternative": [
-         "Red kangaroo",
-         "Osphranter rufus"
-        ],
-        "anim": "pop",
-        "suono": "move-bounce"
-       },
        {
         "nome": "koala",
         "cerca": "Koala climbing tree",
@@ -184,13 +174,14 @@
        },
        {
         "nome": "quokka",
-        "cerca": "Quokka Rottnest Island",
+        "cerca": "Quokka sonriendo",
         "alternative": [
-         "Setonix brachyurus",
-         "Quokka"
+         "Curious Quokka",
+         "Quokka Happy Local"
         ],
         "anim": "pop",
-        "nota": "SORRIDE"
+        "nota": "SORRIDE",
+        "suono": "move-bounce"
        }
       ]
      }
@@ -471,9 +462,9 @@
        },
        {
         "nome": "kakapo",
-        "cerca": "Kakapo Strigops habroptilus",
+        "cerca": "Strigops habroptila Sirocco",
         "alternative": [
-         "Strigops habroptilus",
+         "Sirocco full length portrait",
          "Kakapo Sirocco"
         ],
         "anim": "pop",
@@ -484,7 +475,7 @@
     ]
    },
    {
-    "testo": "E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo, il cavallino della Giara e l'asinello bianco dell'Asinara. Quale vorresti incontrare? Scrivilo nei commenti.",
+    "testo": "E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo e il cavallino della Giara, in Sardegna. Quale vorresti incontrare? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -516,11 +507,7 @@
          "Ursus arctos marsicanus",
          "Marsican brown bear"
         ],
-        "anim": "pop",
-        "dove": [
-         13.8,
-         41.8
-        ]
+        "anim": "pop"
        },
        {
         "nome": "camoscio d'Abruzzo",
@@ -529,11 +516,7 @@
          "Camoscio d'Abruzzo",
          "Abruzzo chamois"
         ],
-        "anim": "pop",
-        "dove": [
-         13.57,
-         42.5
-        ]
+        "anim": "pop"
        },
        {
         "nome": "cavallino della Giara",
@@ -543,25 +526,8 @@
          "Cavallino della Giara Sardegna"
         ],
         "anim": "pop",
-        "dove": [
-         8.97,
-         39.73
-        ]
-       },
-       {
-        "nome": "asinello bianco",
-        "cerca": "Asino bianco dell'Asinara",
-        "alternative": [
-         "Asinara donkey",
-         "Asino dell'Asinara"
-        ],
-        "anim": "pop",
-        "nota": "SOLO QUI",
-        "suono": "notification-success-sparkle",
-        "dove": [
-         8.28,
-         41.07
-        ]
+        "nota": "IN SARDEGNA",
+        "suono": "notification-success-sparkle"
        }
       ]
      }
