@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 25/12/2026 04:07_
+_Aggiornata: 25/12/2026 13:19_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 53 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 55 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 25/12 04:36 | Animali che vivono solo in un paese 🐨🌍 | atlante mondo | 55.2 s | in uscita 25/12 16:00 | 25/12 16:00 | — |
+| 25/12 04:08 | L'invenzione più geniale di ogni paese 💡🌍 | atlante mondo | 58.1 s | in uscita 25/12 12:00 | 25/12 12:00 | — |
 | 24/12 03:54 | La statua più incredibile di ogni paese 🗿🌍 | atlante mondo | 49.9 s | in uscita 24/12 16:00 | 24/12 16:00 | — |
 | 24/12 03:39 | La tradizione di Natale più strana di ogni paese 🎄🌍 | atlante mondo | 50.2 s | in uscita 24/12 12:00 | 24/12 12:00 | — |
 | 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
@@ -73,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 19/12 15:31 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 | 19/12 14:00 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 | 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
-| 19/12 12:11 | Il castello più incredibile di ogni regione 🏰🇮🇹 | atlante paese | 40.3 s | in uscita 19/12 12:50 | 19/12 12:50 | — |
-| 19/12 11:55 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:40 | 19/12 12:40 | — |
 
 ## Dettaglio dell'ultimo video
 
-**La statua più incredibile di ogni paese 🗿🌍**
+**Animali che vivono solo in un paese 🐨🌍**
 
-- Argomento: La statua più incredibile di ogni paese
+- Argomento: Gli animali che vivono solo in un paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 15.9s, sottotitoli 7.6s, remotion 790.8s, controllo qualità 4.4s
+- Tempi: copione 0.0s, voce 22.8s, sottotitoli 19.5s, remotion 1161.0s, controllo qualità 7.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 49.9s · 2.58 parole/s · Volume -15.6 LUFS
+- Voto copione: None/10 · Durata 55.2s · 2.53 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261224-0254-la-statua-pi-incredibile-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261225-0336-gli-animali-che-vivono-solo-in-un-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-L'India ha la statua più alta del mondo: centottantadue metri. L'Egitto ha la Sfinge, un leone gigante con la testa di un re. La Mongolia ha Gengis Khan d'acciaio, alto quaranta metri. La Repubblica Ceca ha la testa di Kafka, che gira e si scompone. Il Senegal ha un gigante di bronzo, più alto della Statua della Libertà. La Cina ha il Buddha della Primavera, alto come quaranta piani. Il Belgio ha Manneken Pis, un bambino che fa pipì, con mille vestiti. Il Cile ha i moai dell'Isola di Pasqua: sotto terra hanno il corpo. Il Brasile ha il Cristo Redentore, colpito dai fulmini ogni anno. E l'Italia ha il San Carlone: ci sali dentro e guardi fuori dai suoi occhi. Qual è la più incredibile? Scrivilo nei commenti.
+Solo in Messico vive libero l'axolotl, che si fa ricrescere le zampe. Solo in Australia vivono il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere. Solo in Ecuador vivono la tartaruga gigante delle Galápagos e l'iguana marina, che nuota come un pesce. Solo in Indonesia vive il drago di Komodo, la lucertola più grande del mondo. Solo in Cina vivono liberi il panda gigante e la scimmia dorata, con la faccia blu. Solo in Madagascar vivono il lemure catta, il sifaka e il fossa. Solo in Giappone vive la scimmia delle nevi, che fa il bagno alle terme. Solo in Nuova Zelanda vivono il kiwi e il kakapo, il pappagallo che non sa volare. E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo e il cavallino della Giara, in Sardegna. Quale vorresti incontrare? Scrivilo nei commenti.
 
 </details>
 
@@ -111,7 +111,6 @@ L'India ha la statua più alta del mondo: centottantadue metri. L'Egitto ha la S
 7. 
 8. 
 9. 
-10. 
 
 </details>
 
