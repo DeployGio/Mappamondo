@@ -1,0 +1,572 @@
+{
+ "argomento": "Gli animali che vivono solo in un paese",
+ "angolo": "10 idee valutate (animali che vivono solo in un paese, superstizione, pianta più strana, gesto che è un insulto, sport più assurdo, record mondiale, giocattolo, moneta più strana, mestiere, prigione): scelti gli animali esclusivi, animali è il tema con più views del canale e perfetto per l'elenco lungo; finale Italia con 4 animali che quasi nessuno sa che sono solo nostri",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "animali",
+ "soggetto": "animali",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-25",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Quale vorresti incontrare?",
+ "copione": {
+  "filo_narrativo": "animali che in natura esistono in un solo paese, finale Italia con 4",
+  "titolo": "Animali che vivono solo in un paese 🐨🌍",
+  "descrizione": "Gli animali che in natura vivono solo in un paese: axolotl, koala, panda, drago di Komodo... e quattro li trovi solo in Italia! Quale vorresti incontrare? Scrivilo nei commenti!\n\n#shorts #animali #natura #curiosità #mondo",
+  "tag": [
+   "animali",
+   "animali rari",
+   "axolotl",
+   "koala",
+   "panda",
+   "drago di Komodo",
+   "lemure",
+   "orso marsicano",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-08",
+  "copertina": [
+   "ANIMALI",
+   "SOLO QUI"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "axolotl": "axolòtl",
+   "quokka": "quòkka",
+   "kakapo": "kakapò",
+   "Komodo": "Komòdo",
+   "gelada": "gelàda",
+   "fossa": "fòssa",
+   "Asinara": "Asinàra",
+   "Giara": "Giàra",
+   "Galápagos": "Galàpagos"
+  },
+  "ricerca": {
+   "fatti": [
+    "Axolotl: selvatico solo nei canali di Xochimilco, Messico; rigenera gli arti",
+    "Canguro rosso, koala, vombato, quokka e ornitorinco: endemici dell'Australia",
+    "Iguana marina e tartaruga gigante delle Galápagos: solo Ecuador",
+    "Panda gigante e rinopiteco dorato: selvatici solo in Cina",
+    "Drago di Komodo: solo Indonesia, la lucertola più grande del mondo",
+    "Lemure catta, sifaka e fossa: solo Madagascar",
+    "Macaco giapponese: solo Giappone, fa il bagno nelle sorgenti calde",
+    "Gelada e lupo etiope: solo Etiopia",
+    "Kiwi e kakapo: solo Nuova Zelanda; il kakapo è l'unico pappagallo che non vola",
+    "Orso marsicano, camoscio d'Abruzzo, asinello bianco dell'Asinara, cavallino della Giara: solo Italia"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Axolotl",
+    "https://en.wikipedia.org/wiki/Quokka",
+    "https://en.wikipedia.org/wiki/Marine_iguana",
+    "https://en.wikipedia.org/wiki/Golden_snub-nosed_monkey",
+    "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "https://en.wikipedia.org/wiki/Fossa_(animal)",
+    "https://en.wikipedia.org/wiki/Japanese_macaque",
+    "https://animalia.bio/endemic-lists/country/endemic-animals-of-ethiopia?hl=en-gb",
+    "https://en.wikipedia.org/wiki/Kakapo",
+    "https://sardegnaturismo.it/it/node/259901",
+    "https://en.wikipedia.org/wiki/Fauna_of_Italy"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Solo in Messico vive libero l'axolotl, che si fa ricrescere le zampe.",
+    "cosa_si_vede": "Messico",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "axolotl",
+        "cerca": "Ambystoma mexicanum axolotl",
+        "alternative": [
+         "Axolotl",
+         "Axolotl Ambystoma mexicanum aquarium"
+        ],
+        "anim": "pop",
+        "nota": "RICRESCONO",
+        "suono": "props-splash"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Australia vivono il canguro rosso, il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere.",
+    "cosa_si_vede": "Australia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Australia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "canguro rosso",
+        "cerca": "Red kangaroo Macropus rufus",
+        "alternative": [
+         "Red kangaroo",
+         "Osphranter rufus"
+        ],
+        "anim": "pop",
+        "suono": "move-bounce"
+       },
+       {
+        "nome": "koala",
+        "cerca": "Koala climbing tree",
+        "alternative": [
+         "Phascolarctos cinereus",
+         "Koala"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "vombato",
+        "cerca": "Common wombat Vombatus ursinus",
+        "alternative": [
+         "Wombat",
+         "Vombatus ursinus"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "ornitorinco",
+        "cerca": "Platypus Ornithorhynchus anatinus",
+        "alternative": [
+         "Platypus",
+         "Ornithorhynchus anatinus taxidermy"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "quokka",
+        "cerca": "Quokka Rottnest Island",
+        "alternative": [
+         "Setonix brachyurus",
+         "Quokka"
+        ],
+        "anim": "pop",
+        "nota": "SORRIDE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Ecuador vivono la tartaruga gigante delle Galápagos e l'iguana marina, che nuota come un pesce.",
+    "cosa_si_vede": "Ecuador",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Ecuador",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "tartaruga gigante",
+        "cerca": "Galápagos giant tortoise",
+        "alternative": [
+         "Chelonoidis niger",
+         "Galapagos tortoise Santa Cruz"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "iguana marina",
+        "cerca": "Marine iguana Amblyrhynchus cristatus",
+        "alternative": [
+         "Amblyrhynchus cristatus",
+         "Marine iguana Galápagos"
+        ],
+        "anim": "pop",
+        "nota": "NUOTA!",
+        "suono": "transform-fill"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Indonesia vive il drago di Komodo, la lucertola più grande del mondo.",
+    "cosa_si_vede": "Indonesia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Indonesia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "drago di Komodo",
+        "cerca": "Komodo dragon Varanus komodoensis",
+        "alternative": [
+         "Varanus komodoensis",
+         "Komodo dragon"
+        ],
+        "anim": "pop",
+        "nota": "TRE METRI",
+        "suono": "bass-sub-drop-short"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Cina vivono liberi il panda gigante e la scimmia dorata, con la faccia blu.",
+    "cosa_si_vede": "Cina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Cina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "panda gigante",
+        "cerca": "Giant panda Ailuropoda melanoleuca",
+        "alternative": [
+         "Giant panda eating bamboo",
+         "Giant panda"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "scimmia dorata",
+        "cerca": "Golden snub-nosed monkey Rhinopithecus roxellana",
+        "alternative": [
+         "Rhinopithecus roxellana",
+         "Golden snub-nosed monkey"
+        ],
+        "anim": "pop",
+        "nota": "FACCIA BLU"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Madagascar vivono il lemure catta, il sifaka e il fossa.",
+    "cosa_si_vede": "Madagascar",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Madagascar",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "lemure catta",
+        "cerca": "Ring-tailed lemur Lemur catta",
+        "alternative": [
+         "Lemur catta",
+         "Ring-tailed lemur"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "sifaka",
+        "cerca": "Verreaux's sifaka Propithecus verreauxi",
+        "alternative": [
+         "Propithecus verreauxi",
+         "Coquerel's sifaka"
+        ],
+        "anim": "pop",
+        "suono": "move-spring"
+       },
+       {
+        "nome": "fossa",
+        "cerca": "Cryptoprocta ferox",
+        "alternative": [
+         "Fossa Cryptoprocta ferox",
+         "Fossa Madagascar carnivore"
+        ],
+        "anim": "pop"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Giappone vive la scimmia delle nevi, che fa il bagno alle terme.",
+    "cosa_si_vede": "Giappone",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "scimmia delle nevi",
+        "cerca": "Japanese macaque Macaca fuscata",
+        "alternative": [
+         "Macaca fuscata",
+         "Snow monkey Jigokudani"
+        ],
+        "anim": "pop",
+        "nota": "ALLE TERME"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Solo in Nuova Zelanda vivono il kiwi e il kakapo, il pappagallo che non sa volare.",
+    "cosa_si_vede": "Nuova Zelanda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Nuova Zelanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "kiwi",
+        "cerca": "North Island brown kiwi Apteryx mantelli",
+        "alternative": [
+         "Apteryx mantelli",
+         "Kiwi bird Apteryx"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "kakapo",
+        "cerca": "Kakapo Strigops habroptilus",
+        "alternative": [
+         "Strigops habroptilus",
+         "Kakapo Sirocco"
+        ],
+        "anim": "pop",
+        "nota": "NON VOLA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo, il cavallino della Giara e l'asinello bianco dell'Asinara. Quale vorresti incontrare? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "orso marsicano",
+        "cerca": "Orso bruno marsicano Ursus arctos marsicanus",
+        "alternative": [
+         "Ursus arctos marsicanus",
+         "Marsican brown bear"
+        ],
+        "anim": "pop",
+        "dove": [
+         13.8,
+         41.8
+        ]
+       },
+       {
+        "nome": "camoscio d'Abruzzo",
+        "cerca": "Rupicapra pyrenaica ornata",
+        "alternative": [
+         "Camoscio d'Abruzzo",
+         "Abruzzo chamois"
+        ],
+        "anim": "pop",
+        "dove": [
+         13.57,
+         42.5
+        ]
+       },
+       {
+        "nome": "cavallino della Giara",
+        "cerca": "Cavallini della Giara",
+        "alternative": [
+         "Giara horse",
+         "Cavallino della Giara Sardegna"
+        ],
+        "anim": "pop",
+        "dove": [
+         8.97,
+         39.73
+        ]
+       },
+       {
+        "nome": "asinello bianco",
+        "cerca": "Asino bianco dell'Asinara",
+        "alternative": [
+         "Asinara donkey",
+         "Asino dell'Asinara"
+        ],
+        "anim": "pop",
+        "nota": "SOLO QUI",
+        "suono": "notification-success-sparkle",
+        "dove": [
+         8.28,
+         41.07
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
