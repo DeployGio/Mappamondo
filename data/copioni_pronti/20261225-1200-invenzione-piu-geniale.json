@@ -101,8 +101,9 @@
       "elementi": [
        {
         "nome": "mongolfiera",
-        "cerca": "Hot air balloon in flight",
+        "cerca": "Hot air balloon IMGP0344a",
         "alternative": [
+         "Hot air balloon in flight",
          "Hot air balloon sky",
          "Colorful hot air balloon"
         ],
@@ -222,7 +223,7 @@
       "elementi": [
        {
         "nome": "forno a microonde",
-        "cerca": "Electrolux Microwave",
+        "cerca": "Red Emerson Microwave",
         "alternative": [
          "Emerson Microwave",
          "Daewoo Microwave"
@@ -273,6 +274,7 @@
         "nome": "carta igienica",
         "cerca": "Toilet paper roll",
         "alternative": [
+         "Toiletpapier Gobran111",
          "Toilet paper",
          "Toilettenpapier"
         ],
@@ -362,9 +364,9 @@
        },
        {
         "nome": "noodles istantanei",
-        "cerca": "Nissin Cup Noodles",
+        "cerca": "Nissin Cup Noodle Curry",
         "alternative": [
-         "Nissin Cup Noodle",
+         "Nissin Cup Noodles",
          "Cup Noodles museum"
         ],
         "anim": "pop",
@@ -533,9 +535,9 @@
       "elementi": [
        {
         "nome": "occhiali",
-        "cerca": "Reading-Glasses",
+        "cerca": "Reading glasses",
         "alternative": [
-         "Reading glasses folded",
+         "Reading-Glasses",
          "Pair of eyeglasses"
         ],
         "anim": "pop"
@@ -551,9 +553,9 @@
        },
        {
         "nome": "pila",
-        "cerca": "Pila di Volta Tempio Voltiano Como",
+        "cerca": "Voltaic pile 2",
         "alternative": [
-         "Voltaic pile 2",
+         "Pila di Volta Tempio Voltiano Como",
          "Pila di Volta 01"
         ],
         "anim": "pop",
