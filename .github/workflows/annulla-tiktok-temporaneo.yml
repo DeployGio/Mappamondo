@@ -1,0 +1,37 @@
+name: Annulla un post TikTok (temporaneo)
+# Solo su questo ramo, ok di Gio 25/12: toglie da Buffer il post delle 12 sulle invenzioni. Non va su main.
+on:
+  push:
+    branches: ["claude/project-thread-1gvkgi"]
+    paths: [".github/workflows/annulla-tiktok-temporaneo.yml"]
+permissions:
+  contents: read
+jobs:
+  annulla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          POST: "6b2deb252b0a871074aa443a"
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+          def gql(q):
+              r = urllib.request.Request("https://api.buffer.com", json.dumps({"query": q}).encode(), {
+                  "Authorization": "Bearer " + os.environ["BUFFER_API_KEY"].strip(), "Content-Type": "application/json", "User-Agent": "python-requests/2.32"})
+              try:
+                  return json.load(urllib.request.urlopen(r, timeout=60))
+              except urllib.error.HTTPError as e:
+                  return {"errors": [str(e), e.read()[:400].decode(errors="ignore")]}
+          pid = json.dumps(os.environ["POST"])
+          leggi = "query { post(input: {id: %s}) { id status dueAt text } }" % pid
+          p = gql(leggi); print("prima:", json.dumps(p, ensure_ascii=False)[:400])
+          post = (p.get("data") or {}).get("post") or {}
+          if "invenzione più geniale" not in post.get("text", "") or post.get("status") == "sent" or not post.get("dueAt", "").startswith("2026-12-25T11:00"):
+              sys.exit("Non è il post atteso: non tocco niente")
+          print("tolto:", gql("mutation { deletePost(input: {id: %s}) { __typename ... on MutationError { message } } }" % pid))
+          dopo = gql(leggi); print("dopo:", json.dumps(dopo, ensure_ascii=False)[:300])
+          if (dopo.get("data") or {}).get("post"):
+              sys.exit("Il post c'è ancora")
+          PY
