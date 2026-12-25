@@ -49,7 +49,7 @@
     "1783: i Montgolfier fecero volare a Versailles una pecora, un'anatra e un gallo",
     "David Warren (Australia) inventò la scatola nera negli anni '50; è arancione per ritrovarla",
     "Rubik impiegò circa un mese a risolvere il suo cubo",
-    "Percy Spencer (USA) scoprì il microonde quando gli si sciolse un dolce in tasca; 1903 fratelli Wright",
+    "Percy Spencer (USA) scoprì il microonde quando gli si sciolse un dolce in tasca",
     "Carta igienica in Cina: usata alla corte imperiale; bussola nata in Cina",
     "Momofuku Ando inventò i noodles istantanei nel 1958 in una casetta in giardino; Walkman Sony 1979",
     "Joseph-Armand Bombardier (Canada) costruì il primo veicolo da neve a 15 anni",
@@ -101,10 +101,10 @@
       "elementi": [
        {
         "nome": "mongolfiera",
-        "cerca": "Montgolfier Balloon",
+        "cerca": "Hot air balloon in flight",
         "alternative": [
-         "Montgolfier 1783 balloon model",
-         "Hot air balloon in flight"
+         "Hot air balloon sky",
+         "Colorful hot air balloon"
         ],
         "anim": "pop",
         "nota": "ANNO 1783"
@@ -195,7 +195,7 @@
     ]
    },
    {
-    "testo": "Gli Stati Uniti hanno inventato l'aereo e il forno a microonde, grazie a un dolce sciolto in tasca.",
+    "testo": "Gli Stati Uniti hanno inventato il forno a microonde, per colpa di un dolce sciolto in tasca.",
     "cosa_si_vede": "Stati Uniti",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -221,19 +221,10 @@
       },
       "elementi": [
        {
-        "nome": "aereo",
-        "cerca": "Wright Flyer",
-        "alternative": [
-         "Wright Flyer 1903",
-         "Wright Flyer replica"
-        ],
-        "anim": "pop"
-       },
-       {
         "nome": "forno a microonde",
-        "cerca": "Amana Radarange Microwave Oven",
+        "cerca": "Electrolux Microwave",
         "alternative": [
-         "Microwave oven",
+         "Emerson Microwave",
          "Daewoo Microwave"
         ],
         "anim": "pop",
@@ -371,10 +362,10 @@
        },
        {
         "nome": "noodles istantanei",
-        "cerca": "Cup Noodles",
+        "cerca": "Nissin Cup Noodles",
         "alternative": [
-         "Instant noodles cup",
-         "Nissin Cup Noodle"
+         "Nissin Cup Noodle",
+         "Cup Noodles museum"
         ],
         "anim": "pop",
         "nota": "ANNO 1958"
@@ -542,10 +533,10 @@
       "elementi": [
        {
         "nome": "occhiali",
-        "cerca": "Eyeglasses",
+        "cerca": "Reading-Glasses",
         "alternative": [
-         "Reading glasses",
-         "Spectacles eyewear"
+         "Reading glasses folded",
+         "Pair of eyeglasses"
         ],
         "anim": "pop"
        },
@@ -560,10 +551,10 @@
        },
        {
         "nome": "pila",
-        "cerca": "Voltaic pile",
+        "cerca": "Pila di Volta Tempio Voltiano Como",
         "alternative": [
-         "Volta pile Como",
-         "Pila di Volta"
+         "Voltaic pile 2",
+         "Pila di Volta 01"
         ],
         "anim": "pop",
         "nota": "DI VOLTA",
