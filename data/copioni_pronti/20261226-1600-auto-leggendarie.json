@@ -19,7 +19,7 @@
  "copione": {
   "filo_narrativo": "le auto più amate paese per paese, finale Italia con quattro auto",
   "titolo": "Le auto leggendarie di ogni paese 🏎️🌍",
-  "descrizione": "Le auto leggendarie di ogni paese: la Porsche 911, la Supra, la Mustang, la DB5 di James Bond... e in Italia Ferrari, Lamborghini e Cinquecento! Qual è l'auto dei tuoi sogni? Scrivilo nei commenti!\n\n#shorts #auto #supercar #curiosità #mondo",
+  "descrizione": "Le auto leggendarie di ogni paese: la Porsche 911, la Nissan GT-R, la Mustang, la DB5 di James Bond... e in Italia Ferrari, Lamborghini e Cinquecento! Qual è l'auto dei tuoi sogni? Scrivilo nei commenti!\n\n#shorts #auto #supercar #curiosità #mondo",
   "tag": [
    "auto",
    "supercar",
@@ -27,7 +27,7 @@
    "Lamborghini Countach",
    "Fiat 500",
    "Porsche 911",
-   "Toyota Supra",
+   "Nissan GT-R",
    "Mustang",
    "mondo",
    "curiosità",
@@ -229,7 +229,7 @@
     ]
    },
    {
-    "testo": "Il Giappone ha la Supra, la Nissan GT-R, la Honda NSX, la Mazda MX-5 e la Toyota Corolla, la più venduta di sempre.",
+    "testo": "Il Giappone ha la Nissan GT-R, la Honda NSX, la Mazda MX-5 e la Toyota Corolla, la più venduta di sempre.",
     "cosa_si_vede": "Giappone",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -254,17 +254,6 @@
        "lat": 0
       },
       "elementi": [
-       {
-        "nome": "Supra",
-        "cerca": "1995 Toyota Supra (77178)",
-        "alternative": [
-         "1995 Toyota Supra (83295)",
-         "1993 Toyota Supra (JZA80) Coupe",
-         "Toyota Supra 1994 Coupe Pacific Highway Chinderah",
-         "Toyota Supra A80"
-        ],
-        "anim": "pop"
-       },
        {
         "nome": "Nissan GT-R",
         "cerca": "Nissan GT-R R35",
@@ -340,6 +329,7 @@
         "nome": "americane",
         "cerca": "Chevrolet vintage car from 1954 fully restored in Havanna, Cuba",
         "alternative": [
+         "Chevrolet vintage car from 1954 fully restored in Havanna, Cuba",
          "Yellow vintage car Havana",
          "Cyan vintage car in Cuba",
          "Purple vintage car in Cuba"
@@ -442,6 +432,7 @@
         "nome": "Koenigsegg Agera",
         "cerca": "2012 Koenigsegg Agera R",
         "alternative": [
+         "Koenigsegg Agera R @ London 2011 - Flickr - Autospotting Crew",
          "Agera R 7703601640",
          "Bare Carbon Koenigsegg Agera R",
          "Koenigsegg Agera RS"
@@ -484,6 +475,7 @@
         "nome": "Ford T",
         "cerca": "1924 Ford Model T Flivver",
         "alternative": [
+         "1925 Ford Model T at Hatfield Heath Festival 2017 - 01",
          "Ford Model T BW 2018-07-15",
          "1913 Ford Model T",
          "Ford Model T Touring"
