@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 26/12/2026 04:02_
+_Aggiornata: 26/12/2026 12:45_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 55 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 57 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 26/12 04:18 | Le auto leggendarie di ogni paese 🏎️🌍 | atlante mondo | 59.8 s | in uscita 26/12 16:00 | 26/12 16:00 | — |
+| 26/12 04:05 | La pianta più strana di ogni paese 🌵🌍 | atlante mondo | 57.0 s | in uscita 26/12 12:00 | 26/12 12:00 | — |
 | 25/12 04:36 | Animali che vivono solo in un paese 🐨🌍 | atlante mondo | 55.2 s | in uscita 25/12 16:00 | 25/12 16:00 | — |
 | 25/12 04:08 | L'invenzione più geniale di ogni paese 💡🌍 | atlante mondo | 58.1 s | in uscita 25/12 12:00 | 25/12 12:00 | — |
 | 24/12 03:54 | La statua più incredibile di ogni paese 🗿🌍 | atlante mondo | 49.9 s | in uscita 24/12 16:00 | 24/12 16:00 | — |
@@ -73,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 19/12 16:22 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 95.5 s | in uscita 19/12 16:43 | 19/12 16:43 | — |
 | 19/12 15:57 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: immagini mancanti: bandiera del Mozambico, bandiera del Giappone | — | — |
 | 19/12 15:31 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
-| 19/12 14:00 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
-| 19/12 12:23 | Il marchio famoso di ogni paese 🏷️🌍 | atlante mondo | 49.7 s | in uscita 19/12 12:45 | 19/12 12:45 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Animali che vivono solo in un paese 🐨🌍**
+**Le auto leggendarie di ogni paese 🏎️🌍**
 
-- Argomento: Gli animali che vivono solo in un paese
+- Argomento: L'auto leggendaria di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 22.8s, sottotitoli 19.5s, remotion 1161.0s, controllo qualità 7.1s
+- Tempi: copione 0.0s, voce 14.9s, sottotitoli 9.1s, remotion 793.0s, controllo qualità 4.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 55.2s · 2.53 parole/s · Volume -15.5 LUFS
+- Voto copione: None/10 · Durata 59.8s · 2.43 parole/s · Volume -15.6 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261225-0336-gli-animali-che-vivono-solo-in-un-paese.jpg)
+![Anteprima scene](data/anteprime/20261226-0318-l-auto-leggendaria-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Solo in Messico vive libero l'axolotl, che si fa ricrescere le zampe. Solo in Australia vivono il koala, il vombato, l'ornitorinco e il quokka, che sembra sempre sorridere. Solo in Ecuador vivono la tartaruga gigante delle Galápagos e l'iguana marina, che nuota come un pesce. Solo in Indonesia vive il drago di Komodo, la lucertola più grande del mondo. Solo in Cina vivono liberi il panda gigante e la scimmia dorata, con la faccia blu. Solo in Madagascar vivono il lemure catta, il sifaka e il fossa. Solo in Giappone vive la scimmia delle nevi, che fa il bagno alle terme. Solo in Nuova Zelanda vivono il kiwi e il kakapo, il pappagallo che non sa volare. E solo in Italia vivono l'orso marsicano, il camoscio d'Abruzzo e il cavallino della Giara, in Sardegna. Quale vorresti incontrare? Scrivilo nei commenti.
+La Croazia ha la Rimac Nevera: in retromarcia fa 275 all'ora. La Germania ha la Porsche 911, il Maggiolino e la Trabant, fatta di plastica. La Serbia ha la Yugo, venduta in America a meno di quattromila dollari. Il Giappone ha la Nissan GT-R, la Honda NSX, la Mazda MX-5 e la Toyota Corolla, la più venduta di sempre. Cuba ha le americane degli anni Cinquanta, che girano ancora. Il Regno Unito ha la Mini, la Rolls-Royce e l'Aston Martin DB5 di James Bond. La Svezia ha la Koenigsegg Agera: 447 all'ora. Gli Stati Uniti hanno la Ford T, la Mustang, la Corvette e il Cybertruck. La Repubblica Ceca ha la Tatra, con la pinna da squalo. E l'Italia ha la Ferrari F40, la Lamborghini Countach, la Panda e la Cinquecento, lunga meno di tre metri. Qual è l'auto dei tuoi sogni? Scrivilo nei commenti.
 
 </details>
 
@@ -111,6 +111,7 @@ Solo in Messico vive libero l'axolotl, che si fa ricrescere le zampe. Solo in Au
 7. 
 8. 
 9. 
+10. 
 
 </details>
 
