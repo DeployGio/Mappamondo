@@ -4637,5 +4637,200 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-26T03:05:13.502994+00:00",
+  "argomento": "La pianta più strana di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.2,
+   "sottotitoli": 8.7,
+   "remotion": 782.1,
+   "controllo qualità": 4.6
+  },
+  "esito": "in uscita 26/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "La pianta più strana di ogni paese 🌵🌍",
+  "descrizione": "La pianta più strana di ogni paese: il fiore che puzza di carne marcia, le labbra rosse, i sassi viventi... e in Italia il cocomero che spara i semi! Qual è la più strana? Scrivilo nei commenti!\n\n#shorts #piante #natura #curiosità #mondo",
+  "tag": [
+   "piante",
+   "piante strane",
+   "rafflesia",
+   "venere acchiappamosche",
+   "sassi viventi",
+   "baobab",
+   "welwitschia",
+   "cocomero asinino",
+   "natura",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La Malaysia ha la Nepenthes, il gabinetto degli animali: mangia la loro cacca. La Namibia ha la Welwitschia: solo due foglie, per più di mille anni. Il Costa Rica ha labbra rosse, ma è un fiore. L'Indonesia ha la Rafflesia, il fiore più grande del mondo: puzza di carne marcia. Gli Stati Uniti hanno la Dionea, la pianta carnivora che conta i tocchi prima di chiudersi. Lo Yemen ha l'albero del drago: se lo tagli, sanguina. Il Sudafrica ha la protea gigante e i sassi viventi, piante travestite da pietre. Il Madagascar ha il baobab, che sembra piantato al contrario. Il Brasile ha la ninfea gigante: una foglia regge un bambino. L'Australia ha la zampa di canguro, un fiore peloso. E l'Italia ha l'orchidea piena di omini e il cocomero asinino, che spara i semi a dieci metri. Qual è la più strana? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 57.0,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261226-0305-la-pianta-pi-strana-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 57.0,
+   "parole_al_secondo": 2.56,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Murud N. lowii 30.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Welwitschia mirabilis, Namibia (5182551242).jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Psychotria elata - FLOR BESO.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Rafflesia arnoldii Bengkulu 01.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Venus Flytrap showing trigger hairs.jpg (CC BY-SA 2.5)",
+   "Immagine: Wikimedia Commons, File:Socotra dragon tree.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Protea cynaroides - Wilhelma.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Lithops (Tangopaso) D2505.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Adansonia grandidieri04.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Kobe kachoen17s3200.jpg (CC BY 2.5)",
+   "Immagine: Wikimedia Commons, File:Anigozanthos manglesii, Eaton.JPG (Public domain)",
+   "Immagine: Wikimedia Commons, File:Orchis italica.004 - Serra de Enciña de Lastra.JPG (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Ecballium elaterium, ....Squirting cucumber seedhead. - Flickr - gailhampshire.jpg (CC BY 2.0)"
+  ],
+  "pubblicazione": "2026-12-26T12:00:00+01:00",
+  "durata_totale_s": 814.6,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-26T03:18:48.066310+00:00",
+  "argomento": "L'auto leggendaria di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 14.9,
+   "sottotitoli": 9.1,
+   "remotion": 793.0,
+   "controllo qualità": 4.8
+  },
+  "esito": "in uscita 26/12 16:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le auto leggendarie di ogni paese 🏎️🌍",
+  "descrizione": "Le auto leggendarie di ogni paese: la Porsche 911, la Nissan GT-R, la Mustang, la DB5 di James Bond... e in Italia Ferrari, Lamborghini e Cinquecento! Qual è l'auto dei tuoi sogni? Scrivilo nei commenti!\n\n#shorts #auto #supercar #curiosità #mondo",
+  "tag": [
+   "auto",
+   "supercar",
+   "Ferrari F40",
+   "Lamborghini Countach",
+   "Fiat 500",
+   "Porsche 911",
+   "Nissan GT-R",
+   "Mustang",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La Croazia ha la Rimac Nevera: in retromarcia fa 275 all'ora. La Germania ha la Porsche 911, il Maggiolino e la Trabant, fatta di plastica. La Serbia ha la Yugo, venduta in America a meno di quattromila dollari. Il Giappone ha la Nissan GT-R, la Honda NSX, la Mazda MX-5 e la Toyota Corolla, la più venduta di sempre. Cuba ha le americane degli anni Cinquanta, che girano ancora. Il Regno Unito ha la Mini, la Rolls-Royce e l'Aston Martin DB5 di James Bond. La Svezia ha la Koenigsegg Agera: 447 all'ora. Gli Stati Uniti hanno la Ford T, la Mustang, la Corvette e il Cybertruck. La Repubblica Ceca ha la Tatra, con la pinna da squalo. E l'Italia ha la Ferrari F40, la Lamborghini Countach, la Panda e la Cinquecento, lunga meno di tre metri. Qual è l'auto dei tuoi sogni? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 59.8,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261226-0318-l-auto-leggendaria-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.6,
+   "durata_s": 59.8,
+   "parole_al_secondo": 2.43,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Rimac Nevera.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Porsche 911 Carrera Turbo Nr. 1 in the Porsche-Museum (2009) IMG 7421.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:VW Käfer Cabrio Kulmbach 2022-20220626-RM-115840.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Trabant P 601 S, Bj. 1986 (Foto Sp 2016-06-05).JPG (CC BY-SA 2.0 de)",
+   "Immagine: Wikimedia Commons, File:Yugo GV in Pine Valley Drive and Highway 7, Woodbridge, ON, Canada.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Nissan GT-R R35 at the 2026 Adelaide Motorsport Festival (DSCF2567).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Honda NSX 1991.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Mazda MX-5 (NA) IMG 0206.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Toyota Corolla (E180) sedan facelift 1X7A0306.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Chevrolet vintage car from 1954 fully restored in Havanna, Cuba.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Rover Mini Cooper 2000 (X411JOP).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Dülmen, Rolls-Royce Phantom II -- 2024 -- 5829.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Nottingham Autokarna MMB 22 Aston Martin DB5.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Koenigsegg Agera R @ London 2011 - Flickr - Autospotting Crew.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:1925 Ford Model T at Hatfield Heath Festival 2017 - 01.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Ford Mustang, Bj. 1965 (2019-06-02 Sp).JPG (CC BY-SA 2.0 de)",
+   "Immagine: Wikimedia Commons, File:Chevrolet Corvette C3 Stingray IMG 3199.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:2024 Tesla Cybertruck Foundation Series IMG 0642.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Tatra 87 Kopřivnice.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Ferrari F40 GIMS 2024 1X7A2271.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Lamborghini Countach LP 5000S 1983.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Fiat Panda 1.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:FIAT 500 Classic & Sports Car Show 2016.jpg (CC BY 2.0)"
+  ],
+  "pubblicazione": "2026-12-26T16:00:00+01:00",
+  "durata_totale_s": 837.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
