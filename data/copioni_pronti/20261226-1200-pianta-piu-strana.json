@@ -1,6 +1,6 @@
 {
  "argomento": "La pianta più strana di ogni paese",
- "angolo": "10 idee valutate (pianta più strana, soldi più strani, auto leggendarie, gesto che è un insulto, superstizione, guerriero più temuto, giocattolo, record mondiale, mestiere che non esiste altrove, fenomeno del cielo): scelta la pianta, ogni tappa fa dire 'davvero?' (gabinetto per animali, labbra rosse, faccia da scimmia) e si ritaglia bene; finale Italia col cocomero che spara i semi",
+ "angolo": "10 idee valutate (pianta più strana, soldi più strani, auto leggendarie, gesto che è un insulto, superstizione, guerriero più temuto, giocattolo, record mondiale, mestiere che non esiste altrove, fenomeno del cielo): scelta la pianta, ogni tappa fa dire 'davvero?' (gabinetto per animali, labbra rosse, sassi vivi) e si ritaglia bene; finale Italia col cocomero che spara i semi",
  "formato": "atlante mondo",
  "scala": "mondo",
  "presentazione": "elenco",
@@ -19,14 +19,14 @@
  "copione": {
   "filo_narrativo": "piante assurde ma vere, finale Italia con il cocomero asinino che spara i semi",
   "titolo": "La pianta più strana di ogni paese 🌵🌍",
-  "descrizione": "La pianta più strana di ogni paese: il fiore che puzza di carne marcia, le labbra rosse, l'orchidea scimmia... e in Italia il cocomero che spara i semi! Qual è la più strana? Scrivilo nei commenti!\n\n#shorts #piante #natura #curiosità #mondo",
+  "descrizione": "La pianta più strana di ogni paese: il fiore che puzza di carne marcia, le labbra rosse, i sassi viventi... e in Italia il cocomero che spara i semi! Qual è la più strana? Scrivilo nei commenti!\n\n#shorts #piante #natura #curiosità #mondo",
   "tag": [
    "piante",
    "piante strane",
    "rafflesia",
    "venere acchiappamosche",
-   "orchidea scimmia",
-   "mandragora",
+   "sassi viventi",
+   "baobab",
    "welwitschia",
    "cocomero asinino",
    "natura",
@@ -55,10 +55,10 @@
     "Venere acchiappamosche: selvatica solo in North e South Carolina, servono due tocchi ravvicinati per far scattare la trappola",
     "Dracaena cinnabari (Socotra, Yemen): resina rossa detta sangue di drago",
     "Lithops (Africa meridionale): piante che imitano i sassi; protea reale fiore nazionale del Sudafrica",
-    "Dracula simia (Ecuador e Perù): il fiore ricorda la faccia di una scimmia",
+    "Baobab di Grandidier: endemico del Madagascar, chiamato albero capovolto",
     "Victoria amazonica (Brasile): foglie fino a circa 3 metri che reggono il peso di un bambino",
-    "Puya raimondii (Perù e Bolivia): fiorisce una sola volta dopo circa 80-100 anni, poi muore",
-    "Ecballium elaterium: cresce in Italia e nel Mediterraneo, spara i semi fino a circa 10 metri; mandragora: spontanea nel Sud Italia, legata alle leggende sulle streghe"
+    "Anigozanthos manglesii (zampa di canguro): fiore peloso, simbolo dell'Australia Occidentale",
+    "Ecballium elaterium: cresce in Italia e nel Mediterraneo, spara i semi fino a circa 10 metri; Orchis italica: orchidea spontanea nel Sud Italia, i fiori sembrano piccoli uomini"
    ],
    "fonti": [
     "https://www.discoverwildlife.com/plant-facts/nepenthes-lowii/",
@@ -66,7 +66,9 @@
     "https://www.pbs.org/articles/the-eight-weirdest-and-coolest-flowers-in-the-world",
     "https://www.nationalgeographic.com/magazine/article/carnivorous-plants",
     "https://qz.com/strangest-plants-in-the-world",
-    "https://en.wikipedia.org/wiki/Puya_raimondii",
+    "https://en.wikipedia.org/wiki/Orchis_italica",
+    "https://en.wikipedia.org/wiki/Anigozanthos_manglesii",
+    "https://en.wikipedia.org/wiki/Adansonia_grandidieri",
     "https://stories.rbge.org.uk/archives/9766",
     "https://www.ox.ac.uk/news/2024-11-26-new-study-reveals-explosive-secret-squirting-cucumber"
    ]
@@ -102,6 +104,7 @@
         "nome": "Nepenthes",
         "cerca": "Nepenthes lowii",
         "alternative": [
+         "Murud N. lowii 30",
          "Murud N. lowii",
          "Nepenthes rajah"
         ],
@@ -153,7 +156,7 @@
     ]
    },
    {
-    "testo": "Il Costa Rica ha un fiore a forma di labbra rosse.",
+    "testo": "Il Costa Rica ha labbra rosse, ma è un fiore.",
     "cosa_si_vede": "Costa Rica",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -235,7 +238,7 @@
     ]
    },
    {
-    "testo": "Gli Stati Uniti hanno il cactus saguaro e la Venere acchiappamosche, che conta i tocchi prima di chiudersi.",
+    "testo": "Gli Stati Uniti hanno la Venere acchiappamosche, che conta i tocchi prima di chiudersi.",
     "cosa_si_vede": "Stati Uniti",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -261,32 +264,18 @@
       },
       "elementi": [
        {
-        "nome": "cactus saguaro",
-        "cerca": "Carnegiea gigantea saguaro",
-        "alternative": [
-         "Saguaro cactus Arizona",
-         "Carnegiea gigantea"
-        ],
-        "anim": "pop",
-        "dove": [
-         -111.5,
-         32.3
-        ]
-       },
-       {
         "nome": "Venere acchiappamosche",
-        "cerca": "Dionaea muscipula",
+        "cerca": "Venus Flytrap showing trigger hairs",
         "alternative": [
          "Closeup view of a Venus flytrap",
-         "Venus flytrap"
+         "My Venus Flytrap",
+         "Venus flytrap",
+         "Dionaea muscipula trap"
         ],
         "anim": "pop",
         "nota": "SA CONTARE",
         "suono": "mechanical-latch-light",
-        "dove": [
-         -78.2,
-         34.4
-        ]
+        "bordo": false
        }
       ]
      }
@@ -374,10 +363,12 @@
        },
        {
         "nome": "sassi viventi",
-        "cerca": "Lithops",
+        "cerca": "Lithops Tangopaso",
         "alternative": [
-         "Lithops in cultivation",
-         "Lithops plant living stones"
+         "Lithops julii",
+         "Lithops Seedlings",
+         "Lithops salicola",
+         "Lithops"
         ],
         "anim": "pop",
         "nota": "SONO PIANTE",
@@ -391,8 +382,8 @@
     ]
    },
    {
-    "testo": "L'Ecuador ha l'orchidea scimmia.",
-    "cosa_si_vede": "Ecuador",
+    "testo": "Il Madagascar ha il baobab, che sembra piantato al contrario.",
+    "cosa_si_vede": "Madagascar",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -411,20 +402,21 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Ecuador",
+       "nome": "Madagascar",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "orchidea scimmia",
-        "cerca": "Dracula simia",
+        "nome": "baobab",
+        "cerca": "Adansonia grandidieri",
         "alternative": [
-         "Dracula simia, the Monkey Face Orchid",
-         "Monkey orchid Dracula simia"
+         "Adansonia grandidieri transparent crop",
+         "Adansonia grandidieri Morondava",
+         "Baobab Madagascar"
         ],
         "anim": "pop",
-        "nota": "CHE FACCIA!",
+        "nota": "AL CONTRARIO",
         "suono": "move-spring"
        }
       ]
@@ -473,8 +465,8 @@
     ]
    },
    {
-    "testo": "Il Perù ha la regina delle Ande: fiorisce una volta sola, poi muore.",
-    "cosa_si_vede": "Perù",
+    "testo": "L'Australia ha la zampa di canguro, un fiore peloso.",
+    "cosa_si_vede": "Australia",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -493,27 +485,28 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Perù",
+       "nome": "Australia",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "regina delle Ande",
-        "cerca": "Puya raimondii",
+        "nome": "zampa di canguro",
+        "cerca": "Anigozanthos manglesii",
         "alternative": [
-         "Puya raimondi",
-         "Queen of the Andes Puya raimondii"
+         "Anigozanthos manglesii gnangarra",
+         "Kangaroo paw flower Anigozanthos",
+         "Anigozanthos manglesii Kings Park"
         ],
         "anim": "pop",
-        "nota": "UNA VOLTA SOLA"
+        "nota": "È PELOSO"
        }
       ]
      }
     ]
    },
    {
-    "testo": "E l'Italia ha la mandragora delle streghe e il cocomero asinino, che spara i semi a dieci metri. Qual è la più strana? Scrivilo nei commenti.",
+    "testo": "E l'Italia ha l'orchidea piena di omini e il cocomero asinino, che spara i semi a dieci metri. Qual è la più strana? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -539,24 +532,29 @@
       },
       "elementi": [
        {
-        "nome": "mandragora",
-        "cerca": "Mandragora autumnalis",
+        "nome": "orchidea",
+        "cerca": "Orchis italica",
         "alternative": [
-         "Mandragora officinarum",
-         "Mandragora autumnalis flowers"
+         "Orchis italica flower",
+         "Orchis italica inflorescence",
+         "Naked man orchid"
         ],
-        "anim": "pop"
+        "anim": "pop",
+        "nota": "TANTI OMINI"
        },
        {
         "nome": "cocomero asinino",
-        "cerca": "Ecballium elaterium",
+        "cerca": "Squirting cucumber fruit",
         "alternative": [
-         "Squirting cucumber",
-         "Ecballium elaterium fruit"
+         "Squirting Cucumber 15796509091",
+         "Ecballium elaterium kz08",
+         "Ecballium elaterium",
+         "Squirting cucumber"
         ],
         "anim": "pop",
         "nota": "SPARA!",
-        "suono": "celebration-popper"
+        "suono": "celebration-popper",
+        "bordo": false
        }
       ]
      }
