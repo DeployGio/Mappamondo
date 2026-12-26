@@ -83,7 +83,7 @@
   },
   "scene": [
    {
-    "testo": "La Croazia ha la Rimac Nevera: in retromarcia fa duecentosettantacinque all'ora.",
+    "testo": "La Croazia ha la Rimac Nevera: in retromarcia fa 275 all'ora.",
     "cosa_si_vede": "Croazia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -112,6 +112,7 @@
         "nome": "Rimac Nevera",
         "cerca": "Rimac Nevera",
         "alternative": [
+         "Rimac Nevera",
          "2023 Rimac Nevera",
          "2021 Rimac Nevera"
         ],
@@ -153,6 +154,7 @@
         "nome": "Porsche 911",
         "cerca": "Porsche 911 Carrera",
         "alternative": [
+         "Porsche 911 Carrera Turbo Nr. 1 in the Porsche-Museum (2009) IMG 7421",
          "Porsche 911",
          "Porsche 911 classic"
         ],
@@ -162,6 +164,7 @@
         "nome": "Maggiolino",
         "cerca": "Volkswagen Käfer",
         "alternative": [
+         "VW Käfer Cabrio Kulmbach 2022-20220626-RM-115840",
          "Volkswagen Beetle 1960s",
          "VW Beetle classic"
         ],
@@ -171,6 +174,7 @@
         "nome": "Trabant",
         "cerca": "Trabant 601",
         "alternative": [
+         "Trabant P 601 S, Bj. 1986 (Foto Sp 2016-06-05)",
          "1973 Trabant 601",
          "Yellow Trabant 601"
         ],
@@ -212,6 +216,7 @@
         "nome": "Yugo",
         "cerca": "Yugo GV",
         "alternative": [
+         "Yugo GV in Pine Valley Drive and Highway 7, Woodbridge, ON, Canada",
          "Zastava Yugo",
          "Zastava Yugo 45"
         ],
@@ -251,9 +256,11 @@
       "elementi": [
        {
         "nome": "Supra",
-        "cerca": "Toyota Supra JZA80",
+        "cerca": "1995 Toyota Supra (77178)",
         "alternative": [
-         "Toyota Supra Mk4",
+         "1995 Toyota Supra (83295)",
+         "1993 Toyota Supra (JZA80) Coupe",
+         "Toyota Supra 1994 Coupe Pacific Highway Chinderah",
          "Toyota Supra A80"
         ],
         "anim": "pop"
@@ -262,6 +269,7 @@
         "nome": "Nissan GT-R",
         "cerca": "Nissan GT-R R35",
         "alternative": [
+         "Nissan GT-R R35 at the 2026 Adelaide Motorsport Festival (DSCF2567)",
          "Nissan GT-R",
          "Nissan GT-R 2017"
         ],
@@ -271,6 +279,7 @@
         "nome": "Honda NSX",
         "cerca": "1991 Honda NSX",
         "alternative": [
+         "Honda NSX 1991",
          "Honda NSX",
          "Honda NSX NA1"
         ],
@@ -280,6 +289,7 @@
         "nome": "Mazda MX-5",
         "cerca": "Mazda MX-5 NA",
         "alternative": [
+         "Mazda MX-5 (NA) IMG 0206",
          "Mazda MX-5",
          "Mazda Miata"
         ],
@@ -289,6 +299,7 @@
         "nome": "Toyota Corolla",
         "cerca": "Toyota Corolla sedan",
         "alternative": [
+         "Toyota Corolla (E180) sedan facelift 1X7A0306",
          "Toyota Corolla E210",
          "Toyota Corolla"
         ],
@@ -327,10 +338,11 @@
       "elementi": [
        {
         "nome": "americane",
-        "cerca": "Vintage car Cuba Chevrolet",
+        "cerca": "Chevrolet vintage car from 1954 fully restored in Havanna, Cuba",
         "alternative": [
-         "Classic American car Havana Cuba",
-         "Cyan vintage car in Cuba"
+         "Yellow vintage car Havana",
+         "Cyan vintage car in Cuba",
+         "Purple vintage car in Cuba"
         ],
         "anim": "pop",
         "nota": "ANCORA IN GIRO"
@@ -369,6 +381,7 @@
         "nome": "Mini",
         "cerca": "Mini Cooper classic",
         "alternative": [
+         "Rover Mini Cooper 2000 (X411JOP)",
          "2000 Mini Cooper Classic",
          "1964 Morris Mini Cooper S"
         ],
@@ -378,6 +391,7 @@
         "nome": "Rolls-Royce",
         "cerca": "Rolls-Royce Phantom",
         "alternative": [
+         "Dülmen, Rolls-Royce Phantom II -- 2024 -- 5829",
          "Rolls-Royce Phantom VII",
          "Rolls-Royce Phantom (front)"
         ],
@@ -387,6 +401,7 @@
         "nome": "Aston Martin DB5",
         "cerca": "Aston Martin DB5",
         "alternative": [
+         "Nottingham Autokarna MMB 22 Aston Martin DB5",
          "Aston Martin DB5 1964",
          "Aston Martin DB5 silver"
         ],
@@ -398,7 +413,7 @@
     ]
    },
    {
-    "testo": "La Svezia ha la Koenigsegg Agera: quattrocentoquarantasette all'ora.",
+    "testo": "La Svezia ha la Koenigsegg Agera: 447 all'ora.",
     "cosa_si_vede": "Svezia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -425,9 +440,10 @@
       "elementi": [
        {
         "nome": "Koenigsegg Agera",
-        "cerca": "Koenigsegg Agera R",
+        "cerca": "2012 Koenigsegg Agera R",
         "alternative": [
-         "2012 Koenigsegg Agera R",
+         "Agera R 7703601640",
+         "Bare Carbon Koenigsegg Agera R",
          "Koenigsegg Agera RS"
         ],
         "anim": "pop",
@@ -466,9 +482,10 @@
       "elementi": [
        {
         "nome": "Ford T",
-        "cerca": "Ford Model T",
+        "cerca": "1924 Ford Model T Flivver",
         "alternative": [
-         "1910 Ford Model T",
+         "Ford Model T BW 2018-07-15",
+         "1913 Ford Model T",
          "Ford Model T Touring"
         ],
         "anim": "pop"
@@ -477,6 +494,7 @@
         "nome": "Mustang",
         "cerca": "Ford Mustang 1965",
         "alternative": [
+         "Ford Mustang, Bj. 1965 (2019-06-02 Sp)",
          "1965 Ford Mustang",
          "Ford Mustang I"
         ],
@@ -486,6 +504,7 @@
         "nome": "Corvette",
         "cerca": "Chevrolet Corvette C3",
         "alternative": [
+         "Chevrolet Corvette C3 Stingray IMG 3199",
          "Chevrolet Corvette C2",
          "Chevrolet Corvette"
         ],
@@ -495,6 +514,7 @@
         "nome": "Cybertruck",
         "cerca": "2024 Tesla Cybertruck",
         "alternative": [
+         "2024 Tesla Cybertruck Foundation Series IMG 0642",
          "Tesla Cybertruck",
          "2024 Tesla Cybertruck Foundation Series"
         ],
@@ -535,6 +555,7 @@
         "nome": "Tatra",
         "cerca": "Tatra 87",
         "alternative": [
+         "Tatra 87 Kopřivnice",
          "Tatra T87",
          "Tatra 77"
         ],
@@ -575,6 +596,7 @@
         "nome": "Ferrari F40",
         "cerca": "Ferrari F40",
         "alternative": [
+         "1989 Ferrari F40 6",
          "1989 Ferrari F40",
          "1990 Ferrari F40"
         ],
@@ -584,6 +606,7 @@
         "nome": "Lamborghini Countach",
         "cerca": "Lamborghini Countach",
         "alternative": [
+         "Lamborghini Countach LP 5000S 1983",
          "1984 Lamborghini Countach 5000 S",
          "1985 Lamborghini Countach"
         ],
@@ -593,6 +616,7 @@
         "nome": "Panda",
         "cerca": "Fiat Panda 1980",
         "alternative": [
+         "Fiat Panda 1",
          "Fiat Panda 141",
          "Fiat Panda first generation"
         ],
@@ -602,6 +626,7 @@
         "nome": "Cinquecento",
         "cerca": "Fiat 500 1957 classic",
         "alternative": [
+         "FIAT 500 Classic & Sports Car Show 2016",
          "Fiat Nuova 500",
          "Fiat 500 F"
         ],
