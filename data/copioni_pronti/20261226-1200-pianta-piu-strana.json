@@ -41,6 +41,7 @@
   "durata_max": 70,
   "pronuncia": {
    "Nepenthes": "Nepèntes",
+   "Dionea": "Dionèa",
    "Welwitschia": "Velvìccia",
    "Rafflesia": "Rafflèsia",
    "baobab": "baobàb",
@@ -145,6 +146,7 @@
         "nome": "Welwitschia",
         "cerca": "Welwitschia mirabilis",
         "alternative": [
+         "Welwitschia mirabilis, Namibia (5182551242)",
          "Namibia - Welwitschia mirabilis",
          "Namib, Welwitschia mirabilis"
         ],
@@ -185,6 +187,7 @@
         "nome": "labbra rosse",
         "cerca": "Psychotria elata",
         "alternative": [
+         "Psychotria elata - FLOR BESO",
          "Psychotria-elata-hooker-s-lips",
          "Psychotria elata FLOR BESO"
         ],
@@ -226,6 +229,7 @@
         "nome": "Rafflesia",
         "cerca": "Rafflesia arnoldii Bengkulu",
         "alternative": [
+         "Rafflesia arnoldii Bengkulu 01",
          "Rafflesia arnoldii",
          "Rafflesia arnoldii Bunga Nasional Indonesia"
         ],
@@ -238,7 +242,7 @@
     ]
    },
    {
-    "testo": "Gli Stati Uniti hanno la Venere acchiappamosche, che conta i tocchi prima di chiudersi.",
+    "testo": "Gli Stati Uniti hanno la Dionea, la pianta carnivora che conta i tocchi prima di chiudersi.",
     "cosa_si_vede": "Stati Uniti",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -264,9 +268,10 @@
       },
       "elementi": [
        {
-        "nome": "Venere acchiappamosche",
+        "nome": "Dionea",
         "cerca": "Venus Flytrap showing trigger hairs",
         "alternative": [
+         "Venus Flytrap showing trigger hairs",
          "Closeup view of a Venus flytrap",
          "My Venus Flytrap",
          "Venus flytrap",
@@ -311,6 +316,7 @@
         "nome": "albero del drago",
         "cerca": "Dracaena cinnabari",
         "alternative": [
+         "Socotra dragon tree",
          "Dragon's Blood Tree, Socotra Island",
          "Dragon blood tree"
         ],
@@ -352,6 +358,7 @@
         "nome": "protea gigante",
         "cerca": "Protea cynaroides",
         "alternative": [
+         "Protea cynaroides - Wilhelma",
          "Protea cynaroides flower",
          "King Protea"
         ],
@@ -365,6 +372,7 @@
         "nome": "sassi viventi",
         "cerca": "Lithops Tangopaso",
         "alternative": [
+         "Lithops (Tangopaso) D2505",
          "Lithops julii",
          "Lithops Seedlings",
          "Lithops salicola",
@@ -411,6 +419,7 @@
         "nome": "baobab",
         "cerca": "Adansonia grandidieri",
         "alternative": [
+         "Adansonia grandidieri04",
          "Adansonia grandidieri transparent crop",
          "Adansonia grandidieri Morondava",
          "Baobab Madagascar"
@@ -453,6 +462,7 @@
         "nome": "ninfea gigante",
         "cerca": "Victoria amazonica",
         "alternative": [
+         "Kobe kachoen17s3200",
          "Vitória-régia",
          "Victoria amazonica leaves"
         ],
@@ -494,6 +504,7 @@
         "nome": "zampa di canguro",
         "cerca": "Anigozanthos manglesii",
         "alternative": [
+         "Anigozanthos manglesii, Eaton",
          "Anigozanthos manglesii gnangarra",
          "Kangaroo paw flower Anigozanthos",
          "Anigozanthos manglesii Kings Park"
@@ -535,6 +546,7 @@
         "nome": "orchidea",
         "cerca": "Orchis italica",
         "alternative": [
+         "Orchis italica.004 - Serra de Enciña de Lastra",
          "Orchis italica flower",
          "Orchis italica inflorescence",
          "Naked man orchid"
@@ -546,6 +558,7 @@
         "nome": "cocomero asinino",
         "cerca": "Squirting cucumber fruit",
         "alternative": [
+         "Ecballium elaterium, ....Squirting cucumber seedhead. - Flickr - gailhampshire",
          "Squirting Cucumber 15796509091",
          "Ecballium elaterium kz08",
          "Ecballium elaterium",
