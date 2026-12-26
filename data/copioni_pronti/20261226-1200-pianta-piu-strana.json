@@ -1,0 +1,567 @@
+{
+ "argomento": "La pianta più strana di ogni paese",
+ "angolo": "10 idee valutate (pianta più strana, soldi più strani, auto leggendarie, gesto che è un insulto, superstizione, guerriero più temuto, giocattolo, record mondiale, mestiere che non esiste altrove, fenomeno del cielo): scelta la pianta, ogni tappa fa dire 'davvero?' (gabinetto per animali, labbra rosse, faccia da scimmia) e si ritaglia bene; finale Italia col cocomero che spara i semi",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "natura",
+ "soggetto": "piante",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-26",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Qual è la più strana?",
+ "copione": {
+  "filo_narrativo": "piante assurde ma vere, finale Italia con il cocomero asinino che spara i semi",
+  "titolo": "La pianta più strana di ogni paese 🌵🌍",
+  "descrizione": "La pianta più strana di ogni paese: il fiore che puzza di carne marcia, le labbra rosse, l'orchidea scimmia... e in Italia il cocomero che spara i semi! Qual è la più strana? Scrivilo nei commenti!\n\n#shorts #piante #natura #curiosità #mondo",
+  "tag": [
+   "piante",
+   "piante strane",
+   "rafflesia",
+   "venere acchiappamosche",
+   "orchidea scimmia",
+   "mandragora",
+   "welwitschia",
+   "cocomero asinino",
+   "natura",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Mountain-King",
+  "copertina": [
+   "PIANTE",
+   "ASSURDE"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Nepenthes": "Nepèntes",
+   "Welwitschia": "Velvìccia",
+   "Rafflesia": "Rafflèsia",
+   "baobab": "baobàb",
+   "protea": "pròtea"
+  },
+  "ricerca": {
+   "fatti": [
+    "Nepenthes lowii (Borneo malese): le tupaie leccano il nettare e usano la trappola come gabinetto; la pianta assorbe l'azoto delle feci",
+    "Welwitschia mirabilis (Namibia): solo due foglie per tutta la vita, esemplari oltre mille anni",
+    "Psychotria elata (Costa Rica, America centrale): brattee rosse a forma di labbra",
+    "Rafflesia arnoldii (Indonesia): singolo fiore più grande del mondo, circa un metro, odore di carne marcia",
+    "Venere acchiappamosche: selvatica solo in North e South Carolina, servono due tocchi ravvicinati per far scattare la trappola",
+    "Dracaena cinnabari (Socotra, Yemen): resina rossa detta sangue di drago",
+    "Lithops (Africa meridionale): piante che imitano i sassi; protea reale fiore nazionale del Sudafrica",
+    "Dracula simia (Ecuador e Perù): il fiore ricorda la faccia di una scimmia",
+    "Victoria amazonica (Brasile): foglie fino a circa 3 metri che reggono il peso di un bambino",
+    "Puya raimondii (Perù e Bolivia): fiorisce una sola volta dopo circa 80-100 anni, poi muore",
+    "Ecballium elaterium: cresce in Italia e nel Mediterraneo, spara i semi fino a circa 10 metri; mandragora: spontanea nel Sud Italia, legata alle leggende sulle streghe"
+   ],
+   "fonti": [
+    "https://www.discoverwildlife.com/plant-facts/nepenthes-lowii/",
+    "https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis",
+    "https://www.pbs.org/articles/the-eight-weirdest-and-coolest-flowers-in-the-world",
+    "https://www.nationalgeographic.com/magazine/article/carnivorous-plants",
+    "https://qz.com/strangest-plants-in-the-world",
+    "https://en.wikipedia.org/wiki/Puya_raimondii",
+    "https://stories.rbge.org.uk/archives/9766",
+    "https://www.ox.ac.uk/news/2024-11-26-new-study-reveals-explosive-secret-squirting-cucumber"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "La Malaysia ha la Nepenthes, il gabinetto degli animali: mangia la loro cacca.",
+    "cosa_si_vede": "Malaysia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Malaysia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Nepenthes",
+        "cerca": "Nepenthes lowii",
+        "alternative": [
+         "Murud N. lowii",
+         "Nepenthes rajah"
+        ],
+        "anim": "pop",
+        "nota": "UN GABINETTO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Namibia ha la Welwitschia: solo due foglie, per più di mille anni.",
+    "cosa_si_vede": "Namibia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Namibia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Welwitschia",
+        "cerca": "Welwitschia mirabilis",
+        "alternative": [
+         "Namibia - Welwitschia mirabilis",
+         "Namib, Welwitschia mirabilis"
+        ],
+        "anim": "pop",
+        "nota": "DUE FOGLIE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Costa Rica ha un fiore a forma di labbra rosse.",
+    "cosa_si_vede": "Costa Rica",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Costa Rica",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "labbra rosse",
+        "cerca": "Psychotria elata",
+        "alternative": [
+         "Psychotria-elata-hooker-s-lips",
+         "Psychotria elata FLOR BESO"
+        ],
+        "anim": "pop",
+        "nota": "UN BACIO?",
+        "suono": "pop-small-in"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Indonesia ha la Rafflesia, il fiore più grande del mondo: puzza di carne marcia.",
+    "cosa_si_vede": "Indonesia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Indonesia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Rafflesia",
+        "cerca": "Rafflesia arnoldii Bengkulu",
+        "alternative": [
+         "Rafflesia arnoldii",
+         "Rafflesia arnoldii Bunga Nasional Indonesia"
+        ],
+        "anim": "pop",
+        "nota": "CHE PUZZA!",
+        "suono": "bass-sub-drop-short"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno il cactus saguaro e la Venere acchiappamosche, che conta i tocchi prima di chiudersi.",
+    "cosa_si_vede": "Stati Uniti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "cactus saguaro",
+        "cerca": "Carnegiea gigantea saguaro",
+        "alternative": [
+         "Saguaro cactus Arizona",
+         "Carnegiea gigantea"
+        ],
+        "anim": "pop",
+        "dove": [
+         -111.5,
+         32.3
+        ]
+       },
+       {
+        "nome": "Venere acchiappamosche",
+        "cerca": "Dionaea muscipula",
+        "alternative": [
+         "Closeup view of a Venus flytrap",
+         "Venus flytrap"
+        ],
+        "anim": "pop",
+        "nota": "SA CONTARE",
+        "suono": "mechanical-latch-light",
+        "dove": [
+         -78.2,
+         34.4
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Lo Yemen ha l'albero del drago: se lo tagli, sanguina.",
+    "cosa_si_vede": "Yemen",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Yemen",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "albero del drago",
+        "cerca": "Dracaena cinnabari",
+        "alternative": [
+         "Dragon's Blood Tree, Socotra Island",
+         "Dragon blood tree"
+        ],
+        "anim": "pop",
+        "nota": "SANGUE ROSSO",
+        "suono": "props-drip"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Sudafrica ha la protea gigante e i sassi viventi, piante travestite da pietre.",
+    "cosa_si_vede": "Sudafrica",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Sudafrica",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "protea gigante",
+        "cerca": "Protea cynaroides",
+        "alternative": [
+         "Protea cynaroides flower",
+         "King Protea"
+        ],
+        "anim": "pop",
+        "dove": [
+         19.3,
+         -33.9
+        ]
+       },
+       {
+        "nome": "sassi viventi",
+        "cerca": "Lithops",
+        "alternative": [
+         "Lithops in cultivation",
+         "Lithops plant living stones"
+        ],
+        "anim": "pop",
+        "nota": "SONO PIANTE",
+        "dove": [
+         21.5,
+         -29.3
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Ecuador ha l'orchidea scimmia.",
+    "cosa_si_vede": "Ecuador",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Ecuador",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "orchidea scimmia",
+        "cerca": "Dracula simia",
+        "alternative": [
+         "Dracula simia, the Monkey Face Orchid",
+         "Monkey orchid Dracula simia"
+        ],
+        "anim": "pop",
+        "nota": "CHE FACCIA!",
+        "suono": "move-spring"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Brasile ha la ninfea gigante: una foglia regge un bambino.",
+    "cosa_si_vede": "Brasile",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "ninfea gigante",
+        "cerca": "Victoria amazonica",
+        "alternative": [
+         "Vitória-régia",
+         "Victoria amazonica leaves"
+        ],
+        "anim": "pop",
+        "nota": "TRE METRI",
+        "suono": "props-splash"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Perù ha la regina delle Ande: fiorisce una volta sola, poi muore.",
+    "cosa_si_vede": "Perù",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Perù",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "regina delle Ande",
+        "cerca": "Puya raimondii",
+        "alternative": [
+         "Puya raimondi",
+         "Queen of the Andes Puya raimondii"
+        ],
+        "anim": "pop",
+        "nota": "UNA VOLTA SOLA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha la mandragora delle streghe e il cocomero asinino, che spara i semi a dieci metri. Qual è la più strana? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "mandragora",
+        "cerca": "Mandragora autumnalis",
+        "alternative": [
+         "Mandragora officinarum",
+         "Mandragora autumnalis flowers"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "cocomero asinino",
+        "cerca": "Ecballium elaterium",
+        "alternative": [
+         "Squirting cucumber",
+         "Ecballium elaterium fruit"
+        ],
+        "anim": "pop",
+        "nota": "SPARA!",
+        "suono": "celebration-popper"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
