@@ -4832,5 +4832,200 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-27T03:09:55.363750+00:00",
+  "argomento": "Il guerriero più temuto di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.7,
+   "sottotitoli": 15.6,
+   "remotion": 861.7,
+   "controllo qualità": 5.6
+  },
+  "esito": "in uscita 27/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il guerriero più temuto di ogni paese ⚔️🌍",
+  "descrizione": "Il guerriero più temuto di ogni paese: gli ussari con le ali, il samurai con la maschera da demone, l'esercito di sole donne... e in Italia il gladiatore e il legionario! Chi vincerebbe? Scrivilo nei commenti!\n\n#shorts #guerrieri #storia #curiosità #mondo",
+  "tag": [
+   "guerrieri",
+   "samurai",
+   "vichinghi",
+   "spartani",
+   "gladiatore",
+   "legionario",
+   "ussari alati",
+   "masai",
+   "storia",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "La Polonia ha gli ussari alati: andavano in battaglia con le ali sulla schiena. Gli Stati Uniti hanno Geronimo, l'Apache inseguito da cinquemila soldati. Il Benin aveva le agojie, un esercito di sole donne. La Norvegia ha il vichingo, terrore dei mari. Il Messico ha il guerriero giaguaro: catturava i nemici vivi. La Grecia ha lo spartano, addestrato da quando aveva sette anni. Il Kenya ha il masai: cacciava i leoni a piedi, con la lancia. La Nuova Zelanda ha il guerriero maori, coperto di tatuaggi. La Mongolia ha Gengis Khan, con gli arcieri che tiravano al galoppo. Il Giappone ha il samurai, con la maschera da demone. E l'Italia ha il gladiatore, che combatteva al Colosseo, e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 54.6,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261227-0309-il-guerriero-pi-temuto-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 54.6,
+   "parole_al_secondo": 2.44,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Polish Hussar half-armour Winged Riders.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Geronimo (Goyathlay), a Chiricahua Apache, full-length, kneeling with rifle, 1887 - NARA - 530880.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Tassi Hangbe Statue.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Rekonstrukcija vikinškog ratnika iz Norveške 10. stoljeća.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Jaguar Knight Head.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Leonidas Statue 01.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Maasai warrior portrait.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:MAORI WARRIOR (2982618936).jpg (CC BY-SA 2.0)",
+   "Immagine: Wikimedia Commons, File:Genghis Khan Equestrian Statue, photo by Vaiz Ha.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:Armadura Samurai - Museo Edo-Tokio.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Thraex 01.jpg (CC BY 2.5)",
+   "Immagine: Wikimedia Commons, File:Roman Legionary Reenactor, Butser Roman Villa.jpg (CC BY 4.0)"
+  ],
+  "pubblicazione": "2026-12-27T12:00:00+01:00",
+  "durata_totale_s": 904.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-27T03:25:00.126997+00:00",
+  "argomento": "Le leggende del calcio di ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 23.9,
+   "sottotitoli": 17.5,
+   "remotion": 909.6,
+   "controllo qualità": 5.5
+  },
+  "esito": "in uscita 27/12 16:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le leggende del calcio di ogni paese ⚽🌍",
+  "descrizione": "Le leggende del calcio di ogni paese: Messi, Pelé, Zidane, Cristiano Ronaldo, il campione diventato presidente... e in Italia sono cinque! Chi è il più forte di sempre? Scrivilo nei commenti!\n\n#shorts #calcio #messi #ronaldo #curiosità",
+  "tag": [
+   "calcio",
+   "leggende del calcio",
+   "messi",
+   "maradona",
+   "cristiano ronaldo",
+   "pelé",
+   "zidane",
+   "totti",
+   "haaland",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Il Brasile ha Ronaldinho, Neymar e Pelé, l'unico con tre Mondiali vinti. La Liberia ha Weah: da Pallone d'Oro a presidente. La Francia ha Mbappé e Zidane, espulso in finale per una testata. Il Regno Unito ha Beckham e Kane, Pallone d'Oro 2026. La Norvegia ha Haaland: cinque gol in una partita di Champions. I Paesi Bassi hanno Van Basten e Cruijff, con la finta che porta il suo nome. Il Portogallo ha Eusébio e Cristiano Ronaldo: più di 900 gol. La Spagna ha Iniesta e Yamal, campione del mondo a 19 anni. L'Argentina ha Messi e Maradona, che all'Inghilterra segnò con la mano. L'Egitto ha Salah, il faraone. E l'Italia ha Del Piero, Pirlo, Maldini, Buffon e Totti, che ha giocato venticinque anni con la stessa maglia. Chi è il più forte di sempre? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 56.3,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "ritaglio",
+  "anteprima": "data/anteprime/20261227-0325-le-leggende-del-calcio-di-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 56.3,
+   "parole_al_secondo": 2.45,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [
+   "Immagine: Wikimedia Commons, File:Milan gaúcho.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:20180610 FIFA Friendly Match Austria vs. Brazil Neymar 850 1705.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Pelé 1960 darker scan.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:George Weah in 2019 (cropped) mod-2.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Zinedine zidane wcf 2006-edit.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:David Beckham 2010 LA Galaxy.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Harry Kane England v Ghana 23 June 2026-024.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Erling Haaland Morocco v Norway 7 June 2026-51 (cropped).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:EK voetbal in West Duitsland Engeland tegen Nederland 1-3 Marco van Basten ju, Bestanddeelnr 934-2659.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Johan Cruyff en 1974.jpg (Public domain)",
+   "Immagine: Wikimedia Commons, File:Benfica traint op bijvelden Feijenoord, Eusébio, Bestanddeelnr 915-0217.jpg (CC0)",
+   "Immagine: Wikimedia Commons, File:Cristiano Ronaldo Croatia v Portugal 2 July 2026-154 (cropped).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Spain - Chile - 10-09-2013 - Geneva - Andres Iniesta 4.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Lamine Yamal Argentina v Spain 19 July 2026-214 (cropped 2).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Lionel Messi Argentina v Egypt 7 July 2026-112(cropped).jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Maradona-Mundial 86 con la copa.JPG (Public domain)",
+   "Immagine: Wikimedia Commons, File:Mohamed Salah Argentina v Egypt 7 July 2026-163.jpg (CC BY-SA 4.0)",
+   "Immagine: Wikimedia Commons, File:Alessandro Del Piero 2008 cropped.jpg (CC BY 2.0)",
+   "Immagine: Wikimedia Commons, File:20150616 - Portugal - Italie - Genève - Andra Pirlo.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Football against poverty 2014 - Paolo Maldini.jpg (CC BY-SA 3.0)",
+   "Immagine: Wikimedia Commons, File:Gianluigi Buffon (2014).jpg (CC BY 3.0)",
+   "Immagine: Wikimedia Commons, File:Francesco Totti Chelsea vs AS-Roma 10AUG2013.jpg (CC BY-SA 3.0)"
+  ],
+  "pubblicazione": "2026-12-27T16:00:00+01:00",
+  "durata_totale_s": 972.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
