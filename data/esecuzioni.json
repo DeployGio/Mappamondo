@@ -5027,5 +5027,84 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-27T23:45:37.275210+00:00",
+  "argomento": "Quante Italie ci stanno in ogni paese",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.6,
+   "sottotitoli": 9.4,
+   "remotion": 686.5,
+   "controllo qualità": 6.0
+  },
+  "esito": "in uscita 28/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Quante Italie ci stanno in ogni paese? 🇮🇹🌍",
+  "descrizione": "Quante Italie ci stanno in ogni paese? Groenlandia, Australia, Stati Uniti, Cina... e la Russia batte tutti! Nel tuo paese quante ce ne stanno? Scrivilo nei commenti!\n\n#shorts #geografia #mappe #italia #mondo #curiosità",
+  "tag": [
+   "quante italie",
+   "geografia",
+   "mappe",
+   "dimensioni vere",
+   "russia",
+   "italia",
+   "mondo",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Sulle mappe la Groenlandia sembra gigante, ma ci stanno solo 7 Italie. Nella Mongolia ci stanno 5 Italie. Nella Libia quasi 6 Italie. Nell'Algeria ci stanno quasi 8 Italie. Nel Kazakistan, 9 Italie. L'Australia sembra un'isola, ma ci entrano 25 Italie. Nel Brasile, 28 Italie. Negli Stati Uniti, più di 32 Italie. La Cina è quasi uguale, 32 Italie. Il Canada è ancora più grande, 33 Italie. L'Antartide, tutta di ghiaccio, 47 Italie. Ma la Russia batte tutti, quasi 57 Italie! E nell'Italia? Ci stanno 7 Svizzere. E nel tuo paese, quante Italie ci stanno? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 54.0,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "atlante"
+  ],
+  "stile_adesivi": "cerchio",
+  "anteprima": "data/anteprime/20261227-2345-quante-italie-ci-stanno-in-ogni-paese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.1,
+   "durata_s": 54.0,
+   "parole_al_secondo": 1.82,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-28T12:00:00+01:00",
+  "durata_totale_s": 730.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
