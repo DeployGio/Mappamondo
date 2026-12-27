@@ -3,6 +3,10 @@ name: video-mappamondo
 description: Crea un video Mappamondo che funziona (giro del mondo "stile Cartografo", Italia ultima), dal tema al video provato e controllato. Usala per il copione della notte o quando Gio chiede un video.
 ---
 
+> **Gio 28/12:** da questa notte i video del giorno sono format NUOVI: si parte da `.claude/skills/formati-globo/SKILL.md`.
+> Di questa skill valgono qualità, foto, controlli, voce e pubblicazione; il format "X di ogni paese" non si usa più finché Gio non lo richiede.
+
+
 # Fare un video Mappamondo
 
 Il canale fa **un solo tipo di video: il giro del mondo come "La razza di cane di ogni paese" e "Gli animali più
