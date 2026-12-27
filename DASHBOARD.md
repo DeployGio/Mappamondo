@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 27/12/2026 04:03_
+_Aggiornata: 27/12/2026 12:53_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 57 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 59 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 27/12 04:25 | Le leggende del calcio di ogni paese ⚽🌍 | atlante mondo | 56.3 s | in uscita 27/12 16:00 | 27/12 16:00 | — |
+| 27/12 04:09 | Il guerriero più temuto di ogni paese ⚔️🌍 | atlante mondo | 54.6 s | in uscita 27/12 12:00 | 27/12 12:00 | — |
 | 26/12 04:18 | Le auto leggendarie di ogni paese 🏎️🌍 | atlante mondo | 59.8 s | in uscita 26/12 16:00 | 26/12 16:00 | — |
 | 26/12 04:05 | La pianta più strana di ogni paese 🌵🌍 | atlante mondo | 57.0 s | in uscita 26/12 12:00 | 26/12 12:00 | — |
 | 25/12 04:36 | Animali che vivono solo in un paese 🐨🌍 | atlante mondo | 55.2 s | in uscita 25/12 16:00 | 25/12 16:00 | — |
@@ -73,30 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 20/12 01:44 | Il gatto di ogni paese 🐈🌍 | atlante mondo | 51.4 s | in uscita 20/12 10:00 | 20/12 10:00 | — |
 | 19/12 17:26 | Vero o falso: le cose che tutti credono sul mondo 🌍 | atlante mondo | 102.0 s | in uscita 20/12 13:00 | 20/12 13:00 | — |
 | 19/12 16:22 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 95.5 s | in uscita 19/12 16:43 | 19/12 16:43 | — |
-| 19/12 15:57 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: immagini mancanti: bandiera del Mozambico, bandiera del Giappone | — | — |
-| 19/12 15:31 | Vero o falso: le bandiere del mondo 🚩🌍 | atlante mondo | 106.4 s | bloccato: durata 106s | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Le auto leggendarie di ogni paese 🏎️🌍**
+**Le leggende del calcio di ogni paese ⚽🌍**
 
-- Argomento: L'auto leggendaria di ogni paese
+- Argomento: Le leggende del calcio di ogni paese
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 14.9s, sottotitoli 9.1s, remotion 793.0s, controllo qualità 4.8s
+- Tempi: copione 0.0s, voce 23.9s, sottotitoli 17.5s, remotion 909.6s, controllo qualità 5.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 59.8s · 2.43 parole/s · Volume -15.6 LUFS
+- Voto copione: None/10 · Durata 56.3s · 2.45 parole/s · Volume -15.8 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261226-0318-l-auto-leggendaria-di-ogni-paese.jpg)
+![Anteprima scene](data/anteprime/20261227-0325-le-leggende-del-calcio-di-ogni-paese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La Croazia ha la Rimac Nevera: in retromarcia fa 275 all'ora. La Germania ha la Porsche 911, il Maggiolino e la Trabant, fatta di plastica. La Serbia ha la Yugo, venduta in America a meno di quattromila dollari. Il Giappone ha la Nissan GT-R, la Honda NSX, la Mazda MX-5 e la Toyota Corolla, la più venduta di sempre. Cuba ha le americane degli anni Cinquanta, che girano ancora. Il Regno Unito ha la Mini, la Rolls-Royce e l'Aston Martin DB5 di James Bond. La Svezia ha la Koenigsegg Agera: 447 all'ora. Gli Stati Uniti hanno la Ford T, la Mustang, la Corvette e il Cybertruck. La Repubblica Ceca ha la Tatra, con la pinna da squalo. E l'Italia ha la Ferrari F40, la Lamborghini Countach, la Panda e la Cinquecento, lunga meno di tre metri. Qual è l'auto dei tuoi sogni? Scrivilo nei commenti.
+Il Brasile ha Ronaldinho, Neymar e Pelé, l'unico con tre Mondiali vinti. La Liberia ha Weah: da Pallone d'Oro a presidente. La Francia ha Mbappé e Zidane, espulso in finale per una testata. Il Regno Unito ha Beckham e Kane, Pallone d'Oro 2026. La Norvegia ha Haaland: cinque gol in una partita di Champions. I Paesi Bassi hanno Van Basten e Cruijff, con la finta che porta il suo nome. Il Portogallo ha Eusébio e Cristiano Ronaldo: più di 900 gol. La Spagna ha Iniesta e Yamal, campione del mondo a 19 anni. L'Argentina ha Messi e Maradona, che all'Inghilterra segnò con la mano. L'Egitto ha Salah, il faraone. E l'Italia ha Del Piero, Pirlo, Maldini, Buffon e Totti, che ha giocato venticinque anni con la stessa maglia. Chi è il più forte di sempre? Scrivilo nei commenti.
 
 </details>
 
@@ -112,6 +112,7 @@ La Croazia ha la Rimac Nevera: in retromarcia fa 275 all'ora. La Germania ha la 
 8. 
 9. 
 10. 
+11. 
 
 </details>
 
