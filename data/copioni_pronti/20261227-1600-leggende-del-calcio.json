@@ -29,7 +29,7 @@
    "pelé",
    "zidane",
    "totti",
-   "baggio",
+   "haaland",
    "curiosità",
    "shorts"
   ],
@@ -46,9 +46,9 @@
    "Neymar": "Nèimar",
    "Weah": "Ueà",
    "Mbappé": "Embappè",
-   "Platini": "Platinì",
    "Zidane": "Zidàn",
-   "Yashin": "Iàscin",
+   "Haaland": "Òland",
+   "Pirlo": "Pìrlo",
    "Beckham": "Bècam",
    "Kane": "Kèin",
    "Cruijff": "Cròif",
@@ -62,14 +62,14 @@
     "Maradona: gol con la mano ('mano de Dios') contro l'Inghilterra ai Mondiali 1986",
     "George Weah: Pallone d'Oro 1995, presidente della Liberia dal 2018 al 2024",
     "Pelé: unico giocatore con tre Mondiali vinti (1958, 1962, 1970)",
-    "Lev Yashin: Pallone d'Oro 1963, unico portiere ad averlo vinto",
+    "Erling Haaland: cinque gol in Manchester City-Lipsia di Champions League, marzo 2023",
     "Zidane: espulso nella finale dei Mondiali 2006 per una testata a Materazzi",
     "Harry Kane: Pallone d'Oro 2026",
     "Cruijff: la finta 'Cruijff turn' dei Mondiali 1974 porta il suo nome",
     "Lamine Yamal (nato il 13 luglio 2007): campione del mondo con la Spagna nel 2026, a 19 anni",
     "Cristiano Ronaldo: più di 900 gol in carriera",
     "Mohamed Salah: soprannominato il faraone / re d'Egitto",
-    "Baggio, Buffon, Totti, Del Piero e Maldini: Baggio Pallone d'Oro 1993, gli altri nella storia di Juventus, Roma e Milan"
+    "Francesco Totti: 25 stagioni in serie A, tutte con la Roma (1992-2017)"
    ],
    "fonti": [
     "https://www.dailysabah.com/sports/football/every-ballon-dor-winner-football-holy-grail-from-1956-present",
@@ -81,8 +81,8 @@
   },
   "scene": [
    {
-    "testo": "L'Argentina ha Messi e Maradona, che segnò con la mano.",
-    "cosa_si_vede": "Argentina",
+    "testo": "Il Brasile ha Ronaldinho, Neymar e Pelé, l'unico con tre Mondiali vinti.",
+    "cosa_si_vede": "Brasile",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -101,33 +101,39 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Argentina",
+       "nome": "Brasile",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "Messi",
-        "cerca": "Lionel Messi 20180626",
+        "nome": "Ronaldinho",
+        "cerca": "intitle:\"Milan gaúcho\"",
         "alternative": [
-         "Lionel Messi 2018",
-         "Lionel Messi Argentina"
+         "intitle:\"Ronaldinho 2017\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
-        "nome": "Maradona",
-        "cerca": "Diego Maradona Argentina 1986 cup Azteca Stadium",
+        "nome": "Neymar",
+        "cerca": "intitle:\"Brazil Neymar 850 1705\"",
         "alternative": [
-         "Maradona 1986 vs italy",
-         "Maradona-Mundial 86 con la copa",
-         "Diego Maradona Argentina"
+         "intitle:\"Neymar Junior Brazil V Morocco 13 June 2026-40\""
         ],
         "anim": "pop",
-        "nota": "LA MANO DI DIO",
-        "suono": "celebration-applause-small",
         "bordo": false
+       },
+       {
+        "nome": "Pelé",
+        "cerca": "intitle:\"Pelé 1960\"",
+        "alternative": [
+         "Pelé 1960 darker scan"
+        ],
+        "anim": "pop",
+        "nota": "3 MONDIALI",
+        "bordo": false,
+        "suono": "notification-success-sparkle"
        }
       ]
      }
@@ -161,135 +167,21 @@
       "elementi": [
        {
         "nome": "Weah",
-        "cerca": "George Weah in 2019 (cropped)",
+        "cerca": "intitle:\"George Weah in 2019 (cropped) mod-2\"",
         "alternative": [
-         "President George Weah in 2019 (cropped)",
-         "George Weah"
+         "intitle:\"George Weah 2019 (cropped)\" filew:>899"
         ],
         "anim": "pop",
         "nota": "PRESIDENTE",
-        "suono": "notification-success-fanfare",
-        "bordo": false
+        "bordo": false,
+        "suono": "notification-success-fanfare"
        }
       ]
      }
     ]
    },
    {
-    "testo": "Il Brasile ha Ronaldo, Ronaldinho, Neymar e Pelé, l'unico con tre Mondiali vinti.",
-    "cosa_si_vede": "Brasile",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Brasile",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "Ronaldo",
-        "cerca": "Ronaldo 2002 cropped",
-        "alternative": [
-         "Ronaldo Brazil 2002",
-         "Ronaldo Nazário"
-        ],
-        "anim": "pop",
-        "bordo": false
-       },
-       {
-        "nome": "Ronaldinho",
-        "cerca": "Ronaldinho",
-        "alternative": [
-         "Ronaldinho Barça-Hearts",
-         "Ronaldinho Gaúcho"
-        ],
-        "anim": "pop",
-        "bordo": false
-       },
-       {
-        "nome": "Neymar",
-        "cerca": "Neymar Junior Brazil Austria June 2018",
-        "alternative": [
-         "20180610 FIFA Friendly Match Austria vs. Brazil Neymar 850 1705",
-         "Neymar Brazil"
-        ],
-        "anim": "pop",
-        "bordo": false
-       },
-       {
-        "nome": "Pelé",
-        "cerca": "Pelé 1960",
-        "alternative": [
-         "Pelé 1960 darker scan",
-         "Pelé Brazil 1970"
-        ],
-        "anim": "pop",
-        "nota": "3 MONDIALI",
-        "suono": "notification-success-sparkle",
-        "bordo": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "La Russia ha Yashin, l'unico portiere con il Pallone d'Oro.",
-    "cosa_si_vede": "Russia",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Russia",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "Yashin",
-        "cerca": "Lev Yashin 1966",
-        "alternative": [
-         "Lev Yashin 1960b",
-         "Lev Yashin"
-        ],
-        "anim": "pop",
-        "nota": "RAGNO NERO",
-        "bordo": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "La Francia ha Platini, Mbappé e Zidane, espulso in finale per una testata.",
+    "testo": "La Francia ha Mbappé e Zidane, espulso in finale per una testata.",
     "cosa_si_vede": "Francia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -315,36 +207,24 @@
       },
       "elementi": [
        {
-        "nome": "Platini",
-        "cerca": "Michel Platini 2008",
-        "alternative": [
-         "Michel Platini 2010 (cropped)",
-         "Michel Platini"
-        ],
-        "anim": "pop",
-        "bordo": false
-       },
-       {
         "nome": "Mbappé",
-        "cerca": "Kylian Mbappe France v Morocco 9 July 2026",
+        "cerca": "intitle:\"Kylian Mbappe France v Senegal 16 June 2026-391\"",
         "alternative": [
-         "Kylian Mbappé World Cup",
-         "Kylian Mbappé"
+         "intitle:\"Kylian Mbappe France\" filew:>899"
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Zidane",
-        "cerca": "Zinedine zidane wcf 2006",
+        "cerca": "intitle:\"Zinedine zidane wcf 2006-edit\"",
         "alternative": [
-         "Zinedine zidane wcf 2006-edit",
-         "Zinedine Zidane"
+         "Zinedine zidane wcf 2006"
         ],
         "anim": "pop",
         "nota": "CHE TESTATA!",
-        "suono": "impact-heavy-soft",
-        "bordo": false
+        "bordo": false,
+        "suono": "impact-heavy-soft"
        }
       ]
      }
@@ -378,20 +258,18 @@
       "elementi": [
        {
         "nome": "Beckham",
-        "cerca": "David Beckham",
+        "cerca": "intitle:\"David Beckham 2010 LA Galaxy\"",
         "alternative": [
-         "David Beckham England",
-         "David Beckham LA Galaxy"
+         "intitle:\"David Beckham MLS All Stars 2011\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Kane",
-        "cerca": "Harry Kane England",
+        "cerca": "intitle:\"Harry Kane England v Ghana 23 June 2026-024\"",
         "alternative": [
-         "Harry Kane 2018",
-         "Harry Kane"
+         "intitle:\"Harry Kane England\" filew:>899"
         ],
         "anim": "pop",
         "nota": "ORO 2026",
@@ -402,8 +280,8 @@
     ]
    },
    {
-    "testo": "L'Egitto ha Salah, il faraone.",
-    "cosa_si_vede": "Egitto",
+    "testo": "La Norvegia ha Haaland: cinque gol in una partita di Champions.",
+    "cosa_si_vede": "Norvegia",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -422,20 +300,21 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Egitto",
+       "nome": "Norvegia",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "Salah",
-        "cerca": "Mohamed Salah 2018",
+        "nome": "Haaland",
+        "cerca": "intitle:\"Erling Haaland Morocco v Norway 7 June 2026-51 (cropped)\"",
         "alternative": [
-         "Mohamed Salah Egypt",
-         "Mohamed Salah"
+         "intitle:\"Erling Haaland France v Norway 26 June 26-008\""
         ],
         "anim": "pop",
-        "bordo": false
+        "nota": "CINQUE GOL!",
+        "bordo": false,
+        "suono": "data-countup-short"
        }
       ]
      }
@@ -469,20 +348,18 @@
       "elementi": [
        {
         "nome": "Van Basten",
-        "cerca": "Marco van Basten EK voetbal 1988",
+        "cerca": "intitle:\"Marco van Basten ju\"",
         "alternative": [
-         "Marco van Basten Bestanddeelnr 934-2661",
-         "Marco van Basten"
+         "intitle:\"Marco van Basten\" filew:>899"
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Cruijff",
-        "cerca": "Johan Cruyff en 1974",
+        "cerca": "intitle:\"Johan Cruijff (1974)\"",
         "alternative": [
-         "Johan Cruijff (1974)",
-         "Johan Cruijff in actie 1974"
+         "Johan Cruyff en 1974"
         ],
         "anim": "pop",
         "nota": "CHE FINTA!",
@@ -520,25 +397,23 @@
       "elementi": [
        {
         "nome": "Eusébio",
-        "cerca": "Eusébio in actie, Bestanddeelnr 917-7451",
+        "cerca": "intitle:\"Eusébio, Bestanddeelnr 915-0217\"",
         "alternative": [
-         "Aankomst Benfica op Schiphol, Eusébio",
-         "Eusébio Benfica"
+         "intitle:\"Eusébio, Bestanddeelnr 915-0216\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Cristiano Ronaldo",
-        "cerca": "Cristiano Ronaldo 2018",
+        "cerca": "intitle:\"Cristiano Ronaldo Croatia v Portugal 2 July 2026-154\"",
         "alternative": [
-         "Cristiano Ronaldo Portugal 2018",
-         "Cristiano Ronaldo Portugal"
+         "intitle:\"Cristiano Ronaldo Croatia v Portugal\" filew:>899"
         ],
         "anim": "pop",
         "nota": "900 GOL",
-        "suono": "data-number-land",
-        "bordo": false
+        "bordo": false,
+        "suono": "data-number-land"
        }
       ]
      }
@@ -572,20 +447,18 @@
       "elementi": [
        {
         "nome": "Iniesta",
-        "cerca": "Andrés Iniesta",
+        "cerca": "intitle:\"Andres Iniesta 4\"",
         "alternative": [
-         "Andrés Iniesta Spain Euro 2012",
-         "Andres Iniesta"
+         "intitle:\"Andrés Iniesta 2011\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Yamal",
-        "cerca": "Lamine Yamal in 2025",
+        "cerca": "intitle:\"Lamine Yamal Argentina v Spain 19 July 2026-214 (cropped 2)\"",
         "alternative": [
-         "Lamine Yamal",
-         "Lamine Yamal Spain"
+         "intitle:\"Lamine Yamal in 2025\""
         ],
         "anim": "pop",
         "nota": "A 19 ANNI",
@@ -596,7 +469,96 @@
     ]
    },
    {
-    "testo": "E l'Italia ha Totti, Del Piero, Maldini, Buffon e Baggio, il Divin Codino. Chi è il più forte di sempre? Scrivilo nei commenti.",
+    "testo": "L'Argentina ha Messi e Maradona, che all'Inghilterra segnò con la mano.",
+    "cosa_si_vede": "Argentina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Messi",
+        "cerca": "intitle:\"Lionel Messi Argentina v Egypt 7 July 2026-112\"",
+        "alternative": [
+         "intitle:\"Lionel Messi Argentina\" filew:>899"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Maradona",
+        "cerca": "intitle:\"Maradona-Mundial 86 con la copa\"",
+        "alternative": [
+         "intitle:\"Diego Maradona on 29 June 1986\""
+        ],
+        "anim": "pop",
+        "nota": "LA MANO DI DIO",
+        "bordo": false,
+        "suono": "celebration-applause-small"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Egitto ha Salah, il faraone.",
+    "cosa_si_vede": "Egitto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Salah",
+        "cerca": "intitle:\"Mohamed Salah Argentina v Egypt 7 July 2026-163\"",
+        "alternative": [
+         "intitle:\"Mohamed Salah Argentina v Egypt\" filew:>899"
+        ],
+        "anim": "pop",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha Del Piero, Pirlo, Maldini, Buffon e Totti, che ha giocato venticinque anni con la stessa maglia. Chi è il più forte di sempre? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -622,55 +584,51 @@
       },
       "elementi": [
        {
-        "nome": "Totti",
-        "cerca": "Francesco Totti - 2013 - AS Roma",
+        "nome": "Del Piero",
+        "cerca": "intitle:\"Alessandro Del Piero 2008 cropped\"",
         "alternative": [
-         "Francesco Totti"
+         "intitle:\"Alessandro Del Piero\" filew:>899"
         ],
         "anim": "pop",
         "bordo": false
        },
        {
-        "nome": "Del Piero",
-        "cerca": "Alessandro Del Piero Juventus",
+        "nome": "Pirlo",
+        "cerca": "intitle:\"Andra Pirlo\"",
         "alternative": [
-         "Juventus v Chievo, 5 April 2009 - Alessandro Del Piero (1)",
-         "Alessandro Del Piero 2008 cropped"
+         "intitle:\"Andrea Pirlo\" filew:>899"
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Maldini",
-        "cerca": "Paolo Maldini 2009",
+        "cerca": "intitle:\"Football against poverty 2014 - Paolo Maldini\"",
         "alternative": [
-         "Paolo Maldini-2",
-         "Paolo Maldini"
+         "intitle:\"Paolo Maldini AC Milan Technical director 2018\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
         "nome": "Buffon",
-        "cerca": "Gianluigi Buffon 2012",
+        "cerca": "intitle:\"Gianluigi Buffon (2014)\"",
         "alternative": [
-         "Gianluigi Buffon Euro 2012 final 01",
-         "Gianluigi Buffon"
+         "intitle:\"Gianluigi Buffon (31784615942)\""
         ],
         "anim": "pop",
         "bordo": false
        },
        {
-        "nome": "Baggio",
-        "cerca": "Roberto Baggio cropped",
+        "nome": "Totti",
+        "cerca": "intitle:\"Francesco Totti Chelsea vs AS-Roma\"",
         "alternative": [
-         "Roberto Baggio - Italia '90",
-         "Roberto Baggio"
+         "intitle:\"Francesco Totti\" filew:>899"
         ],
         "anim": "pop",
-        "nota": "DIVIN CODINO",
-        "suono": "celebration-applause-big",
-        "bordo": false
+        "nota": "UNA MAGLIA",
+        "bordo": false,
+        "suono": "celebration-applause-big"
        }
       ]
      }
