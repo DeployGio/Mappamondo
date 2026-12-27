@@ -10,6 +10,11 @@ Ogni video fatto apposta per la sua idea: se servono animazioni 2D invece del gl
 immagini con animazioni sopra, stile o regia diversi, si adatta tutto. Copertina adattata al format.
 Escono solo video fatti bene, senza errori. Cercare tantissime idee, sceglierne una che convince, poi automatizzare.
 
+**Gio 28/12 00:41: "devi cambiare ogni volta, non lo stesso video".** Ogni video deve SEMBRARE diverso, non solo cambiare tema:
+idea, look e animazione nuovi. I due video dello stesso giorno mai con lo stesso attrezzo o lo stesso look, e mai un format
+dei 3 giorni prima. Le sagome sul globo (riempi/porta) al massimo in un video ogni 3 giorni: "Quante Italie" è uscito il 28/12
+(extra delle 00:50), quindi niente riempi/porta fino al 31/12 compreso. Se serve un attrezzo nuovo, si costruisce (vedi sotto).
+
 Perché: dal 20/12 tutti i video "X di ogni paese" si fermano a 1.000-1.800 views, qualunque tema.
 Gio: "inizia a farmi video così", idee variate che stanno col globo, a volte rivisitate.
 Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia alla fine, 60 fps) e le skill del motore
