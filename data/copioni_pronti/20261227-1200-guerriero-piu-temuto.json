@@ -59,7 +59,7 @@
     "Spartani: l'addestramento (agoghé) cominciava a sette anni",
     "Masai: la caccia al leone con la lancia era una prova tradizionale dei giovani guerrieri",
     "Colosseo: conteneva circa 50.000 spettatori",
-    "Haka maori: lingua fuori e occhi spalancati per intimidire il nemico",
+    "Maori: i guerrieri portavano tatuaggi tradizionali (ta moko) su viso, cosce e gambe",
     "Geronimo: nel 1886 lo inseguivano circa 5.000 soldati americani, un quarto dell'esercito",
     "Mongoli: arcieri che tiravano dal cavallo al galoppo, impero di Gengis Khan",
     "Legionari: marcia di addestramento di 20 miglia romane (circa 30 km) in cinque ore, secondo Vegezio"
@@ -105,10 +105,10 @@
       "elementi": [
        {
         "nome": "ussari alati",
-        "cerca": "intitle:\"Winged hussar, historical reconstruction\"",
+        "cerca": "intitle:\"Polish Hussar half-armour Winged Riders\"",
         "alternative": [
-         "intitle:\"Polish winged armour\"",
-         "Lithuanian Winged Hussar from 1645"
+         "intitle:\"Hussar half-armour Winged Riders\"",
+         "Polish Hussar half-armour Winged Riders"
         ],
         "anim": "pop",
         "nota": "CON LE ALI",
@@ -147,7 +147,7 @@
       "elementi": [
        {
         "nome": "Geronimo",
-        "cerca": "Geronimo Apache chief",
+        "cerca": "intitle:\"Geronimo (Goyathlay), a Chiricahua Apache\"",
         "alternative": [
          "Geronimo (Goyathlay), a Chiricahua Apache, full-length, kneeling with rifle, 1887"
         ],
@@ -268,8 +268,9 @@
       "elementi": [
        {
         "nome": "guerriero giaguaro",
-        "cerca": "Jaguar warrior",
+        "cerca": "intitle:\"Jaguar Knight Head\"",
         "alternative": [
+         "intitle:\"Knight Head\" Jaguar",
          "Jaguar Knight Head"
         ],
         "anim": "pop",
@@ -360,7 +361,7 @@
     ]
    },
    {
-    "testo": "La Nuova Zelanda ha il guerriero maori, che ti spaventa con la lingua.",
+    "testo": "La Nuova Zelanda ha il guerriero maori, coperto di tatuaggi.",
     "cosa_si_vede": "Nuova Zelanda",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -387,13 +388,13 @@
       "elementi": [
        {
         "nome": "guerriero maori",
-        "cerca": "intitle:\"New Zealand Maori Culture 009\"",
+        "cerca": "intitle:\"MAORI WARRIOR (2982618936)\"",
         "alternative": [
-         "intitle:\"New Zealand Maori Culture 001\"",
-         "New Zealand Maori Culture 009"
+         "intitle:\"MAORI WARRIOR (2981761947)\"",
+         "MAORI WARRIOR (2982618936)"
         ],
         "anim": "pop",
-        "nota": "FA LA LINGUA",
+        "nota": "TUTTO TATUATO",
         "bordo": false
        }
       ]
@@ -428,7 +429,7 @@
       "elementi": [
        {
         "nome": "Gengis Khan",
-        "cerca": "Genghis Khan Equestrian Statue",
+        "cerca": "intitle:\"photo by Vaiz Ha\" Genghis",
         "alternative": [
          "Genghis Khan Equestrian Statue, photo by Vaiz Ha"
         ],
@@ -483,7 +484,7 @@
     ]
    },
    {
-    "testo": "E l'Italia ha il gladiatore, che combatteva davanti a cinquantamila persone, e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
+    "testo": "E l'Italia ha il gladiatore, che combatteva al Colosseo, e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -510,22 +511,21 @@
       "elementi": [
        {
         "nome": "gladiatore",
-        "cerca": "intitle:\"Mirmillon\"",
+        "cerca": "intitle:\"Thraex 01\"",
         "alternative": [
-         "Mirmillon",
-         "murmillo gladiator",
-         "Gladiator Reenactment - Roman Festival at Augusta Raurica"
+         "intitle:\"Provacator 01\"",
+         "Thraex 01"
         ],
         "anim": "pop",
-        "nota": "AL COLOSSEO",
+        "nota": "50.000 TIFOSI",
         "bordo": false
        },
        {
         "nome": "legionario romano",
-        "cerca": "Roman Legionary Reenactor, Butser Roman Villa",
+        "cerca": "intitle:\"Wells 0706 054\"",
         "alternative": [
          "Wells 0706 054",
-         "Roman legionary reenactor"
+         "Roman Legionary Reenactor, Butser Roman Villa"
         ],
         "anim": "pop",
         "nota": "30 KM IN 5 ORE",
