@@ -5,6 +5,11 @@ description: Format nuovi di Mappamondo oltre al "X di ogni paese" (Quante Itali
 
 # Format nuovi col globo (Gio 27/12)
 
+**Gio 28/12 00:07 - DA QUESTA NOTTE i due video del giorno (12 e 16) sono SOLO format nuovi.** Non più "X di ogni paese".
+Ogni video fatto apposta per la sua idea: se servono animazioni 2D invece del globo, transizioni tra una cosa e l'altra,
+immagini con animazioni sopra, stile o regia diversi, si adatta tutto. Copertina adattata al format.
+Escono solo video fatti bene, senza errori. Cercare tantissime idee, sceglierne una che convince, poi automatizzare.
+
 Perché: dal 20/12 tutti i video "X di ogni paese" si fermano a 1.000-1.800 views, qualunque tema.
 Gio: "inizia a farmi video così", idee variate che stanno col globo, a volte rivisitate.
 Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia alla fine, 60 fps) e le skill del motore
@@ -39,6 +44,22 @@ Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia all
 I format 3-10 non hanno ancora un attrezzo dedicato nel motore: costruirlo (Motore-2D, interruttore nel copione,
 nessuna regola di canale nel motore) e aggiungerlo qui con la prima prova.
 
+## Ogni notte (2 video)
+1. Scrivi almeno 15 idee nuove (anche dai 10 format sopra, rivisitati, o format mai fatti). Valuta: si capisce in 1 s?
+   tiene fino alla fine (numero, sorpresa, domanda)? si vede bene col globo o con un'animazione? Scegli le 2 migliori,
+   di format DIVERSI tra loro e dai 2 giorni prima (guarda `data/copioni_pronti/` e lo storico). Scrivi le idee scartate nell'`angolo`.
+2. Copione: aggancio nella prima frase (niente intro), frasi corte, crescendo, finale con domanda. Numeri VERI con fonte.
+3. Copertina adattata: `"copertina": ["RIGA 1", "RIGA 2"]` (max ~12 caratteri a riga), `"copertina_etichetta": "QUANTE ITALIE?"`
+   (bollino in alto, "" = niente) e `"copertina_secondo": <s>` = il momento più forte (es. il contatore arrivato sulla Russia).
+4. Prove del motore e controllo dei fotogrammi (foglio di 12-14 fotogrammi + copertina). Errori = correggi e riprova
+   (al massimo 2 prove in più). Se resta un errore, quel video non esce: usa un format con attrezzo già provato.
+
+## Attrezzi nuovi
+- Se l'idea ha bisogno di un'animazione che il motore non ha (2D, transizione, effetto), costruiscila nel motore
+  (repo `DeployGio/motore` = Motore-2D) in un ramo `claude/notte-AAAAMMGG`, come interruttore del copione, senza regole di canale.
+  Usa le skill del motore: regia-video, suoni-video, retention-playbook, remotion-*, storia-vettoriale/personaggi-toon (disegni 2D).
+- Prova dal ramo (`monta.yml` con `ref=<ramo>` e `prova`), poi il montaggio vero dallo stesso ramo (`copione=<slug>`).
+- Scrivi qui l'attrezzo nuovo (campi, esempio, trappole) e in discussione che il ramo è da unire (unisce Gio).
+
 ## Regole
-- Un format nuovo si prova prima (prova nella discussione Mappamondo, Gio decide). Niente cambi alla notte senza il suo sì.
 - Ogni miglioramento va scritto qui subito.
