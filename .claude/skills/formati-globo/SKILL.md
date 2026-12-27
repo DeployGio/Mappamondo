@@ -49,6 +49,45 @@ Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia all
 I format 3-10 non hanno ancora un attrezzo dedicato nel motore: costruirlo (Motore-2D, interruttore nel copione,
 nessuna regola di canale nel motore) e aggiungerlo qui con la prima prova.
 
+## Il cervello del canale (Gio 28/12 00:42)
+Mappamondo = un canale che fa TANTI video diversi con la base del mappamondo (globo, mappe, regia, animazioni).
+Ogni notte si ragiona come un autore: "questa idea sarebbe figa, facciamola", poi si usano le skill e gli attrezzi
+(o se ne costruisce uno). Nel copione metti `"format": "<nome del format>"` e `"look": "<famiglia di look>"`,
+così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia git) e variano.
+
+### Famiglie di look (mai la stessa nei 2 video del giorno, mai 2 giorni di fila)
+- **A. Mappa a colori**: tanti paesi colorati insieme con legenda (vietato/permesso, ama/odia, sì/no).
+- **B. Simulazione**: i paesi si muovono, conquistano, si scontrano (battle royale, "e se...").
+- **C. Viaggio**: una rotta disegnata, un omino o un mezzo che la percorre, contatori di giorni/km.
+- **D. Un posto solo**: dal globo fino alla strada, mistero raccontato con foto e animazioni 2D sopra.
+- **E. Il tempo che scorre**: anno che cambia e la mappa che cambia con lui (confini, vincitori, imperi).
+- **F. Sagome e misure**: riempi/porta (sagome vere sul globo): al massimo una volta ogni 3 giorni.
+- **G. Personaggi 2D**: omini/personaggi disegnati (skill storia-vettoriale, personaggi-toon) dentro la mappa.
+- **H. Giro con foto**: il vecchio giro "X di ogni paese": solo ogni tanto, rivisitato, mai due volte a settimana.
+
+### Banca di format (ispirati agli Shorts di mappe che vanno, giro del 28/12; da arricchire ogni notte)
+| Format | Look | Esempio di aggancio | Attrezzo |
+|---|---|---|---|
+| Dove è vietato X | A | "In quali paesi è vietato Roblox?" (canale Geo Map Animations: 1,1 milioni) | da costruire: mappa a colori con legenda |
+| Chi ama e chi odia l'Italia | A | "Quali paesi amano l'Italia... e quali no?" (format da 450-550 mila) | mappa a colori |
+| Battle royale dei paesi | B | "E se l'Europa facesse una battle royale?" (600-750 mila, il #1 va meglio dei seguiti) | da costruire: conquista dei confini |
+| Vincitori nel tempo | E | "Chi ha vinto i Mondiali dal 1930 a oggi" (336 mila) | da costruire: anno + paesi che si accendono |
+| Il viaggio impossibile | C | "Da Milano a Tokyo a piedi: quanto ci metti?" | da costruire: rotta + omino + contatore |
+| Vai sempre dritto | C | "Da Roma sempre dritto verso est: dove arrivi?" | rotta (elementi con dove) |
+| Dall'altra parte della Terra | C | "Se scavi sotto casa, dove esci?" | da costruire: buco attraverso il globo |
+| Il posto più strano | D | "La terra che nessun paese vuole" (Bir Tawil) | foto + animazioni 2D |
+| Confini assurdi | D | "Il confine che passa in mezzo a un bar" (Baarle) | zoom + disegni 2D |
+| Punto di strozzatura | D | "Se chiudono questo stretto, il mondo si ferma" (Hormuz, Suez) | rotte di navi |
+| Prima e dopo | E | "L'Europa nel 1914 e oggi" | confini nel tempo |
+| Imperi | E | "L'impero romano al massimo: quanto era grande?" | confini nel tempo |
+| Quante Italie ci stanno | F | 28/12 extra | riempi (pronto) |
+| Grande davvero | F | "La Groenlandia all'equatore" | porta (pronto) |
+| Classifica 5->1 | H/E | "I 5 paesi più freddi d'Europa" | globo + contatore |
+| Un giorno sulla Terra | E | "Mentre tu dormi..." | da costruire: notte che avanza |
+| E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
+Nuove idee: guarda ogni notte cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
+quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
+
 ## Ogni notte (2 video)
 1. Scrivi almeno 15 idee nuove (anche dai 10 format sopra, rivisitati, o format mai fatti). Valuta: si capisce in 1 s?
    tiene fino alla fine (numero, sorpresa, domanda)? si vede bene col globo o con un'animazione? Scegli le 2 migliori,
