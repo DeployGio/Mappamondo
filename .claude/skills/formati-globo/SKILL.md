@@ -5,13 +5,13 @@ description: Format nuovi di Mappamondo oltre al "X di ogni paese" (Quante Itali
 
 # Format nuovi col globo (Gio 27/12)
 
-**Gio 28/12 00:07 - DA QUESTA NOTTE i due video del giorno (12 e 16) sono SOLO format nuovi.** Non più "X di ogni paese".
+**Gio 28/12 00:07 - DA QUESTA NOTTE i video del giorno sono SOLO format nuovi (Gio 28/12 00:50: TRE al giorno, 12, 16 e 19).** Non più "X di ogni paese".
 Ogni video fatto apposta per la sua idea: se servono animazioni 2D invece del globo, transizioni tra una cosa e l'altra,
 immagini con animazioni sopra, stile o regia diversi, si adatta tutto. Copertina adattata al format.
 Escono solo video fatti bene, senza errori. Cercare tantissime idee, sceglierne una che convince, poi automatizzare.
 
 **Gio 28/12 00:41: "devi cambiare ogni volta, non lo stesso video".** Ogni video deve SEMBRARE diverso, non solo cambiare tema:
-idea, look e animazione nuovi. I due video dello stesso giorno mai con lo stesso attrezzo o lo stesso look, e mai un format
+idea, look e animazione nuovi. I video dello stesso giorno mai con lo stesso attrezzo o lo stesso look, e mai un format
 dei 3 giorni prima. Le sagome sul globo (riempi/porta) al massimo in un video ogni 3 giorni: "Quante Italie" è uscito il 28/12
 (extra delle 00:50), quindi niente riempi/porta fino al 31/12 compreso. Se serve un attrezzo nuovo, si costruisce (vedi sotto).
 
@@ -55,7 +55,7 @@ Ogni notte si ragiona come un autore: "questa idea sarebbe figa, facciamola", po
 (o se ne costruisce uno). Nel copione metti `"format": "<nome del format>"` e `"look": "<famiglia di look>"`,
 così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia git) e variano.
 
-### Famiglie di look (mai la stessa nei 2 video del giorno, mai 2 giorni di fila)
+### Famiglie di look (mai la stessa in 2 video dello stesso giorno, mai 2 giorni di fila)
 - **A. Mappa a colori**: tanti paesi colorati insieme con legenda (vietato/permesso, ama/odia, sì/no).
 - **B. Simulazione**: i paesi si muovono, conquistano, si scontrano (battle royale, "e se...").
 - **C. Viaggio**: una rotta disegnata, un omino o un mezzo che la percorre, contatori di giorni/km.
@@ -88,10 +88,10 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 Nuove idee: guarda ogni notte cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
 quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
 
-## Ogni notte (2 video)
+## Ogni notte (3 video: 12, 16, 19)
 1. Scrivi almeno 15 idee nuove (anche dai 10 format sopra, rivisitati, o format mai fatti). Valuta: si capisce in 1 s?
-   tiene fino alla fine (numero, sorpresa, domanda)? si vede bene col globo o con un'animazione? Scegli le 2 migliori,
-   di format DIVERSI tra loro e dai 2 giorni prima (guarda `data/copioni_pronti/` e lo storico). Scrivi le idee scartate nell'`angolo`.
+   tiene fino alla fine (numero, sorpresa, domanda)? si vede bene col globo o con un'animazione? Scegli le 3 migliori,
+   di format e look DIVERSI tra loro e dai 2 giorni prima (guarda `data/copioni_pronti/` e lo storico). Scrivi le idee scartate nell'`angolo`.
 2. Copione: aggancio nella prima frase (niente intro), frasi corte, crescendo, finale con domanda. Numeri VERI con fonte.
 3. Copertina adattata: `"copertina": ["RIGA 1", "RIGA 2"]` (max ~12 caratteri a riga), `"copertina_etichetta": "QUANTE ITALIE?"`
    (bollino in alto, "" = niente) e `"copertina_secondo": <s>` = il momento più forte (es. il contatore arrivato sulla Russia).
