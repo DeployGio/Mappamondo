@@ -1,0 +1,681 @@
+{
+ "argomento": "Le leggende del calcio di ogni paese",
+ "angolo": "10 idee valutate (guerriero più temuto, leggende del calcio, soldi più strani, superstizione, gesto che è un insulto, giocattolo, record mondiale, arma più strana, treno più incredibile, mestiere che non esiste altrove): scelte le leggende del calcio, tutti hanno un preferito e litigano nei commenti; elenco lungo delle 16 con 1-5 nomi per paese e cinque italiani alla fine",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "sport",
+ "soggetto": "persone",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-27",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Chi è il più forte di sempre?",
+ "copione": {
+  "filo_narrativo": "campioni di ieri e di oggi, finale Italia con cinque leggende",
+  "titolo": "Le leggende del calcio di ogni paese ⚽🌍",
+  "descrizione": "Le leggende del calcio di ogni paese: Messi, Pelé, Zidane, Cristiano Ronaldo, il campione diventato presidente... e in Italia sono cinque! Chi è il più forte di sempre? Scrivilo nei commenti!\n\n#shorts #calcio #messi #ronaldo #curiosità",
+  "tag": [
+   "calcio",
+   "leggende del calcio",
+   "messi",
+   "maradona",
+   "cristiano ronaldo",
+   "pelé",
+   "zidane",
+   "totti",
+   "baggio",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-10",
+  "copertina": [
+   "LEGGENDE",
+   "DEL CALCIO"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "Pelé": "Pelè",
+   "Messi": "Mèssi",
+   "Ronaldinho": "Ronaldìgno",
+   "Neymar": "Nèimar",
+   "Weah": "Ueà",
+   "Mbappé": "Embappè",
+   "Platini": "Platinì",
+   "Zidane": "Zidàn",
+   "Yashin": "Iàscin",
+   "Beckham": "Bècam",
+   "Kane": "Kèin",
+   "Cruijff": "Cròif",
+   "Yamal": "Iamàl",
+   "Iniesta": "Inièsta",
+   "Salah": "Salà",
+   "Eusébio": "Eusèbio"
+  },
+  "ricerca": {
+   "fatti": [
+    "Maradona: gol con la mano ('mano de Dios') contro l'Inghilterra ai Mondiali 1986",
+    "George Weah: Pallone d'Oro 1995, presidente della Liberia dal 2018 al 2024",
+    "Pelé: unico giocatore con tre Mondiali vinti (1958, 1962, 1970)",
+    "Lev Yashin: Pallone d'Oro 1963, unico portiere ad averlo vinto",
+    "Zidane: espulso nella finale dei Mondiali 2006 per una testata a Materazzi",
+    "Harry Kane: Pallone d'Oro 2026",
+    "Cruijff: la finta 'Cruijff turn' dei Mondiali 1974 porta il suo nome",
+    "Lamine Yamal (nato il 13 luglio 2007): campione del mondo con la Spagna nel 2026, a 19 anni",
+    "Cristiano Ronaldo: più di 900 gol in carriera",
+    "Mohamed Salah: soprannominato il faraone / re d'Egitto",
+    "Baggio, Buffon, Totti, Del Piero e Maldini: Baggio Pallone d'Oro 1993, gli altri nella storia di Juventus, Roma e Milan"
+   ],
+   "fonti": [
+    "https://www.dailysabah.com/sports/football/every-ballon-dor-winner-football-holy-grail-from-1956-present",
+    "https://www.si.com/soccer/ballon-dor-2026-winners-full-list",
+    "https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy",
+    "https://www.beinsports.com/en-us/soccer/articles-video/the-curses-that-kept-lamine-yamal-and-kylian-mbapp%C3%A9-from-winning-the-2026-ballon-d-or-2026-10-27",
+    "https://www.si.com/soccer/ballon-dor-all-time-most-wins"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "L'Argentina ha Messi e Maradona, che segnò con la mano.",
+    "cosa_si_vede": "Argentina",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Argentina",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Messi",
+        "cerca": "Lionel Messi 20180626",
+        "alternative": [
+         "Lionel Messi 2018",
+         "Lionel Messi Argentina"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Maradona",
+        "cerca": "Diego Maradona Argentina 1986 cup Azteca Stadium",
+        "alternative": [
+         "Maradona 1986 vs italy",
+         "Maradona-Mundial 86 con la copa",
+         "Diego Maradona Argentina"
+        ],
+        "anim": "pop",
+        "nota": "LA MANO DI DIO",
+        "suono": "celebration-applause-small",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Liberia ha Weah: da Pallone d'Oro a presidente.",
+    "cosa_si_vede": "Liberia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Liberia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Weah",
+        "cerca": "George Weah in 2019 (cropped)",
+        "alternative": [
+         "President George Weah in 2019 (cropped)",
+         "George Weah"
+        ],
+        "anim": "pop",
+        "nota": "PRESIDENTE",
+        "suono": "notification-success-fanfare",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Brasile ha Ronaldo, Ronaldinho, Neymar e Pelé, l'unico con tre Mondiali vinti.",
+    "cosa_si_vede": "Brasile",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Brasile",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Ronaldo",
+        "cerca": "Ronaldo 2002 cropped",
+        "alternative": [
+         "Ronaldo Brazil 2002",
+         "Ronaldo Nazário"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Ronaldinho",
+        "cerca": "Ronaldinho",
+        "alternative": [
+         "Ronaldinho Barça-Hearts",
+         "Ronaldinho Gaúcho"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Neymar",
+        "cerca": "Neymar Junior Brazil Austria June 2018",
+        "alternative": [
+         "20180610 FIFA Friendly Match Austria vs. Brazil Neymar 850 1705",
+         "Neymar Brazil"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Pelé",
+        "cerca": "Pelé 1960",
+        "alternative": [
+         "Pelé 1960 darker scan",
+         "Pelé Brazil 1970"
+        ],
+        "anim": "pop",
+        "nota": "3 MONDIALI",
+        "suono": "notification-success-sparkle",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Russia ha Yashin, l'unico portiere con il Pallone d'Oro.",
+    "cosa_si_vede": "Russia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Russia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Yashin",
+        "cerca": "Lev Yashin 1966",
+        "alternative": [
+         "Lev Yashin 1960b",
+         "Lev Yashin"
+        ],
+        "anim": "pop",
+        "nota": "RAGNO NERO",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Francia ha Platini, Mbappé e Zidane, espulso in finale per una testata.",
+    "cosa_si_vede": "Francia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Francia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Platini",
+        "cerca": "Michel Platini 2008",
+        "alternative": [
+         "Michel Platini 2010 (cropped)",
+         "Michel Platini"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Mbappé",
+        "cerca": "Kylian Mbappe France v Morocco 9 July 2026",
+        "alternative": [
+         "Kylian Mbappé World Cup",
+         "Kylian Mbappé"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Zidane",
+        "cerca": "Zinedine zidane wcf 2006",
+        "alternative": [
+         "Zinedine zidane wcf 2006-edit",
+         "Zinedine Zidane"
+        ],
+        "anim": "pop",
+        "nota": "CHE TESTATA!",
+        "suono": "impact-heavy-soft",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Regno Unito ha Beckham e Kane, Pallone d'Oro 2026.",
+    "cosa_si_vede": "Regno Unito",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Regno Unito",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Beckham",
+        "cerca": "David Beckham",
+        "alternative": [
+         "David Beckham England",
+         "David Beckham LA Galaxy"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Kane",
+        "cerca": "Harry Kane England",
+        "alternative": [
+         "Harry Kane 2018",
+         "Harry Kane"
+        ],
+        "anim": "pop",
+        "nota": "ORO 2026",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "L'Egitto ha Salah, il faraone.",
+    "cosa_si_vede": "Egitto",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Egitto",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Salah",
+        "cerca": "Mohamed Salah 2018",
+        "alternative": [
+         "Mohamed Salah Egypt",
+         "Mohamed Salah"
+        ],
+        "anim": "pop",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "I Paesi Bassi hanno Van Basten e Cruijff, con la finta che porta il suo nome.",
+    "cosa_si_vede": "Paesi Bassi",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Paesi Bassi",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Van Basten",
+        "cerca": "Marco van Basten EK voetbal 1988",
+        "alternative": [
+         "Marco van Basten Bestanddeelnr 934-2661",
+         "Marco van Basten"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Cruijff",
+        "cerca": "Johan Cruyff en 1974",
+        "alternative": [
+         "Johan Cruijff (1974)",
+         "Johan Cruijff in actie 1974"
+        ],
+        "anim": "pop",
+        "nota": "CHE FINTA!",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Portogallo ha Eusébio e Cristiano Ronaldo: più di 900 gol.",
+    "cosa_si_vede": "Portogallo",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Portogallo",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Eusébio",
+        "cerca": "Eusébio in actie, Bestanddeelnr 917-7451",
+        "alternative": [
+         "Aankomst Benfica op Schiphol, Eusébio",
+         "Eusébio Benfica"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Cristiano Ronaldo",
+        "cerca": "Cristiano Ronaldo 2018",
+        "alternative": [
+         "Cristiano Ronaldo Portugal 2018",
+         "Cristiano Ronaldo Portugal"
+        ],
+        "anim": "pop",
+        "nota": "900 GOL",
+        "suono": "data-number-land",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Spagna ha Iniesta e Yamal, campione del mondo a 19 anni.",
+    "cosa_si_vede": "Spagna",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Spagna",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Iniesta",
+        "cerca": "Andrés Iniesta",
+        "alternative": [
+         "Andrés Iniesta Spain Euro 2012",
+         "Andres Iniesta"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Yamal",
+        "cerca": "Lamine Yamal in 2025",
+        "alternative": [
+         "Lamine Yamal",
+         "Lamine Yamal Spain"
+        ],
+        "anim": "pop",
+        "nota": "A 19 ANNI",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha Totti, Del Piero, Maldini, Buffon e Baggio, il Divin Codino. Chi è il più forte di sempre? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Totti",
+        "cerca": "Francesco Totti - 2013 - AS Roma",
+        "alternative": [
+         "Francesco Totti"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Del Piero",
+        "cerca": "Alessandro Del Piero Juventus",
+        "alternative": [
+         "Juventus v Chievo, 5 April 2009 - Alessandro Del Piero (1)",
+         "Alessandro Del Piero 2008 cropped"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Maldini",
+        "cerca": "Paolo Maldini 2009",
+        "alternative": [
+         "Paolo Maldini-2",
+         "Paolo Maldini"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Buffon",
+        "cerca": "Gianluigi Buffon 2012",
+        "alternative": [
+         "Gianluigi Buffon Euro 2012 final 01",
+         "Gianluigi Buffon"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "Baggio",
+        "cerca": "Roberto Baggio cropped",
+        "alternative": [
+         "Roberto Baggio - Italia '90",
+         "Roberto Baggio"
+        ],
+        "anim": "pop",
+        "nota": "DIVIN CODINO",
+        "suono": "celebration-applause-big",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

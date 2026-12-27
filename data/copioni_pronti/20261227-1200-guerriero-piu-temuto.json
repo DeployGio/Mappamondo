@@ -1,0 +1,595 @@
+{
+ "argomento": "Il guerriero più temuto di ogni paese",
+ "angolo": "10 idee valutate (guerriero più temuto, leggende del calcio, soldi più strani, superstizione, gesto che è un insulto, giocattolo, record mondiale, arma più strana, treno più incredibile, mestiere che non esiste altrove): scelto il guerriero, tutti lo riconoscono, ogni tappa ha un fatto da 'davvero?' (ali sulla schiena, maschera da demone, esercito di sole donne) e l'Italia chiude con gladiatore e legionario",
+ "formato": "atlante mondo",
+ "scala": "mondo",
+ "presentazione": "elenco",
+ "ordine": "fisso",
+ "formula": "B",
+ "stile": "ritaglio",
+ "famiglia": "guerrieri",
+ "soggetto": "persone",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-27",
+ "voce": "",
+ "controlli": true,
+ "camera_fluida": true,
+ "una_alla_volta": false,
+ "domanda_finale": "Chi vincerebbe?",
+ "copione": {
+  "filo_narrativo": "guerrieri veri di ogni continente, finale Italia con gladiatore e legionario",
+  "titolo": "Il guerriero più temuto di ogni paese ⚔️🌍",
+  "descrizione": "Il guerriero più temuto di ogni paese: gli ussari con le ali, il samurai con la maschera da demone, l'esercito di sole donne... e in Italia il gladiatore e il legionario! Chi vincerebbe? Scrivilo nei commenti!\n\n#shorts #guerrieri #storia #curiosità #mondo",
+  "tag": [
+   "guerrieri",
+   "samurai",
+   "vichinghi",
+   "spartani",
+   "gladiatore",
+   "legionario",
+   "ussari alati",
+   "zulu",
+   "storia",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Energica-06",
+  "copertina": [
+   "GUERRIERI",
+   "TEMUTI"
+  ],
+  "durata_max": 70,
+  "pronuncia": {
+   "ussari": "ùssari",
+   "samurai": "samurài",
+   "agojie": "agogìe",
+   "gurkha": "gùrca",
+   "maori": "maòri",
+   "zulu": "zùlu",
+   "Geronimo": "Gerònimo",
+   "Gengis": "Gènghis",
+   "Apache": "apàce",
+   "kukri": "kùkri"
+  },
+  "ricerca": {
+   "fatti": [
+    "Ussari alati polacchi: cavalleria pesante con ali di piume montate sulla schiena o sulla sella",
+    "Samurai: la maschera menpo aveva spesso l'aspetto di un demone o di un volto feroce",
+    "Agojie (Dahomey, oggi Benin): reggimento militare interamente femminile",
+    "Guerrieri giaguaro aztechi: vestiti con pelle di giaguaro, puntavano a catturare i nemici vivi",
+    "Gurkha del Nepal: soldati famosi per il coltello ricurvo kukri",
+    "Spartani: l'addestramento (agoghé) cominciava a sette anni",
+    "Zulu: a Isandlwana (1879) sconfissero l'esercito britannico armati soprattutto di lance e scudi",
+    "Haka maori: lingua fuori e occhi spalancati per intimidire il nemico",
+    "Geronimo: nel 1886 lo inseguivano circa 5.000 soldati americani, un quarto dell'esercito",
+    "Mongoli: arcieri che tiravano dal cavallo al galoppo, impero di Gengis Khan",
+    "Legionari: marcia di addestramento di 20 miglia romane (circa 30 km) in cinque ore, secondo Vegezio"
+   ],
+   "fonti": [
+    "https://www.ancientpages.com/2016/02/14/winged-hussars-facts-and-history-about-the-polish-warriors-their-armor-and-military-tactics",
+    "https://www.smithsonianmag.com/history/real-warriors-woman-king-dahomey-agojie-amazons-180980750/",
+    "https://www.nationalgeographic.com/history/article/the-true-story-of-the-women-warriors-of-dahomey",
+    "https://www.history.com/articles/geronimo",
+    "https://www.history.com/articles/7-things-you-may-not-know-about-geronimo",
+    "https://imperiumromanum.pl/en/article/how-did-the-romans-march/",
+    "https://www.worldhistory.org/collection/63/elite-warriors-in-history/"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "La Polonia ha gli ussari alati: andavano in battaglia con le ali sulla schiena.",
+    "cosa_si_vede": "Polonia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Polonia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "ussari alati",
+        "cerca": "Winged hussar, historical reconstruction",
+        "alternative": [
+         "Polish winged armour (29363797043)",
+         "Lithuanian Winged Hussar from 1645",
+         "Polish winged hussar armour"
+        ],
+        "anim": "pop",
+        "nota": "CON LE ALI",
+        "suono": "swish-soft"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Giappone ha il samurai, con la maschera da demone.",
+    "cosa_si_vede": "Giappone",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Giappone",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "samurai",
+        "cerca": "Suit of Armor Samurai Museum Berlin",
+        "alternative": [
+         "Samurai armor - Hancock Historical Museum",
+         "Armadura Samurai - Museo Edo-Tokio",
+         "samurai armour"
+        ],
+        "anim": "pop",
+        "nota": "UN DEMONE?",
+        "suono": "bass-sub-drop-medium"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Benin aveva le agojie, un esercito di sole donne.",
+    "cosa_si_vede": "Benin",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Benin",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "agojie",
+        "cerca": "Tassi Hangbe Statue",
+        "alternative": [
+         "Dahomey amazons",
+         "Amazone statue Cotonou"
+        ],
+        "anim": "pop",
+        "nota": "SOLO DONNE",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Norvegia ha il vichingo, terrore dei mari.",
+    "cosa_si_vede": "Norvegia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Norvegia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "vichingo",
+        "cerca": "Viking warrior reenactor",
+        "alternative": [
+         "Rekonstrukcija vikinškog ratnika iz Norveške 10. stoljeća",
+         "00137 wiking, sanok",
+         "Viking reenactment warrior"
+        ],
+        "anim": "pop",
+        "suono": "props-splash"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Messico ha il guerriero giaguaro: catturava i nemici vivi.",
+    "cosa_si_vede": "Messico",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Messico",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "guerriero giaguaro",
+        "cerca": "Jaguar warrior",
+        "alternative": [
+         "Guerrera jaguar",
+         "Jaguar warrior aztec"
+        ],
+        "anim": "pop",
+        "nota": "LI VOLEVA VIVI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Grecia ha lo spartano, addestrato da quando aveva sette anni.",
+    "cosa_si_vede": "Grecia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Grecia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "spartano",
+        "cerca": "Leonidas Statue 01",
+        "alternative": [
+         "Leonidas statue Sparta",
+         "Athenian hoplite",
+         "Spartan hoplite"
+        ],
+        "anim": "pop",
+        "nota": "DAI 7 ANNI"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Sudafrica ha lo zulu: con le lance sconfisse i fucili inglesi.",
+    "cosa_si_vede": "Sudafrica",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Sudafrica",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "zulu",
+        "cerca": "Zulu warriors",
+        "alternative": [
+         "Zulu warrior with shield",
+         "Zulu Warrior with Ox-hide Shield MET PCC 9061"
+        ],
+        "anim": "pop",
+        "nota": "LANCE E SCUDO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Nuova Zelanda ha il guerriero maori, che ti spaventa con la lingua.",
+    "cosa_si_vede": "Nuova Zelanda",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Nuova Zelanda",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "guerriero maori",
+        "cerca": "Maori warrior (5178891372)",
+        "alternative": [
+         "Maori warrior (5178322483)",
+         "Maori Warrior sculpture in Auckland (2)",
+         "Maori warrior haka"
+        ],
+        "anim": "pop",
+        "nota": "FA LA LINGUA"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "La Mongolia ha Gengis Khan, con gli arcieri che tiravano al galoppo.",
+    "cosa_si_vede": "Mongolia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Mongolia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Gengis Khan",
+        "cerca": "Genghis Khan Equestrian Statue",
+        "alternative": [
+         "Genghis Khan Equestrian Statue 2011",
+         "Genghis Khan Equestrian Statue, photo by Vaiz Ha"
+        ],
+        "anim": "pop",
+        "bordo": false
+       },
+       {
+        "nome": "arcieri",
+        "cerca": "MongolArcher",
+        "alternative": [
+         "Mongolian horse archer",
+         "Archers at a Mongolian Naadam",
+         "IlkhanidHorseArcher"
+        ],
+        "anim": "pop",
+        "suono": "swipe-fast-firm"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Gli Stati Uniti hanno Geronimo, l'Apache inseguito da cinquemila soldati.",
+    "cosa_si_vede": "Stati Uniti",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Stati Uniti",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "Geronimo",
+        "cerca": "Geronimo Apache chief",
+        "alternative": [
+         "Geronimo (Guiyatle), Apache - DPLA",
+         "Geronimo LCCN2004672097",
+         "Geronimo by Silas Orlando Trippe, 1891"
+        ],
+        "anim": "pop",
+        "nota": "INAFFERRABILE",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "Il Nepal ha il gurkha, con il coltello ricurvo.",
+    "cosa_si_vede": "Nepal",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Nepal",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "gurkha",
+        "cerca": "Gurkha soldier kukri",
+        "alternative": [
+         "Gurkha statue London",
+         "Nepal Army (30981244392)",
+         "Gurkhas soldier"
+        ],
+        "anim": "pop",
+        "nota": "SEMPRE CON SÉ",
+        "suono": "cinematic-metal-big",
+        "bordo": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "testo": "E l'Italia ha il gladiatore e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
+    "cosa_si_vede": "Italia",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "atlante",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": "",
+      "luogo1": {
+       "nome": "Italia",
+       "lon": 0,
+       "lat": 0
+      },
+      "elementi": [
+       {
+        "nome": "gladiatore",
+        "cerca": "Gladiator Reenactment - Roman Festival at Augusta Raurica - August 2013",
+        "alternative": [
+         "gladiator reenactor",
+         "murmillo gladiator"
+        ],
+        "anim": "pop"
+       },
+       {
+        "nome": "legionario romano",
+        "cerca": "Roman Legionary Reenactor, Butser Roman Villa",
+        "alternative": [
+         "Roman legionary reenactor",
+         "Roman legionary"
+        ],
+        "anim": "pop",
+        "nota": "30 KM IN 5 ORE",
+        "suono": "cinematic-drum-big"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
