@@ -28,7 +28,7 @@
    "gladiatore",
    "legionario",
    "ussari alati",
-   "zulu",
+   "masai",
    "storia",
    "curiosità",
    "shorts"
@@ -43,13 +43,12 @@
    "ussari": "ùssari",
    "samurai": "samurài",
    "agojie": "agogìe",
-   "gurkha": "gùrca",
    "maori": "maòri",
-   "zulu": "zùlu",
+   "masai": "masài",
    "Geronimo": "Gerònimo",
    "Gengis": "Gènghis",
    "Apache": "apàce",
-   "kukri": "kùkri"
+   "legionario": "legionàrio"
   },
   "ricerca": {
    "fatti": [
@@ -57,9 +56,9 @@
     "Samurai: la maschera menpo aveva spesso l'aspetto di un demone o di un volto feroce",
     "Agojie (Dahomey, oggi Benin): reggimento militare interamente femminile",
     "Guerrieri giaguaro aztechi: vestiti con pelle di giaguaro, puntavano a catturare i nemici vivi",
-    "Gurkha del Nepal: soldati famosi per il coltello ricurvo kukri",
     "Spartani: l'addestramento (agoghé) cominciava a sette anni",
-    "Zulu: a Isandlwana (1879) sconfissero l'esercito britannico armati soprattutto di lance e scudi",
+    "Masai: la caccia al leone con la lancia era una prova tradizionale dei giovani guerrieri",
+    "Colosseo: conteneva circa 50.000 spettatori",
     "Haka maori: lingua fuori e occhi spalancati per intimidire il nemico",
     "Geronimo: nel 1886 lo inseguivano circa 5.000 soldati americani, un quarto dell'esercito",
     "Mongoli: arcieri che tiravano dal cavallo al galoppo, impero di Gengis Khan",
@@ -72,6 +71,8 @@
     "https://www.history.com/articles/geronimo",
     "https://www.history.com/articles/7-things-you-may-not-know-about-geronimo",
     "https://imperiumromanum.pl/en/article/how-did-the-romans-march/",
+    "https://www.worldhistory.org/colosseum/",
+    "https://www.ancient-origins.net/maasai",
     "https://www.worldhistory.org/collection/63/elite-warriors-in-history/"
    ]
   },
@@ -104,23 +105,23 @@
       "elementi": [
        {
         "nome": "ussari alati",
-        "cerca": "Winged hussar, historical reconstruction",
+        "cerca": "intitle:\"Winged hussar, historical reconstruction\"",
         "alternative": [
-         "Polish winged armour (29363797043)",
-         "Lithuanian Winged Hussar from 1645",
-         "Polish winged hussar armour"
+         "intitle:\"Polish winged armour\"",
+         "Lithuanian Winged Hussar from 1645"
         ],
         "anim": "pop",
         "nota": "CON LE ALI",
-        "suono": "swish-soft"
+        "suono": "swish-soft",
+        "bordo": false
        }
       ]
      }
     ]
    },
    {
-    "testo": "Il Giappone ha il samurai, con la maschera da demone.",
-    "cosa_si_vede": "Giappone",
+    "testo": "Gli Stati Uniti hanno Geronimo, l'Apache inseguito da cinquemila soldati.",
+    "cosa_si_vede": "Stati Uniti",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -139,22 +140,20 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Giappone",
+       "nome": "Stati Uniti",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "samurai",
-        "cerca": "Suit of Armor Samurai Museum Berlin",
+        "nome": "Geronimo",
+        "cerca": "Geronimo Apache chief",
         "alternative": [
-         "Samurai armor - Hancock Historical Museum",
-         "Armadura Samurai - Museo Edo-Tokio",
-         "samurai armour"
+         "Geronimo (Goyathlay), a Chiricahua Apache, full-length, kneeling with rifle, 1887"
         ],
         "anim": "pop",
-        "nota": "UN DEMONE?",
-        "suono": "bass-sub-drop-medium"
+        "nota": "INAFFERRABILE",
+        "bordo": false
        }
       ]
      }
@@ -190,7 +189,6 @@
         "nome": "agojie",
         "cerca": "Tassi Hangbe Statue",
         "alternative": [
-         "Dahomey amazons",
          "Amazone statue Cotonou"
         ],
         "anim": "pop",
@@ -229,14 +227,14 @@
       "elementi": [
        {
         "nome": "vichingo",
-        "cerca": "Viking warrior reenactor",
+        "cerca": "intitle:\"Rekonstrukcija vikinškog ratnika\"",
         "alternative": [
          "Rekonstrukcija vikinškog ratnika iz Norveške 10. stoljeća",
-         "00137 wiking, sanok",
-         "Viking reenactment warrior"
+         "00137 wiking, sanok"
         ],
         "anim": "pop",
-        "suono": "props-splash"
+        "suono": "props-splash",
+        "bordo": false
        }
       ]
      }
@@ -272,8 +270,7 @@
         "nome": "guerriero giaguaro",
         "cerca": "Jaguar warrior",
         "alternative": [
-         "Guerrera jaguar",
-         "Jaguar warrior aztec"
+         "Jaguar Knight Head"
         ],
         "anim": "pop",
         "nota": "LI VOLEVA VIVI"
@@ -312,9 +309,7 @@
         "nome": "spartano",
         "cerca": "Leonidas Statue 01",
         "alternative": [
-         "Leonidas statue Sparta",
-         "Athenian hoplite",
-         "Spartan hoplite"
+         "Leonidas statue Sparta"
         ],
         "anim": "pop",
         "nota": "DAI 7 ANNI"
@@ -324,8 +319,8 @@
     ]
    },
    {
-    "testo": "Il Sudafrica ha lo zulu: con le lance sconfisse i fucili inglesi.",
-    "cosa_si_vede": "Sudafrica",
+    "testo": "Il Kenya ha il masai: cacciava i leoni a piedi, con la lancia.",
+    "cosa_si_vede": "Kenya",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -344,20 +339,21 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Sudafrica",
+       "nome": "Kenya",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "zulu",
-        "cerca": "Zulu warriors",
+        "nome": "masai",
+        "cerca": "intitle:\"Maasai warrior portrait\"",
         "alternative": [
-         "Zulu warrior with shield",
-         "Zulu Warrior with Ox-hide Shield MET PCC 9061"
+         "Maasai warrior portrait",
+         "Maasai warrior"
         ],
         "anim": "pop",
-        "nota": "LANCE E SCUDO"
+        "nota": "CACCIA LEONI",
+        "bordo": false
        }
       ]
      }
@@ -391,14 +387,14 @@
       "elementi": [
        {
         "nome": "guerriero maori",
-        "cerca": "Maori warrior (5178891372)",
+        "cerca": "intitle:\"New Zealand Maori Culture 009\"",
         "alternative": [
-         "Maori warrior (5178322483)",
-         "Maori Warrior sculpture in Auckland (2)",
-         "Maori warrior haka"
+         "intitle:\"New Zealand Maori Culture 001\"",
+         "New Zealand Maori Culture 009"
         ],
         "anim": "pop",
-        "nota": "FA LA LINGUA"
+        "nota": "FA LA LINGUA",
+        "bordo": false
        }
       ]
      }
@@ -434,30 +430,20 @@
         "nome": "Gengis Khan",
         "cerca": "Genghis Khan Equestrian Statue",
         "alternative": [
-         "Genghis Khan Equestrian Statue 2011",
          "Genghis Khan Equestrian Statue, photo by Vaiz Ha"
         ],
         "anim": "pop",
+        "nota": "IL CONDOTTIERO",
+        "suono": "swipe-fast-firm",
         "bordo": false
-       },
-       {
-        "nome": "arcieri",
-        "cerca": "MongolArcher",
-        "alternative": [
-         "Mongolian horse archer",
-         "Archers at a Mongolian Naadam",
-         "IlkhanidHorseArcher"
-        ],
-        "anim": "pop",
-        "suono": "swipe-fast-firm"
        }
       ]
      }
     ]
    },
    {
-    "testo": "Gli Stati Uniti hanno Geronimo, l'Apache inseguito da cinquemila soldati.",
-    "cosa_si_vede": "Stati Uniti",
+    "testo": "Il Giappone ha il samurai, con la maschera da demone.",
+    "cosa_si_vede": "Giappone",
     "ricerca_video": "",
     "ricerche_alternative": [],
     "visuals": [
@@ -476,72 +462,28 @@
       "ora_da": "",
       "ora_a": "",
       "luogo1": {
-       "nome": "Stati Uniti",
+       "nome": "Giappone",
        "lon": 0,
        "lat": 0
       },
       "elementi": [
        {
-        "nome": "Geronimo",
-        "cerca": "Geronimo Apache chief",
+        "nome": "samurai",
+        "cerca": "intitle:\"Armadura Samurai - Museo Edo-Tokio\"",
         "alternative": [
-         "Geronimo (Guiyatle), Apache - DPLA",
-         "Geronimo LCCN2004672097",
-         "Geronimo by Silas Orlando Trippe, 1891"
+         "Armadura Samurai - Museo Edo-Tokio",
+         "samurai armour"
         ],
         "anim": "pop",
-        "nota": "INAFFERRABILE",
-        "bordo": false
+        "nota": "UN DEMONE?",
+        "suono": "bass-sub-drop-medium"
        }
       ]
      }
     ]
    },
    {
-    "testo": "Il Nepal ha il gurkha, con il coltello ricurvo.",
-    "cosa_si_vede": "Nepal",
-    "ricerca_video": "",
-    "ricerche_alternative": [],
-    "visuals": [
-     {
-      "tipo": "atlante",
-      "righe": [],
-      "sotto": "",
-      "cerca": "",
-      "didascalia": "",
-      "valore": 0,
-      "luogo2": {
-       "nome": "",
-       "lon": 0,
-       "lat": 0
-      },
-      "ora_da": "",
-      "ora_a": "",
-      "luogo1": {
-       "nome": "Nepal",
-       "lon": 0,
-       "lat": 0
-      },
-      "elementi": [
-       {
-        "nome": "gurkha",
-        "cerca": "Gurkha soldier kukri",
-        "alternative": [
-         "Gurkha statue London",
-         "Nepal Army (30981244392)",
-         "Gurkhas soldier"
-        ],
-        "anim": "pop",
-        "nota": "SEMPRE CON SÉ",
-        "suono": "cinematic-metal-big",
-        "bordo": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "testo": "E l'Italia ha il gladiatore e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
+    "testo": "E l'Italia ha il gladiatore, che combatteva davanti a cinquantamila persone, e il legionario romano: marciava per trenta chilometri in cinque ore. Chi vincerebbe? Scrivilo nei commenti.",
     "cosa_si_vede": "Italia",
     "ricerca_video": "",
     "ricerche_alternative": [],
@@ -568,19 +510,22 @@
       "elementi": [
        {
         "nome": "gladiatore",
-        "cerca": "Gladiator Reenactment - Roman Festival at Augusta Raurica - August 2013",
+        "cerca": "intitle:\"Mirmillon\"",
         "alternative": [
-         "gladiator reenactor",
-         "murmillo gladiator"
+         "Mirmillon",
+         "murmillo gladiator",
+         "Gladiator Reenactment - Roman Festival at Augusta Raurica"
         ],
-        "anim": "pop"
+        "anim": "pop",
+        "nota": "AL COLOSSEO",
+        "bordo": false
        },
        {
         "nome": "legionario romano",
         "cerca": "Roman Legionary Reenactor, Butser Roman Villa",
         "alternative": [
-         "Roman legionary reenactor",
-         "Roman legionary"
+         "Wells 0706 054",
+         "Roman legionary reenactor"
         ],
         "anim": "pop",
         "nota": "30 KM IN 5 ORE",
