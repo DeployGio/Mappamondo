@@ -188,3 +188,10 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 
 ## Regole
 - Ogni miglioramento va scritto qui subito.
+
+## Globo 3D coi dati veri delle altezze (prova "oceani svuotati", 28/12)
+- Dati: tessere AWS terrarium z5 (`s3.amazonaws.com/elevation-tiles-prod/terrarium/5/x/y.png`, h=R*256+G+B/256-32768), 1024 tessere in 1 minuto, rifatte in equirettangolare 4096x2048. Hanno anche i FONDALI: si può alzare o abbassare il mare a piacere (svuotare, allagare).
+- Globo ortografico in numpy: colore calcolato solo sui pixel visibili (0,7 s a fotogramma a 1080x1920), rilievo ombreggiato, terra verde-neve, fondale da sabbia a marrone scuro, acqua più scura dove è profonda, schiuma bianca sulla riva che si muove, bordo d'atmosfera, sole, stelle. Contatore grande in alto che scende con il livello.
+- Ritmo: ogni frase = un salto di livello sulla parola del numero; primi piani sull'Italia (h_it z7) alternati al globo; volo veloce con motion blur verso il punto finale; flash bianco sui cambi grossi.
+- Copertina PRIMA/DOPO: lo stesso globo tagliato in diagonale, metà col mare e metà senza.
+- Codice: project-files mappamondo-prove/codice-oceani/ (globo.py, anim.py, fine.py, cop.py).
