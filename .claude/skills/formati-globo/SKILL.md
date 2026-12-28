@@ -115,7 +115,8 @@ ultima, domanda finale, globo sempre). Parti dall'idea e scegli il modo più bel
 spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando serve. Solo regole di qualità.
 1. Almeno 10 idee; scegli la più forte, di format e look diversi dai video di oggi e dei 2 giorni prima.
 2. Copione: frasi corte, crescendo, numeri VERI con fonte. Aggancio forte nei primi secondi (non per forza una regola fissa).
-3. Copertina adattata: `"copertina": ["RIGA 1", "RIGA 2"]`, `"copertina_etichetta"`, `"copertina_secondo"` (momento più forte).
+3. Copertina FATTA BENE (Gio 28/12 02:38, "le copertine sono importanti"): fotogramma più forte, 2-4 parole enormi,
+   un soggetto chiaro, colori forti; controlla il .jpg a ogni prova, una copertina debole è un errore. Campi: `"copertina": ["RIGA 1", "RIGA 2"]`, `"copertina_etichetta"`, `"copertina_secondo"` (momento più forte).
 4. Prove del motore e controllo dei fotogrammi (foglio di 12-14 fotogrammi + copertina). Massimo 5 prove: correggi solo
    ciò che è sbagliato, non riscrivere tutto. Se resta un errore, il video non esce.
 

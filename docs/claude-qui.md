@@ -15,6 +15,11 @@ Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: di
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
 video controllato prima di uscire, copertina adattata. Le regole vecchie in `archivio/` NON valgono più.
 
+**Gio 28/12 02:38: le COPERTINE sono importanti, vanno fatte bene.** Ogni copertina: il fotogramma più forte del video
+(non uno a caso), 2-4 parole enormi che fanno venire voglia di cliccare, un solo soggetto chiaro, colori forti,
+niente testo piccolo. Guarda sempre il .jpg della prova: se non convince, cambia `copertina_secondo` o il testo,
+oppure disegnala apposta. Una copertina debole conta come un errore.
+
 ## Ogni sessione (alle 10 per le 12, alle 13 per le 15, alle 16 per le 18)
 1. `git pull`. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: almeno 10 idee, scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
