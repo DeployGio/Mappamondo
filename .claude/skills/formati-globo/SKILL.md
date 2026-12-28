@@ -100,7 +100,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Chi ama e chi odia l'Italia | A | "Quali paesi amano l'Italia... e quali no?" (format da 450-550 mila) | mappa a colori |
 | Battle royale dei paesi | B | "E se l'Europa facesse una battle royale?" (600-750 mila, il #1 va meglio dei seguiti) | da costruire: conquista dei confini |
 | Vincitori nel tempo | E | "Chi ha vinto i Mondiali dal 1930 a oggi" (336 mila) | da costruire: anno + paesi che si accendono |
-| Il viaggio impossibile | C | "Da Milano a Tokyo a piedi: quanto ci metti?" | FATTO 28/12 ore 19 (Città del Capo-Magadan): su misura, camminata-lunga |
+| Il viaggio impossibile | C | "Da Milano a Tokyo a piedi: quanto ci metti?" | FATTO 28/12 ore 18 (Città del Capo-Magadan): su misura, camminata-lunga |
 | Vai sempre dritto | C | "Da Roma sempre dritto verso est: dove arrivi?" | rotta (elementi con dove) |
 | Dall'altra parte della Terra | C | "Se scavi sotto casa, dove esci?" | da costruire: buco attraverso il globo |
 | Il posto più strano | D | "La terra che nessun paese vuole" (Bir Tawil) | foto + animazioni 2D |
@@ -118,7 +118,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
 | Pangea al contrario | E | continenti che tornano uniti, puntino sull'Italia | da costruire: deriva dei continenti |
 | Il giro del mondo con... | C | piedi, bici, aereo, luce col cronometro | rotta + cronometro |
-| Cadi in un buco da casa tua | G | spaccato 2D della Terra, omino che cade | FATTO 28/12 ore 16: su misura, buco-sotto-casa |
+| Cadi in un buco da casa tua | G | spaccato 2D della Terra, omino che cade | FATTO 28/12 ore 15: su misura, buco-sotto-casa |
 
 **Gio 28/12 01:14-01:15**: "Dove è vietato Roblox" (mappa a colori con legenda) bocciato: "fa schifo", "non dovevi trovare idee
 diverse?". Le idee devono essere SPETTACOLO (cosa succede, simulazioni, viaggi, sorprese visive), non elenchi di paesi colorati.
