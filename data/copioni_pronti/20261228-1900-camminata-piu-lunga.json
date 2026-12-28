@@ -1,0 +1,302 @@
+{
+ "argomento": "La camminata più lunga del mondo da Città del Capo a Magadan",
+ "angolo": "Notte 28/12 (idee nel copione delle 12). Diorama di carta che scorre, omino che cammina, mappa con la rotta e contatore di giorni.",
+ "formato": "atlante mondo",
+ "format": "Il viaggio impossibile",
+ "look": "C",
+ "scala": "mondo",
+ "presentazione": "racconto",
+ "formula": "B",
+ "famiglia": "viaggi",
+ "soggetto": "luoghi",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-28",
+ "voce": "it-IT-DiegoNeural",
+ "domanda_finale": "Tu fin dove arriveresti?",
+ "copione": {
+  "filo_narrativo": "da Città del Capo a Magadan a piedi: savana, Sahara, piramidi, Caucaso, Siberia; quanto ci vuole; e da Roma",
+  "titolo": "La camminata più lunga del mondo 🥾🌍",
+  "descrizione": "Da Città del Capo a Magadan: 22.000 chilometri a piedi, senza mai prendere una barca. Quanto ci metti? Tu fin dove arriveresti? Scrivilo nei commenti!\n\n#shorts #geografia #viaggi #mappe #curiosità",
+  "tag": [
+   "camminata più lunga del mondo",
+   "viaggi",
+   "geografia",
+   "mappe",
+   "africa",
+   "siberia",
+   "sahara",
+   "a piedi",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Space Walk",
+  "copertina": [
+   "22.000 KM",
+   "A PIEDI"
+  ],
+  "copertina_etichetta": "SENZA BARCHE",
+  "copertina_secondo": 17.6,
+  "durata_max": 72,
+  "pronuncia": {},
+  "ricerca": {
+   "fatti": [
+    "22.387 km a piedi da Città del Capo a Magadan secondo Google Maps",
+    "4.492 ore, 562 giorni a 8 ore al giorno (circa 40 km al giorno)",
+    "16 paesi, tra cui Sudafrica, Botswana, Tanzania, Sudan, Egitto, Siria, Turchia, Georgia, Russia",
+    "Non risulta che qualcuno l'abbia mai completata",
+    "La strada R504 Jakutsk-Magadan è detta Strada delle Ossa; vicino c'è Ojmjakon, oltre 60 sotto zero",
+    "Roma-Magadan circa 13.000 km: a 40 km al giorno circa 325 giorni"
+   ],
+   "fonti": [
+    "https://brilliantmaps.com/longest-walk",
+    "https://explorersweb.com/the-longest-walk-in-the-world/",
+    "https://en.wikipedia.org/wiki/R504_Kolyma_Highway",
+    "https://en.wikipedia.org/wiki/Oymyakon"
+   ]
+  },
+  "su_misura": {
+   "file": "prove/20261228-camminata-lunga.tsx",
+   "suoni": [
+    {
+     "frase": 0,
+     "suono": "foley-paper-slide",
+     "volume": 0.45,
+     "ritardo": 0.05
+    },
+    {
+     "frase": 0,
+     "parola": "lunga",
+     "suono": "writing-marker-draw",
+     "volume": 0.35
+    },
+    {
+     "frase": 0,
+     "parola": "22.000",
+     "suono": "impact-medium-firm",
+     "volume": 0.4
+    },
+    {
+     "frase": 0,
+     "parola": "barca",
+     "suono": "notification-error-soft",
+     "volume": 0.3
+    },
+    {
+     "frase": 1,
+     "suono": "props-page-turn",
+     "volume": 0.4
+    },
+    {
+     "frase": 1,
+     "parola": "cammini",
+     "suono": "props-zip",
+     "volume": 0.35
+    },
+    {
+     "frase": 1,
+     "parola": "8",
+     "suono": "pop-medium-in",
+     "volume": 0.4
+    },
+    {
+     "frase": 2,
+     "suono": "props-page-turn",
+     "volume": 0.4
+    },
+    {
+     "frase": 2,
+     "parola": "elefanti",
+     "suono": "bass-808-short",
+     "volume": 0.35
+    },
+    {
+     "frase": 3,
+     "suono": "foley-paper-slide",
+     "volume": 0.45
+    },
+    {
+     "frase": 3,
+     "parola": "leoni",
+     "suono": "notification-failure-wobble",
+     "volume": 0.35,
+     "ritardo": 0.25
+    },
+    {
+     "frase": 4,
+     "suono": "whoosh-slow-soft",
+     "volume": 0.45
+    },
+    {
+     "frase": 5,
+     "suono": "props-page-turn",
+     "volume": 0.4
+    },
+    {
+     "frase": 5,
+     "parola": "metà",
+     "suono": "sting-playful-short",
+     "volume": 0.3
+    },
+    {
+     "frase": 6,
+     "suono": "foley-paper-slide",
+     "volume": 0.45
+    },
+    {
+     "frase": 6,
+     "parola": "siria",
+     "suono": "impact-light-firm",
+     "volume": 0.4
+    },
+    {
+     "frase": 6,
+     "parola": "turchia",
+     "suono": "foley-wood-touch",
+     "volume": 0.4
+    },
+    {
+     "frase": 6,
+     "parola": "georgia",
+     "suono": "impact-light-hard",
+     "volume": 0.4
+    },
+    {
+     "frase": 6,
+     "parola": "russia",
+     "suono": "impact-medium-soft",
+     "volume": 0.4
+    },
+    {
+     "frase": 7,
+     "suono": "whoosh-slow-medium",
+     "volume": 0.45
+    },
+    {
+     "frase": 7,
+     "parola": "60",
+     "suono": "shimmer-short-soft",
+     "volume": 0.4
+    },
+    {
+     "frase": 7,
+     "parola": "strada",
+     "suono": "foley-wood-touch",
+     "volume": 0.4
+    },
+    {
+     "frase": 8,
+     "suono": "props-page-turn",
+     "volume": 0.4
+    },
+    {
+     "frase": 8,
+     "parola": "magadan",
+     "suono": "celebration-confetti",
+     "volume": 0.4
+    },
+    {
+     "frase": 8,
+     "parola": "risulta",
+     "suono": "pop-large-out",
+     "volume": 0.4
+    },
+    {
+     "frase": 9,
+     "suono": "foley-paper-slide",
+     "volume": 0.45
+    },
+    {
+     "frase": 9,
+     "parola": "quasi",
+     "suono": "data-number-land",
+     "volume": 0.35
+    },
+    {
+     "frase": 10,
+     "parola": "scrivilo",
+     "suono": "pop-large-in",
+     "volume": 0.4
+    }
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Secondo Google Maps, questa è la camminata più lunga del mondo: 22.000 chilometri, e mai una barca.",
+    "cosa_si_vede": "illustration of a man walking with a backpack and a world map",
+    "ricerca_video": "illustration of a man walking with a backpack and a world map",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Parti da Città del Capo, in Sudafrica, e cammini 8 ore al giorno.",
+    "cosa_si_vede": "illustration of a hiker walking with Table Mountain behind",
+    "ricerca_video": "illustration of a hiker walking with Table Mountain behind",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Dopo un mese e mezzo sei tra gli elefanti del Botswana.",
+    "cosa_si_vede": "illustration of elephants in the savanna",
+    "ricerca_video": "illustration of elephants in the savanna",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "In Tanzania dormi con i leoni fuori dalla tenda.",
+    "cosa_si_vede": "illustration of a tent at night and a lion",
+    "ricerca_video": "illustration of a tent at night and a lion",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Poi comincia il Sahara: settimane di sabbia, seguendo il Nilo.",
+    "cosa_si_vede": "illustration of a desert with sand dunes and camels",
+    "ricerca_video": "illustration of a desert with sand dunes and camels",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Quando vedi le piramidi, hai fatto solo metà strada.",
+    "cosa_si_vede": "illustration of the pyramids of Egypt",
+    "ricerca_video": "illustration of the pyramids of Egypt",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Attraversi Siria, Turchia e Georgia, e arrivi in Russia.",
+    "cosa_si_vede": "illustration of snowy mountains",
+    "ricerca_video": "illustration of snowy mountains",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "In Siberia trovi 60 gradi sotto zero, su una strada che si chiama Strada delle Ossa.",
+    "cosa_si_vede": "illustration of a snowy road in a forest",
+    "ricerca_video": "illustration of a snowy road in a forest",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "E dopo 562 giorni sei a Magadan. Non risulta che qualcuno l'abbia mai fatta tutta.",
+    "cosa_si_vede": "illustration of a man arriving at the sea in winter",
+    "ricerca_video": "illustration of a man arriving at the sea in winter",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "E partendo da Roma? A Magadan ci arrivi in quasi un anno.",
+    "cosa_si_vede": "illustration of a man walking near the Colosseum",
+    "ricerca_video": "illustration of a man walking near the Colosseum",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Tu fin dove arriveresti? Scrivilo nei commenti.",
+    "cosa_si_vede": "illustration of a man walking with a backpack",
+    "ricerca_video": "illustration of a man walking with a backpack",
+    "ricerche_alternative": [],
+    "visuals": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "argomento": "Se la Terra smettesse di girare",
+ "angolo": "Notte 28/12, 15 idee: 1 Terra ferma (SCELTA), 2 ghiaccio sciolto, 3 Pangea al contrario, 4 buco sotto casa (SCELTA), 5 camminata più lunga del mondo (SCELTA), 6 giro del mondo con piedi/bici/aereo/luce, 7 e se l'Italia fosse un'isola, 8 Bir Tawil, 9 bar di Baarle, 10 stretto di Hormuz chiuso, 11 un giorno sulla Terra, 12 treno Portogallo-Singapore (treni sospesi: non vero oggi), 13 la Luna più vicina, 14 il punto Nemo, 15 la Terra grande il doppio. L'asteroide lo sta facendo Gio.",
+ "formato": "atlante mondo",
+ "format": "Se la Terra smettesse di girare",
+ "look": "B",
+ "scala": "mondo",
+ "presentazione": "racconto",
+ "formula": "B",
+ "famiglia": "spazio",
+ "soggetto": "luoghi",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-28",
+ "voce": "it-IT-DiegoNeural",
+ "domanda_finale": "Tu dove scapperesti?",
+ "copione": {
+  "filo_narrativo": "la Terra si ferma: prima vola tutto, poi gli oceani vanno ai poli, poi il continente unico, infine l'Italia",
+  "titolo": "E se la Terra smettesse di girare? 🌍🛑",
+  "descrizione": "Se la Terra si fermasse di colpo voleresti via a 1.200 km/h, gli oceani andrebbero ai poli e dalla Sicilia arriveresti in Africa a piedi. Tu dove scapperesti? Scrivilo nei commenti!\n\n#shorts #geografia #terra #spazio #curiosità",
+  "tag": [
+   "terra",
+   "se la terra si fermasse",
+   "geografia",
+   "spazio",
+   "oceani",
+   "scienza",
+   "mappe",
+   "italia",
+   "curiosità",
+   "shorts"
+  ],
+  "musica": "Bald-Mountain",
+  "copertina": [
+   "LA TERRA",
+   "SI FERMA"
+  ],
+  "copertina_etichetta": "E SE...?",
+  "copertina_secondo": 10.5,
+  "durata_max": 72,
+  "pronuncia": {},
+  "ricerca": {
+   "fatti": [
+    "Velocità di rotazione all'equatore 1.667 km/h (Esri); a Roma (41,9 N) circa 1.240 km/h (1.670 x coseno della latitudine)",
+    "Il rigonfiamento dell'acqua all'equatore è alto circa 8 km (Esri)",
+    "Senza rotazione gli oceani migrano verso i poli: due oceani polari e un megacontinente equatoriale (Esri, W. Fraczek)",
+    "Quasi tutto il Canada, l'Europa e la Russia sarebbero coperti dall'oceano del nord (Esri)",
+    "Senza rotazione un giorno durerebbe quanto un anno (Esri)",
+    "Simulazione rifatta con rilievo e fondali veri (AWS Terrain Tiles): Milano sotto circa 1 km d'acqua, canale di Sicilia asciutto"
+   ],
+   "fonti": [
+    "https://www.esri.com/news/arcuser/0610/nospin.html",
+    "https://registry.opendata.aws/terrain-tiles/"
+   ]
+  },
+  "su_misura": {
+   "file": "prove/20261228-terra-ferma.tsx",
+   "suoni": [
+    {
+     "frase": 0,
+     "parola": "fermasse",
+     "suono": "cinematic-metal-big",
+     "volume": 0.32,
+     "ritardo": 0.35
+    },
+    {
+     "frase": 0,
+     "parola": "voleresti",
+     "suono": "whoosh-slow-hard",
+     "volume": 0.38
+    },
+    {
+     "frase": 0,
+     "parola": "1.200",
+     "suono": "data-number-land",
+     "volume": 0.4
+    },
+    {
+     "frase": 1,
+     "suono": "whoosh-medium-medium",
+     "volume": 0.35
+    },
+    {
+     "frase": 1,
+     "parola": "case",
+     "suono": "bass-rumble-medium",
+     "volume": 0.4
+    },
+    {
+     "frase": 1,
+     "parola": "alberi",
+     "suono": "whoosh-fast-hard",
+     "volume": 0.35
+    },
+    {
+     "frase": 1,
+     "parola": "mare",
+     "suono": "props-splash",
+     "volume": 0.45
+    },
+    {
+     "frase": 2,
+     "suono": "move-zoom-out",
+     "volume": 0.35
+    },
+    {
+     "frase": 2,
+     "parola": "8",
+     "suono": "transform-stretch",
+     "volume": 0.3
+    },
+    {
+     "frase": 3,
+     "parola": "scivolerebbe",
+     "suono": "transform-empty",
+     "volume": 0.45
+    },
+    {
+     "frase": 4,
+     "parola": "canada",
+     "suono": "transform-fill",
+     "volume": 0.4
+    },
+    {
+     "frase": 4,
+     "parola": "russia",
+     "suono": "props-splash",
+     "volume": 0.4
+    },
+    {
+     "frase": 4,
+     "parola": "l'europa",
+     "suono": "bass-sub-drop-medium",
+     "volume": 0.35
+    },
+    {
+     "frase": 5,
+     "parola": "fondo",
+     "suono": "riser-1s-soft",
+     "volume": 0.35
+    },
+    {
+     "frase": 5,
+     "parola": "giro",
+     "suono": "shimmer-medium-soft",
+     "volume": 0.35
+    },
+    {
+     "frase": 6,
+     "parola": "sole",
+     "suono": "tone-ding-high",
+     "volume": 0.3
+    },
+    {
+     "frase": 6,
+     "parola": "buio",
+     "suono": "time-clock",
+     "volume": 0.3
+    },
+    {
+     "frase": 7,
+     "suono": "move-zoom-in",
+     "volume": 0.35
+    },
+    {
+     "frase": 7,
+     "parola": "milano",
+     "suono": "pop-large-bubble",
+     "volume": 0.45
+    },
+    {
+     "frase": 7,
+     "parola": "sicilia",
+     "suono": "pop-medium-in",
+     "volume": 0.4
+    },
+    {
+     "frase": 7,
+     "parola": "africa",
+     "suono": "notification-success-pluck",
+     "volume": 0.3
+    },
+    {
+     "frase": 8,
+     "parola": "scrivilo",
+     "suono": "pop-large-in",
+     "volume": 0.4
+    }
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Se la Terra si fermasse di colpo, tu voleresti via a 1.200 chilometri all'ora.",
+    "cosa_si_vede": "planet Earth seen from space",
+    "ricerca_video": "planet Earth seen from space",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "È la velocità a cui gira Roma in questo momento. Case, alberi e mare partirebbero tutti verso est.",
+    "cosa_si_vede": "cartoon city of Rome with the Colosseum and flying houses",
+    "ricerca_video": "cartoon city of Rome with the Colosseum and flying houses",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Poi toccherebbe agli oceani. È la rotazione che li tiene gonfi all'equatore, per 8 chilometri.",
+    "cosa_si_vede": "planet Earth globe with oceans",
+    "ricerca_video": "planet Earth globe with oceans",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Senza, tutta quell'acqua scivolerebbe verso i poli.",
+    "cosa_si_vede": "planet Earth globe with blue oceans",
+    "ricerca_video": "planet Earth globe with blue oceans",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Sparirebbe il Canada. Sparirebbe la Russia. E quasi tutta l'Europa finirebbe sott'acqua.",
+    "cosa_si_vede": "map of the northern hemisphere covered by ocean",
+    "ricerca_video": "map of the northern hemisphere covered by ocean",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "All'equatore invece uscirebbe il fondo del mare: un solo continente, che fa il giro del mondo.",
+    "cosa_si_vede": "brown dry planet globe",
+    "ricerca_video": "brown dry planet globe",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "E un giorno durerebbe un anno: sei mesi di sole, e sei mesi di buio.",
+    "cosa_si_vede": "planet half in light and half in darkness",
+    "ricerca_video": "planet half in light and half in darkness",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "E l'Italia? Milano sarebbe in fondo all'oceano. Ma dalla Sicilia andresti in Africa a piedi.",
+    "cosa_si_vede": "satellite map of Italy",
+    "ricerca_video": "satellite map of Italy",
+    "ricerche_alternative": [],
+    "visuals": []
+   },
+   {
+    "testo": "Tu dove scapperesti? Scrivilo nei commenti.",
+    "cosa_si_vede": "planet Earth seen from space",
+    "ricerca_video": "planet Earth seen from space",
+    "ricerche_alternative": [],
+    "visuals": []
+   }
+  ]
+ }
+}
