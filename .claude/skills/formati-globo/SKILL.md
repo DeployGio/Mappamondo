@@ -30,6 +30,16 @@ Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia all
   La sagoma vera vola da casa sua al punto `a` restando delle misure vere (rotazione sulla sfera: la Groenlandia
   portata all'equatore si vede rimpicciolire). Senza `parola` vola insieme alla camera verso la tappa.
 - Con riempi/porta la camera si allontana da sola (paese intero tra contatore e sottotitoli).
+- `"colora": [{"paese": "Cina", "colore": "#EF4444", "gruppo": "VIETATO"}, ...]` paesi che si accendono a raffica
+  col loro colore, legenda in alto con i conteggi. (Ramo motore claude/project-thread-c67vj2 finché non è unito.)
+- `"impatto": {"a": [12.5, 41.9], "parola": "Roma"}` asteroide visibile in cielo dal primo secondo che scende sul
+  punto, poi flash bianco, scossa dello schermo e cratere che brilla. Suoni automatici (riser, boom, tuono).
+- `"cerchi": [{"km": 1200, "testo": "onda d'urto", "colore": "#FACC15"}]` anelli veri in km attorno all'impatto che
+  si allargano, scritta "1200 KM ONDA D'URTO" in alto, rombo a ogni anello. Una tappa per anello, `span` della
+  tappa adatto all'anello (5 per 90 km, 30 per 1200 km, 130 per il pianeta intero). Esempio completo:
+  motore prove/20261228-prova-asteroide-roma.json (format "E se succedesse?", look spettacolo).
+- Con impatto/cerchi niente regioni colorate né nomi: si vede solo l'evento. Nome della prima tappa ≠ città
+  dell'impatto (se no la camera si tuffa subito e l'asteroide non si vede).
 - Nomi dei paesi = quelli di `video/public/countries.json` del motore (es. "Stati Uniti d'America", "Svizzera").
 
 ## I format
