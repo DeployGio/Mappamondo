@@ -1,39 +1,45 @@
-# Il Mappamondo: lavoro della notte (e dei video chiesti da Gio)
+# Il Mappamondo: come si fa ogni video
 
-**Gio 20/12 23:06:** questo repo serve per pubblicare e contiene le skill per fare il video del canale.
-Ogni giorno escono **tre video, alle 12:00, 16:00 e 19:00** (Zurigo, Gio 28/12 00:50, da oggi 28/12).
-**Gio 28/12 00:07 (vale da questa notte, SUPERA i giri "X di ogni paese"):** solo video DIVERSI, format nuovi che possono
-andare, seguendo `.claude/skills/formati-globo/SKILL.md`. Copertina adattata al format. Ogni video fatto apposta per la sua idea:
-stile, regia, animazioni 2D, transizioni, attrezzi nuovi se servono. Esce solo un video fatto bene, senza errori.
-Le regole vecchie (vero o falso, quiz, 2-3 video al giorno, orari 9/10/13/18, scorte) sono in
-`archivio/` e NON valgono più.
+**Gio 20/12 23:06:** questo repo serve per pubblicare e contiene le skill per fare i video del canale.
 
-## Ogni notte (in quest'ordine)
-1. `git pull`.
-2. Scrivi **3 copioni** per OGGI, il giorno che inizia con questa notte (escono lo stesso giorno: file `AAAAMMGG-1200-slug.json`,
-   `AAAAMMGG-1600-slug.json` e `AAAAMMGG-1900-slug.json` con la data di oggi), con TRE FORMAT (e look) DIVERSI tra loro e diversi dai giorni prima, seguendo
-   **alla lettera** `.claude/skills/formati-globo/SKILL.md` (molte idee, scegli la migliore, attrezzi, copertina, controlli).
-   Qualità e controlli di `.claude/skills/video-mappamondo/SKILL.md` restano validi (foto, voce, 60 fps, niente errori).
-   Niente copioni di riserva o in anticipo: solo i tre di oggi.
-3. Commit e push su `main` (se rifiutato: `git pull --rebase` e riprova).
-4. Se il format ha bisogno di un attrezzo che il motore non ha, costruiscilo nel motore (vedi formati-globo, "Attrezzi nuovi").
-   Lancia la prova del motore per ognuno dei tre (una alla volta: una prova nuova annulla quella in coda) e controlla i fotogrammi (skill, punto 4). Correggi, al massimo una prova in più,
-   push delle correzioni.
-   Se dopo le prove un video ha ancora errori, NON esce: usa per quell'orario un format che ha già un attrezzo provato.
-5. Se i copioni usano solo attrezzi già su `main` del motore, avvia il workflow dei video: `gh api -X POST repos/DeployGio/mappamondo/actions/workflows/giornaliero.yml/dispatches -f ref=main`
-   (riempie solo gli orari delle 12, 16 e 19 se sono liberi, quindi è sicuro). Appena montati, i video si caricano
-   da soli già programmati per il loro orario su YouTube e TikTok (Gio 23/12).
-   Se un copione usa un attrezzo che sta solo nel ramo del motore costruito stanotte, monta quel copione dal ramo:
-   `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo> -f "inputs[canale]=mappamondo" -f "inputs[copione]=<slug>"`
-   (stesso caricamento programmato). Poi scrivi nella discussione Mappamondo che c'è un ramo del motore da unire (unisce Gio).
-Niente miglioramenti automatici, niente rapporti, niente studio dei concorrenti (Gio 20/12): la notte fa solo
-i tre video del giorno, fatti bene e su temi sempre diversi. I miglioramenti si fanno a mano, quando Gio ne parla
-nella discussione Mappamondo.
+**Gio 28/12 02:23-02:24 (SUPERA la notte):** niente più notte. Ogni giorno escono **tre video, alle 12:00, 15:00 e 18:00**
+(Zurigo). Ogni video si fa **nelle 2 ore prima** del suo orario: una sessione parte alle 10, una alle 13, una alle 16
+e fa SOLO il video del suo orario. Deve uscire in tempo: se mancano 5-10 minuti per l'ultima prova si può sfruttare il
+ritardo (caricarlo pochi minuti dopo l'orario va bene), ma l'obiettivo è postarlo all'orario.
+**Massimo 5 prove del motore per video** (Gio 28/12 02:24). Non ricreare tutto il codice a ogni prova: correggi solo
+quello che è sbagliato e riusa gli attrezzi che ci sono già.
+
+**Gio 28/12 00:07 e 02:21:** solo video DIVERSI, format nuovi che possono andare (`.claude/skills/formati-globo/SKILL.md`).
+**Regia libera:** niente regole di forma (come deve iniziare, quanti paesi, Italia ultima, domanda finale, sempre il globo).
+Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: disegni 2D, spazio, spaccati, città disegnate,
+schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
+video controllato prima di uscire, copertina adattata. Le regole vecchie in `archivio/` NON valgono più.
+
+## Ogni sessione (alle 10 per le 12, alle 13 per le 15, alle 16 per le 18)
+1. `git pull`. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
+2. Idea: almeno 10 idee, scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
+   attrezzi in `formati-globo`. Copione e regia scena per scena, su misura per l'idea.
+3. Se serve un'animazione che il motore non ha, costruiscila nel motore (`DeployGio/motore` = Motore-2D) in un ramo
+   `claude/video-AAAAMMGG-HHMM`, come attrezzo riusabile (interruttore del copione, senza regole di canale). Prima guarda
+   se c'è già qualcosa da riusare (attrezzi del globo, disegni, scene degli altri video).
+4. Prova: `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[prova]=prove/<file>.json"`
+   (il file di prova sta nel motore, cartella `prove/`, sul ramo usato). Controlla foglio di fotogrammi + copertina
+   (skill `video-mappamondo` punto 4). Massimo 5 prove.
+5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (HHMM = 1200, 1500 o 1800), commit e push
+   su `main` (se rifiutato `git pull --rebase`), poi montaggio vero dello stesso ramo:
+   `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[copione]=<slug>"`.
+   Appena montato si carica da solo, programmato per il suo orario (YouTube + TikTok). Se l'orario è già passato,
+   esce subito.
+6. Se dopo 5 prove ha ancora errori, NON esce: scrivilo nella discussione Mappamondo.
+7. Se hai costruito un attrezzo nel motore: scrivilo in `formati-globo` (campi, esempio, trappole) e nella discussione
+   Mappamondo che c'è un ramo del motore da unire (unisce Gio). Ogni lezione va subito nella skill.
+8. Riassunto di una riga nella discussione Mappamondo: titolo, idea, orario, eventuali problemi.
 
 ## Regole fisse
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.
 - In questo repo non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
-  Le capacità nuove di montaggio vanno nel motore (DeployGio/Motore-2D) con le sue regole (`docs/regole-motore.md`):
-  il motore resta senza regole di canale.
+  Le capacità nuove di montaggio vanno nel motore con le sue regole (`docs/regole-motore.md`).
 - Mai usare copioni o video vecchi (`archivio/`). Mai toccare gli orari o la coda senza che Gio lo chieda.
-- I cambi "per oggi" chiesti da Gio valgono un giorno solo: il giorno dopo tutto torna alle uscite delle 12, 16 e 19.
+- Un montaggio con `copione` carica SUBITO il video programmato: lancialo solo quando la prova è giusta.
+- monta.yml ha una coda per canale: non lanciare una prova se un'altra del canale è in attesa (la annulla).
+- I cambi "per oggi" chiesti da Gio valgono un giorno solo.
