@@ -127,11 +127,38 @@ Look A (mappa a colori) e H (giro con foto) solo se l'idea è fortissima.
 Nuove idee: guarda ogni volta cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
 quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
 
+## Esploratore: guardare cosa va su YouTube (Gio 28/12 18:54)
+Gio vuole che le idee vengano anche dal guardare i video che vanno, per trovare idee "simili a quello che facciamo"
+senza copiarle. Da qui i video non si possono guardare, ma i RISULTATI DI RICERCA sì (titolo, views, quanto è vecchio):
+```
+curl -s -m 20 -A "Mozilla/5.0" -H "Accept-Language: it-IT" "https://www.youtube.com/results?search_query=<parole>&sp=EgIYAQ%253D%253D" -o /tmp/yt.html
+python3 -c "
+import re,json;s=open('/tmp/yt.html',encoding='utf8',errors='ignore').read()
+d=json.loads(re.search(r'var ytInitialData = (\{.*?\});</script>',s).group(1));o=[]
+def w(x):
+  if isinstance(x,dict):
+    if 'shortsLockupViewModel' in x: o.append(x['shortsLockupViewModel'].get('accessibilityText'))
+    [w(v) for v in x.values()]
+  elif isinstance(x,list): [w(v) for v in x]
+w(d);print('\n'.join(map(str,o)))"
+```
+(`sp=EgIYAQ%253D%253D` = solo Shorts.) Ogni sessione, prima delle idee: 4-6 ricerche variate (es. "mappa italia", "e se la terra",
+"geografia curiosità", "italiani all'estero", "la tua regione", "mappa mondo", anche in inglese "map shorts", "what if earth").
+Guarda i video con TANTE views rispetto all'età (es. 300 mila in 4 giorni). Per ognuno chiediti QUALE LEVA usa:
+- identità: "la tua provincia si salva?", "gli stranieri rovinano i piatti italiani", "alla mamma italiana basta uno sguardo";
+- gioco/eliminazione: "ogni giorno la regione più piccola viene mangiata, chi resta?";
+- sorpresa sulla mappa: "l'Italia è più a sud di Tunisi", "Torino più vicina a Monaco";
+- spettacolo/simulazione: "e se...".
+Poi inventa un'idea NOSTRA con la stessa leva, in un altro modo (mai stesso tema e stessa forma di quel video).
+Esempio Gio 28/12: Geomappe "5 piatti italiani rovinati all'estero" (classifica 5->1, ketchup sulla pasta) = leva
+identità + indignazione che fa commentare: andrebbe bene per il canale, da trovare noi.
+Varia le leve tra i 3 video del giorno: non solo spettacolo. Scrivi nell'`angolo` del copione da quale ricerca/leva viene l'idea.
+
 ## Ogni video (Gio 28/12 02:23: niente notte, 12/15/18, fatto nelle 2 ore prima, massimo 5 prove)
 Procedura in `docs/claude-qui.md`. REGIA LIBERA (Gio 02:21): niente forma obbligata (inizio, numero di paesi, Italia
 ultima, domanda finale, globo sempre). Parti dall'idea e scegli il modo più bello di mostrarla, scena per scena:
 spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando serve. Solo regole di qualità.
-1. Almeno 10 idee; scegli la più forte, di format e look diversi dai video di oggi e dei 2 giorni prima.
+1. Prima l'Esploratore (sopra), poi almeno 10 idee; scegli la più forte, di format e look diversi dai video di oggi e dei 2 giorni prima.
 2. Copione: frasi corte, crescendo, numeri VERI con fonte. Aggancio forte nei primi secondi (non per forza una regola fissa).
 3. Copertina FATTA BENE (Gio 28/12 02:38, "le copertine sono importanti"): fotogramma più forte, 2-4 parole enormi,
    un soggetto chiaro, colori forti; controlla il .jpg a ogni prova, una copertina debole è un errore. Campi: `"copertina": ["RIGA 1", "RIGA 2"]`, `"copertina_etichetta"`, `"copertina_secondo"` (momento più forte).
