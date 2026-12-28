@@ -45,6 +45,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 8. Riassunto di una riga nella discussione Mappamondo: titolo, idea, orario, eventuali problemi.
 
 ## Regole fisse
+- MUSICA DIVERSA OGNI VIDEO (Gio 28/12): scegli la canzone di `music/` adatta all'umore del video (epica, misteriosa, allegra, tesa...) e MAI una delle ultime 5 usate. Segna ogni scelta in `data/musiche_usate.json` (data, ora, video, file). Nel copione del motore va nel campo `"musica"` (parte del nome del file); nei video fatti a mano la metti tu nel mix.
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.
 - In questo repo non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
   Le capacità nuove di montaggio vanno nel motore con le sue regole (`docs/regole-motore.md`).

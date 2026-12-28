@@ -197,3 +197,5 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - Codice: project-files mappamondo-prove/codice-oceani/ (globo.py, anim.py, fine.py, cop.py).
 - Gio 28/12 sulla v1 (34 s): "più animato e dinamico, scritte e animazioni in più, più lungo". La v2 (58 s) è PIACIUTA ed è uscita: 11 tappe, a ogni tappa una scritta che sbatte (scala 2,3 -> 1, rotazione, emoji), un'icona o un disegno che si muove (omino che cammina, bici, Titanic disegnato, linea della dorsale che si disegna e brucia), transizioni a zoom con flash tra mappa e globo, scossa a ogni discesa, bolle, asta della profondità a lato, un grafico a sezione (l'Everest che cade nella Fossa), finale col mare che torna e lo splash. Regola: mai 3-4 secondi con solo la mappa che si muove; ogni frase deve avere la sua animazione.
 - Pubblicare un video fatto fuori dal motore: file in `video/` sul ramo `video-extra`, json in data/da_pubblicare con `"ramo": "video-extra"`, poi carica-anteprima.yml.
+
+- Musica: ogni video una canzone diversa scelta per l'umore, mai una delle ultime 5 (`data/musiche_usate.json`). Gio 28/12: "varia con la musica di sottofondo".
