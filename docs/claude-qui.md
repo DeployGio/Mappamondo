@@ -20,6 +20,9 @@ video controllato prima di uscire, copertina adattata. Le regole vecchie in `arc
 niente testo piccolo. Guarda sempre il .jpg della prova: se non convince, cambia `copertina_secondo` o il testo,
 oppure disegnala apposta. Una copertina debole conta come un errore.
 
+**Gio 28/12 20:24: "Per tutti i video devi dare il meglio sempre."** Nessun video "abbastanza buono": idea, regia,
+effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta. Se c'è tempo per migliorare, si migliora.
+
 ## Ogni sessione (alle 10 per le 12, alle 13 per le 15, alle 16 per le 18)
 1. `git pull`. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: almeno 10 idee, scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
