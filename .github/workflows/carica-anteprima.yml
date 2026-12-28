@@ -24,6 +24,19 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install pyyaml requests google-api-python-client google-auth cryptography pillow numpy
+      - name: Video fatto fuori dal motore (campo "ramo" nel json)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ inputs.file }}
+        run: |
+          RAMO=$(python -c "import json,os;print(json.load(open('data/da_pubblicare/'+os.environ['FILE'])).get('ramo',''))")
+          ASSET=$(python -c "import json,os;print(json.load(open('data/da_pubblicare/'+os.environ['FILE']))['asset'])")
+          if [ -n "$RAMO" ]; then
+            git fetch -q origin "$RAMO"
+            for ext in mp4 jpg; do
+              git show "FETCH_HEAD:video/$ASSET.$ext" > "/tmp/$ASSET.$ext" && gh release upload anteprime-nascoste "/tmp/$ASSET.$ext" --clobber || true
+            done
+          fi
       - name: Carica
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
