@@ -129,6 +129,9 @@ quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo ch
 
 ## Effetti visivi curati (Gio 28/12 20:13: "il video così sembra un po' fatto male")
 Ogni idea, ogni volta: non basta la forma giusta, gli effetti devono essere curati. Lista minima prima di consegnare:
+- MAI FERMO NEI PRIMI SECONDI (Gio 28/12 20:31: "su YouTube le cose statiche nei primi secondi non vanno bene"): dal
+  fotogramma 0 qualcosa si muove forte (zoom veloce, volo, titolo che sbatte dentro, oggetti che esplodono o si accendono
+  a raffica, anteprima del momento più bello). Controlla i fotogrammi a 0 / 0,5 / 1 / 2 / 3 s: se due si somigliano, rifai;
 - fondo ricco (satellite/rilievo vero, cielo, texture), mai mappe piatte a tinta unita;
 - oggetti che si ALZANO: spessore 3D, ombra morbida, pop con rimbalzo quando compaiono;
 - movimento continuo: bandiere che sventolano, luce che passa (lampo/shine), particelle (coriandoli, scintille, polvere);

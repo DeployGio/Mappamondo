@@ -22,6 +22,7 @@ oppure disegnala apposta. Una copertina debole conta come un errore.
 
 **Gio 28/12 20:24: "Per tutti i video devi dare il meglio sempre."** Nessun video "abbastanza buono": idea, regia,
 effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta. Se c'è tempo per migliorare, si migliora.
+Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muoversi qualcosa di forte.
 
 ## Ogni sessione (alle 10 per le 12, alle 13 per le 15, alle 16 per le 18)
 1. `git pull`. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
