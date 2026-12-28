@@ -42,6 +42,24 @@ Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia all
   dell'impatto (se no la camera si tuffa subito e l'asteroide non si vede).
 - Nomi dei paesi = quelli di `video/public/countries.json` del motore (es. "Stati Uniti d'America", "Svizzera").
 
+## Video "su misura" (notte 28/12): l'animazione scritta apposta per l'idea
+Quando il globo non basta, si scrive un file `motore/prove/AAAAMMGG-<slug>.tsx` (ramo `claude/notte-AAAAMMGG`) e nel copione, accanto a `scene`:
+`"su_misura": {"file": "prove/AAAAMMGG-<slug>.tsx", "suoni": [{"frase": 0, "parola": "colpo", "suono": "whoosh-slow-hard", "volume": 0.38}]}`
+- `frase` parte da 0; senza `parola` il suono cade a inizio frase; nomi = `suoni/catalogo.json`. Volumi 0,3-0,45. Mai due uguali di fila.
+- Il file esporta `Attuale` (riceve `parole`, `frasi`, `durata`) e importa solo da `./kit`, `./scena`, `./omino`, remotion, d3-geo.
+  Tutto si aggancia alla voce: `quando(frasi, parole, f, "parola")`. `copertina_secondo` = secondo del fotogramma di copertina.
+- `omino.tsx`: personaggio intero (`posa` fermo/cammina/vola/cade/nuota/galleggia/guida, `umore`, `aspetto` con cappello, zaino, cappotto, sciarpa, bastone).
+- `rilievo-mondo.png`, `rilievo-italia.png` (in `video/public`): quote e fondali veri, metri = R*256+G-12000, B = ombre. Per mari che salgono o si spostano.
+- Esempi: `20261228-terra-ferma.tsx` (B: globo con acqua vera che va ai poli), `20261228-buco-sotto-casa.tsx` (G: spaccato 2D con trivella e
+  contatori km/gradi), `20261228-camminata-lunga.tsx` (C: diorama di carta che scorre, mappa con rotta, giorni e km).
+**Copertina disegnata (Gio 28/12: "le copertine sono importanti, le deve fare bene")**: il file esporta anche `Copertina` (props `lines`, `tag`), con
+`Titolone` da `./copertina`. Mai un fotogramma coi contatori sotto il titolo. Ricetta: UN soggetto gigante (personaggio con emozione o oggetto) davanti
+al globo/mappa, titolo enorme in alto + seconda riga su nastro colorato (max 11 caratteri a riga), colori pieni, tutto tra y 230 e 1560, e guardarla in piccolo.
+Le tre del 28/12 hanno sfondi diversi (spazio, spaccato, mappa).
+Trappole: niente scritte sopra la faccia (cartelli e bollini sul fondo della mappa o di lato); mappa piccola sempre con partenza e arrivo dentro;
+i contatori devono dare il numero detto dalla voce in QUEL momento (tarare sui punti noti); sottotitoli tra y 1200 e 1500, lì niente di importante;
+guardare 24 fotogrammi in locale prima della prova del motore (si corregge in minuti invece che in un'ora).
+
 ## I format
 1. **Quante Italie ci stanno?** (attrezzo riempi) - prima prova 27/12 (`motore/prove/20261227-prova-quante-italie.json`).
    10 paesi in crescendo, aggancio sulla sorpresa (Groenlandia "sembra gigante ma solo 7"), finale Italia
@@ -82,7 +100,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Chi ama e chi odia l'Italia | A | "Quali paesi amano l'Italia... e quali no?" (format da 450-550 mila) | mappa a colori |
 | Battle royale dei paesi | B | "E se l'Europa facesse una battle royale?" (600-750 mila, il #1 va meglio dei seguiti) | da costruire: conquista dei confini |
 | Vincitori nel tempo | E | "Chi ha vinto i Mondiali dal 1930 a oggi" (336 mila) | da costruire: anno + paesi che si accendono |
-| Il viaggio impossibile | C | "Da Milano a Tokyo a piedi: quanto ci metti?" | da costruire: rotta + omino + contatore |
+| Il viaggio impossibile | C | "Da Milano a Tokyo a piedi: quanto ci metti?" | FATTO 28/12 ore 19 (Città del Capo-Magadan): su misura, camminata-lunga |
 | Vai sempre dritto | C | "Da Roma sempre dritto verso est: dove arrivi?" | rotta (elementi con dove) |
 | Dall'altra parte della Terra | C | "Se scavi sotto casa, dove esci?" | da costruire: buco attraverso il globo |
 | Il posto più strano | D | "La terra che nessun paese vuole" (Bir Tawil) | foto + animazioni 2D |
@@ -95,12 +113,12 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Classifica 5->1 | H/E | "I 5 paesi più freddi d'Europa" | globo + contatore |
 | Un giorno sulla Terra | E | "Mentre tu dormi..." | da costruire: notte che avanza |
 | E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
-| Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | da costruire: acqua che si sposta |
-| Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | da costruire: livello del mare |
+| Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
+| Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
 | Pangea al contrario | E | continenti che tornano uniti, puntino sull'Italia | da costruire: deriva dei continenti |
 | Il giro del mondo con... | C | piedi, bici, aereo, luce col cronometro | rotta + cronometro |
-| Cadi in un buco da casa tua | G | spaccato 2D della Terra, omino che cade | da costruire: spaccato 2D |
+| Cadi in un buco da casa tua | G | spaccato 2D della Terra, omino che cade | FATTO 28/12 ore 16: su misura, buco-sotto-casa |
 
 **Gio 28/12 01:14-01:15**: "Dove è vietato Roblox" (mappa a colori con legenda) bocciato: "fa schifo", "non dovevi trovare idee
 diverse?". Le idee devono essere SPETTACOLO (cosa succede, simulazioni, viaggi, sorprese visive), non elenchi di paesi colorati.
