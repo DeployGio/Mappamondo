@@ -85,6 +85,17 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Classifica 5->1 | H/E | "I 5 paesi più freddi d'Europa" | globo + contatore |
 | Un giorno sulla Terra | E | "Mentre tu dormi..." | da costruire: notte che avanza |
 | E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
+| Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | da costruire: acqua che si sposta |
+| Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | da costruire: livello del mare |
+| Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
+| Pangea al contrario | E | continenti che tornano uniti, puntino sull'Italia | da costruire: deriva dei continenti |
+| Il giro del mondo con... | C | piedi, bici, aereo, luce col cronometro | rotta + cronometro |
+| Cadi in un buco da casa tua | G | spaccato 2D della Terra, omino che cade | da costruire: spaccato 2D |
+
+**Gio 28/12 01:14-01:15**: "Dove è vietato Roblox" (mappa a colori con legenda) bocciato: "fa schifo", "non dovevi trovare idee
+diverse?". Le idee devono essere SPETTACOLO (cosa succede, simulazioni, viaggi, sorprese visive), non elenchi di paesi colorati.
+Look A (mappa a colori) e H (giro con foto) solo se l'idea è fortissima.
+
 Nuove idee: guarda ogni notte cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
 quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
 
