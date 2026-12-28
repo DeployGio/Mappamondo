@@ -106,22 +106,22 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 diverse?". Le idee devono essere SPETTACOLO (cosa succede, simulazioni, viaggi, sorprese visive), non elenchi di paesi colorati.
 Look A (mappa a colori) e H (giro con foto) solo se l'idea è fortissima.
 
-Nuove idee: guarda ogni notte cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
+Nuove idee: guarda ogni volta cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
 quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
 
-## Ogni notte (3 video: 12, 16, 19)
-1. Scrivi almeno 15 idee nuove (anche dai 10 format sopra, rivisitati, o format mai fatti). Valuta: si capisce in 1 s?
-   tiene fino alla fine (numero, sorpresa, domanda)? si vede bene col globo o con un'animazione? Scegli le 3 migliori,
-   di format e look DIVERSI tra loro e dai 2 giorni prima (guarda `data/copioni_pronti/` e lo storico). Scrivi le idee scartate nell'`angolo`.
-2. Copione: aggancio nella prima frase (niente intro), frasi corte, crescendo, finale con domanda. Numeri VERI con fonte.
-3. Copertina adattata: `"copertina": ["RIGA 1", "RIGA 2"]` (max ~12 caratteri a riga), `"copertina_etichetta": "QUANTE ITALIE?"`
-   (bollino in alto, "" = niente) e `"copertina_secondo": <s>` = il momento più forte (es. il contatore arrivato sulla Russia).
-4. Prove del motore e controllo dei fotogrammi (foglio di 12-14 fotogrammi + copertina). Errori = correggi e riprova
-   (al massimo 2 prove in più). Se resta un errore, quel video non esce: usa un format con attrezzo già provato.
+## Ogni video (Gio 28/12 02:23: niente notte, 12/15/18, fatto nelle 2 ore prima, massimo 5 prove)
+Procedura in `docs/claude-qui.md`. REGIA LIBERA (Gio 02:21): niente forma obbligata (inizio, numero di paesi, Italia
+ultima, domanda finale, globo sempre). Parti dall'idea e scegli il modo più bello di mostrarla, scena per scena:
+spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando serve. Solo regole di qualità.
+1. Almeno 10 idee; scegli la più forte, di format e look diversi dai video di oggi e dei 2 giorni prima.
+2. Copione: frasi corte, crescendo, numeri VERI con fonte. Aggancio forte nei primi secondi (non per forza una regola fissa).
+3. Copertina adattata: `"copertina": ["RIGA 1", "RIGA 2"]`, `"copertina_etichetta"`, `"copertina_secondo"` (momento più forte).
+4. Prove del motore e controllo dei fotogrammi (foglio di 12-14 fotogrammi + copertina). Massimo 5 prove: correggi solo
+   ciò che è sbagliato, non riscrivere tutto. Se resta un errore, il video non esce.
 
 ## Attrezzi nuovi
 - Se l'idea ha bisogno di un'animazione che il motore non ha (2D, transizione, effetto), costruiscila nel motore
-  (repo `DeployGio/motore` = Motore-2D) in un ramo `claude/notte-AAAAMMGG`, come interruttore del copione, senza regole di canale.
+  (repo `DeployGio/motore` = Motore-2D) in un ramo `claude/video-AAAAMMGG-HHMM`, come interruttore del copione, senza regole di canale.
   Usa le skill del motore: regia-video, suoni-video, retention-playbook, remotion-*, storia-vettoriale/personaggi-toon (disegni 2D).
 - Prova dal ramo (`monta.yml` con `ref=<ramo>` e `prova`), poi il montaggio vero dallo stesso ramo (`copione=<slug>`).
 - Scrivi qui l'attrezzo nuovo (campi, esempio, trappole) e in discussione che il ramo è da unire (unisce Gio).
