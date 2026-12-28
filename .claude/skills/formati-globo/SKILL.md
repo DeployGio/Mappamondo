@@ -127,6 +127,17 @@ Look A (mappa a colori) e H (giro con foto) solo se l'idea è fortissima.
 Nuove idee: guarda ogni volta cosa va su YouTube nella nicchia mappe/geografia (skill yt-viral del motore) e aggiungi qui
 quelle che si possono fare bene col nostro globo, con l'aggancio e l'attrezzo che serve.
 
+## Effetti visivi curati (Gio 28/12 20:13: "il video così sembra un po' fatto male")
+Ogni idea, ogni volta: non basta la forma giusta, gli effetti devono essere curati. Lista minima prima di consegnare:
+- fondo ricco (satellite/rilievo vero, cielo, texture), mai mappe piatte a tinta unita;
+- oggetti che si ALZANO: spessore 3D, ombra morbida, pop con rimbalzo quando compaiono;
+- movimento continuo: bandiere che sventolano, luce che passa (lampo/shine), particelle (coriandoli, scintille, polvere);
+- voli della camera con effetto movimento (media di 3 sottofotogrammi) e zoom fluidi;
+- vignetta e profondità; adesivi/scritte con ombra e rimbalzo;
+- un suono per ogni cosa che si muove (whoosh, pop, shimmer).
+Esempio prima/dopo: "La mappa del mondo secondo gli italiani" v1 (piatta, bocciata) e v2 (satellite, paesi in 3D,
+bandiere che sventolano, coriandoli): project-files mappamondo-prove/, codice in mappamondo-prove/codice-mappa-italiani/ (anim2.py).
+
 ## Esploratore: guardare cosa va su YouTube (Gio 28/12 18:54)
 Gio vuole che le idee vengano anche dal guardare i video che vanno, per trovare idee "simili a quello che facciamo"
 senza copiarle. Da qui i video non si possono guardare, ma i RISULTATI DI RICERCA sì (titolo, views, quanto è vecchio):
