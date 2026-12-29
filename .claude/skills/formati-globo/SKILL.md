@@ -115,6 +115,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
 | Tutta l'umanità in Italia | B | "Otto miliardi di persone, tutte in Italia. Ci stanno?" | FATTO 29/12 ore 12: su misura, umanita-in-italia |
 | Il viaggio di un messaggio | C | "Mandi un messaggio a New York. Da dove passa?" (cavi in fondo al mare) | FATTO 29/12 ore 15: su misura, messaggio-sotto-il-mare |
+| Se fosse un paese di 100 | G | "E se l'Italia avesse solo 100 abitanti?" (47 al Nord, 70 auto, 22 posti vuoti nel 2080) | FATTO 29/12 ore 18: su misura, italia-100-abitanti |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -232,6 +233,20 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - La posa `guida` di `Omino` è seduta: serve una panchina sotto; per chi lavora in piedi usare `fermo` e disegnare le braccia.
 - Se la camera deve tornare indietro di molto, meglio uno stacco con flash: attraversare il terreno dà mezzo secondo di nero.
 - Il validatore vuole massimo 157 parole: contarle prima di fare la voce.
+
+## 100 persone vere in un mondo 3D ("E se l'Italia avesse solo 100 abitanti?", 29/12 ore 18)
+- File `motore/prove/20261229-italia-100-abitanti.tsx`. Tutto in canvas con una camera 3D sola (`pro`: x, y, z, distanza, inclinazione, rotazione).
+  Pezzi da copiare: `persona` (omino di fronte, bambino/adulto/anziano, cammina, salta, triste, occhiali, cilindro, maglia a strisce, sciarpa),
+  `Mappa` (rilievo vero di Italia e Mediterraneo in prospettiva, con sera), `Lastre` (Nord, Centro, Sud che si staccano e si alzano),
+  `Piazza` + `fondale` (paese con case, campanile, bandierine, notte), `forma` (dove sta ogni persona in ogni scena: per una scena nuova si aggiunge
+  un caso e la folla ci corre da sola), `auto`, `moneta` + `cono` (montagna di monete), `bandiera` (9 bandiere che sventolano), `piccione`, `vaso`, `vuoto`.
+- Come si riusa: "se il mondo fosse 100 persone", "la tua regione in 100 persone", una classe, una squadra, sondaggi. Ogni dato = una scena fisica
+  (altalena, auto che arrivano, monete), mai un grafico.
+- Montagne o mucchi da confrontare: stesso rapporto di VOLUME (lato = radice cubica) e tutte e due nella stessa inquadratura, se no lo zoom inganna.
+- Le domande corte nel copione ("Le auto? 70!") fanno pause di 1,5 secondi l'una: meglio frasi intere (67 s diventati 63).
+- La frase comincia prima della parola: per i cambi di scena usare il tempo di una PAROLA (`quando(..., 'adesso') - 0.6`), non l'inizio della frase. Nel motore i silenzi sono più corti che in locale (63 s diventati 58): la scena
+  non deve chiudersi prima dell'ultima parola detta (il calcolo di `T.s` in questo file lo fa da solo) e i giri finali vanno misurati su `durata`.
+- Con la scossa dello schermo ingrandire un poco (3%), se no si vede il bordo.
 
 ## COSA HA FUNZIONATO (dati veri)
 - 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
