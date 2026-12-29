@@ -113,6 +113,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Classifica 5->1 | H/E | "I 5 paesi più freddi d'Europa" | globo + contatore |
 | Un giorno sulla Terra | E | "Mentre tu dormi..." | da costruire: notte che avanza |
 | E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
+| Tutta l'umanità in Italia | B | "Otto miliardi di persone, tutte in Italia. Ci stanno?" | FATTO 29/12 ore 12: su misura, umanita-in-italia |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -199,3 +200,15 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - Pubblicare un video fatto fuori dal motore: file in `video/` sul ramo `video-extra`, json in data/da_pubblicare con `"ramo": "video-extra"`, poi carica-anteprima.yml.
 
 - Musica: ogni video una canzone diversa scelta per l'umore, mai una delle ultime 5 (`data/musiche_usate.json`). Gio 28/12: "varia con la musica di sottofondo".
+
+## Italia in rilievo coi palazzi ("Tutta l'umanità in Italia", 29/12 ore 12)
+- File su misura `motore/prove/20261229-umanita-in-italia.tsx` (copione accanto, `20261229-1200-umanita-in-italia.json`). Pezzi da copiare in un altro video:
+  `Italia` (regioni vere come lastra in rilievo, 1.500 palazzi 3D che spuntano a onda, persone che arrivano in volo), `Fiumi` (persone da 890 città
+  verso un punto sul globo), `Luci` (globo di notte con le città che si spengono), `Concerto` (folla che salta), `Cartello` (bandiera che sventola o globino + numero).
+- Dati già dentro il file: `REG` (regioni semplificate, con gruppo), `PAL` (punti dentro le regioni), `CITTA` (città con abitanti).
+- Camera inclinata: `{lon, lat, R, inc, y}`; `inc` 40-45 = diorama, i palazzi davanti coprono le regioni piccole dietro (Valle d'Aosta): abbassarli con `basso`.
+- Una regione = nome che sbatte sulla parola della voce (tabella `REGN`): senza, dopo l'arrivo delle persone restano 2 secondi fermi.
+- Idea dello stesso tipo: numeri che "riempiono" le regioni (superfici diverse, stessa densità). Controllare sempre che le superfici tornino (scarto sotto il 5%).
+- CONTROLLO VELOCE in locale: `npx remotion render src/index.ts Short <cartella> --sequence --props=<json con "fps": 2>` fa tutto il video a 2 fotogrammi
+  al secondo in circa 30 secondi (serve la voce Edge per i tempi: parole e frasi nei props). Due giri così prima della prova del motore.
+- Colori sempre con 6 cifre (`#111111`): con `#111` le sfumature del codice diventano bianche.
