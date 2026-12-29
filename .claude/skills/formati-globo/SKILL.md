@@ -114,6 +114,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Un giorno sulla Terra | E | "Mentre tu dormi..." | da costruire: notte che avanza |
 | E se l'Italia... | B/G | "E se l'Italia fosse un'isola?" | simulazione + personaggi |
 | Tutta l'umanità in Italia | B | "Otto miliardi di persone, tutte in Italia. Ci stanno?" | FATTO 29/12 ore 12: su misura, umanita-in-italia |
+| Il viaggio di un messaggio | C | "Mandi un messaggio a New York. Da dove passa?" (cavi in fondo al mare) | FATTO 29/12 ore 15: su misura, messaggio-sotto-il-mare |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -218,3 +219,15 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   del proxy): sono uguali a quelli del motore, i tempi di Edge da soli no (l'errore del 29/12 veniva da lì). Le chiavi della camera devono essere sempre crescenti:
   copiare la funzione `K` di umanita-in-italia, che le mette in fila da sola.
 - Tempi del 29/12: prova da 1 video = 15 minuti; caricamento del motore a 60 fotogrammi compreso.
+
+## Una sola camera che insegue un punto ("Il messaggio in fondo al mare", 29/12 ore 15)
+- File `motore/prove/20261229-messaggio-sotto-il-mare.tsx`. Un mondo unico visto di lato, disegnato in canvas: città, strada in sezione, monti, spiaggia,
+  oceano con luce che cala, fondale, relitto, dorsale, nave, New York. La camera non stacca quasi mai: segue un impulso di luce agganciato alla voce.
+- Come si riusa: `FONDO` (forma del terreno, d = strada fatta, y = profondità), `kd` (a che punto del viaggio è l'impulso su ogni parola), zoom e altezza
+  con `K`; oggetti pronti da copiare: `squalo`, `titanic`, `nave`, `uncino`, `medusa`, `rana` (pesce lanterna), `eiffel`, `colosseo`, `liberta`, `torre`,
+  `satellite`, `telefono`, `spaccato` (cavo a strati), `Mappina` (mini mappa con rotta, km e profondità), `Cavi` (cavi luminosi sul globo di notte),
+  `Spenta` (un paese che perde le luci), `Occhio` (che sbatte). Adatto a: fiumi, tunnel, viaggio di un pacco, di una goccia, di una tartaruga.
+- Regola imparata: le scritte grandi vanno a y 985 (sotto il punto) quando in alto c'è la mini mappa, se no coprono il soggetto.
+- La posa `guida` di `Omino` è seduta: serve una panchina sotto; per chi lavora in piedi usare `fermo` e disegnare le braccia.
+- Se la camera deve tornare indietro di molto, meglio uno stacco con flash: attraversare il terreno dà mezzo secondo di nero.
+- Il validatore vuole massimo 157 parole: contarle prima di fare la voce.
