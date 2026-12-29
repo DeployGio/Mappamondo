@@ -5496,5 +5496,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-29T15:39:28.385965+00:00",
+  "argomento": "Se l'Italia fosse un paese di 100 abitanti: chi sarebbero, e quanti ne restano nel 2080",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.9,
+   "sottotitoli": 15.7,
+   "remotion": 396.6,
+   "controllo qualità": 10.8
+  },
+  "esito": "in uscita 29/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "E se l'Italia avesse solo 100 abitanti? 🇮🇹👥",
+  "descrizione": "L'Italia ridotta a 100 persone: ogni omino vale circa 589.000 italiani. Numeri arrotondati: popolazione, età, stranieri, chi vive solo e auto da ISTAT (2024-2026), previsioni ISTAT scenario mediano (2050 e 2080), ricchezza netta delle famiglie da Banca d'Italia (fine 2025), tifosi da StageUp e Ipsos (2025/26). E tu, quale dei 100 saresti? Scrivilo nei commenti!\n\n#shorts #italia #geografia #mappa #curiosità",
+  "tag": [
+   "italia",
+   "popolazione",
+   "100 abitanti",
+   "geografia",
+   "mappa",
+   "curiosità",
+   "istat",
+   "regioni",
+   "serie a",
+   "shorts"
+  ],
+  "testo": "E se l'Italia avesse solo 100 abitanti? 47 vivrebbero al Nord, 20 al Centro e 33 al Sud. Appena 12 bambini, e 25 persone sopra i 65 anni: più del doppio! In 9 sono stranieri. E in 17 vivono da soli. 13 tifano Juve, 7 Inter, 7 Milan e 5 Napoli. Le auto sarebbero 70: il record dell'Unione Europea! E i soldi? In 10 hanno il 60 per cento di tutta la ricchezza. Ai 50 più poveri restano le briciole: il 7 per cento. Ma adesso guarda bene. Ogni anno più di una persona muore, e nasce meno di un bambino. Nel 2050 restano in 93. Nel 2080, in 78. 22 posti vuoti. E tu, quale dei 100 saresti? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "crowd of people on map of Italy",
+   "map of Italy divided in three",
+   "children and elderly people on a seesaw",
+   "people with flags in a village square",
+   "football fans with scarves",
+   "many cars in an italian square",
+   "mountain of gold coins",
+   "small pile of coins",
+   "map of Italy at sunset",
+   "map of Italy at dusk",
+   "map of Italy at night",
+   "empty silhouettes",
+   "crowd of italian people"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 58.5,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261229-1539-se-l-italia-fosse-un-paese-di-100-abitanti-chi-sar.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 58.5,
+   "parole_al_secondo": 2.09,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-29T18:00:00+01:00",
+  "durata_totale_s": 448.4,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
