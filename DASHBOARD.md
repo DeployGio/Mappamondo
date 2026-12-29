@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 29/12/2026 16:29_
+_Aggiornata: 29/12/2026 18:10_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 65 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 66 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 29/12 16:39 | E se l'Italia avesse solo 100 abitanti? 🇮🇹👥 | atlante mondo | 58.5 s | in uscita 29/12 18:00 | 29/12 18:00 | — |
 | 29/12 13:33 | Il tuo messaggio passa in fondo al mare 🌊📱 | atlante mondo | 62.7 s | in uscita 29/12 15:00 | 29/12 15:00 | — |
 | 29/12 10:33 | 8 miliardi di persone in Italia: ci stanno? 🇮🇹🌍 | atlante mondo | 60.6 s | in uscita 29/12 12:00 | 29/12 12:00 | — |
 | 28/12 02:56 | La camminata più lunga del mondo 🥾🌍 | atlante mondo | 54.5 s | in uscita 28/12 18:00 | 28/12 18:00 | — |
@@ -74,47 +75,46 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 21/12 17:48 | Il posto abbandonato di ogni paese 🏚️🌍 | atlante mondo | 49.1 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 | 21/12 09:34 | Il vestito tradizionale di ogni paese 👘🌍 | atlante mondo | 41.7 s | in uscita 21/12 12:00 | 21/12 12:00 | — |
 | 20/12 21:19 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 59.4 s | in uscita 21/12 13:00 | 21/12 13:00 | — |
-| 20/12 17:58 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 58.8 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il tuo messaggio passa in fondo al mare 🌊📱**
+**E se l'Italia avesse solo 100 abitanti? 🇮🇹👥**
 
-- Argomento: Che strada fa un messaggio da Roma a New York sotto il mare
+- Argomento: Se l'Italia fosse un paese di 100 abitanti: chi sarebbero, e quanti ne restano nel 2080
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 19.6s, sottotitoli 17.4s, remotion 347.2s, controllo qualità 8.5s
+- Tempi: copione 0.0s, voce 17.9s, sottotitoli 15.7s, remotion 396.6s, controllo qualità 10.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 62.7s · 2.5 parole/s · Volume -15.5 LUFS
+- Voto copione: None/10 · Durata 58.5s · 2.09 parole/s · Volume -15.9 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261229-1233-che-strada-fa-un-messaggio-da-roma-a-new-york-sott.jpg)
+![Anteprima scene](data/anteprime/20261229-1539-se-l-italia-fosse-un-paese-di-100-abitanti-chi-sar.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Mandi un messaggio da Roma a New York. Da dove passa? Non dallo spazio! Quasi tutti i dati tra i continenti viaggiano in fondo al mare. Dal telefono salta all'antenna, scende sotto terra e diventa luce. Attraversa la Francia, arriva in spiaggia ed entra nell'Atlantico. Vicino a riva il cavo ha una corazza d'acciaio, contro le ancore. Poi è grosso come un tubo da giardino, con fili sottili come un capello. Negli anni Ottanta gli squali mordevano i cavi! Poi il buio, più in fondo del Titanic, sopra montagne sommerse. Se si rompe, una nave lo pesca col gancio. Risale, ed ecco New York: oltre ottomila chilometri in meno di un battito di ciglia. Coi cavi del mondo fai più di trenta giri della Terra. Nel 2011 una signora di 75 anni, in Georgia, tagliò un cavo con la vanga: quasi tutta l'Armenia senza internet per ore. Scrivi ciao: forse passerà anche lui in fondo al mare.
+E se l'Italia avesse solo 100 abitanti? 47 vivrebbero al Nord, 20 al Centro e 33 al Sud. Appena 12 bambini, e 25 persone sopra i 65 anni: più del doppio! In 9 sono stranieri. E in 17 vivono da soli. 13 tifano Juve, 7 Inter, 7 Milan e 5 Napoli. Le auto sarebbero 70: il record dell'Unione Europea! E i soldi? In 10 hanno il 60 per cento di tutta la ricchezza. Ai 50 più poveri restano le briciole: il 7 per cento. Ma adesso guarda bene. Ogni anno più di una persona muore, e nasce meno di un bambino. Nel 2050 restano in 93. Nel 2080, in 78. 22 posti vuoti. E tu, quale dei 100 saresti? Scrivilo nei commenti.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. phone message sent from Rome
-2. satellite in space
-3. cell tower and underground cable
-4. France and Atlantic beach
-5. armored submarine cable
-6. optical fiber cable
-7. shark biting a cable
-8. Titanic wreck on ocean floor
-9. cable repair ship
-10. New York skyline
-11. globe with submarine cables
-12. elderly woman with shovel in Georgia
-13. message sinking in the sea
+1. crowd of people on map of Italy
+2. map of Italy divided in three
+3. children and elderly people on a seesaw
+4. people with flags in a village square
+5. football fans with scarves
+6. many cars in an italian square
+7. mountain of gold coins
+8. small pile of coins
+9. map of Italy at sunset
+10. map of Italy at dusk
+11. map of Italy at night
+12. empty silhouettes
+13. crowd of italian people
 
 </details>
 
