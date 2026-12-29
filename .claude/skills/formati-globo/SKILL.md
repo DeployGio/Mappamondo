@@ -31,7 +31,7 @@ Restano valide `video-mappamondo` (qualità, controlli, niente intro, Italia all
   portata all'equatore si vede rimpicciolire). Senza `parola` vola insieme alla camera verso la tappa.
 - Con riempi/porta la camera si allontana da sola (paese intero tra contatore e sottotitoli).
 - `"colora": [{"paese": "Cina", "colore": "#EF4444", "gruppo": "VIETATO"}, ...]` paesi che si accendono a raffica
-  col loro colore, legenda in alto con i conteggi. (Ramo motore claude/project-thread-c67vj2 finché non è unito.)
+  col loro colore, legenda in alto con i conteggi.
 - `"impatto": {"a": [12.5, 41.9], "parola": "Roma"}` asteroide visibile in cielo dal primo secondo che scende sul
   punto, poi flash bianco, scossa dello schermo e cratere che brilla. Suoni automatici (riser, boom, tuono).
 - `"cerchi": [{"km": 1200, "testo": "onda d'urto", "colore": "#FACC15"}]` anelli veri in km attorno all'impatto che
