@@ -5416,5 +5416,85 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-29T12:33:01.480533+00:00",
+  "argomento": "Che strada fa un messaggio da Roma a New York sotto il mare",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 19.6,
+   "sottotitoli": 17.4,
+   "remotion": 347.2,
+   "controllo qualità": 8.5
+  },
+  "esito": "in uscita 29/12 15:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il tuo messaggio passa in fondo al mare 🌊📱",
+  "descrizione": "Oltre il 99% dei dati tra un continente e l'altro viaggia nei cavi sottomarini: circa 1,5 milioni di km. Qui il viaggio di un messaggio da Roma a New York (percorso tipo, sul cavo che va dalla Francia alla Virginia; profondità e distanze arrotondate, mappa dei cavi schematica). Scrivi CIAO nei commenti: forse passerà anche lui in fondo al mare!\n\n#shorts #geografia #internet #oceano #curiosità",
+  "tag": [
+   "internet",
+   "cavi sottomarini",
+   "oceano",
+   "geografia",
+   "titanic",
+   "squali",
+   "new york",
+   "roma",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Mandi un messaggio da Roma a New York. Da dove passa? Non dallo spazio! Quasi tutti i dati tra i continenti viaggiano in fondo al mare. Dal telefono salta all'antenna, scende sotto terra e diventa luce. Attraversa la Francia, arriva in spiaggia ed entra nell'Atlantico. Vicino a riva il cavo ha una corazza d'acciaio, contro le ancore. Poi è grosso come un tubo da giardino, con fili sottili come un capello. Negli anni Ottanta gli squali mordevano i cavi! Poi il buio, più in fondo del Titanic, sopra montagne sommerse. Se si rompe, una nave lo pesca col gancio. Risale, ed ecco New York: oltre ottomila chilometri in meno di un battito di ciglia. Coi cavi del mondo fai più di trenta giri della Terra. Nel 2011 una signora di 75 anni, in Georgia, tagliò un cavo con la vanga: quasi tutta l'Armenia senza internet per ore. Scrivi ciao: forse passerà anche lui in fondo al mare.",
+  "ricerche_clip": [
+   "phone message sent from Rome",
+   "satellite in space",
+   "cell tower and underground cable",
+   "France and Atlantic beach",
+   "armored submarine cable",
+   "optical fiber cable",
+   "shark biting a cable",
+   "Titanic wreck on ocean floor",
+   "cable repair ship",
+   "New York skyline",
+   "globe with submarine cables",
+   "elderly woman with shovel in Georgia",
+   "message sinking in the sea"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 62.7,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261229-1233-che-strada-fa-un-messaggio-da-roma-a-new-york-sott.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 62.7,
+   "parole_al_secondo": 2.5,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-29T15:00:00+01:00",
+  "durata_totale_s": 417.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
