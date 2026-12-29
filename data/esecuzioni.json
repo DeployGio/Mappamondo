@@ -5337,5 +5337,84 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-29T09:33:10.856332+00:00",
+  "argomento": "Tutta l'umanità trasferita in Italia: chi finirebbe in quale regione",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.8,
+   "sottotitoli": 10.9,
+   "remotion": 543.7,
+   "controllo qualità": 9.2
+  },
+  "esito": "in uscita 29/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "8 miliardi di persone in Italia: ci stanno? 🇮🇹🌍",
+  "descrizione": "Con la densità di Manhattan (circa 27.500 persone per km²) tutta l'umanità entrerebbe in Italia. Le regioni sono scelte per superficie, numeri arrotondati (popolazione 2026). Nella tua regione chi finirebbe? Scrivilo nei commenti!\n\n#shorts #italia #geografia #mappa #curiosità",
+  "tag": [
+   "italia",
+   "regioni",
+   "geografia",
+   "popolazione mondiale",
+   "mappa",
+   "curiosità",
+   "manhattan",
+   "roma",
+   "mondo",
+   "shorts"
+  ],
+  "testo": "Otto miliardi di persone, tutte in Italia. Ci stanno? Sì! Se vivessimo stretti come a Manhattan, l'umanità intera entrerebbe nei nostri confini. L'India riempirebbe Piemonte, Lombardia e Liguria. La Cina, Sicilia e Sardegna. A tutta l'Africa, più l'Oceania, basterebbe il Sud. Gli Stati Uniti? Ci stanno nel Trentino-Alto Adige. Il resto dell'Asia va da Bologna fino a Roma. Europa a nord-est, e il resto delle Americhe sull'Adriatico. E noi italiani? Tutti in Valle d'Aosta. E avanza pure posto! Intanto il resto del mondo si spegne. New York, Tokyo, Parigi: nessuno. E se stessimo in piedi, stretti come sotto il palco di un concerto? Basterebbe una sola città: Roma. Nella tua regione chi finirebbe? Scrivilo nei commenti.",
+  "ricerche_clip": [
+   "crowd of people flying to Italy, planet Earth",
+   "map of Italy full of skyscrapers",
+   "map of northern Italy",
+   "map of Sicily and Sardinia",
+   "map of southern Italy",
+   "map of Trentino Alto Adige",
+   "map of central Italy",
+   "map of the Adriatic coast",
+   "Aosta valley mountains with people",
+   "planet Earth at night city lights",
+   "concert crowd at the Colosseum in Rome",
+   "map of Italy"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 60.6,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261229-0933-tutta-l-umanit-trasferita-in-italia-chi-finirebbe-.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 60.6,
+   "parole_al_secondo": 1.91,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-29T12:00:00+01:00",
+  "durata_totale_s": 598.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
