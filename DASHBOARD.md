@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 29/12/2026 01:50_
+_Aggiornata: 29/12/2026 14:38_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 63 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 65 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,8 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 29/12 13:33 | Il tuo messaggio passa in fondo al mare 🌊📱 | atlante mondo | 62.7 s | in uscita 29/12 15:00 | 29/12 15:00 | — |
+| 29/12 10:33 | 8 miliardi di persone in Italia: ci stanno? 🇮🇹🌍 | atlante mondo | 60.6 s | in uscita 29/12 12:00 | 29/12 12:00 | — |
 | 28/12 02:56 | La camminata più lunga del mondo 🥾🌍 | atlante mondo | 54.5 s | in uscita 28/12 18:00 | 28/12 18:00 | — |
 | 28/12 02:52 | Cosa c'è sotto casa tua? 🕳️🌍 | atlante mondo | 57.8 s | in uscita 28/12 15:00 | 28/12 15:00 | — |
 | 28/12 02:46 | E se la Terra smettesse di girare? 🌍🛑 | atlante mondo | 54.3 s | in uscita 28/12 12:00 | 28/12 12:00 | — |
@@ -73,46 +75,46 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 21/12 09:34 | Il vestito tradizionale di ogni paese 👘🌍 | atlante mondo | 41.7 s | in uscita 21/12 12:00 | 21/12 12:00 | — |
 | 20/12 21:19 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 59.4 s | in uscita 21/12 13:00 | 21/12 13:00 | — |
 | 20/12 17:58 | Il cibo di strada di ogni paese 🌮🌍 | atlante mondo | 58.8 s | errore | — | — |
-| 20/12 17:26 | Le decorazioni di Natale di ogni paese 🎄🌍 | atlante mondo | 54.5 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
-| 20/12 12:55 | Il mezzo di trasporto di ogni paese 🛺🌍 | atlante mondo | 51.6 s | in uscita 21/12 10:00 | 21/12 10:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**La camminata più lunga del mondo 🥾🌍**
+**Il tuo messaggio passa in fondo al mare 🌊📱**
 
-- Argomento: La camminata più lunga del mondo da Città del Capo a Magadan
+- Argomento: Che strada fa un messaggio da Roma a New York sotto il mare
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 11.7s, sottotitoli 9.9s, remotion 235.6s, controllo qualità 4.1s
+- Tempi: copione 0.0s, voce 19.6s, sottotitoli 17.4s, remotion 347.2s, controllo qualità 8.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 54.5s · 2.35 parole/s · Volume -15.6 LUFS
+- Voto copione: None/10 · Durata 62.7s · 2.5 parole/s · Volume -15.5 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261228-0156-la-camminata-pi-lunga-del-mondo-da-citt-del-capo-a.jpg)
+![Anteprima scene](data/anteprime/20261229-1233-che-strada-fa-un-messaggio-da-roma-a-new-york-sott.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Secondo Google Maps, questa è la camminata più lunga del mondo: 22.000 chilometri, e mai una barca. Parti da Città del Capo, in Sudafrica, e cammini 8 ore al giorno. Dopo un mese e mezzo sei tra gli elefanti del Botswana. In Tanzania dormi con i leoni fuori dalla tenda. Poi comincia il Sahara: settimane di sabbia, seguendo il Nilo. Quando vedi le piramidi, hai fatto solo metà strada. Attraversi Siria, Turchia e Georgia, e arrivi in Russia. In Siberia trovi 60 gradi sotto zero, su una strada che si chiama Strada delle Ossa. E dopo 562 giorni sei a Magadan. Non risulta che qualcuno l'abbia mai fatta tutta. E partendo da Roma? A Magadan ci arrivi in quasi un anno. Tu fin dove arriveresti? Scrivilo nei commenti.
+Mandi un messaggio da Roma a New York. Da dove passa? Non dallo spazio! Quasi tutti i dati tra i continenti viaggiano in fondo al mare. Dal telefono salta all'antenna, scende sotto terra e diventa luce. Attraversa la Francia, arriva in spiaggia ed entra nell'Atlantico. Vicino a riva il cavo ha una corazza d'acciaio, contro le ancore. Poi è grosso come un tubo da giardino, con fili sottili come un capello. Negli anni Ottanta gli squali mordevano i cavi! Poi il buio, più in fondo del Titanic, sopra montagne sommerse. Se si rompe, una nave lo pesca col gancio. Risale, ed ecco New York: oltre ottomila chilometri in meno di un battito di ciglia. Coi cavi del mondo fai più di trenta giri della Terra. Nel 2011 una signora di 75 anni, in Georgia, tagliò un cavo con la vanga: quasi tutta l'Armenia senza internet per ore. Scrivi ciao: forse passerà anche lui in fondo al mare.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. illustration of a man walking with a backpack and a world map
-2. illustration of a hiker walking with Table Mountain behind
-3. illustration of elephants in the savanna
-4. illustration of a tent at night and a lion
-5. illustration of a desert with sand dunes and camels
-6. illustration of the pyramids of Egypt
-7. illustration of snowy mountains
-8. illustration of a snowy road in a forest
-9. illustration of a man arriving at the sea in winter
-10. illustration of a man walking near the Colosseum
-11. illustration of a man walking with a backpack
+1. phone message sent from Rome
+2. satellite in space
+3. cell tower and underground cable
+4. France and Atlantic beach
+5. armored submarine cable
+6. optical fiber cable
+7. shark biting a cable
+8. Titanic wreck on ocean floor
+9. cable repair ship
+10. New York skyline
+11. globe with submarine cables
+12. elderly woman with shovel in Georgia
+13. message sinking in the sea
 
 </details>
 
