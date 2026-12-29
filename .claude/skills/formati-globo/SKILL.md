@@ -231,3 +231,6 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - La posa `guida` di `Omino` è seduta: serve una panchina sotto; per chi lavora in piedi usare `fermo` e disegnare le braccia.
 - Se la camera deve tornare indietro di molto, meglio uno stacco con flash: attraversare il terreno dà mezzo secondo di nero.
 - Il validatore vuole massimo 157 parole: contarle prima di fare la voce.
+
+## COSA HA FUNZIONATO (dati veri)
+- 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
