@@ -212,3 +212,9 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - CONTROLLO VELOCE in locale: `npx remotion render src/index.ts Short <cartella> --sequence --props=<json con "fps": 2>` fa tutto il video a 2 fotogrammi
   al secondo in circa 30 secondi (serve la voce Edge per i tempi: parole e frasi nei props). Due giri così prima della prova del motore.
 - Colori sempre con 6 cifre (`#111111`): con `#111` le sfumature del codice diventano bianche.
+- TRAPPOLA GROSSA (29/12): se l'animazione su misura dà errore, il motore NON si ferma: monta da solo un video di riserva fatto male (pochi MB, senza .jpg)
+  e la run risulta "success". Dopo ogni prova guardare nel log "Remotion non riuscito" e il peso del file (giusto: oltre 100 MB). Un montaggio vero così uscirebbe sul canale.
+- I tempi veri della voce si fanno in locale con `clipping/tts.py` del motore (`synthesize` + `word_timestamps`, con `av<17` e certifi puntato al certificato
+  del proxy): sono uguali a quelli del motore, i tempi di Edge da soli no (l'errore del 29/12 veniva da lì). Le chiavi della camera devono essere sempre crescenti:
+  copiare la funzione `K` di umanita-in-italia, che le mette in fila da sola.
+- Tempi del 29/12: prova da 1 video = 15 minuti; caricamento del motore a 60 fotogrammi compreso.
