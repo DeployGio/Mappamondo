@@ -186,7 +186,8 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   (repo `DeployGio/motore` = Motore-2D) in un ramo `claude/video-AAAAMMGG-HHMM`, come interruttore del copione, senza regole di canale.
   Usa le skill del motore: regia-video, suoni-video, retention-playbook, remotion-*, storia-vettoriale/personaggi-toon (disegni 2D).
 - Prova dal ramo (`monta.yml` con `ref=<ramo>` e `prova`), poi il montaggio vero dallo stesso ramo (`copione=<slug>`).
-- Scrivi qui l'attrezzo nuovo (campi, esempio, trappole) e in discussione che il ramo è da unire (unisce Gio).
+- Scrivi qui l'attrezzo nuovo (campi, esempio, trappole). Il ramo lo unisci tu dopo il montaggio riuscito, senza chiedere (Gio 29/12 14:17, dettagli in
+  `docs/claude-qui.md` punto 7). Gli attrezzi sono una scorta di pezzi: ogni video resta adattato alla sua idea, mai lo stesso video rifatto.
 
 ## Regole
 - Ogni miglioramento va scritto qui subito.
