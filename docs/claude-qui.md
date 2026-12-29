@@ -40,8 +40,11 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
    Appena montato si carica da solo, programmato per il suo orario (YouTube + TikTok). Se l'orario è già passato,
    esce subito.
 6. Se dopo 5 prove ha ancora errori, NON esce: scrivilo nella discussione Mappamondo.
-7. Se hai costruito un attrezzo nel motore: scrivilo in `formati-globo` (campi, esempio, trappole) e nella discussione
-   Mappamondo che c'è un ramo del motore da unire (unisce Gio). Ogni lezione va subito nella skill.
+7. Se hai costruito o aggiunto qualcosa nel motore: scrivilo in `formati-globo` (campi, esempio, trappole), poi, DOPO che
+   il video è caricato, apri la PR del ramo `claude/video-AAAAMMGG-HHMM` e UNISCILA TU (squash), senza card:
+   Gio 29/12 "fallo in automatico... se gli vuoi aggiungere delle cose, aggiungicele". Solo aggiunte che non rompono
+   gli altri attrezzi (prima controlla che la prova dal ramo sia andata). Se l'unione viene bloccata, scrivilo nella
+   discussione Mappamondo con il link della PR. Ogni lezione va subito nella skill.
 8. Riassunto di una riga nella discussione Mappamondo: titolo, idea, orario, eventuali problemi.
 
 ## Regole fisse
