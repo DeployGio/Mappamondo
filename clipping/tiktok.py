@@ -211,6 +211,14 @@ def carica_video(org: str, video: Path) -> str:
     return asset
 
 
+def etichetta_ia() -> str:
+    """Etichetta "generato con IA" di TikTok (Gio 30/12): serve quando voce o immagini fatte con l'IA sembrano vere.
+    Le nostre voci lo sembrano, quindi e' accesa; config.yaml `tiktok_etichetta_ia: false` la spegne."""
+    import yaml
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+    return "metadata: {tiktok: {isAiGenerated: %s}}, " % ("true" if cfg.get("tiktok_etichetta_ia", True) else "false")
+
+
 def pubblica(canale: str, asset: str, testo: str, copertina_ms: int = 1500, esce: str | None = None) -> str:
     # Gio 23/12: con "esce" (ora futura) Buffer lo programma (customScheduled) e lo manda a TikTok all'ora giusta
     quando = datetime.fromisoformat(esce) if esce else None
@@ -218,7 +226,7 @@ def pubblica(canale: str, asset: str, testo: str, copertina_ms: int = 1500, esce
         modo = 'mode: customScheduled, dueAt: %s' % json.dumps(quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
     else:
         modo = "mode: shareNow"
-    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, " + modo + ", "
+    m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, " + modo + ", " + etichetta_ia() +
          "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
          "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), json.dumps(asset), int(copertina_ms))
     d = _gql(m)["createPost"]
