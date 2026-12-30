@@ -5736,5 +5736,82 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-30T15:25:21.276328+00:00",
+  "argomento": "Tutti gli italiani al mare lo stesso giorno: ci stanno sulle spiagge?",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 10.9,
+   "sottotitoli": 8.9,
+   "remotion": 296.0,
+   "controllo qualità": 6.3
+  },
+  "esito": "in uscita 30/12 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹",
+  "descrizione": "58,9 milioni di italiani (Istat) e 120 km² di spiagge, 3.400 km di costa sabbiosa o ciottolosa (ISPRA): circa 2 metri quadrati a testa. In Liguria c'è circa il 2% delle spiagge, in Calabria circa il 20%. Il tuffo di massa: circa 3,8 milioni di metri cubi spostati, su 2,5 milioni di km² di Mediterraneo. E tu, su quale spiaggia pianti l'ombrellone? Scrivilo nei commenti!\n\n#shorts #italia #mare #spiaggia #curiosità",
+  "tag": [
+   "italia",
+   "italiani",
+   "mare",
+   "spiaggia",
+   "estate",
+   "liguria",
+   "calabria",
+   "lombardia",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Tutti gli italiani al mare, lo stesso giorno. Ci stanno? Siamo 59 milioni, e le spiagge d'Italia sono lunghe 3.400 chilometri. Sembra tanto, ma tutta la sabbia insieme è grande appena come due San Marino. Dividiamola: due metri quadrati a testa. Ci stiamo! Un asciugamano, e basta. Però i lombardi vanno tutti in Liguria: più di tre persone ogni metro quadrato. Si sta solo in piedi! In Calabria, invece, ogni calabrese ha tredici metri quadrati: una stanza intera sulla sabbia. E se ci tuffiamo tutti insieme? Il Mediterraneo sale di un millesimo di millimetro. Ma se tutti fanno la pipì in acqua, riempiamo sette piscine olimpiche. Alle sette si torna a casa: quattro per macchina, e la coda è lunga 80 mila chilometri. E tu, su quale spiaggia pianti l'ombrellone?",
+  "ricerche_clip": [
+   "crowded beach in Italy",
+   "Italian coast from above",
+   "sand and San Marino",
+   "towels on the beach from above",
+   "crowded beach in Liguria",
+   "empty beach in Calabria",
+   "people jumping into the sea",
+   "olympic swimming pool",
+   "traffic jam at sunset",
+   "beach umbrella"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 57.9,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261230-1525-tutti-gli-italiani-al-mare-lo-stesso-giorno-ci-sta.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 57.9,
+   "parole_al_secondo": 2.24,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-30T18:00:00+01:00",
+  "durata_totale_s": 340.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
