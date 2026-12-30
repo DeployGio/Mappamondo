@@ -91,6 +91,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 - **E. Il tempo che scorre**: anno che cambia e la mappa che cambia con lui (confini, vincitori, imperi).
 - **F. Sagome e misure**: riempi/porta (sagome vere sul globo): al massimo una volta ogni 3 giorni.
 - **G. Personaggi 2D**: omini/personaggi disegnati (skill storia-vettoriale, personaggi-toon) dentro la mappa.
+- **I. Scala verticale**: una torre che cresce da terra allo spazio, zoom per potenze di dieci con le misure vere.
 - **H. Giro con foto**: il vecchio giro "X di ogni paese": solo ogni tanto, rivisitato, mai due volte a settimana.
 
 ### Banca di format (ispirati agli Shorts di mappe che vanno, giro del 28/12; da arricchire ogni notte)
@@ -116,6 +117,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Tutta l'umanità in Italia | B | "Otto miliardi di persone, tutte in Italia. Ci stanno?" | FATTO 29/12 ore 12: su misura, umanita-in-italia |
 | Il viaggio di un messaggio | C | "Mandi un messaggio a New York. Da dove passa?" (cavi in fondo al mare) | FATTO 29/12 ore 15: su misura, messaggio-sotto-il-mare |
 | Se fosse un paese di 100 | G | "E se l'Italia avesse solo 100 abitanti?" (47 al Nord, 70 auto, 22 posti vuoti nel 2080) | FATTO 29/12 ore 18: su misura, italia-100-abitanti |
+| Una cosa enorme impilata | I | "Il debito dell'Italia in monete da un euro: arriva alla Luna?" (Colosseo, Everest, ISS, Luna 10 volte andata e ritorno) | FATTO 30/12 ore 12: su misura, debito-luna |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -248,7 +250,21 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   non deve chiudersi prima dell'ultima parola detta (il calcolo di `T.s` in questo file lo fa da solo) e i giri finali vanno misurati su `durata`.
 - Con la scossa dello schermo ingrandire un poco (3%), se no si vede il bordo.
 
+## Torre a scala vera, dal marciapiede alla Luna ("Il debito in monete", 30/12 ore 12)
+- File `motore/prove/20261230-debito-luna.tsx`. Pezzi da copiare: `pila` (pila di monete, altezza e larghezza qualsiasi), `gira` (moneta che ruota, faccia scelta),
+  `faccia` (moneta con scritta: "1", "SÌ", "NO"), `Salita` (oggetti in METRI veri: persona, Colosseo 48 m, Everest, Terra dalla Stazione Spaziale), `Stazione` con astronauta,
+  `Luna` (crateri disegnati), `Comuni` (forme vere di Roma, Milano, Napoli, Torino in km che si riempiono), `Neonato` su un mucchio di monete, `Eiffel` in metri, moneta finale SÌ/NO.
+- Come si riusa: qualunque cosa numerosa messa in fila o impilata (pizze, caffè, auto, libri). Misura di un pezzo x quantità = altezza, poi si confronta con cose conosciute.
+- Zoom per potenze di dieci: `KL` (come `K` ma logaritmica) su altezza `h` e scala `S`; la torre parte prima, la camera la insegue dopo 0,2 s.
+- La larghezza della torre è ingrandita (se no sarebbe un filo): solo l'altezza è vera.
+- Parole con l'apostrofo: `quando(..., 'everest')` NON trova "l'Everest", serve 'leverest' (anche nei suoni: "l'Everest"). Se non la trova usa l'inizio della frase, senza avvisare.
+- `inc` della Terra nello spazio: 46-52 fa vedere l'Italia sotto la torre; oltre 60 si vede solo l'Africa.
+- `tra(x, a, b)` vuole a < b, se no il video dà errore.
+- Forme vere dei comuni: raw.githubusercontent.com/openpolis/geojson-italy, file `limits_R_<regione>_municipalities.geojson` (si scarica dalla sessione).
+- Voce nel copione: il campo `voce` va DENTRO `copione`, non fuori.
+
 ## COSA HA FUNZIONATO (dati veri)
 - 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore e 200.000 su TikTok entro il giorno dopo (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
 - TikTok 30/12 (schermate di Gio): 8 miliardi 216.800 views, 10.000 like, 142 follower nuovi, visione media 27,1 s, solo 7,6% fino alla fine. "Solo 100 in Italia?" 12.400; oceani 4.300; Terra ferma 4.000; sotto casa 3.700; camminata 1.400. I due migliori hanno la stessa copertina: Italia piena di omini colorati + scritta enorme in alto + etichetta rossa "IN ITALIA?". Su TikTok la gente resta circa 27 s: la sorpresa più forte va entro i 25 s e il finale deve essere corto.
 - Gio 29/12: "le animazioni sono fatte fighissime" e "continua così, ti ho lasciato carta bianca e stai facendo un capolavoro". La QUALITÀ delle animazioni di quel video (motore prove/20261229-umanita-in-italia.tsx) è il metro per tutti i video. Carta bianca confermata: regia libera, idee scelte da Claude.
+- 30/12: su YouTube 8 miliardi è a 24.000, gli altri tre del 28-29/12 fermi a 1.100-1.700: temi scientifici o viaggi senza l'Italia protagonista non partono. Italia + numero assurdo + domanda sì/no resta la strada da provare.
