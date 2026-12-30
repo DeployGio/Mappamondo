@@ -118,6 +118,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Il viaggio di un messaggio | C | "Mandi un messaggio a New York. Da dove passa?" (cavi in fondo al mare) | FATTO 29/12 ore 15: su misura, messaggio-sotto-il-mare |
 | Se fosse un paese di 100 | G | "E se l'Italia avesse solo 100 abitanti?" (47 al Nord, 70 auto, 22 posti vuoti nel 2080) | FATTO 29/12 ore 18: su misura, italia-100-abitanti |
 | Una cosa enorme impilata | I | "Il debito dell'Italia in monete da un euro: arriva alla Luna?" (Colosseo, Everest, ISS, Luna 10 volte andata e ritorno) | FATTO 30/12 ore 12: su misura, debito-luna |
+| Tutti gli italiani in fila | C/G | "Tutti gli italiani per mano: fanno il giro del mondo?" (la Lombardia arriva in Australia, chiude la Basilicata) | FATTO 30/12 ore 15: su misura, italiani-per-mano |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -262,6 +263,19 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - `tra(x, a, b)` vuole a < b, se no il video dà errore.
 - Forme vere dei comuni: raw.githubusercontent.com/openpolis/geojson-italy, file `limits_R_<regione>_municipalities.geojson` (si scarica dalla sessione).
 - Voce nel copione: il campo `voce` va DENTRO `copione`, non fuori.
+
+## Catena di persone attorno al mondo ("Tutti gli italiani per mano", 30/12 ore 15)
+- File `motore/prove/20261230-italiani-per-mano.tsx`. Pezzi da copiare: `via` (punto a N km da Roma lungo un cerchio massimo; `96` = direzione), `catena` (omini per mano
+  sul globo + nastro colorato, dal km a al km b), `girotondo` (persone in piedi tutte attorno al globo: buono anche per copertina e apertura), `fila` (persone grandi per mano,
+  con una luce che passa di mano in mano), `Bollo` (sagoma vera della regione + numeri che salgono), `Barra` (quanto manca alla fine del giro), `Mare` (spiaggia con metà fila in acqua),
+  `Stagioni` (calendario che vola da gennaio a giugno, neve -> fiori -> spiaggia), `Baltico` (paesi veri che si alzano), `Candele`, `Tu` (posto vuoto accanto a te), e i disegni
+  `canguro`, `balena`, `vela`, `palma`, `tempio`.
+- Come si riusa: qualunque cosa messa in fila (auto, treni, pizze, letti, spaghetti): numero x lunghezza = km, poi si guarda dove arriva. Provare più direzioni di partenza
+  e scegliere quella che passa sui posti più famosi; i conti regione per regione fanno commentare ("e la mia?").
+- La risposta deve arrivare entro 25 secondi (qui il giro si chiude a 25 s), poi una sorpresa nuova ogni 4-5 secondi.
+- `persona` accetta `mani: [x1, y1, x2, y2]` (punti dello schermo): così due persone si toccano davvero le mani.
+- Controllo a 6 fotogrammi al secondo in locale (36 s): ha trovato quello che a 2 non si vedeva (una persona mancante proprio sul "GIRO CHIUSO", scritte lette per meno di mezzo secondo). Farlo sempre prima della prova del motore.
+- Omini sul globo: sotto i 90 pixel di altezza non si leggono sul telefono.
 
 ## COSA HA FUNZIONATO (dati veri)
 - 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore e 200.000 su TikTok entro il giorno dopo (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
