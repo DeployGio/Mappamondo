@@ -119,6 +119,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Se fosse un paese di 100 | G | "E se l'Italia avesse solo 100 abitanti?" (47 al Nord, 70 auto, 22 posti vuoti nel 2080) | FATTO 29/12 ore 18: su misura, italia-100-abitanti |
 | Una cosa enorme impilata | I | "Il debito dell'Italia in monete da un euro: arriva alla Luna?" (Colosseo, Everest, ISS, Luna 10 volte andata e ritorno) | FATTO 30/12 ore 12: su misura, debito-luna |
 | Tutti gli italiani in fila | C/G | "Tutti gli italiani per mano: fanno il giro del mondo?" (la Lombardia arriva in Australia, chiude la Basilicata) | FATTO 30/12 ore 15: su misura, italiani-per-mano |
+| Tutti in un posto | D/G | "Tutti gli italiani al mare lo stesso giorno: ci stanno?" (2 m² a testa, lombardi in piedi in Liguria, 13 m² in Calabria) | FATTO 30/12 ore 18: su misura, tutti-al-mare |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -277,8 +278,20 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - Controllo a 6 fotogrammi al secondo in locale (36 s): ha trovato quello che a 2 non si vedeva (una persona mancante proprio sul "GIRO CHIUSO", scritte lette per meno di mezzo secondo). Farlo sempre prima della prova del motore.
 - Omini sul globo: sotto i 90 pixel di altezza non si leggono sul telefono.
 
+## Tutti in un posto, visto dal drone ("Tutti gli italiani al mare lo stesso giorno", 30/12 ore 18)
+- File `motore/prove/20261230-tutti-al-mare.tsx`. Pezzi da copiare: `COSTA` (542 punti della costa VERA: lon, lat, direzione verso il mare, regione), `Mappa` (Italia con riva
+  turchese, ombrelloni sulla costa, gente che corre dall'interno al mare, regioni che si alzano con `su`, oro che scorre con `oro`), `bagnante` (persona in costume, pose su/giu/corre/
+  tuffo/relax/stretti, umore, salvagente, gelato), `ombr` e `ombrAlto` (ombrellone di lato e dall'alto), `telo`, `Teli` (zoom da 1 asciugamano a migliaia, parametro `cella`),
+  `Metro` (quante persone in 1 m²), `Folla`, `Stanza` (mobili dall'alto), `Tuffo`, `Livello` (asta e lente), `Pipi`, `Piscine`, `auto` + `Coda` (strada che si allunga), `Pianta` (posti con nome).
+- Come si riusa: "tutti gli italiani in/su X" (stadi, piste da sci, autostrade, Roma): superficie vera / 58,9 milioni = metri quadrati a testa, poi una regione stretta e una larga.
+- Folle veloci: disegnare 24 persone una volta sola in piccoli canvas (`fogli()`) e copiarle con `drawImage`: migliaia di persone senza rallentare.
+- TRAPPOLA: le scritte grandi fatte in HTML con `filter: drop-shadow` e scala a volte escono TAGLIATE in un fotogramma (visto a 6 fotogrammi al secondo). Qui `Scritta` e `Conta`
+  sono disegnate nel canvas (`parolone`): copiare queste, non quelle vecchie.
+- Anello di mare e sabbia: solo sui punti di `COSTA`, mai sul contorno delle regioni (se no le Alpi hanno la spiaggia).
+
 ## COSA HA FUNZIONATO (dati veri)
 - 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore e 200.000 su TikTok entro il giorno dopo (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
 - TikTok 30/12 (schermate di Gio): 8 miliardi 216.800 views, 10.000 like, 142 follower nuovi, visione media 27,1 s, solo 7,6% fino alla fine. "Solo 100 in Italia?" 12.400; oceani 4.300; Terra ferma 4.000; sotto casa 3.700; camminata 1.400. I due migliori hanno la stessa copertina: Italia piena di omini colorati + scritta enorme in alto + etichetta rossa "IN ITALIA?". Su TikTok la gente resta circa 27 s: la sorpresa più forte va entro i 25 s e il finale deve essere corto.
 - Gio 29/12: "le animazioni sono fatte fighissime" e "continua così, ti ho lasciato carta bianca e stai facendo un capolavoro". La QUALITÀ delle animazioni di quel video (motore prove/20261229-umanita-in-italia.tsx) è il metro per tutti i video. Carta bianca confermata: regia libera, idee scelte da Claude.
 - 30/12: su YouTube 8 miliardi è a 24.000, gli altri tre del 28-29/12 fermi a 1.100-1.700: temi scientifici o viaggi senza l'Italia protagonista non partono. Italia + numero assurdo + domanda sì/no resta la strada da provare.
+- 30/12 pomeriggio: 8 miliardi è a 43.000 su YouTube; "100 abitanti" 1.900 in 22 ore, il debito in monete 870 in 4 ore: Italia protagonista da sola non basta, forse serve la gente che riempie la mappa (da provare con "Tutti al mare").
