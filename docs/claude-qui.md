@@ -13,7 +13,7 @@ quello che è sbagliato e riusa gli attrezzi che ci sono già.
 **Regia libera:** niente regole di forma (come deve iniziare, quanti paesi, Italia ultima, domanda finale, sempre il globo).
 Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: disegni 2D, spazio, spaccati, città disegnate,
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
-video controllato prima di uscire, copertina adattata. Le regole vecchie in `archivio/` NON valgono più.
+video controllato prima di uscire, copertina adattata. Le regole vecchie (cronologia git) NON valgono più.
 
 **Gio 28/12 02:38: le COPERTINE sono importanti, vanno fatte bene.** Ogni copertina: il fotogramma più forte del video
 (non uno a caso), 2-4 parole enormi che fanno venire voglia di cliccare, un solo soggetto chiaro, colori forti,
@@ -53,7 +53,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.
 - In questo repo non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
   Le capacità nuove di montaggio vanno nel motore con le sue regole (`docs/regole-motore.md`).
-- Mai usare copioni o video vecchi (`archivio/`). Mai toccare gli orari o la coda senza che Gio lo chieda.
+- Mai usare copioni o video vecchi. Mai toccare gli orari o la coda senza che Gio lo chieda.
 - Un montaggio con `copione` carica SUBITO il video programmato: lancialo solo quando la prova è giusta.
 - monta.yml ha una coda per canale: non lanciare una prova se un'altra del canale è in attesa (la annulla).
 - I cambi "per oggi" chiesti da Gio valgono un giorno solo.

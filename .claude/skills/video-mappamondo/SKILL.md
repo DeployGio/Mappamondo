@@ -18,8 +18,8 @@ loro paese (o regione), più cose per paese, globo che gira veloce all'inizio, c
 veloce e fluida al paese dopo. NIENTE immagine grande al centro, niente disegni AI "cartografo". Niente vero o falso, niente quiz, niente indovina.
 
 Il video lo monta il motore (repo pubblico DeployGio/Motore-2D), che non ha regole di canale.
-Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (i lavori vecchi in `archivio/`
-non valgono più: non seguirli).
+Le regole stanno qui. Questa skill vale sopra tutto il resto del repo (i lavori vecchi
+nella cronologia git non valgono più: non seguirli).
 
 Skill da usare insieme a questa: `idee-giro-del-mondo` (quale tema scegliere) e
 `animazioni-giro-del-mondo` (se un video ha bisogno di un'animazione in più nel motore).
