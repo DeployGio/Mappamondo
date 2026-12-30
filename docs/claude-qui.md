@@ -48,6 +48,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 8. Riassunto di una riga nella discussione Mappamondo: titolo, idea, orario, eventuali problemi.
 
 ## Regole fisse
+- VOCE (Gio 30/12: "usa pure la voce della femmina, ho l'impressione che parla meglio italiano"): usa spesso la voce femminile it-IT-IsabellaNeural, almeno un video su due, scegliendo la voce adatta all'idea. Nel copione del motore: `"voce": {"voce": "it-IT-IsabellaNeural", "velocita": "+6%", "tono": "+2Hz"}`; nei video fatti a mano la usi tu nell'edge-tts.
 - MUSICA DIVERSA OGNI VIDEO (Gio 28/12): scegli la canzone di `music/` adatta all'umore del video (epica, misteriosa, allegra, tesa...) e MAI una delle ultime 5 usate. Segna ogni scelta in `data/musiche_usate.json` (data, ora, video, file). Nel copione del motore va nel campo `"musica"` (parte del nome del file); nei video fatti a mano la metti tu nel mix.
 - Mai chiavi API, mai `python -m clipping.main` in locale, mai spendere soldi.
 - In questo repo non si cambia codice né workflow (`clipping/`, `video/`, `scripts/`, `.github/`): solo copioni, dati e skill.
