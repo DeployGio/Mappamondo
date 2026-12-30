@@ -25,7 +25,7 @@ effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta
 Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muoversi qualcosa di forte.
 
 ## Ogni sessione (alle 10 per le 12, alle 13 per le 15, alle 16 per le 18)
-1. `git pull`. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
+1. `git pull`. Leggi `data/views.json` (views e ore online dei video): se un video recente è andato molto sopra o sotto gli altri, scrivi in una riga il perché nella sezione "COSA HA FUNZIONATO" di `formati-globo` e scegli l'idea di conseguenza. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: almeno 10 idee, scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
    attrezzi in `formati-globo`. Copione e regia scena per scena, su misura per l'idea.
 3. Se serve un'animazione che il motore non ha, costruiscila nel motore (`DeployGio/motore` = Motore-2D) in un ramo
