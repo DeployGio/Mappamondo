@@ -1,28 +1,15 @@
 # Il Mappamondo
 
-> **19/12:** i video li monta DeployGio/Motore-2D. Qui restano regole, copioni, dati, musiche e pubblicazione (YouTube, statistiche). Le parti di questo file sul montaggio descrivono il codice che ora sta nel motore.
-
-Canale YouTube Shorts automatico: il mondo per categoria. Una sola camera vola sul mappamondo di paese in paese
-(o di regione in regione) e su ogni posto salta fuori la cosa che lo caratterizza (animazione "atlante").
-Nato come copia di Clipping (stessa pipeline). 3 video al giorno (11:30, 17:30, 20:00, ora di Zurigo).
+Canale YouTube Shorts automatico su mappe e geografia: **3 video al giorno, alle 12:00, 15:00 e 18:00** (Zurigo).
+Qui stanno regole, copioni, dati, musiche e pubblicazione. I video li monta DeployGio/Motore-2D.
 
 ## Come funziona
 
-1. **Di notte (alle 2), Claude in abbonamento** (0 crediti API) segue `docs/claude-qui.md`: guarda le anteprime
-   dei video del giorno, impara (`data/regole.md`), confronta con reel simili (`data/riferimenti/`,
-   `data/miglioramenti.md`), scrive i copioni in `data/copioni_pronti/` sul modello `docs/copione_modello.json`,
-   crea le animazioni che servono (`video/src/Scenes.tsx`, catalogo in `docs/animazioni.md`), aggiunge idee
-   (`data/argomenti.json`) e fa partire il workflow.
-2. **GitHub Actions ("Video giornaliero")** per ogni orario libero: prende un copione pronto, genera la voce
-   (Edge, 3 voci a rotazione), i tempi delle parole (Whisper), cerca le immagini d'epoca su Wikimedia Commons,
-   monta con Remotion (`video/`), crea la copertina, lo mette da parte nella release in bozza `in-uscita-nascosti`; il workflow
-   "Pubblica all'orario" (`clipping/uscita.py`) lo carica su YouTube già pubblico all'orario esatto
-   (niente programmazione su YouTube, così nessuno lo vede prima: Gio 14/12; `video.pubblicazione` nel config).
-3. Se YouTube rifiuta (limite di caricamenti) il video resta da parte (release `da-caricare`) e parte al primo
-   orario libero. Tutti i video montati si possono guardare nella release in bozza `anteprime-nascoste`.
-
-Riserve: se manca un copione pronto lo scrive l'API di Claude (~1 $, tetto mensile in `config.yaml`);
-se Remotion non funziona, monta il vecchio motore Python (`clipping/animate.py` + `render.py`).
+1. Circa 2 ore prima di ogni orario parte una sessione Claude che fa solo quel video, seguendo `docs/claude-qui.md`
+   e la skill `.claude/skills/formati-globo`: guarda cosa va, sceglie un'idea nuova, scrive copione e animazione, prova e controlla.
+2. Il motore monta il video e lo mette nella release in bozza `in-uscita-nascosti` di questo repo.
+3. "Pubblica all'orario" lo carica subito su YouTube, programmato per il suo orario; "Bozze TikTok" lo manda su TikTok con Buffer.
+4. Se YouTube rifiuta, i workflow "Riprova" riprovano da soli. I video montati si guardano nella release in bozza `anteprime-nascoste`.
 
 ## Comandi principali
 
@@ -30,16 +17,17 @@ se Remotion non funziona, monta il vecchio motore Python (`clipping/animate.py` 
 |---|---|
 | **Fermare tutto** | `config.yaml` → `attivo: false` |
 | Orari, video al giorno, voci, budget | `config.yaml` |
-| Provare un copione senza caricare | Actions → "Video giornaliero" → Run workflow → "no_upload" + "copione" |
+| Provare un copione senza caricare | Motore-2D → Actions → "Monta i video" → campo "prova" |
 | Stato, spesa, ultimi video | `DASHBOARD.md` |
-| Regole di stile | `data/regole.md` |
+| Regole e stile dei video | `docs/claude-qui.md` e `.claude/skills/` |
 | Musiche | `music/` (workflow "Aggiungi musiche") |
 | Ricollegare YouTube | workflow "Collega YouTube" |
 
 ## Cartelle
 
-- `clipping/` pipeline Python · `video/` animazioni Remotion (React) · `scripts/` strumenti (validatore copioni, musiche)
-- `data/` coda argomenti, storico, copioni pronti, regole, statistiche, anteprime · `docs/` istruzioni per la sessione notturna
+- `.claude/skills/` come si fanno i video · `docs/claude-qui.md` procedura di ogni sessione
+- `clipping/` pubblicazione, statistiche e dashboard · `scripts/` strumenti · `music/` canzoni
+- `data/` storico, copioni pronti, views, code di uscita, anteprime
 
 ## Secrets (Settings → Secrets and variables → Actions)
 
