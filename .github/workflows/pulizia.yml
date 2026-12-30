@@ -1,0 +1,76 @@
+# Pulizia approvata da Gio il 30/12/2026. Parte SOLO a mano, con una lista fissa: un ramo si cancella solo se è
+# rimasto identico al controllo del 30/12. Si toglie dal repo dopo l'uso.
+name: Pulizia
+on:
+  workflow_dispatch:
+    inputs:
+      cosa:
+        description: "cancella = cancella la lista approvata. elenco = fa solo vedere cosa farebbe"
+        type: choice
+        options: [cancella, elenco]
+        default: cancella
+permissions:
+  contents: write
+jobs:
+  pulizia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          COSA: ${{ inputs.cosa }}
+        run: |
+          err=0
+          while read -r id tag; do
+            t=$(gh api "repos/$R/releases/$id" --jq 'select(.draft==false)|.tag_name' 2>/dev/null) || t=""
+            if [ "$t" != "$tag" ]; then echo "SALTO raccolta $tag (non c'è o è cambiata)"; continue; fi
+            if [ "$COSA" != cancella ]; then echo "cancellerei la raccolta $tag"; continue; fi
+            if gh api -X DELETE "repos/$R/releases/$id" --silent; then echo "cancellata la raccolta $tag"; else echo "ERRORE raccolta $tag"; err=1; fi
+          done <<'FINE'
+          482323286 anteprime
+          482455611 in-uscita
+          486015107 tiktok
+          483980634 da-caricare
+          488198322 pacchetti
+          483802827 voci-gratis
+          482359185 campioni-voce
+          FINE
+          while read -r ramo sha; do
+            s=$(gh api "repos/$R/git/ref/heads/$ramo" --jq .object.sha 2>/dev/null) || s=""
+            if [ "$s" != "$sha" ]; then echo "SALTO ramo $ramo (non c'è o è cambiato)"; continue; fi
+            if [ "$COSA" != cancella ]; then echo "cancellerei il ramo $ramo"; continue; fi
+            if gh api -X DELETE "repos/$R/git/refs/heads/$ramo" --silent; then echo "cancellato il ramo $ramo"; else echo "ERRORE ramo $ramo"; err=1; fi
+          done <<'FINE'
+          claude/accendi-centrato c89aef2a54d9032f40316b8404baf5aeac4d56e1
+          claude/accendi-regioni edbfe812edd307a8eb43f7d12bb2a88fabd24817
+          claude/italia-finale 57321468e885038959d4011789df542e86d89dbf
+          claude/mai-due-volte 75a0afdca97db1dcefa18961654bd885fea2a65f
+          claude/mappamondo-due-video 193617c96df83e5313ff53e36e56a6326b4420e4
+          claude/niente-loop 5444abc07b5d010e7e4a3abb97d372f7ef74b238
+          claude/nomi-motori 06a0d41fe535846a86a8bdd1e37b201bfe4888fb
+          claude/project-thread-1gvkgi 42ae22c5f009b3044258111f0b12f9b6aa248dff
+          claude/project-thread-1j8zjp 6e1b372ddd92d90baed2460831f9cb9732c24c7c
+          claude/project-thread-2gelel 2c9dda327079735f68c37394c1c2aba913bdce50
+          claude/project-thread-2zl2z9 02693d4cf8039c1919241f7d3bb8f0d5bacb7918
+          claude/project-thread-3av3jy bd53d41ea85fba052d80d661990c041d4a36c9bb
+          claude/project-thread-bx202m b82b4e4adb9605ff98b9cceb86f36c4f62c07072
+          claude/project-thread-bx202m-prova c94b0667caca5f324d02dddc2e36a1cfbf8febfc
+          claude/project-thread-ff4hsm b95d39946ff1d2ea1a1c12d5d040cbb8ef1468c5
+          claude/project-thread-jxtukd 5c110f2782a5c8fdb3e05a992947c18db626d9e3
+          claude/project-thread-ktm39k c87ae7b6ccf1f656b497d5f04de51b949e20657c
+          claude/project-thread-o2yld5 a43881753032c9fb41f565c2411afd15305799eb
+          claude/project-thread-p49s9h b4d0466f5eaf7ef6ee59270f6135d70918d1ae3f
+          claude/project-thread-pc42qm 046376225be420700bc7e97b22f9448106067a07
+          claude/project-thread-sstbex d0ebce5092edfb4df71368a5383f37b1601f5cc9
+          claude/project-thread-t87ddj 76bb315e169df69c7f9f9503f643aea833d3dcd5
+          claude/project-thread-uivfoc 43f541cbf73c57b3103d67092f3b208ee63c9634
+          claude/project-thread-uvk1td 6890cda12783a5f039dc360c0ca3df8b82033f34
+          claude/project-thread-wo6uh4 4fad84d105bf853a96e6911be86c48c549e8dfbf
+          claude/pubblica-da-solo 66225a543ba987d6b709ac1adda3ff186f2aaab4
+          claude/regia-solo-motori 85bba4efd9aa9de7bf8eb8911f0ca67f6fe636d8
+          claude/regia-testo 82a4f1de592b88503b34c09919384a4b7c160a34
+          motore-passaggio fe6f97faac93743491da9b5050ba6aaac998d2be
+          video-extra 635bc970523e8bd0b65ce88de7a0131620cf0bb8
+          FINE
+          exit $err
