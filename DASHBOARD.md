@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 30/12/2026 17:58_
+_Aggiornata: 30/12/2026 21:23_
 
 ## Stato
 
@@ -124,7 +124,7 @@ Tutti gli italiani al mare, lo stesso giorno. Ci stanno? Siamo 59 milioni, e le 
 
 Le regole valide sono SOLO in `.claude/skills/video-mappamondo/SKILL.md` (Gio 20/12): un giro del mondo
 al giorno alle 12:00, stile Cartografo, Italia sempre ultima, domanda finale a tema.
-Le regole vecchie sono in `archivio/` e non valgono più.
+Le regole vecchie sono nella cronologia git e non valgono più.
 
 ### Ultima analisi settimanale
 
