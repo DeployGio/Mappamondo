@@ -5655,5 +5655,86 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-30T12:26:00.273692+00:00",
+  "argomento": "Tutti gli italiani che si tengono per mano: quanti giri del mondo fanno?",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 13.5,
+   "sottotitoli": 12.0,
+   "remotion": 387.8,
+   "controllo qualità": 7.4
+  },
+  "esito": "in uscita 30/12 15:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍",
+  "descrizione": "58,9 milioni di italiani (Istat, 1 gennaio 2026), circa 1,5 metri a testa: 88.000 km, più di due giri del mondo. La stretta di mano viaggia a circa 0,25 secondi a persona: 170 giorni. Nel 1989 la Via Baltica: circa 2 milioni di persone, 675 km, Estonia, Lettonia e Lituania. E tu, chi vorresti tenere per mano? Scrivilo nei commenti!\n\n#shorts #italia #girodelmondo #curiosità #geografia",
+  "tag": [
+   "italia",
+   "italiani",
+   "giro del mondo",
+   "regioni",
+   "lombardia",
+   "basilicata",
+   "curiosità",
+   "geografia",
+   "mondo",
+   "shorts"
+  ],
+  "testo": "Tutti gli italiani si danno la mano. Fanno il giro del mondo? Si parte dal Colosseo: un metro e mezzo a testa. La Lombardia, da sola, arriva in Australia. Il Lazio si prende mezzo Pacifico. La Campania sbarca in Sudamerica. Il Veneto attraversa tutto l'Atlantico. Mancano 700 chilometri. E li chiude la Basilicata, giusta giusta! Giro completo. E avanzano ancora 32 milioni di italiani! Allora si fa il secondo giro, e si arriva di nuovo fino in India. Piccolo problema: sette su dieci hanno i piedi nell'oceano. Adesso il primo stringe la mano al secondo, il secondo al terzo, e così via. Quando arriva all'ultimo? Se parte a Capodanno, arriva quando comincia l'estate. In piccolo è successo davvero: nel 1989, due milioni di persone, per mano, attraverso tre Paesi. E tu, chi vorresti tenere per mano?",
+  "ricerche_clip": [
+   "people holding hands around the world",
+   "Colosseum in Rome",
+   "Australia from space",
+   "Pacific Ocean from space",
+   "South America from space",
+   "Atlantic Ocean from space",
+   "Mediterranean sea map",
+   "Earth from space",
+   "India from space",
+   "people in the sea",
+   "people holding hands",
+   "new year fireworks",
+   "Baltic Way human chain 1989",
+   "two people holding hands"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 64.0,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261230-1226-tutti-gli-italiani-che-si-tengono-per-mano-quanti-.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 64.0,
+   "parole_al_secondo": 2.12,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-30T15:00:00+01:00",
+  "durata_totale_s": 434.4,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
