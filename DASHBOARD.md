@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 30/12/2026 15:44_
+_Aggiornata: 30/12/2026 17:58_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 68 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 69 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 30/12 16:25 | Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹 | atlante mondo | 57.9 s | in uscita 30/12 18:00 | 30/12 18:00 | — |
 | 30/12 13:26 | Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍 | atlante mondo | 64.0 s | in uscita 30/12 15:00 | 30/12 15:00 | — |
 | 30/12 10:41 | Il debito dell'Italia in monete: arriva alla Luna? 🪙🌕 | atlante mondo | 62.1 s | in uscita 30/12 12:00 | 30/12 12:00 | — |
 | 29/12 16:39 | E se l'Italia avesse solo 100 abitanti? 🇮🇹👥 | atlante mondo | 58.5 s | in uscita 29/12 18:00 | 29/12 18:00 | — |
@@ -74,48 +75,43 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 24/12 03:39 | La tradizione di Natale più strana di ogni paese 🎄🌍 | atlante mondo | 50.2 s | in uscita 24/12 12:00 | 24/12 12:00 | — |
 | 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
 | 22/12 04:13 | Il cibo più strano di ogni paese 🤢🌍 | atlante mondo | 57.4 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
-| 21/12 17:48 | Il posto abbandonato di ogni paese 🏚️🌍 | atlante mondo | 49.1 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍**
+**Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹**
 
-- Argomento: Tutti gli italiani che si tengono per mano: quanti giri del mondo fanno?
+- Argomento: Tutti gli italiani al mare lo stesso giorno: ci stanno sulle spiagge?
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 13.5s, sottotitoli 12.0s, remotion 387.8s, controllo qualità 7.4s
+- Tempi: copione 0.0s, voce 10.9s, sottotitoli 8.9s, remotion 296.0s, controllo qualità 6.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 64.0s · 2.12 parole/s · Volume -15.8 LUFS
+- Voto copione: None/10 · Durata 57.9s · 2.24 parole/s · Volume -15.8 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261230-1226-tutti-gli-italiani-che-si-tengono-per-mano-quanti-.jpg)
+![Anteprima scene](data/anteprime/20261230-1525-tutti-gli-italiani-al-mare-lo-stesso-giorno-ci-sta.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Tutti gli italiani si danno la mano. Fanno il giro del mondo? Si parte dal Colosseo: un metro e mezzo a testa. La Lombardia, da sola, arriva in Australia. Il Lazio si prende mezzo Pacifico. La Campania sbarca in Sudamerica. Il Veneto attraversa tutto l'Atlantico. Mancano 700 chilometri. E li chiude la Basilicata, giusta giusta! Giro completo. E avanzano ancora 32 milioni di italiani! Allora si fa il secondo giro, e si arriva di nuovo fino in India. Piccolo problema: sette su dieci hanno i piedi nell'oceano. Adesso il primo stringe la mano al secondo, il secondo al terzo, e così via. Quando arriva all'ultimo? Se parte a Capodanno, arriva quando comincia l'estate. In piccolo è successo davvero: nel 1989, due milioni di persone, per mano, attraverso tre Paesi. E tu, chi vorresti tenere per mano?
+Tutti gli italiani al mare, lo stesso giorno. Ci stanno? Siamo 59 milioni, e le spiagge d'Italia sono lunghe 3.400 chilometri. Sembra tanto, ma tutta la sabbia insieme è grande appena come due San Marino. Dividiamola: due metri quadrati a testa. Ci stiamo! Un asciugamano, e basta. Però i lombardi vanno tutti in Liguria: più di tre persone ogni metro quadrato. Si sta solo in piedi! In Calabria, invece, ogni calabrese ha tredici metri quadrati: una stanza intera sulla sabbia. E se ci tuffiamo tutti insieme? Il Mediterraneo sale di un millesimo di millimetro. Ma se tutti fanno la pipì in acqua, riempiamo sette piscine olimpiche. Alle sette si torna a casa: quattro per macchina, e la coda è lunga 80 mila chilometri. E tu, su quale spiaggia pianti l'ombrellone?
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. people holding hands around the world
-2. Colosseum in Rome
-3. Australia from space
-4. Pacific Ocean from space
-5. South America from space
-6. Atlantic Ocean from space
-7. Mediterranean sea map
-8. Earth from space
-9. India from space
-10. people in the sea
-11. people holding hands
-12. new year fireworks
-13. Baltic Way human chain 1989
-14. two people holding hands
+1. crowded beach in Italy
+2. Italian coast from above
+3. sand and San Marino
+4. towels on the beach from above
+5. crowded beach in Liguria
+6. empty beach in Calabria
+7. people jumping into the sea
+8. olympic swimming pool
+9. traffic jam at sunset
+10. beach umbrella
 
 </details>
 
