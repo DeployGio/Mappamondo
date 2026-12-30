@@ -5576,5 +5576,84 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-30T09:41:19.742244+00:00",
+  "argomento": "Il debito pubblico italiano in monete da un euro impilate: arriva alla Luna?",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 13.7,
+   "sottotitoli": 11.9,
+   "remotion": 343.1,
+   "controllo qualità": 6.8
+  },
+  "esito": "in uscita 30/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il debito dell'Italia in monete: arriva alla Luna? 🪙🌕",
+  "descrizione": "3.252,8 miliardi di euro (Banca d'Italia, ottobre 2026) in monete da 1 euro, alte 2,33 mm l'una: 7,6 milioni di km, quasi 20 volte la distanza Terra-Luna. Interessi 2026 stimati: 96,9 miliardi, circa 3.070 euro al secondo. Secondo te un giorno lo ripagheremo? Scrivilo nei commenti!\n\n#shorts #italia #debito #curiosità #luna",
+  "tag": [
+   "italia",
+   "debito pubblico",
+   "luna",
+   "monete",
+   "euro",
+   "curiosità",
+   "geografia",
+   "spazio",
+   "soldi",
+   "shorts"
+  ],
+  "testo": "Il debito dell'Italia, tutto in monete da un euro. Una sopra l'altra: arrivano fino alla Luna? Mille euro sono già più alti di te. Con 23mila superi il Colosseo. Con quattro milioni, anche l'Everest. Con 180 milioni saluti gli astronauti della Stazione Spaziale. E per toccare la Luna bastano 165 miliardi. Ma il nostro debito è di 3250 miliardi. La torre va sulla Luna, torna indietro e riparte. Quasi dieci volte, andata e ritorno. E stese per terra, coprono Roma, Milano, Napoli e Torino, tutte intere. Divise tra noi, sono 55mila euro a testa. Anche per chi nasce oggi: 400 chili di monete. E solo di interessi, paghiamo sette metri di monete al secondo. Da quando guardi questo video, più della Torre Eiffel. Secondo te, un giorno lo ripagheremo? Sì o no?",
+  "ricerche_clip": [
+   "stack of euro coins reaching the Moon",
+   "stack of coins next to a man",
+   "Colosseum in Rome",
+   "Mount Everest",
+   "International Space Station",
+   "Moon surface",
+   "Italy from space",
+   "Earth and Moon",
+   "map of Italian cities",
+   "newborn baby on coins",
+   "Eiffel Tower at dusk",
+   "coin flip"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 62.1,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261230-0941-il-debito-pubblico-italiano-in-monete-da-un-euro-i.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 62.1,
+   "parole_al_secondo": 2.13,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-30T12:00:00+01:00",
+  "durata_totale_s": 384.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
