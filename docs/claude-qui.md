@@ -15,13 +15,10 @@ Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: di
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
 video controllato prima di uscire, copertina adattata. Le regole vecchie (cronologia git) NON valgono più.
 
-**Gio 31/12 02:03 (SUPERA i tre al giorno, da subito):** UN SOLO video al giorno, fatto bene, che possa andare virale.
-Esce la mattina alle **10:00** (Zurigo) e si prepara **il pomeriggio prima**: la sessione parte alle 15 e fa il video di DOMANI
-(file `AAAAMMGG-1000-slug.json` con la data di domani; il motore lo carica programmato per le 10). Il 31/12 il video delle 10
-lo ha fatto a mano la discussione dei canali; dalla sessione del 31/12 pomeriggio si prepara quello del 1/1.
-**Gio 31/12 02:52: "fallo uscire di sicuro, voglio che è automatizzato".** Il video esce DA SOLO alle 10 (montaggio vero il
-pomeriggio prima, programmato). Alla fine la sessione manda video e link nella discussione Mappamondo, così Gio lo vede prima, ma l'uscita
-non aspetta la sua risposta.
+**Gio 31/12 14:18 (SUPERA le 10 preparate il giorno prima):** UN SOLO video al giorno, fatto bene, fatto LO STESSO GIORNO in cui esce.
+La sessione parte alle **8:00** e il video esce alle **12:00** (Zurigo): 4 ore. Niente video preparati o programmati per il giorno dopo.
+Gli extra che Gio chiede in discussione escono quando lo dice lui e non toccano il video delle 12.
+**Gio 31/12 02:52: "fallo uscire di sicuro, voglio che è automatizzato".** Il video esce DA SOLO alle 10 . Alla fine la sessione manda video e link nella discussione Mappamondo; l'uscita non aspetta la sua risposta.
 La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
 
 **Gio 31/12 14:13-14:14 (vale per ogni video automatico):** il video del giorno è A CASO, con l'idea presa guardando cosa va su
@@ -50,7 +47,7 @@ oppure disegnala apposta. Una copertina debole conta come un errore.
 effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta. Se c'è tempo per migliorare, si migliora.
 Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muoversi qualcosa di forte.
 
-## La sessione (alle 15, per il video di domani alle 10)
+## La sessione (alle 8, per il video di oggi alle 12)
 1. `git pull`. Leggi `data/views.json` (views e ore online dei video): se un video recente è andato molto sopra o sotto gli altri, scrivi in una riga il perché nella sezione "COSA HA FUNZIONATO" di `formati-globo` e scegli l'idea di conseguenza. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: segui il "Metodo del video unico" qui sopra (20 idee, 3 versioni dei primi 3 secondi), scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
    attrezzi in `formati-globo`. Copione e regia scena per scena, su misura per l'idea.
@@ -60,7 +57,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 4. Prova: `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[prova]=prove/<file>.json"`
    (il file di prova sta nel motore, cartella `prove/`, sul ramo usato). Controlla foglio di fotogrammi + copertina
    (skill `video-mappamondo` punto 4). Massimo 5 prove.
-5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (data di domani, HHMM = 1000), commit e push
+5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (data di oggi, HHMM = 1200), commit e push
    su `main` (se rifiutato `git pull --rebase`), poi montaggio vero dello stesso ramo:
    `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[copione]=<slug>"`.
    Appena montato si carica da solo, programmato per il suo orario (YouTube + TikTok). Se l'orario è già passato,
