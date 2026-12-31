@@ -289,7 +289,7 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   sono disegnate nel canvas (`parolone`): copiare queste, non quelle vecchie.
 - Anello di mare e sabbia: solo sui punti di `COSTA`, mai sul contorno delle regioni (se no le Alpi hanno la spiaggia).
 
-## Ingredienti "sfida" (dal 1/1 non più un orario: c'è un solo video al giorno alle 12, vedi "Metodo del video unico" in docs/claude-qui.md)
+## Ingredienti "sfida" (dal 1/1 non più un orario: c'è un solo video al giorno alle 10, vedi "Metodo del video unico" in docs/claude-qui.md)
 Il 31/12 li ha usati il video delle 15. Dal 1/1 sono ingredienti da usare nel video unico quando l'idea li regge.
 Dallo studio dei concorrenti del 31/12 (dati: progetto, `concorrenza/studio-31-dicembre.md`):
 - **Domanda che tocca chi guarda**, detta e scritta subito: "si salva la tua provincia?", "la tua regione vince?". Cartocurio 330 mila.

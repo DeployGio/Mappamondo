@@ -2,7 +2,7 @@
 
 **Gio 20/12 23:06:** questo repo serve per pubblicare e contiene le skill per fare i video del canale.
 
-**Gio 28/12 02:23-02:24 (fino al 31/12, poi vedi sotto):** niente più notte. Ogni giorno escono **tre video, alle 12:00, 15:00 e 18:00**
+**Gio 28/12 02:23-02:24 (SUPERATO dal 31/12, vedi sotto):** niente più notte. Ogni giorno escono **tre video, alle 12:00, 15:00 e 18:00**
 (Zurigo). Ogni video si fa **nelle 2 ore prima** del suo orario: una sessione parte alle 10, una alle 13, una alle 16
 e fa SOLO il video del suo orario. Deve uscire in tempo: se mancano 5-10 minuti per l'ultima prova si può sfruttare il
 ritardo (caricarlo pochi minuti dopo l'orario va bene), ma l'obiettivo è postarlo all'orario.
@@ -15,10 +15,11 @@ Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: di
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
 video controllato prima di uscire, copertina adattata. Le regole vecchie (cronologia git) NON valgono più.
 
-**Gio 31/12 01:57 (SUPERA i tre al giorno, dal 1 gennaio 2027):** UN SOLO video serio al giorno, che esce alle **12:00**
-(Zurigo; orario proposto da Claude perché "8 miliardi" è andato forte a quell'ora, Gio può cambiarlo). La sessione parte alle
-**8:00** e ha 4 ore: niente fretta, si usa il tempo per l'idea e per migliorare. Oggi 31/12 restano ancora 12, 15 e 18 come programmati.
-Oggi 31/12 il video delle 15 fa ancora la formula "sfida" (formati-globo). Dal 1/1 la "sfida" non è più un orario: le sue regole diventano ingredienti del metodo qui sotto.
+**Gio 31/12 02:03 (SUPERA i tre al giorno, da subito):** UN SOLO video al giorno, fatto bene, che possa andare virale.
+Esce la mattina alle **10:00** (Zurigo) e si prepara **il pomeriggio prima**: la sessione parte alle 15 e fa il video di DOMANI
+(file `AAAAMMGG-1000-slug.json` con la data di domani; il motore lo carica programmato per le 10). Il 31/12 il video delle 10
+lo ha fatto a mano la discussione dei canali; dalla sessione del 31/12 pomeriggio si prepara quello del 1/1.
+La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
 
 ## Metodo del video unico (Gio 31/12, obiettivo 1 milione)
 1. **20 idee**, se ne tiene UNA: si capisce in una frase e in una sola immagine. Meglio se tocca l'Italia e chi guarda
@@ -39,7 +40,7 @@ oppure disegnala apposta. Una copertina debole conta come un errore.
 effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta. Se c'è tempo per migliorare, si migliora.
 Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muoversi qualcosa di forte.
 
-## Ogni sessione (dal 1/1: una sola, alle 8 per le 12)
+## La sessione (alle 15, per il video di domani alle 10)
 1. `git pull`. Leggi `data/views.json` (views e ore online dei video): se un video recente è andato molto sopra o sotto gli altri, scrivi in una riga il perché nella sezione "COSA HA FUNZIONATO" di `formati-globo` e scegli l'idea di conseguenza. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: segui il "Metodo del video unico" qui sopra (20 idee, 3 versioni dei primi 3 secondi), scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
    attrezzi in `formati-globo`. Copione e regia scena per scena, su misura per l'idea.
@@ -49,7 +50,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 4. Prova: `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[prova]=prove/<file>.json"`
    (il file di prova sta nel motore, cartella `prove/`, sul ramo usato). Controlla foglio di fotogrammi + copertina
    (skill `video-mappamondo` punto 4). Massimo 5 prove.
-5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (HHMM = 1200), commit e push
+5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (data di domani, HHMM = 1000), commit e push
    su `main` (se rifiutato `git pull --rebase`), poi montaggio vero dello stesso ramo:
    `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[copione]=<slug>"`.
    Appena montato si carica da solo, programmato per il suo orario (YouTube + TikTok). Se l'orario è già passato,
