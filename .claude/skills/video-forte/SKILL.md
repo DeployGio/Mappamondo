@@ -58,6 +58,8 @@ Riferimenti nostri: 8 miliardi 76% e 79% (76 mila), cinque minuti 76% e 89% (23 
 Le soglie sono un'ipotesi fatta su 8 video: aggiornarle quando ce ne sono di più.
 
 ## Per Mappamondo
+- Gio 31/12 14:14: "non per forza con le regioni 3D: devi variare, ma restare nel tema e con la qualità". Idea a caso da cosa va su YouTube oggi,
+  tecnica scelta per l'idea (globo, 2D, regioni 3D, altro). Mai due giorni di fila con la stessa tecnica o lo stesso tipo di storia.
 - Riferimento scelto da Gio il 31/12: ZynnClipps, "20 regioni a cena" (765 mila): le regioni sono personaggi 3D e il PIL diventa una cena. Prendere il MODO di raccontare, mai i personaggi o le scene.
 - Le nostre regioni 3D: repo del motore, `attrezzi/regioni3d` (LEGGIMI). Primo film: `film/sicilia-ponte`. Si fa tutto nel cloud. Le regioni vivono di faccia:
   occhi aperti e azione già nel fotogramma 0, una bocca che ride quando sono felici, un personaggio che reagisce (la Calabria che spia con un occhio solo) in ogni inquadratura.

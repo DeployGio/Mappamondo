@@ -24,6 +24,12 @@ pomeriggio prima, programmato). Alla fine la sessione manda video e link nella d
 non aspetta la sua risposta.
 La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
 
+**Gio 31/12 14:13-14:14 (vale per ogni video automatico):** il video del giorno è A CASO, con l'idea presa guardando cosa va su
+YouTube in questo momento (script concorrenti della skill video-forte). Si VARIA formato, stile e tecnica (globo, mappe 2D, regioni 3D, città,
+disegni, dati...), restando nel tema del canale (Italia, mappe, geografia) e con la qualità degli ultimi video (8 miliardi, Sicilia, Primo sole).
+Le regioni 3D sono UN attrezzo, non lo stile fisso. I video che Gio mostra o chiede in discussione servono a IMPARARE (tecniche e lezioni nelle
+skill), non sono un modello da ripetere.
+
 ## Metodo del video unico (Gio 31/12, obiettivo 1 milione)
 **Prima di tutto leggi la skill `video-forte`**: metodo completo, soglie, e lo script che in un minuto mostra cosa va oggi dai concorrenti.
 1. **20 idee**, se ne tiene UNA: si capisce in una frase e in una sola immagine. Meglio se tocca l'Italia e chi guarda
