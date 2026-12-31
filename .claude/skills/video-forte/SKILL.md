@@ -59,6 +59,8 @@ Le soglie sono un'ipotesi fatta su 8 video: aggiornarle quando ce ne sono di pi�
 
 ## Per Mappamondo
 - Riferimento scelto da Gio il 31/12: ZynnClipps, "20 regioni a cena" (765 mila): le regioni sono personaggi 3D e il PIL diventa una cena. Prendere il MODO di raccontare, mai i personaggi o le scene.
-- Le nostre regioni 3D: repo del motore, `attrezzi/regioni3d` (LEGGIMI). Primo film: `film/sicilia-ponte`. Si fa tutto nel cloud.
+- Le nostre regioni 3D: repo del motore, `attrezzi/regioni3d` (LEGGIMI). Primo film: `film/sicilia-ponte`. Si fa tutto nel cloud. Le regioni vivono di faccia:
+  occhi aperti e azione già nel fotogramma 0, una bocca che ride quando sono felici, un personaggio che reagisce (la Calabria che spia con un occhio solo) in ogni inquadratura.
+  Il render parte da GitHub ed è lento (circa un'ora): prima guardare sempre una fila di fotogrammi piccoli, e alla fine rifare solo il pezzo debole, non tutto.
 - Non usarle tutti i giorni nello stesso modo: cambiano il posto, il problema e chi è il protagonista. Se i numeri scendono sotto il 60% due volte di fila, cambiare.
 - Altre leve viste il 31/12: classifica che offende con affetto (Geomappe "5 città, mi dispiace per te", 500 mila in un giorno), sfida che fa provare (Stivalia "3 colori", 350 mila), domanda di tutti i giorni (CronoMappe "perché a Milano non c'è più la nebbia", 238 mila in un giorno).

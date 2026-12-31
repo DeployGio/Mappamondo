@@ -60,7 +60,9 @@ def main():
         for i, a in enumerate(R[:10]):
             d.text((i*182+3, 4), f"{i+1}. {a['v']//1000}k {a['c'][:16]}", fill='white')
             for y in range(3):
-                try: W.paste(Image.open(io.BytesIO(get(f"https://i.ytimg.com/vi/{a['id']}/oar{y+1}.jpg", True))).convert('RGB').resize((180, 320)), (i*182, 22+y*322))
-                except Exception: pass
+                for n in (f'oar{y+1}', *(('frame0', 'hqdefault') if y == 0 else ())):   # certi Shorts non hanno i fotogrammi oar: si ripiega
+                    try: q = Image.open(io.BytesIO(get(f"https://i.ytimg.com/vi/{a['id']}/{n}.jpg", True))).convert('RGB')
+                    except Exception: continue
+                    q.thumbnail((180, 320)); W.paste(q, (i*182, 22+y*322)); break
         f = sys.argv[sys.argv.index('--foto')+1]; W.save(f); print('foglio:', f)
 main()
