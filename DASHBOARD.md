@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 30/12/2026 23:28_
+_Aggiornata: 31/12/2026 15:56_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 30/12/2026 23:28_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | giro del mondo per categoria: la camera vola di paese in paese e mostra cosa lo caratterizza (cibo, auto, anime, sport, animali, bevande, marche...) |
-| Video al giorno | 3 — orari: 12:00, 15:00, 18:00 |
+| Video al giorno | 2 — orari: 12:00, 18:00 |
 | Voce | Edge, a rotazione: Isabella, Diego |
 | Argomenti in coda | 11 |
 
@@ -31,7 +31,7 @@ _Aggiornata: 30/12/2026 23:28_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 0.07 $ ✅ dentro il budget |
+| Previsione a fine mese | 0.00 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
