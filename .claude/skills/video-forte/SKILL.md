@@ -101,6 +101,7 @@ Dopo ogni video riuscito, aggiorna la tabella dei metri qui sopra.
   (data/views.json; oggi Italia piena di omini, metro "8 miliardi"); cambiano idea e storia. Altra tecnica solo se i numeri la premiano.
   Gio: "i video che hanno fatto molte views li hai fatti da solo": regia libera dentro quella tecnica, come il 29-30/12.
   Gio 31/12 18:25: "quando metti il 3D nei video vanno meglio, pure quando fai animate le cose" (regioni 3D, 8 miliardi): sempre oggetti in 3D e animati, mai mappe piatte.
+  Gio 31/12 18:34-18:37: libero su come farli, ma curati e fatti apposta, almeno al livello della concorrenza; con 2 video al giorno escono solo banger, idee semplici che fanno views.
 - Riferimento scelto da Gio il 31/12: ZynnClipps, "20 regioni a cena" (765 mila): le regioni sono personaggi 3D e il PIL diventa una cena. Prendere il MODO di raccontare, mai i personaggi o le scene.
 - Le nostre regioni 3D: repo del motore, `attrezzi/regioni3d` (LEGGIMI). Primo film: `film/sicilia-ponte`. Si fa tutto nel cloud. Le regioni vivono di faccia:
   occhi aperti e azione già nel fotogramma 0, una bocca che ride quando sono felici, un personaggio che reagisce (la Calabria che spia con un occhio solo) in ogni inquadratura.

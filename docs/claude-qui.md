@@ -22,6 +22,7 @@ tecnica dei video che vanno meglio (vedi sotto, Gio 31/12 18:22), fatti benissim
 Gli extra che Gio chiede in discussione escono quando lo dice lui e non toccano i video fissi.
 
 **Gio 31/12 18:21-18:22 (SUPERA "si varia la tecnica" delle 14:13):** "è sbagliato che vari tecnica", "neanche cambiare troppe cose", "i video che hanno fatto
+**Gio 31/12 18:34-18:37:** "ti lascio libero su come fare i video ma devono uscire curati e fatti apposta", almeno belli e interessanti come la concorrenza o meglio. "Visto che fai solo 2, fai uscire solo dei banger", "fammeli uscire che fanno views semplicemente": idee semplici e chiare, che si capiscono al primo secondo, mai video riempitivi.
 molte views li hai fatti da solo". Quindi: si usa la TECNICA DEI NOSTRI VIDEO CHE VANNO MEGLIO (`data/views.json`; oggi: Italia piena di omini come
 "8 miliardi", 68 mila), fatta liberamente come nei giorni dei video riusciti (29-30/12, idea e regia scelte dalla sessione). Cambiano l'idea e la storia,
 non la tecnica. Si passa a un'altra tecnica solo se i numeri dicono che va meglio (almeno 2 video sopra la mediana con quella tecnica).
