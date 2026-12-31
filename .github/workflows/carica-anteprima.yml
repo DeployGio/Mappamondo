@@ -7,12 +7,16 @@ on:
       file:
         description: "File in data/da_pubblicare/ (es. dolci-globo-v3.json)"
         required: true
+      prova:
+        description: "Solo prova: scarica il video e si ferma, senza pubblicare niente"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: clipping
+  group: ${{ inputs.prova && 'prova-carica' || 'clipping' }}
   cancel-in-progress: false
 
 jobs:
@@ -24,20 +28,36 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install pyyaml requests google-api-python-client google-auth cryptography pillow numpy
+      # "ramo": "3d:<ramo>" = i file stanno in video/ su quel ramo di Motore-3D, che è privato (Gio 31/12: niente video visibili prima dell'uscita).
+      # "ramo" senza 3d: = ramo di questo repo, che è PUBBLICO: solo per i json vecchi.
       - name: Video fatto fuori dal motore (campo "ramo" nel json)
         env:
           GH_TOKEN: ${{ github.token }}
+          BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
           FILE: ${{ inputs.file }}
+          PROVA: ${{ inputs.prova }}
         run: |
           RAMO=$(python -c "import json,os;print(json.load(open('data/da_pubblicare/'+os.environ['FILE'])).get('ramo',''))")
           ASSET=$(python -c "import json,os;print(json.load(open('data/da_pubblicare/'+os.environ['FILE']))['asset'])")
-          if [ -n "$RAMO" ]; then
-            git fetch -q origin "$RAMO"
-            for ext in mp4 jpg; do
-              git show "FETCH_HEAD:video/$ASSET.$ext" > "/tmp/$ASSET.$ext" && gh release upload anteprime-nascoste "/tmp/$ASSET.$ext" --clobber || true
-            done
-          fi
+          case "$RAMO" in
+            3d:*)
+              [ -n "$BLOX_TOKEN" ] || { echo "::error::Manca il secret BLOX_TOKEN (lettura di Motore-3D)"; exit 1; }
+              for ext in mp4 jpg; do
+                if GH_TOKEN="$BLOX_TOKEN" gh api -H "Accept: application/vnd.github.raw+json" "repos/DeployGio/Motore-3D/contents/video/$ASSET.$ext?ref=${RAMO#3d:}" > "/tmp/$ASSET.$ext"; then
+                  ls -la "/tmp/$ASSET.$ext"
+                  [ "$PROVA" = true ] || gh release upload anteprime-nascoste "/tmp/$ASSET.$ext" --clobber
+                elif [ "$ext" = mp4 ]; then
+                  echo "::error::Video non trovato in Motore-3D: video/$ASSET.mp4 sul ramo ${RAMO#3d:}"; exit 1
+                fi
+              done ;;
+            ?*)
+              git fetch -q origin "$RAMO"
+              for ext in mp4 jpg; do
+                git show "FETCH_HEAD:video/$ASSET.$ext" > "/tmp/$ASSET.$ext" && { [ "$PROVA" = true ] || gh release upload anteprime-nascoste "/tmp/$ASSET.$ext" --clobber; } || true
+              done ;;
+          esac
       - name: Carica
+        if: ${{ !inputs.prova }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -45,6 +65,7 @@ jobs:
           FILE: ${{ inputs.file }}
         run: python scripts/carica_anteprima.py "data/da_pubblicare/$FILE"
       - name: Salva
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "mappamondo-bot"
           git config user.email "mappamondo-bot@users.noreply.github.com"
