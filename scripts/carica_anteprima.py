@@ -24,7 +24,7 @@ if meta.get("privato"):  # Gio 15/12 sera: i video test si caricano PRIVATI
     cfg["video"]["privacy"] = "private"
 vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, esce,
                      cover if cover.exists() else None)
-print(f"Caricato ({cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
+print(f"Caricato ({'programmato per ' + esce.strftime('%Y-%m-%d %H:%M') if esce else cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
 if not meta.get("privato"):  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
     from clipping import tiktok
     tiktok.accoda(video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, vid, cover if cover.exists() else None, esce=esce)
