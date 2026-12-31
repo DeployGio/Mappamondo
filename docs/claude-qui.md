@@ -19,8 +19,9 @@ video controllato prima di uscire, copertina adattata. Le regole vecchie (cronol
 Esce la mattina alle **10:00** (Zurigo) e si prepara **il pomeriggio prima**: la sessione parte alle 15 e fa il video di DOMANI
 (file `AAAAMMGG-1000-slug.json` con la data di domani; il motore lo carica programmato per le 10). Il 31/12 il video delle 10
 lo ha fatto a mano la discussione dei canali; dalla sessione del 31/12 pomeriggio si prepara quello del 1/1.
-**Gio 31/12 02:04: vuole VEDERE il video prima che esca.** La sessione del pomeriggio fa le prove ma NON il montaggio vero: manda la prova
-nella discussione Mappamondo; col sì di Gio la discussione monta il video vero (programmato per le 10) e unisce le aggiunte al motore.
+**Gio 31/12 02:52: "fallo uscire di sicuro, voglio che è automatizzato".** Il video esce DA SOLO alle 10 (montaggio vero il
+pomeriggio prima, programmato). Alla fine la sessione manda video e link nella discussione Mappamondo, così Gio lo vede prima, ma l'uscita
+non aspetta la sua risposta.
 La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
 
 ## Metodo del video unico (Gio 31/12, obiettivo 1 milione)
