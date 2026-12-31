@@ -15,11 +15,11 @@ Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: di
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
 video controllato prima di uscire, copertina adattata. Le regole vecchie (cronologia git) NON valgono più.
 
-**Gio 31/12 14:18 (SUPERA le 10 preparate il giorno prima):** UN SOLO video al giorno, fatto bene, fatto LO STESSO GIORNO in cui esce.
-La sessione parte alle **8:00** e il video esce alle **12:00** (Zurigo): 4 ore. Niente video preparati o programmati per il giorno dopo.
-Gli extra che Gio chiede in discussione escono quando lo dice lui e non toccano il video delle 12.
-**Gio 31/12 02:52: "fallo uscire di sicuro, voglio che è automatizzato".** Il video esce DA SOLO alle 10 . Alla fine la sessione manda video e link nella discussione Mappamondo; l'uscita non aspetta la sua risposta.
-La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
+**Gio 31/12 14:22 (SUPERA le 14:18):** "1 o 2 video al giorno": DUE video, alle **12:00** e alle **18:00** (Zurigo), ognuno fatto
+LO STESSO GIORNO nelle 4 ore prima (sessioni alle 8 e alle 14). Niente video preparati o programmati per il giorno dopo.
+Idea a caso da cosa va su YouTube, sia dai concorrenti sia dal NOSTRO canale (`data/views.json`: rifare le leve dei nostri video andati meglio),
+tecnica variata (non solo regioni 3D: vanno bene anche i video dei giorni prima), fatti benissimo. I due video dello stesso giorno: tecnica e tema diversi.
+Gli extra che Gio chiede in discussione escono quando lo dice lui e non toccano i video fissi.
 
 **Gio 31/12 14:13-14:14 (vale per ogni video automatico):** il video del giorno è A CASO, con l'idea presa guardando cosa va su
 YouTube in questo momento (script concorrenti della skill video-forte). Si VARIA formato, stile e tecnica (globo, mappe 2D, regioni 3D, città,
@@ -47,7 +47,7 @@ oppure disegnala apposta. Una copertina debole conta come un errore.
 effetti visivi (lista in formati-globo), suoni e copertina al massimo ogni volta. Se c'è tempo per migliorare, si migliora.
 Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muoversi qualcosa di forte.
 
-## La sessione (alle 8, per il video di oggi alle 12)
+## La sessione (alle 8 per il video delle 12, alle 14 per quello delle 18)
 1. `git pull`. Leggi `data/views.json` (views e ore online dei video): se un video recente è andato molto sopra o sotto gli altri, scrivi in una riga il perché nella sezione "COSA HA FUNZIONATO" di `formati-globo` e scegli l'idea di conseguenza. Guarda cosa è uscito oggi e nei 2 giorni prima (`data/copioni_pronti/`, storico): format e look diversi.
 2. Idea: segui il "Metodo del video unico" qui sopra (20 idee, 3 versioni dei primi 3 secondi), scegli la più forte (spettacolo, si capisce in 1 secondo, tiene fino alla fine). Banca idee e
    attrezzi in `formati-globo`. Copione e regia scena per scena, su misura per l'idea.
@@ -57,7 +57,7 @@ Mai niente di fermo nei primi secondi (Gio 20:31): dal fotogramma 0 deve muovers
 4. Prova: `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[prova]=prove/<file>.json"`
    (il file di prova sta nel motore, cartella `prove/`, sul ramo usato). Controlla foglio di fotogrammi + copertina
    (skill `video-mappamondo` punto 4). Massimo 5 prove.
-5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (data di oggi, HHMM = 1200), commit e push
+5. Quando è giusto: copione in `data/copioni_pronti/AAAAMMGG-HHMM-slug.json` (data di oggi, HHMM = 1200 o 1800), commit e push
    su `main` (se rifiutato `git pull --rebase`), poi montaggio vero dello stesso ramo:
    `gh api -X POST repos/DeployGio/motore/actions/workflows/monta.yml/dispatches -f ref=<ramo o main> -f "inputs[canale]=mappamondo" -f "inputs[copione]=<slug>"`.
    Appena montato si carica da solo, programmato per il suo orario (YouTube + TikTok). Se l'orario è già passato,

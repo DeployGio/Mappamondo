@@ -5,7 +5,7 @@ description: Metodo per il video unico del giorno di Mappamondo, dall'idea al co
 
 # Il video forte: come si fa quello del giorno
 
-Un solo video al giorno per canale, fatto lo stesso giorno poche ore prima dell'uscita (Mappamondo: sessione alle 8, uscita alle 12). Esce da solo (Gio 31/12).
+Un solo video al giorno per canale, fatto lo stesso giorno poche ore prima dell'uscita (Mappamondo: due al giorno, sessioni alle 8 e alle 14, uscite alle 12 e alle 18). Esce da solo (Gio 31/12).
 Obiettivo: farne pochi che arrivino a centinaia di migliaia. Nessun canale fa 1 milione ogni volta (12 video su 493 tra i rivali contati il 31/12).
 
 ## 1. Guarda cosa va oggi (2 minuti)
