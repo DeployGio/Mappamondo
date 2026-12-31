@@ -57,6 +57,45 @@ YouTube Studio > video > Coinvolgimento. Annota i due numeri:
 Riferimenti nostri: 8 miliardi 76% e 79% (76 mila), cinque minuti 76% e 89% (23 mila), paperella 72% e 80% (57 mila); video da 1.200 views: 50-59%. Eccezione: animali pericolosi 54% e 26 mila.
 Le soglie sono un'ipotesi fatta su 8 video: aggiornarle quando ce ne sono di più.
 
+## La qualità minima (Gio 31/12 14:46)
+"Voglio come minimo la qualità dei video che abbiamo fatto bene e di quelli che fanno gli altri". Un bel misto di tecniche,
+ma ogni video deve stare allo stesso livello dei nostri migliori. Prima di scrivere il codice si sceglie quale dei nostri
+video è il "metro" per quella tecnica e si riusa il suo codice come base, poi lo si migliora.
+
+**I nostri metri (codice da riusare):**
+| Tecnica | Video metro (views) | Codice |
+|---|---|---|
+| Italia in rilievo che si riempie | 8 miliardi in Italia (68 mila YT, 216 mila TikTok) | motore `prove/20261229-umanita-in-italia.tsx` |
+| Foto ritagliate che saltano sopra il paese | Animali più pericolosi (26 mila) | motore, atlante con stile "ritaglio" |
+| Globo con paesi veri che cambiano | E se l'Italia conquistasse il mondo | project-files `mappamondo-prove/codice-italia-conquista/` (g2.py) |
+| Linea o viaggio sul globo | Dritto da Roma verso est | project-files `mappamondo-prove/codice-dritto-da-roma/` |
+| Regioni 3D con la faccia | Primo sole del 2027, Sicilia | motore `attrezzi/regioni3d` (film/primo-sole) |
+| Mappa 2D con folla che migra | Tutti stretti come a Milano (prova) | project-files `mappamondo-prove/prova-automatico/codice/` |
+
+**Cosa hanno in comune i migliori, nostri e dei rivali (regole):**
+1. **Il dato diventa una cosa fisica che si vede.** 8 miliardi = omini che piovono e palazzi che spuntano; "chi paga" = una cena; i confini = una cerniera
+   (TerraTumble, 730 mila). Mai un numero solo scritto: ogni numero ha un oggetto che cresce, si riempie o sparisce.
+2. **La mappa cambia davanti agli occhi**, regione per regione o paese per paese, con un contatore che sale. Chi guarda aspetta la fine del riempimento.
+3. **Ogni frase ha la sua azione, sulla parola.** Se la voce dice "Lombardia", la Lombardia si muove in quel momento. Niente frasi con l'immagine ferma.
+4. **Oggetti con corpo:** spessore 3D, ombra morbida, luce che li colpisce, pop con rimbalzo quando entrano. Mai forme piatte a tinta unita.
+5. **Fondo vivo:** rilievo o satellite vero, mare con riflessi, cielo, vignetta. Il fondo nero o piatto è ammesso solo di notte, con luci accese.
+6. **Tanti piccoli movimenti insieme:** folla, bandiere che sventolano, coriandoli, scintille, polvere. Almeno 3 cose si muovono in ogni momento.
+7. **Camera che vola sempre**, con zoom fluidi e un po' di sfocatura di movimento; un colpo di camera forte (zoom veloce, scossa) sul momento più grosso.
+8. **Colori da gruppo:** ogni gruppo ha un colore e un'etichetta (INDIA 1,48 MILIARDI), così si capisce senza audio.
+9. **Suono per ogni movimento** (pop, whoosh, scintillio, folla) e musica mai tra le ultime 5.
+10. **60 fps**, render pulito: niente sfarfallio, niente bordi seghettati, niente scritte tagliate.
+11. **Copertina:** l'immagine più piena del video + scritta enorme in alto + etichetta rossa con la domanda ("IN ITALIA?").
+
+**Per fare ancora meglio dei rivali (ogni volta almeno 2):**
+- un momento "non me l'aspettavo" visivo, non solo detto (la camera si allontana e l'Italia è minuscola, la mappa si capovolge);
+- un personaggio o un dettaglio che reagisce (una regione che si lamenta, un omino che cade dal bordo);
+- una seconda cosa da guardare per chi rivede (numeri piccoli, scritte nascoste, un omino buffo);
+- la fine che si collega all'inizio, così il video riparte da solo.
+
+**Controllo prima di pubblicare:** metti 6 fotogrammi del video accanto a 6 del video metro della stessa tecnica.
+Se i nostri sono più vuoti, più piatti o più fermi, non è finito: aggiungi corpo, fondo o movimento e rifai solo quel pezzo.
+Dopo ogni video riuscito, aggiorna la tabella dei metri qui sopra.
+
 ## Per Mappamondo
 - Gio 31/12 14:14: "non per forza con le regioni 3D: devi variare, ma restare nel tema e con la qualità". Idea a caso da cosa va su YouTube oggi,
   tecnica scelta per l'idea (globo, 2D, regioni 3D, altro). Mai due giorni di fila con la stessa tecnica o lo stesso tipo di storia.

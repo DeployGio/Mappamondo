@@ -28,7 +28,7 @@ Le regioni 3D sono UN attrezzo, non lo stile fisso. I video che Gio mostra o chi
 skill), non sono un modello da ripetere.
 
 ## Metodo del video unico (Gio 31/12, obiettivo 1 milione)
-**Prima di tutto leggi la skill `video-forte`**: metodo completo, soglie, e lo script che in un minuto mostra cosa va oggi dai concorrenti.
+**Prima di tutto leggi la skill `video-forte`**: metodo completo, soglie, e lo script che in un minuto mostra cosa va oggi dai concorrenti. Prima del codice leggi la sezione "La qualità minima" (Gio 31/12 14:46): scegli il video metro della tecnica, riusa il suo codice e confronta 6 fotogrammi prima di pubblicare.
 1. **20 idee**, se ne tiene UNA: si capisce in una frase e in una sola immagine. Meglio se tocca l'Italia e chi guarda
    (la tua regione, la tua provincia, gli italiani) e ha una gara o una classifica (contatore, chi resta per ultimo, chi vince).
 2. **Tre versioni dei primi 3 secondi** (frase + immagine del fotogramma 0), messe a confronto PRIMA di fare il resto:
