@@ -58,8 +58,8 @@ Riferimenti nostri: 8 miliardi 76% e 79% (76 mila), cinque minuti 76% e 89% (23 
 Le soglie sono un'ipotesi fatta su 8 video: aggiornarle quando ce ne sono di più.
 
 ## La qualità minima (Gio 31/12 14:46)
-"Voglio come minimo la qualità dei video che abbiamo fatto bene e di quelli che fanno gli altri". Un bel misto di tecniche,
-ma ogni video deve stare allo stesso livello dei nostri migliori. Prima di scrivere il codice si sceglie quale dei nostri
+"Voglio come minimo la qualità dei video che abbiamo fatto bene e di quelli che fanno gli altri". Tecnica: quella dei video che vanno meglio (Gio 18:22),
+e ogni video deve stare allo stesso livello dei nostri migliori. Prima di scrivere il codice si sceglie quale dei nostri
 video è il "metro" per quella tecnica e si riusa il suo codice come base, poi lo si migliora.
 
 **I nostri metri (codice da riusare):**
@@ -97,8 +97,9 @@ Se i nostri sono più vuoti, più piatti o più fermi, non è finito: aggiungi c
 Dopo ogni video riuscito, aggiorna la tabella dei metri qui sopra.
 
 ## Per Mappamondo
-- Gio 31/12 14:14: "non per forza con le regioni 3D: devi variare, ma restare nel tema e con la qualità". Idea a caso da cosa va su YouTube oggi,
-  tecnica scelta per l'idea (globo, 2D, regioni 3D, altro). Mai due giorni di fila con la stessa tecnica o lo stesso tipo di storia.
+- Gio 31/12 18:22 (SUPERA le 14:14): NON variare tecnica a caso e non cambiare troppe cose. Si usa la tecnica dei nostri video che vanno meglio
+  (data/views.json; oggi Italia piena di omini, metro "8 miliardi"); cambiano idea e storia. Altra tecnica solo se i numeri la premiano.
+  Gio: "i video che hanno fatto molte views li hai fatti da solo": regia libera dentro quella tecnica, come il 29-30/12.
 - Riferimento scelto da Gio il 31/12: ZynnClipps, "20 regioni a cena" (765 mila): le regioni sono personaggi 3D e il PIL diventa una cena. Prendere il MODO di raccontare, mai i personaggi o le scene.
 - Le nostre regioni 3D: repo del motore, `attrezzi/regioni3d` (LEGGIMI). Primo film: `film/sicilia-ponte`. Si fa tutto nel cloud. Le regioni vivono di faccia:
   occhi aperti e azione già nel fotogramma 0, una bocca che ride quando sono felici, un personaggio che reagisce (la Calabria che spia con un occhio solo) in ogni inquadratura.

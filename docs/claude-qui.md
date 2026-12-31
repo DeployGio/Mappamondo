@@ -18,9 +18,13 @@ video controllato prima di uscire, copertina adattata. Le regole vecchie (cronol
 **Gio 31/12 14:22 (SUPERA le 14:18):** "1 o 2 video al giorno": DUE video, alle **12:00** e alle **18:00** (Zurigo), ognuno fatto
 LO STESSO GIORNO nelle 4 ore prima (sessioni alle 8 e alle 14). Niente video preparati o programmati per il giorno dopo.
 Idea a caso da cosa va su YouTube, sia dai concorrenti sia dal NOSTRO canale (`data/views.json`: rifare le leve dei nostri video andati meglio),
-tecnica variata (non solo regioni 3D: vanno bene anche i video dei giorni prima), fatti benissimo. I due video dello stesso giorno: tecnica e tema diversi.
+tecnica dei video che vanno meglio (vedi sotto, Gio 31/12 18:22), fatti benissimo. I due video dello stesso giorno: tema diverso.
 Gli extra che Gio chiede in discussione escono quando lo dice lui e non toccano i video fissi.
 
+**Gio 31/12 18:21-18:22 (SUPERA "si varia la tecnica" delle 14:13):** "è sbagliato che vari tecnica", "neanche cambiare troppe cose", "i video che hanno fatto
+molte views li hai fatti da solo". Quindi: si usa la TECNICA DEI NOSTRI VIDEO CHE VANNO MEGLIO (`data/views.json`; oggi: Italia piena di omini come
+"8 miliardi", 68 mila), fatta liberamente come nei giorni dei video riusciti (29-30/12, idea e regia scelte dalla sessione). Cambiano l'idea e la storia,
+non la tecnica. Si passa a un'altra tecnica solo se i numeri dicono che va meglio (almeno 2 video sopra la mediana con quella tecnica).
 **Gio 31/12 14:13-14:14 (vale per ogni video automatico):** il video del giorno è A CASO, con l'idea presa guardando cosa va su
 YouTube in questo momento (script concorrenti della skill video-forte). Si VARIA formato, stile e tecnica (globo, mappe 2D, regioni 3D, città,
 disegni, dati...), restando nel tema del canale (Italia, mappe, geografia) e con la qualità degli ultimi video (8 miliardi, Sicilia, Primo sole).
