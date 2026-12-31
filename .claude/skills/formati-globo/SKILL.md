@@ -289,6 +289,20 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   sono disegnate nel canvas (`parolone`): copiare queste, non quelle vecchie.
 - Anello di mare e sabbia: solo sui punti di `COSTA`, mai sul contorno delle regioni (se no le Alpi hanno la spiaggia).
 
+## Il video "sfida" delle 15 (Gio 31/12 01:35: sì a "un video al giorno" con queste formule)
+Prova: SOLO il video delle 15 segue questa formula. Quelli delle 12 e delle 18 restano liberi come prima.
+Dallo studio dei concorrenti del 31/12 (dati: progetto, `concorrenza/studio-31-dicembre.md`):
+- **Domanda che tocca chi guarda**, detta e scritta subito: "si salva la tua provincia?", "la tua regione vince?". Cartocurio 330 mila.
+- **Una gara**: una regola semplice, un contatore che scende (o sale), qualcuno che resta per ultimo e vince. Il vincitore si vede solo alla fine.
+- **L'azione è già in corso al fotogramma 0**: la mappa si rompe, si stacca, viene mangiata. Niente globo che gira per 4 secondi
+  prima della risposta (difetto visto nel nostro "8 miliardi"). Nel video dei confini a cerniera (480 mila) il Portogallo si stacca subito.
+- Facoltativo: paesi o regioni con occhi e una reazione, e una chiusura che riprende la gag dell'inizio.
+- Durata: quelli guardati durano 25-35 s. Prova 30-40 s, ma non è una regola: CronoMappe va forte anche a 84 s.
+- Idea NOSTRA: niente lettere che mangiano la mappa e niente confini a cerniera, li hanno già fatti loro.
+- "E se la Terra..." scientifico: quasi tutti sotto 3 mila, anche dagli altri. Da evitare in questo video.
+Nel copione metti `"format": "sfida"`. Dopo 5-7 giorni confronta la mediana delle 15 con quella delle 12 e delle 18
+e scrivi il risultato qui sotto in "COSA HA FUNZIONATO": se non va meglio, si toglie.
+
 ## COSA HA FUNZIONATO (dati veri)
 - 29/12 "8 miliardi di persone in Italia: ci stanno?" (ore 12): 40.000 views in 2 ore e 200.000 su TikTok entro il giorno dopo (i video normali fanno 1.000-1.500 in giorni). Ingredienti: ITALIA protagonista (identità di chi guarda), numero enorme e assurdo (tutta l'umanità), domanda sì/no nel titolo ("ci stanno?") che obbliga a guardare fino alla risposta, l'Italia che si riempie davanti agli occhi (regione per regione) e una risposta che sorprende (in piedi basta Roma). Prima di scegliere un'idea, chiediti se ha questi ingredienti: se ne ha 3 o più, è da fare.
 - TikTok 30/12 (schermate di Gio): 8 miliardi 216.800 views, 10.000 like, 142 follower nuovi, visione media 27,1 s, solo 7,6% fino alla fine. "Solo 100 in Italia?" 12.400; oceani 4.300; Terra ferma 4.000; sotto casa 3.700; camminata 1.400. I due migliori hanno la stessa copertina: Italia piena di omini colorati + scritta enorme in alto + etichetta rossa "IN ITALIA?". Su TikTok la gente resta circa 27 s: la sorpresa più forte va entro i 25 s e il finale deve essere corto.
