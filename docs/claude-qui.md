@@ -24,6 +24,7 @@ nella discussione Mappamondo; col sì di Gio la discussione monta il video vero 
 La "sfida" non è più un orario: le sue regole sono ingredienti del metodo qui sotto. Altri progetti solo se li chiede Gio.
 
 ## Metodo del video unico (Gio 31/12, obiettivo 1 milione)
+**Prima di tutto leggi la skill `video-forte`**: metodo completo, soglie, e lo script che in un minuto mostra cosa va oggi dai concorrenti.
 1. **20 idee**, se ne tiene UNA: si capisce in una frase e in una sola immagine. Meglio se tocca l'Italia e chi guarda
    (la tua regione, la tua provincia, gli italiani) e ha una gara o una classifica (contatore, chi resta per ultimo, chi vince).
 2. **Tre versioni dei primi 3 secondi** (frase + immagine del fotogramma 0), messe a confronto PRIMA di fare il resto:
