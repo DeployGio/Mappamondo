@@ -15,6 +15,9 @@ Si parte dall'idea e ci si chiede qual è il modo più bello di farla vedere: di
 schermo diviso, transizioni, globo solo quando serve davvero. Restano SOLO le regole di qualità: niente errori, fatti veri,
 video controllato prima di uscire, copertina adattata. Le regole vecchie (cronologia git) NON valgono più.
 
+**Gio 31/12 01:35 (prova):** il video delle **15** usa la formula "sfida" (domanda a chi guarda, gara con contatore e vincitore, azione
+dal fotogramma 0): vedi "Il video sfida delle 15" in `formati-globo`. Le 12 e le 18 restano libere.
+
 **Gio 28/12 02:38: le COPERTINE sono importanti, vanno fatte bene.** Ogni copertina: il fotogramma più forte del video
 (non uno a caso), 2-4 parole enormi che fanno venire voglia di cliccare, un solo soggetto chiaro, colori forti,
 niente testo piccolo. Guarda sempre il .jpg della prova: se non convince, cambia `copertina_secondo` o il testo,
