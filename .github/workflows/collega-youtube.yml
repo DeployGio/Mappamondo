@@ -21,11 +21,11 @@ jobs:
       - run: pip install requests cryptography
       - name: Scambia il codice
         env:
-          AUTH_CODE: ${{ inputs.codice }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
         run: |
-          echo "::add-mask::$AUTH_CODE"
+          # il codice si legge dal file dell'evento: in "env" finirebbe scritto nel registro, che è pubblico
+          AUTH_CODE=$(jq -r '.inputs.codice' "$GITHUB_EVENT_PATH"); echo "::add-mask::$AUTH_CODE"; export AUTH_CODE
           python scripts/scambia_codice.py
       - name: Salva
         run: |
