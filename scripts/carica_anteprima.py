@@ -15,14 +15,19 @@ for ext in ("mp4", "jpg"):
 video = tmp / f"{meta['asset']}.mp4"
 cover = tmp / f"{meta['asset']}.jpg"
 cfg = load_config()
+# "esce": "AAAA-MM-GG HH:MM" (ora di Zurigo, facoltativo) = caricato subito ma programmato a quell'ora (Gio 31/12: il video del giorno esce da solo alle 10)
+from zoneinfo import ZoneInfo
+esce = datetime.strptime(meta["esce"], "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(cfg["video"]["fuso_orario"])) if meta.get("esce") else None
+if esce and esce <= datetime.now(timezone.utc):
+    esce = None
 if meta.get("privato"):  # Gio 15/12 sera: i video test si caricano PRIVATI
     cfg["video"]["privacy"] = "private"
-vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, None,
+vid = youtube.upload(cfg, video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, esce,
                      cover if cover.exists() else None)
 print(f"Caricato ({cfg['video']['privacy']}): https://youtube.com/shorts/{vid}")
 if not meta.get("privato"):  # Gio 20/12: anche su TikTok tramite Buffer (se acceso)
     from clipping import tiktok
-    tiktok.accoda(video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, vid, cover if cover.exists() else None)
+    tiktok.accoda(video, {"titolo": meta["titolo"], "descrizione": meta["descrizione"], "tag": meta.get("tag", [])}, vid, cover if cover.exists() else None, esce=esce)
 log = DATA / "pubblicati_a_mano.json"
 items = json.loads(log.read_text()) if log.exists() else []
 items.append({"video_id": vid, "titolo": meta["titolo"], "asset": meta["asset"], "quando": datetime.now(timezone.utc).isoformat()})
