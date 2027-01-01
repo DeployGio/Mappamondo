@@ -5890,5 +5890,82 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2027-01-01T13:38:41.238691+00:00",
+  "argomento": "Tutte le auto d'Italia in autostrada nello stesso momento: ci stanno?",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.1,
+   "sottotitoli": 14.7,
+   "remotion": 290.7,
+   "controllo qualità": 8.7
+  },
+  "esito": "in uscita 01/01 18:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Tutte le auto d'Italia in autostrada: ci stanno? 🚗🇮🇹",
+  "descrizione": "In Italia ci sono circa 41,3 milioni di auto (ACI 2024), 701 ogni mille abitanti. Le autostrade sono circa 7.000 km: contando tutte le corsie, con 5 metri per auto, ce ne stanno circa 6,7 milioni, una su sei. In fila indiana sarebbero 206 mila km, cinque giri della Terra. In Valle d'Aosta risultano immatricolate 1.931 auto ogni mille abitanti: molte sono auto a noleggio registrate lì, senza contarle sono 781 (Istat). Siamo 59 milioni e i posti davanti sono 82 milioni: ci staremmo tutti! Chi si siede dietro nella tua auto? Scrivilo nei commenti!\n\n#shorts #italia #auto #autostrada #curiosità",
+  "tag": [
+   "italia",
+   "auto",
+   "autostrada",
+   "traffico",
+   "A1",
+   "sardegna",
+   "valle d'aosta",
+   "mappa",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Tutte le auto d'Italia in autostrada, nello stesso momento. Ci stanno? Sono 41 milioni. Le mettiamo su tutte le corsie, paraurti contro paraurti. Si riempie la A1, da Milano a Napoli. Poi la A4, l'Adriatica, la Salerno Reggio Calabria e la Sicilia. La Sardegna invece ride: non ha neanche un'autostrada! Fine, non c'è più posto. E sono entrate meno di 7 milioni: una su sei! Fuori ne restano 34 milioni. Allora apriamo statali e provinciali, e se ne riempie più della metà. Messe in fila, farebbero cinque giri della Terra. E in Valle d'Aosta? Risultano quasi due auto a testa, neonati compresi. Ma la cosa più assurda è questa: nelle nostre auto ci stiamo tutti seduti davanti. E dietro? Dietro c'è posto solo per il cane.",
+  "ricerche_clip": [
+   "Italian highway traffic",
+   "cars in a parking lot",
+   "Italian motorway from above",
+   "Sardinia coast",
+   "traffic jam highway",
+   "toll booth queue",
+   "planet earth",
+   "Aosta valley mountains",
+   "people driving a car",
+   "dog in a car"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 55.9,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20270101-1338-tutte-le-auto-d-italia-in-autostrada-nello-stesso-.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 55.9,
+   "parole_al_secondo": 2.26,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2027-01-01T18:00:00+01:00",
+  "durata_totale_s": 342.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
