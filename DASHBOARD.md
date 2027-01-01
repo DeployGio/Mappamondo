@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 01/01/2027 14:45_
+_Aggiornata: 01/01/2027 16:24_
 
 ## Stato
 
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 70 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 71 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 01/01 14:38 | Tutte le auto d'Italia in autostrada: ci stanno? 🚗🇮🇹 | atlante mondo | 55.9 s | in uscita 01/01 18:00 | 01/01 18:00 | — |
 | 01/01 08:34 | Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳 | atlante mondo | 60.6 s | in uscita 01/01 12:00 | 01/01 12:00 | — |
 | 30/12 16:25 | Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹 | atlante mondo | 57.9 s | in uscita 30/12 18:00 | 30/12 18:00 | — |
 | 30/12 13:26 | Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍 | atlante mondo | 64.0 s | in uscita 30/12 15:00 | 30/12 15:00 | — |
@@ -74,44 +75,43 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 25/12 04:08 | L'invenzione più geniale di ogni paese 💡🌍 | atlante mondo | 58.1 s | in uscita 25/12 12:00 | 25/12 12:00 | — |
 | 24/12 03:54 | La statua più incredibile di ogni paese 🗿🌍 | atlante mondo | 49.9 s | in uscita 24/12 16:00 | 24/12 16:00 | — |
 | 24/12 03:39 | La tradizione di Natale più strana di ogni paese 🎄🌍 | atlante mondo | 50.2 s | in uscita 24/12 12:00 | 24/12 12:00 | — |
-| 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳**
+**Tutte le auto d'Italia in autostrada: ci stanno? 🚗🇮🇹**
 
-- Argomento: Tornano in Italia tutti gli italiani del mondo, con figli, nipoti e pronipoti: ci stanno?
+- Argomento: Tutte le auto d'Italia in autostrada nello stesso momento: ci stanno?
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 18.8s, sottotitoli 17.0s, remotion 632.5s, controllo qualità 11.5s
+- Tempi: copione 0.0s, voce 17.1s, sottotitoli 14.7s, remotion 290.7s, controllo qualità 8.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 60.6s · 2.21 parole/s · Volume -15.7 LUFS
+- Voto copione: None/10 · Durata 55.9s · 2.26 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20270101-0734-tornano-in-italia-tutti-gli-italiani-del-mondo-con.jpg)
+![Anteprima scene](data/anteprime/20270101-1338-tutte-le-auto-d-italia-in-autostrada-nello-stesso-.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Tornano a casa tutti gli italiani del mondo. Ci stanno? In Italia siamo 59 milioni. Ma i discendenti di chi è partito sono almeno 80: siamo di più fuori che dentro! Dal Brasile ne arrivano 32 milioni, e il Nord raddoppia. Dall'Argentina 25 milioni: raddoppia anche il Sud. E Messi torna nelle Marche. Dagli Stati Uniti 18 milioni, e raddoppia il Centro. Lady Gaga va in Sicilia, in un paese che si chiama Naso. Poi Francia, Venezuela e Australia. Adesso siamo quasi 140 milioni, come la Russia, che è 57 volte più grande! Eppure sì, ci stanno! Tutta l'Italia sarebbe affollata poco più della Lombardia di oggi. E i paesi vuoti? Si riaccendono, una finestra alla volta. C'è solo un problema: la nonna. Ha buttato la pasta per 59 milioni. Ne mancano seimila tonnellate!
+Tutte le auto d'Italia in autostrada, nello stesso momento. Ci stanno? Sono 41 milioni. Le mettiamo su tutte le corsie, paraurti contro paraurti. Si riempie la A1, da Milano a Napoli. Poi la A4, l'Adriatica, la Salerno Reggio Calabria e la Sicilia. La Sardegna invece ride: non ha neanche un'autostrada! Fine, non c'è più posto. E sono entrate meno di 7 milioni: una su sei! Fuori ne restano 34 milioni. Allora apriamo statali e provinciali, e se ne riempie più della metà. Messe in fila, farebbero cinque giri della Terra. E in Valle d'Aosta? Risultano quasi due auto a testa, neonati compresi. Ma la cosa più assurda è questa: nelle nostre auto ci stiamo tutti seduti davanti. E dietro? Dietro c'è posto solo per il cane.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. crowded beach in Italy
-2. Italian coast from above
-3. sand and San Marino
-4. towels on the beach from above
-5. crowded beach in Liguria
-6. empty beach in Calabria
-7. people jumping into the sea
-8. olympic swimming pool
-9. traffic jam at sunset
-10. beach umbrella
+1. Italian highway traffic
+2. cars in a parking lot
+3. Italian motorway from above
+4. Sardinia coast
+5. traffic jam highway
+6. toll booth queue
+7. planet earth
+8. Aosta valley mountains
+9. people driving a car
+10. dog in a car
 
 </details>
 
