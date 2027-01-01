@@ -120,6 +120,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Una cosa enorme impilata | I | "Il debito dell'Italia in monete da un euro: arriva alla Luna?" (Colosseo, Everest, ISS, Luna 10 volte andata e ritorno) | FATTO 30/12 ore 12: su misura, debito-luna |
 | Tutti gli italiani in fila | C/G | "Tutti gli italiani per mano: fanno il giro del mondo?" (la Lombardia arriva in Australia, chiude la Basilicata) | FATTO 30/12 ore 15: su misura, italiani-per-mano |
 | Tutti in un posto | D/G | "Tutti gli italiani al mare lo stesso giorno: ci stanno?" (2 m² a testa, lombardi in piedi in Liguria, 13 m² in Calabria) | FATTO 30/12 ore 18: su misura, tutti-al-mare |
+| Tornano tutti a casa | B/G | "Tornano tutti gli italiani del mondo: ci stanno?" (80 milioni, 460 per km², un po' più della Lombardia) | FATTO 1/1/2027 ore 12: su misura, tornano-tutti |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
 | Un asteroide cade su Roma | B | onda d'urto a cerchi, cosa succede a 10/100/1000 km | da costruire: impatto + cerchi |
@@ -289,6 +290,19 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
   sono disegnate nel canvas (`parolone`): copiare queste, non quelle vecchie.
 - Anello di mare e sabbia: solo sui punti di `COSTA`, mai sul contorno delle regioni (se no le Alpi hanno la spiaggia).
 
+## Tornano tutti: gente che arriva e riempie l'Italia ("Tornano tutti gli italiani del mondo", 1/1/2027 ore 12)
+- File `motore/prove/20270101-tornano-tutti.tsx`. Base: l'Italia in rilievo di `20261229-umanita-in-italia.tsx`. Pezzi nuovi da copiare: `gente` (persona grande di fronte:
+  valigia di cartone, grembiule, occhiali da sole, capelli lunghi, cappellino, maglia col numero, bocca `oh`), `OM` (1.390 posti nelle regioni, 1 omino = 100.000 persone, per
+  gruppo), `fogli`/`omino` (folla veloce), `Italia` (arrivi a ondate, regione che si alza con `alza` e si illumina), `ospite` (personaggio che cade sulla mappa), `telo`/`bandiera`
+  (IT FR RU BR AR US VE AU che sventolano), `Altalena` (due gruppi sui piatti), `Russia` (57 Italie a grandezza vera dentro un paese), `Borgo` (case vuote che si accendono), `Nonna`.
+- Come si riusa: "arrivano/partono tutti i X" (turisti, tifosi, studenti), sempre con un conto semplice: gente / 302.068 km², poi un paragone che tutti conoscono (la Lombardia).
+- Folla che da lontano sembra una macchia marrone: dare a ogni gruppo un CAPPELLINO di colore pieno. La visiera va sopra la fronte, mai sugli occhi.
+- Regione alzata: pareti chiare (oro), resto della mappa scurito e disegnarla per ULTIMA, se no sembra un buco.
+- Oggetti impilati (altalena, torri): controllare che la pila più alta non copra le etichette.
+- Stanze e strade: riempire anche il terzo in basso (pavimento, forno, folla), ma niente gente dietro la riga delle parole.
+- TRAPPOLA 1/1/2027: la prova muore con `open() got an unexpected keyword argument 'metadata_errors'`: la libreria `av` si è aggiornata da sola. In `requirements.txt` del motore serve `av>=11,<17`; se manca, aggiungerla nel ramo prima della prova.
+- Copertina: due colonne di persone ai lati, un protagonista al centro in basso, Italia piena dietro. Il protagonista non deve coprire le persone ai lati.
+
 ## Ingredienti "sfida" (dal 1/1 non più un orario: c'è un solo video al giorno alle 10, vedi "Metodo del video unico" in docs/claude-qui.md)
 Il 31/12 li ha usati il video delle 15. Dal 1/1 sono ingredienti da usare nel video unico quando l'idea li regge.
 Dallo studio dei concorrenti del 31/12 (dati: progetto, `concorrenza/studio-31-dicembre.md`):
@@ -311,6 +325,7 @@ Dal 1/1 il confronto si fa sulla fidelizzazione in YouTube Studio: obiettivo alm
 
 - 30/12 extra "E se l'Italia conquistasse il mondo?" (chiesto da Gio, youtube z28t7fwr8z8): globo 3D dove i paesi veri (Natural Earth 50m rasterizzato a 8192x4096) diventano tricolore con un'onda che parte da Roma, bandiera 🇮🇹 piantata con rimbalzo e coriandoli tricolori a ogni conquista, emoji che si trasformano (baguette -> ciabatta, tè -> espresso), timbro REATO, contatore ITALIANI che sale fino a 8,3 miliardi, pioggia di 🍝 alle 13. Codice: project-files mappamondo-prove/codice-italia-conquista/ (g2.py = globo con paesi conquistabili, riusabile per ogni idea "paesi che cambiano").
 - 30/12 extra "Dritto da Roma verso est: quanti paesi?" (youtube kHssvpTOPI0): linea luminosa con l'aereo che fa il giro del mondo sul parallelo di Roma, i paesi si accendono d'oro quando la linea li tocca (calcolati dal raster dei paesi: 22), contatori PAESI e KM, pin con le latitudini (Chicago 41,9° come Roma, New York 40,7°). Ricetta veloce: idea controllata coi dati in 5 minuti, render ~15 min. Codice: project-files mappamondo-prove/codice-dritto-da-roma/ (usa g2.py di codice-italia-conquista).
+- 1/1/2027 (views.json): 8 miliardi è a 118.000 su YouTube e "Tutti al mare" a 19.900 in 29 ore. Conferma: Italia che SI RIEMPIE di gente + "ci stanno?" è la leva più forte che abbiamo. Il debito e il giro per mano, senza mappa che si riempie, molto meno.
 - 31/12 prova dell'automatico "Tutti gli italiani stretti come a Milano" (mappa 2D, non uscita): regioni da motore `attrezzi/regioni3d/reg.json` disegnate con PIL a 1,5x, 2.600 omini che migrano da regione a regione (Friuli, Valle d'Aosta, Lampedusa: tutti "per un pelo", numeri veri ISTAT), barra "spazio usato", render 1.391 fotogrammi in circa 3 minuti con 4 processi. Codice: project-files mappamondo-prove/prova-automatico/codice/.
   TRAPPOLE: in edge-tts la correzione `certifi.where` va PRIMA di `import edge_tts`; nei grandi zoom indietro (da un'isola a tutta l'Italia) prima allargare restando centrati sul soggetto, poi spostare il centro, sennò il soggetto esce dal quadro.
 - 31/12 prova "Ogni regione grande quanto la sua gente" (regioni in rilievo che si gonfiano/sgonfiano, non uscita): il confronto coi fotogrammi di "8 miliardi" ha trovato il nostro più piatto, corretto con omini IN PIEDI (corpo + testa + ombra) al posto dei puntini. Trucchi: contorno bianco dell'Italia vera sopra le regioni cambiate (si capisce subito quanto sono cambiate); regioni che cadono dall'alto con rimbalzo nel primo secondo; disposizione che si spinge da sola (cerchi che si respingono). Codice: project-files `mappamondo-prove/prova-qualita/codice/` (stessa base della mappa 2D, render 3 minuti).
