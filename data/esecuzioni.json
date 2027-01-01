@@ -5813,5 +5813,82 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2027-01-01T07:34:58.239486+00:00",
+  "argomento": "Tornano in Italia tutti gli italiani del mondo, con figli, nipoti e pronipoti: ci stanno?",
+  "formato": "atlante mondo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 18.8,
+   "sottotitoli": 17.0,
+   "remotion": 632.5,
+   "controllo qualità": 11.5
+  },
+  "esito": "in uscita 01/01 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳",
+  "descrizione": "In Italia siamo 59 milioni, ma le persone di origine italiana nel mondo sono almeno 80 milioni (stime): circa 32 in Brasile, 25 in Argentina, 18 negli Stati Uniti. Se tornassero tutti saremmo quasi 140 milioni: 460 persone per km², poco più della Lombardia di oggi (421). La distribuzione tra Nord, Centro e Sud è un gioco. Pasta: 80 grammi a testa per 80 milioni = 6.400 tonnellate. Chi tornerebbe a casa tua? Scrivilo nei commenti!\n\n#shorts #italia #italiani #emigrazione #curiosità",
+  "tag": [
+   "italia",
+   "italiani nel mondo",
+   "emigrazione",
+   "oriundi",
+   "brasile",
+   "argentina",
+   "stati uniti",
+   "lombardia",
+   "curiosità",
+   "shorts"
+  ],
+  "testo": "Tornano a casa tutti gli italiani del mondo. Ci stanno? In Italia siamo 59 milioni. Ma i discendenti di chi è partito sono almeno 80: siamo di più fuori che dentro! Dal Brasile ne arrivano 32 milioni, e il Nord raddoppia. Dall'Argentina 25 milioni: raddoppia anche il Sud. E Messi torna nelle Marche. Dagli Stati Uniti 18 milioni, e raddoppia il Centro. Lady Gaga va in Sicilia, in un paese che si chiama Naso. Poi Francia, Venezuela e Australia. Adesso siamo quasi 140 milioni, come la Russia, che è 57 volte più grande! Eppure sì, ci stanno! Tutta l'Italia sarebbe affollata poco più della Lombardia di oggi. E i paesi vuoti? Si riaccendono, una finestra alla volta. C'è solo un problema: la nonna. Ha buttato la pasta per 59 milioni. Ne mancano seimila tonnellate!",
+  "ricerche_clip": [
+   "crowded beach in Italy",
+   "Italian coast from above",
+   "sand and San Marino",
+   "towels on the beach from above",
+   "crowded beach in Liguria",
+   "empty beach in Calabria",
+   "people jumping into the sea",
+   "olympic swimming pool",
+   "traffic jam at sunset",
+   "beach umbrella"
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 60.6,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20270101-0734-tornano-in-italia-tutti-gli-italiani-del-mondo-con.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 60.6,
+   "parole_al_secondo": 2.21,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2027-01-01T12:00:00+01:00",
+  "durata_totale_s": 688.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
