@@ -120,6 +120,7 @@ così le notti dopo vedono cosa è già uscito (`data/copioni_pronti/` e storia 
 | Una cosa enorme impilata | I | "Il debito dell'Italia in monete da un euro: arriva alla Luna?" (Colosseo, Everest, ISS, Luna 10 volte andata e ritorno) | FATTO 30/12 ore 12: su misura, debito-luna |
 | Tutti gli italiani in fila | C/G | "Tutti gli italiani per mano: fanno il giro del mondo?" (la Lombardia arriva in Australia, chiude la Basilicata) | FATTO 30/12 ore 15: su misura, italiani-per-mano |
 | Tutti in un posto | D/G | "Tutti gli italiani al mare lo stesso giorno: ci stanno?" (2 m² a testa, lombardi in piedi in Liguria, 13 m² in Calabria) | FATTO 30/12 ore 18: su misura, tutti-al-mare |
+| Tutte le X su Y | D | "Tutte le auto d'Italia in autostrada: ci stanno?" (41 milioni, ne entra una su sei; ci staremmo tutti seduti davanti) | FATTO 1/1/2027 ore 18: su misura, auto-in-autostrada |
 | Tornano tutti a casa | B/G | "Tornano tutti gli italiani del mondo: ci stanno?" (80 milioni, 460 per km², un po' più della Lombardia) | FATTO 1/1/2027 ore 12: su misura, tornano-tutti |
 | Se la Terra smettesse di girare | B | oceani ai poli, continente all'equatore | FATTO 28/12 ore 12: su misura, terra-ferma |
 | Se si sciogliesse tutto il ghiaccio | B/E | mare che sale col contatore, città che spariscono | rilievo-mondo.png + shader di terra-ferma |
@@ -302,6 +303,18 @@ spazio, disegni 2D, spaccati, città disegnate, transizioni, globo solo quando s
 - Stanze e strade: riempire anche il terzo in basso (pavimento, forno, folla), ma niente gente dietro la riga delle parole.
 - TRAPPOLA 1/1/2027: la prova muore con `open() got an unexpected keyword argument 'metadata_errors'`: la libreria `av` si è aggiornata da sola. In `requirements.txt` del motore serve `av>=11,<17`; se manca, aggiungerla nel ramo prima della prova.
 - Copertina: due colonne di persone ai lati, un protagonista al centro in basso, Italia piena dietro. Il protagonista non deve coprire le persone ai lati.
+
+## Plastico 3D dell'Italia e auto 3D ("Tutte le auto d'Italia in autostrada", 1/1/2027 ore 18)
+- File `motore/prove/20270101-auto-in-autostrada.tsx`, immagini in `motore/video/public/auto3d/`, come rifarle o farne altre in `motore/attrezzi/plastico3d/LEGGIMI.md`.
+- IDEA DELLA TECNICA: le cose si modellano e si fotografano UNA volta in Blender (gratis, nel cloud, 10 minuti in tutto) e poi si animano come ritagli nel canvas.
+  Sembra 3D vero, ma si monta come un 2D. È la via più veloce per un aspetto nuovo: il giorno dopo si cambiano oggetti e colori, non tutto il codice.
+- Pezzi da copiare: `fondo` (plastico dell'Italia giorno/notte con rilievo, neve, alberi, città; la notte sfuma da sola), `strada` (autostrade VERE che si riempiono
+  di auto in fila), `mini` (auto in 24 direzioni), `suolo` + `fila` + `traffico` (autostrada infinita da vicino), casello chiuso, `cartelloA` (cartello stradale verde o blu),
+  Sardegna che ride (regione staccata con la faccia), `Giri` (anelli di auto attorno alla Terra), `bip` (scritta PEEE!), persone, neonato, pecore e cane 3D.
+- Suoni nuovi in libreria: `clacson-corto`, `clacson-doppio`, `clacson-coro`, `cane-bau` (volume 0,1-0,15 per i clacson: sono forti).
+- Come si riusa: bus, treni, camion, biciclette, carrelli, mucche: "tutti i X d'Italia in/su Y: ci stanno?". Pezzi x lunghezza / posto disponibile, poi un giro di sorprese.
+- Camera sul plastico: l'immagine va da x -56 a 56, quindi tenere `v.x` oltre `-55.5 + 560 / v.z`, se no si vede il bordo.
+- Mai più di 2,5 secondi con la stessa inquadratura della mappa piena: a metà frase entrare con lo zoom su un nodo (Bologna).
 
 ## Ingredienti "sfida" (dal 1/1 non più un orario: c'è un solo video al giorno alle 10, vedi "Metodo del video unico" in docs/claude-qui.md)
 Il 31/12 li ha usati il video delle 15. Dal 1/1 sono ingredienti da usare nel video unico quando l'idea li regge.

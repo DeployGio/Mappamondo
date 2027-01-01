@@ -69,6 +69,7 @@ video è il "metro" per quella tecnica e si riusa il suo codice come base, poi l
 | Foto ritagliate che saltano sopra il paese | Animali più pericolosi (26 mila) | motore, atlante con stile "ritaglio" |
 | Globo con paesi veri che cambiano | E se l'Italia conquistasse il mondo | project-files `mappamondo-prove/codice-italia-conquista/` (g2.py) |
 | Linea o viaggio sul globo | Dritto da Roma verso est | project-files `mappamondo-prove/codice-dritto-da-roma/` |
+| Plastico 3D dell'Italia con oggetti 3D che si muovono | Tutte le auto in autostrada (1/1/2027, views da guardare) | motore `prove/20270101-auto-in-autostrada.tsx` + `attrezzi/plastico3d` |
 | Regioni 3D con la faccia | Primo sole del 2027, Sicilia | motore `attrezzi/regioni3d` (film/primo-sole) |
 | Mappa 2D con folla che migra | Tutti stretti come a Milano (prova) | project-files `mappamondo-prove/prova-automatico/codice/` |
 
