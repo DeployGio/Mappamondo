@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 31/12/2026 23:11_
+_Aggiornata: 01/01/2027 14:45_
 
 ## Stato
 
@@ -22,7 +22,7 @@ _Aggiornata: 31/12/2026 23:11_
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
 
-## 💰 Spesa Claude di 12/2026
+## 💰 Spesa Claude di 01/2027
 
 ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **0%**
 
@@ -31,7 +31,7 @@ _Aggiornata: 31/12/2026 23:11_
 | Speso questo mese | **0.00 $** (video 0.00 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **100.00 $** |
 | Costo medio per video | 0.00 $ |
-| Previsione a fine mese | 0.00 $ ✅ dentro il budget |
+| Previsione a fine mese | 2.14 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~— |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -41,7 +41,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 0 |
-| Esecuzioni totali | 69 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 70 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 16.2 min |
 | Costo Claude stimato | 0.00 $ totali — 0.00 $ a video |
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 01/01 08:34 | Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳 | atlante mondo | 60.6 s | in uscita 01/01 12:00 | 01/01 12:00 | — |
 | 30/12 16:25 | Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹 | atlante mondo | 57.9 s | in uscita 30/12 18:00 | 30/12 18:00 | — |
 | 30/12 13:26 | Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍 | atlante mondo | 64.0 s | in uscita 30/12 15:00 | 30/12 15:00 | — |
 | 30/12 10:41 | Il debito dell'Italia in monete: arriva alla Luna? 🪙🌕 | atlante mondo | 62.1 s | in uscita 30/12 12:00 | 30/12 12:00 | — |
@@ -74,29 +75,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 24/12 03:54 | La statua più incredibile di ogni paese 🗿🌍 | atlante mondo | 49.9 s | in uscita 24/12 16:00 | 24/12 16:00 | — |
 | 24/12 03:39 | La tradizione di Natale più strana di ogni paese 🎄🌍 | atlante mondo | 50.2 s | in uscita 24/12 12:00 | 24/12 12:00 | — |
 | 23/12 02:56 | Il tesoro più prezioso di ogni paese 👑🌍 | atlante mondo | 47.3 s | in uscita 23/12 12:00 | 23/12 12:00 | — |
-| 22/12 04:13 | Il cibo più strano di ogni paese 🤢🌍 | atlante mondo | 57.4 s | in uscita 22/12 12:00 | 22/12 12:00 | — |
 
 ## Dettaglio dell'ultimo video
 
-**Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹**
+**Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳**
 
-- Argomento: Tutti gli italiani al mare lo stesso giorno: ci stanno sulle spiagge?
+- Argomento: Tornano in Italia tutti gli italiani del mondo, con figli, nipoti e pronipoti: ci stanno?
 - Voce: edge · Clip: pixabay (1 clip)
-- Tempi: copione 0.0s, voce 10.9s, sottotitoli 8.9s, remotion 296.0s, controllo qualità 6.3s
+- Tempi: copione 0.0s, voce 18.8s, sottotitoli 17.0s, remotion 632.5s, controllo qualità 11.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **100/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: None/10 · Durata 57.9s · 2.24 parole/s · Volume -15.8 LUFS
+- Voto copione: None/10 · Durata 60.6s · 2.21 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261230-1525-tutti-gli-italiani-al-mare-lo-stesso-giorno-ci-sta.jpg)
+![Anteprima scene](data/anteprime/20270101-0734-tornano-in-italia-tutti-gli-italiani-del-mondo-con.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Tutti gli italiani al mare, lo stesso giorno. Ci stanno? Siamo 59 milioni, e le spiagge d'Italia sono lunghe 3.400 chilometri. Sembra tanto, ma tutta la sabbia insieme è grande appena come due San Marino. Dividiamola: due metri quadrati a testa. Ci stiamo! Un asciugamano, e basta. Però i lombardi vanno tutti in Liguria: più di tre persone ogni metro quadrato. Si sta solo in piedi! In Calabria, invece, ogni calabrese ha tredici metri quadrati: una stanza intera sulla sabbia. E se ci tuffiamo tutti insieme? Il Mediterraneo sale di un millesimo di millimetro. Ma se tutti fanno la pipì in acqua, riempiamo sette piscine olimpiche. Alle sette si torna a casa: quattro per macchina, e la coda è lunga 80 mila chilometri. E tu, su quale spiaggia pianti l'ombrellone?
+Tornano a casa tutti gli italiani del mondo. Ci stanno? In Italia siamo 59 milioni. Ma i discendenti di chi è partito sono almeno 80: siamo di più fuori che dentro! Dal Brasile ne arrivano 32 milioni, e il Nord raddoppia. Dall'Argentina 25 milioni: raddoppia anche il Sud. E Messi torna nelle Marche. Dagli Stati Uniti 18 milioni, e raddoppia il Centro. Lady Gaga va in Sicilia, in un paese che si chiama Naso. Poi Francia, Venezuela e Australia. Adesso siamo quasi 140 milioni, come la Russia, che è 57 volte più grande! Eppure sì, ci stanno! Tutta l'Italia sarebbe affollata poco più della Lombardia di oggi. E i paesi vuoti? Si riaccendono, una finestra alla volta. C'è solo un problema: la nonna. Ha buttato la pasta per 59 milioni. Ne mancano seimila tonnellate!
 
 </details>
 
