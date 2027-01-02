@@ -1,55 +1,55 @@
 {
- "letto_il": "2027-01-02T16:16+00:00",
+ "letto_il": "2027-01-02T19:01+00:00",
  "fonte": "YouTube Data API videos.list (contatore pubblico, aggiornato)",
- "totale_views": 343644,
+ "totale_views": 351341,
  "video": [
   {
    "id": "cb0J0DrPXHo",
-   "views": 2223,
+   "views": 2304,
    "like": 44,
    "commenti": 2,
    "durata_s": 56,
    "titolo": "Tutte le auto d'Italia in autostrada: ci stanno? 🚗🇮🇹",
    "uscito": "2027-01-01T17:00:36Z",
    "privacy": "public",
-   "ore_online": 23.3,
-   "views_ora": 95.6
+   "ore_online": 26.0,
+   "views_ora": 88.6
   },
   {
    "id": "DG1xZvU1EOg",
-   "views": 38534,
-   "like": 616,
+   "views": 43599,
+   "like": 706,
    "commenti": 13,
    "durata_s": 61,
    "titolo": "Tornano tutti gli italiani del mondo: ci stanno? 🇮🇹🧳",
    "uscito": "2027-01-01T11:00:15Z",
    "privacy": "public",
-   "ore_online": 29.3,
-   "views_ora": 1316.7
+   "ore_online": 32.0,
+   "views_ora": 1361.8
   },
   {
    "id": "y1iLN1kO69w",
-   "views": 68386,
-   "like": 1012,
+   "views": 69264,
+   "like": 1018,
    "commenti": 109,
    "durata_s": 58,
    "titolo": "Tutti gli italiani al mare lo stesso giorno: ci stanno? 🏖️🇮🇹",
    "uscito": "2026-12-30T17:00:22Z",
    "privacy": "public",
-   "ore_online": 71.3,
-   "views_ora": 959.6
+   "ore_online": 74.0,
+   "views_ora": 935.8
   },
   {
    "id": "NDzdGrHK4zM",
-   "views": 2097,
-   "like": 45,
+   "views": 2141,
+   "like": 46,
    "commenti": 1,
    "durata_s": 65,
    "titolo": "Tutti gli italiani per mano: fanno il giro del mondo? 🤝🌍",
    "uscito": "2026-12-30T14:00:34Z",
    "privacy": "public",
-   "ore_online": 74.3,
-   "views_ora": 28.2
+   "ore_online": 77.0,
+   "views_ora": 27.8
   },
   {
    "id": "L8Px2nngwv8",
@@ -60,44 +60,44 @@
    "titolo": "Il debito dell'Italia in monete: arriva alla Luna? 🪙🌕",
    "uscito": "2026-12-30T11:00:13Z",
    "privacy": "private",
-   "ore_online": 77.3,
-   "views_ora": 18.1
+   "ore_online": 80.0,
+   "views_ora": 17.5
   },
   {
    "id": "OHAOaTS1PcY",
-   "views": 2665,
-   "like": 61,
+   "views": 2697,
+   "like": 62,
    "commenti": 2,
    "durata_s": 59,
    "titolo": "E se l'Italia avesse solo 100 abitanti? 🇮🇹👥",
    "uscito": "2026-12-29T17:00:12Z",
    "privacy": "public",
-   "ore_online": 95.3,
-   "views_ora": 28.0
+   "ore_online": 98.0,
+   "views_ora": 27.5
   },
   {
    "id": "8KPRJvd4lC4",
-   "views": 2126,
+   "views": 2127,
    "like": 30,
    "commenti": 1,
    "durata_s": 63,
    "titolo": "Il tuo messaggio passa in fondo al mare 🌊📱",
    "uscito": "2026-12-29T14:00:20Z",
    "privacy": "public",
-   "ore_online": 98.3,
-   "views_ora": 21.6
+   "ore_online": 101.0,
+   "views_ora": 21.1
   },
   {
    "id": "CmT6DXZJDEQ",
-   "views": 145751,
-   "like": 2075,
+   "views": 147340,
+   "like": 2097,
    "commenti": 405,
    "durata_s": 61,
    "titolo": "8 miliardi di persone in Italia: ci stanno? 🇮🇹🌍",
    "uscito": "2026-12-29T11:00:20Z",
    "privacy": "public",
-   "ore_online": 101.3,
-   "views_ora": 1439.3
+   "ore_online": 104.0,
+   "views_ora": 1416.5
   },
   {
    "id": "BtM0l-u9ODA",
@@ -108,8 +108,8 @@
    "titolo": "La camminata più lunga del mondo 🥾🌍",
    "uscito": "2026-12-28T17:00:26Z",
    "privacy": "public",
-   "ore_online": 119.3,
-   "views_ora": 13.1
+   "ore_online": 122.0,
+   "views_ora": 12.8
   },
   {
    "id": "qRRoJPXAbYM",
@@ -120,8 +120,8 @@
    "titolo": "Cosa c'è sotto casa tua? 🕳️🌍",
    "uscito": "2026-12-28T14:00:23Z",
    "privacy": "public",
-   "ore_online": 122.3,
-   "views_ora": 12.2
+   "ore_online": 125.0,
+   "views_ora": 11.9
   },
   {
    "id": "sM_JiHFOuyE",
@@ -132,8 +132,8 @@
    "titolo": "E se la Terra smettesse di girare? 🌍🛑",
    "uscito": "2026-12-28T11:00:12Z",
    "privacy": "public",
-   "ore_online": 125.3,
-   "views_ora": 12.0
+   "ore_online": 128.0,
+   "views_ora": 11.7
   },
   {
    "id": "yO5pfq_J-hU",
@@ -144,8 +144,8 @@
    "titolo": "Le leggende del calcio di ogni paese ⚽🌍",
    "uscito": "2026-12-27T15:00:29Z",
    "privacy": "public",
-   "ore_online": 145.3,
-   "views_ora": 12.3
+   "ore_online": 148.0,
+   "views_ora": 12.1
   },
   {
    "id": "QM1E-CX4pyI",
@@ -156,8 +156,8 @@
    "titolo": "Il guerriero più temuto di ogni paese ⚔️🌍",
    "uscito": "2026-12-27T11:00:05Z",
    "privacy": "public",
-   "ore_online": 149.3,
-   "views_ora": 11.5
+   "ore_online": 152.0,
+   "views_ora": 11.3
   },
   {
    "id": "6b2h6Rs8DKY",
@@ -168,8 +168,8 @@
    "titolo": "Le auto leggendarie di ogni paese 🏎️🌍",
    "uscito": "2026-12-26T15:00:19Z",
    "privacy": "public",
-   "ore_online": 169.3,
-   "views_ora": 12.1
+   "ore_online": 172.0,
+   "views_ora": 11.9
   },
   {
    "id": "JYD-R4s9trU",
@@ -180,8 +180,8 @@
    "titolo": "La pianta più strana di ogni paese 🌵🌍",
    "uscito": "2026-12-26T11:00:20Z",
    "privacy": "public",
-   "ore_online": 173.3,
-   "views_ora": 7.1
+   "ore_online": 176.0,
+   "views_ora": 7.0
   },
   {
    "id": "4ZDZ_tSQKe0",
@@ -192,8 +192,8 @@
    "titolo": "Animali che vivono solo in un paese 🐨🌍",
    "uscito": "2026-12-25T15:00:07Z",
    "privacy": "public",
-   "ore_online": 193.3,
-   "views_ora": 6.5
+   "ore_online": 196.0,
+   "views_ora": 6.4
   },
   {
    "id": "KU1dqbWsQlE",
@@ -204,7 +204,7 @@
    "titolo": "L'invenzione più geniale di ogni paese 💡🌍",
    "uscito": "2026-12-25T11:00:33Z",
    "privacy": "public",
-   "ore_online": 197.3,
+   "ore_online": 200.0,
    "views_ora": 5.6
   },
   {
@@ -216,20 +216,20 @@
    "titolo": "La statua più incredibile di ogni paese 🗿🌍",
    "uscito": "2026-12-24T15:00:09Z",
    "privacy": "public",
-   "ore_online": 217.3,
-   "views_ora": 6.2
+   "ore_online": 220.0,
+   "views_ora": 6.1
   },
   {
    "id": "XOEg2amNBZg",
-   "views": 1487,
+   "views": 1488,
    "like": 19,
    "commenti": 0,
    "durata_s": 51,
    "titolo": "La tradizione di Natale più strana di ogni paese 🎄🌍",
    "uscito": "2026-12-24T11:00:33Z",
    "privacy": "public",
-   "ore_online": 221.3,
-   "views_ora": 6.7
+   "ore_online": 224.0,
+   "views_ora": 6.6
   },
   {
    "id": "_DawSIfITEk",
@@ -240,7 +240,7 @@
    "titolo": "Il tesoro più prezioso di ogni paese 👑🌍",
    "uscito": "2026-12-23T11:11:52Z",
    "privacy": "public",
-   "ore_online": 245.1,
+   "ore_online": 247.8,
    "views_ora": 4.4
   },
   {
@@ -252,7 +252,7 @@
    "titolo": "Il cibo più strano di ogni paese 🤢🌍",
    "uscito": "2026-12-22T11:04:07Z",
    "privacy": "public",
-   "ore_online": 269.2,
+   "ore_online": 272.0,
    "views_ora": 4.9
   },
   {
@@ -264,8 +264,8 @@
    "titolo": "Il posto abbandonato di ogni paese 🏚️🌍",
    "uscito": "2026-12-21T17:01:42Z",
    "privacy": "public",
-   "ore_online": 287.2,
-   "views_ora": 5.3
+   "ore_online": 290.0,
+   "views_ora": 5.2
   },
   {
    "id": "MJIcXEIjzxc",
@@ -276,8 +276,8 @@
    "titolo": "Il vestito tradizionale di ogni paese 👘🌍",
    "uscito": "2026-12-21T10:56:50Z",
    "privacy": "public",
-   "ore_online": 293.3,
-   "views_ora": 6.3
+   "ore_online": 296.1,
+   "views_ora": 6.2
   },
   {
    "id": "D5gbHV9iWKY",
@@ -288,7 +288,7 @@
    "titolo": "Il mezzo di trasporto di ogni paese 🛺🌍",
    "uscito": "2026-12-20T12:23:54Z",
    "privacy": "public",
-   "ore_online": 315.9,
+   "ore_online": 318.6,
    "views_ora": 3.3
   },
   {
@@ -300,19 +300,19 @@
    "titolo": "Il gatto di ogni paese 🐈🌍",
    "uscito": "2026-12-20T08:56:37Z",
    "privacy": "public",
-   "ore_online": 319.3,
-   "views_ora": 5.4
+   "ore_online": 322.1,
+   "views_ora": 5.3
   },
   {
    "id": "rHbaL7J1QSM",
-   "views": 2862,
+   "views": 2868,
    "like": 11,
    "commenti": 1,
    "durata_s": 96,
    "titolo": "Vero o falso: le bandiere del mondo 🚩🌍",
    "uscito": "2026-12-19T15:45:23Z",
    "privacy": "public",
-   "ore_online": 336.5,
+   "ore_online": 339.3,
    "views_ora": 8.5
   },
   {
@@ -324,7 +324,7 @@
    "titolo": "Il marchio famoso di ogni paese 🏷️🌍",
    "uscito": "2026-12-19T11:40:30Z",
    "privacy": "public",
-   "ore_online": 340.6,
+   "ore_online": 343.3,
    "views_ora": 3.9
   },
   {
@@ -336,7 +336,7 @@
    "titolo": "La bevanda di ogni paese 🍹🌍",
    "uscito": "2026-12-19T08:59:26Z",
    "privacy": "public",
-   "ore_online": 343.3,
+   "ore_online": 346.0,
    "views_ora": 3.5
   },
   {
@@ -348,7 +348,7 @@
    "titolo": "La pasta di ogni regione d'Italia 🍝🇮🇹",
    "uscito": "2026-12-19T02:22:51Z",
    "privacy": "public",
-   "ore_online": 349.9,
+   "ore_online": 352.6,
    "views_ora": 6.5
   },
   {
@@ -360,8 +360,8 @@
    "titolo": "Il mostro delle leggende di ogni paese 🐉🌍",
    "uscito": "2026-12-18T16:58:34Z",
    "privacy": "public",
-   "ore_online": 359.3,
-   "views_ora": 11.5
+   "ore_online": 362.0,
+   "views_ora": 11.4
   },
   {
    "id": "Bg2L0WsWREM",
@@ -372,8 +372,8 @@
    "titolo": "Indovina la casa di ogni paese 🏠🌍",
    "uscito": "2026-12-18T11:54:49Z",
    "privacy": "public",
-   "ore_online": 364.4,
-   "views_ora": 3.8
+   "ore_online": 367.1,
+   "views_ora": 3.7
   },
   {
    "id": "Ssh_8OeTj3Y",
@@ -384,8 +384,8 @@
    "titolo": "Il cappello di ogni paese d'Europa 🎩🌍",
    "uscito": "2026-12-18T07:58:50Z",
    "privacy": "public",
-   "ore_online": 368.3,
-   "views_ora": 6.0
+   "ore_online": 371.0,
+   "views_ora": 5.9
   },
   {
    "id": "tlOdTAVsz0g",
@@ -396,8 +396,8 @@
    "titolo": "Il raviolo ha mille nomi 🥟🌍",
    "uscito": "2026-12-17T16:55:15Z",
    "privacy": "public",
-   "ore_online": 383.3,
-   "views_ora": 4.1
+   "ore_online": 386.1,
+   "views_ora": 4.0
   },
   {
    "id": "ML12ZJIgaQc",
@@ -408,7 +408,7 @@
    "titolo": "Le feste più pazze d'Europa 🍅🧀🎉",
    "uscito": "2026-12-17T11:58:49Z",
    "privacy": "public",
-   "ore_online": 388.3,
+   "ore_online": 391.0,
    "views_ora": 3.9
   },
   {
@@ -420,7 +420,7 @@
    "titolo": "Vero o falso: le maschere d'Italia 🎭🇮🇹",
    "uscito": "2026-12-16T16:58:38Z",
    "privacy": "public",
-   "ore_online": 407.3,
+   "ore_online": 410.0,
    "views_ora": 4.4
   },
   {
@@ -432,7 +432,7 @@
    "titolo": "Indovina lo strumento: l'ultimo è difficilissimo 🎶🌍",
    "uscito": "2026-12-16T11:58:52Z",
    "privacy": "public",
-   "ore_online": 412.3,
+   "ore_online": 415.0,
    "views_ora": 2.5
   },
   {
@@ -444,8 +444,8 @@
    "titolo": "Gli animali più pericolosi di ogni paese 🐊🌍",
    "uscito": "2026-12-16T07:58:25Z",
    "privacy": "public",
-   "ore_online": 416.3,
-   "views_ora": 64.5
+   "ore_online": 419.0,
+   "views_ora": 64.1
   },
   {
    "id": "Y5rv8FixBhI",
@@ -456,7 +456,7 @@
    "titolo": "Vero o falso: la cena di Natale nel mondo 🎄🌍",
    "uscito": "2026-12-15T18:37:48Z",
    "privacy": "public",
-   "ore_online": 429.6,
+   "ore_online": 432.4,
    "views_ora": 2.3
   },
   {
@@ -468,7 +468,7 @@
    "titolo": "Indovina il frutto più strano dell'Asia 🍈🌏",
    "uscito": "2026-12-15T14:34:45Z",
    "privacy": "public",
-   "ore_online": 433.7,
+   "ore_online": 436.4,
    "views_ora": 2.7
   },
   {
@@ -480,8 +480,8 @@
    "titolo": "Cosa si mangia a colazione nel mondo? ☕🌍",
    "uscito": "2026-12-15T06:35:10Z",
    "privacy": "public",
-   "ore_online": 441.7,
-   "views_ora": 7.3
+   "ore_online": 444.4,
+   "views_ora": 7.2
   },
   {
    "id": "CndpQLLcRQ8",
@@ -492,8 +492,8 @@
    "titolo": "Chi porta i regali in Europa? 🎁🌍",
    "uscito": "2026-12-15T06:33:14Z",
    "privacy": "public",
-   "ore_online": 441.7,
-   "views_ora": 4.2
+   "ore_online": 444.5,
+   "views_ora": 4.1
   }
  ],
  "storico": [
@@ -3063,6 +3063,52 @@
     "D5gbHV9iWKY": 1045,
     "jw1fDd8bkl8": 1711,
     "rHbaL7J1QSM": 2862,
+    "oQJRkHxwFT4": 1334,
+    "8cqES66UADM": 1215,
+    "lLZ29UdKWqA": 2287,
+    "S2f8493i5F4": 4141,
+    "Bg2L0WsWREM": 1375,
+    "Ssh_8OeTj3Y": 2207,
+    "tlOdTAVsz0g": 1556,
+    "ML12ZJIgaQc": 1508,
+    "f7llAUHJb4I": 1806,
+    "trekyPaPocI": 1042,
+    "7mw4BEZi5Ak": 26861,
+    "Y5rv8FixBhI": 1007,
+    "-nzdip5-Deg": 1168,
+    "2Wg752SoakA": 3208,
+    "CndpQLLcRQ8": 1838
+   }
+  },
+  {
+   "il": "2027-01-02T19:01+00:00",
+   "views": {
+    "cb0J0DrPXHo": 2304,
+    "DG1xZvU1EOg": 43599,
+    "y1iLN1kO69w": 69264,
+    "NDzdGrHK4zM": 2141,
+    "L8Px2nngwv8": 1398,
+    "OHAOaTS1PcY": 2697,
+    "8KPRJvd4lC4": 2127,
+    "CmT6DXZJDEQ": 147340,
+    "BtM0l-u9ODA": 1564,
+    "qRRoJPXAbYM": 1488,
+    "sM_JiHFOuyE": 1497,
+    "yO5pfq_J-hU": 1787,
+    "QM1E-CX4pyI": 1721,
+    "6b2h6Rs8DKY": 2049,
+    "JYD-R4s9trU": 1226,
+    "4ZDZ_tSQKe0": 1252,
+    "KU1dqbWsQlE": 1111,
+    "1A0WOsQKNTE": 1348,
+    "XOEg2amNBZg": 1488,
+    "_DawSIfITEk": 1080,
+    "cY0IsMh5DM0": 1330,
+    "inQUn3HVSdE": 1515,
+    "MJIcXEIjzxc": 1838,
+    "D5gbHV9iWKY": 1045,
+    "jw1fDd8bkl8": 1711,
+    "rHbaL7J1QSM": 2868,
     "oQJRkHxwFT4": 1334,
     "8cqES66UADM": 1215,
     "lLZ29UdKWqA": 2287,
